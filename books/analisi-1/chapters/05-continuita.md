@@ -17,9 +17,11 @@ La continuità è la proprietà che rende il grafico di una funzione "privo di s
 
 ### Continuità in un punto
 
-**Definizione 5.1 (continuità in un punto).** Sia $f: \operatorname{dom}(f) \to \mathbb{R}$ e sia $x_0 \in \operatorname{dom}(f)$. Si dice che $f$ è continua in $x_0$ se e solo se
+:::definition{id="5.1" title="continuità in un punto"}
+Sia $f: \operatorname{dom}(f) \to \mathbb{R}$ e sia $x_0 \in \operatorname{dom}(f)$. Si dice che $f$ è continua in $x_0$ se e solo se
 
 $$\forall \varepsilon > 0 \; \exists \delta > 0 \text{ tale che } \forall x \in \operatorname{dom}(f), \; |x - x_0| < \delta \implies |f(x) - f(x_0)| < \varepsilon.$$
+:::
 
 Rispetto alla definizione di limite data in [Definizione di limite](ref:chapter/4#p3), qui compare una differenza essenziale: non si richiede $x \neq x_0$, e non è necessario che $x_0$ sia un punto di accumulazione del dominio. Infatti se $x_0$ è un punto isolato del dominio la condizione è automaticamente soddisfatta (basta scegliere $\delta$ abbastanza piccolo da isolare $x_0$), e ogni funzione è continua in un punto isolato del proprio dominio. Quando invece $x_0$ è un punto di accumulazione di $\operatorname{dom}(f)$, la definizione si riconduce esattamente alla nozione di limite:
 
@@ -37,25 +39,35 @@ $$f \text{ continua in } x_0 \iff \text{per ogni successione } (a_n) \subseteq \
 
 Questa forma è particolarmente utile per dimostrare che una funzione **non** è continua in un punto: basta esibire una successione $a_n \to x_0$ per cui $f(a_n)$ non tende a $f(x_0)$.
 
-**Esempio 5.1 (verifica diretta con la definizione).** Verifichiamo che $f(x) = 2x + 3$ è continua in $x_0 = 1$. Si ha $f(1) = 5$. Fissato $\varepsilon > 0$ arbitrario, vogliamo trovare $\delta > 0$ tale che $|x-1| < \delta \implies |f(x) - 5| < \varepsilon$. Calcoliamo
+:::example{id="5.1" title="verifica diretta con la definizione"}
+Verifichiamo che $f(x) = 2x + 3$ è continua in $x_0 = 1$. Si ha $f(1) = 5$. Fissato $\varepsilon > 0$ arbitrario, vogliamo trovare $\delta > 0$ tale che $|x-1| < \delta \implies |f(x) - 5| < \varepsilon$. Calcoliamo
 
 $$|f(x) - 5| = |2x + 3 - 5| = |2x - 2| = 2|x - 1|.$$
 
 Quindi basta scegliere $\delta = \varepsilon/2$: se $|x-1| < \delta$ allora $|f(x) - 5| = 2|x-1| < 2\delta = \varepsilon$. La definizione è verificata, dunque $f$ è continua in $x_0 = 1$. In pratica, per una funzione elementare come questa, è molto più rapido usare la caratterizzazione con il limite: $\lim_{x\to 1}(2x+3) = 5 = f(1)$, quindi $f$ è continua in $1$.
+:::
 
 ### Continuità su un insieme e operazioni con funzioni continue
 
-**Definizione 5.2 (continuità su un insieme).** Una funzione $f$ si dice continua su un insieme $A \subseteq \operatorname{dom}(f)$ se è continua in ogni punto di $A$. Quando diciamo semplicemente "$f$ è continua" (senza specificare altro) intendiamo che $f$ è continua in ogni punto del suo dominio.
+:::definition{id="5.2" title="continuità su un insieme"}
+Una funzione $f$ si dice continua su un insieme $A \subseteq \operatorname{dom}(f)$ se è continua in ogni punto di $A$. Quando diciamo semplicemente "$f$ è continua" (senza specificare altro) intendiamo che $f$ è continua in ogni punto del suo dominio.
+:::
 
 Verificare la continuità su un insieme richiede quindi, in linea di principio, di controllare la definizione punto per punto; nella pratica ciò non è necessario perché la continuità si propaga attraverso le operazioni algebriche e la composizione, a partire dalla continuità delle funzioni elementari (polinomi, funzioni esponenziali, logaritmiche, trigonometriche, potenze, ecc., continue su tutto il loro dominio naturale).
 
-**Proposizione 5.1 (operazioni algebriche).** Se $f$ e $g$ sono continue in $x_0$, allora anche $f+g$, $f-g$, $f \cdot g$ sono continue in $x_0$, e $f/g$ è continua in $x_0$ purché $g(x_0) \neq 0$. Questo segue immediatamente dai teoremi algebrici sui limiti applicati alla caratterizzazione {{formula:5.1}}.
+:::theorem{id="5.1" kind="proposition" title="operazioni algebriche"}
+Se $f$ e $g$ sono continue in $x_0$, allora anche $f+g$, $f-g$, $f \cdot g$ sono continue in $x_0$, e $f/g$ è continua in $x_0$ purché $g(x_0) \neq 0$. Questo segue immediatamente dai teoremi algebrici sui limiti applicati alla caratterizzazione {{formula:5.1}}.
+:::
 
-**Teorema 5.1 (continuità della funzione composta).** Siano $x_0 \in A$, $f : A \to \mathbb{R}$ continua in $x_0$ e $g : B \to \mathbb{R}$ continua in $f(x_0)$, con $f(A) \subseteq B$. Allora $g \circ f$ è continua in $x_0$. In particolare, se $f$ è continua su $A$ e $g$ è continua su $f(A)$, allora $g \circ f$ è continua su $A$.
+:::theorem{id="5.2" title="continuità della funzione composta"}
+Siano $x_0 \in A$, $f : A \to \mathbb{R}$ continua in $x_0$ e $g : B \to \mathbb{R}$ continua in $f(x_0)$, con $f(A) \subseteq B$. Allora $g \circ f$ è continua in $x_0$. In particolare, se $f$ è continua su $A$ e $g$ è continua su $f(A)$, allora $g \circ f$ è continua su $A$.
+:::
 
 Grazie a questo teorema, per stabilire la continuità di funzioni costruite componendo funzioni elementari (come $\sin(x^2 + 1)$, $\log(1 + e^x)$, $\sqrt{|x-2|}$) non occorre tornare alla definizione $\varepsilon$-$\delta$: basta riconoscere che si tratta di composizioni e prodotti/quozienti di funzioni elementari continue nel loro dominio naturale.
 
-**Teorema 5.2 (continuità della funzione inversa).** Sia $f : I \to \mathbb{R}$ continua e strettamente monotona su un intervallo $I$. Allora $f$ è invertibile, l'immagine $J = f(I)$ è un intervallo e la funzione inversa $f^{-1} : J \to I$ è anch'essa continua (e monotona nello stesso senso di $f$).
+:::theorem{id="5.3" title="continuità della funzione inversa"}
+Sia $f : I \to \mathbb{R}$ continua e strettamente monotona su un intervallo $I$. Allora $f$ è invertibile, l'immagine $J = f(I)$ è un intervallo e la funzione inversa $f^{-1} : J \to I$ è anch'essa continua (e monotona nello stesso senso di $f$).
+:::
 
 Questo risultato giustifica, ad esempio, la continuità di $\arcsin$, $\arccos$, $\arctan$ e $\log$, viste come inverse rispettivamente di $\sin$ ristretta a $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$, $\cos$ ristretta a $\lbrack 0,\pi\rbrack $, $\tan$ ristretta a $\left\rbrack -\frac{\pi}{2}, \frac{\pi}{2}\right\lbrack $ ed $\exp$.
 
@@ -69,7 +81,8 @@ $$\lim_{x \to x_0^-} f(x) = \lim_{x \to x_0^+} f(x) = f(x_0).$$
 
 Quando $x_0$ appartiene a uno solo dei due rami, si calcola $f(x_0)$ da quel ramo e si verifica che entrambi i limiti laterali coincidano con tale valore. È sufficiente confrontare tra loro i limiti laterali solo se si sa già che il ramo che contiene $x_0$ è continuo in quel punto.
 
-**Esempio 5.2.** Determiniamo per quali valori di $a \in \mathbb{R}$ la funzione
+:::example{id="5.2"}
+Determiniamo per quali valori di $a \in \mathbb{R}$ la funzione
 
 $$f(x) = \begin{cases} x^2 + a & \text{se } x \le 1 \\ 2x + 1 & \text{se } x > 1 \end{cases}$$
 
@@ -86,6 +99,7 @@ Inoltre $f(1) = 1^2 + a = 1+a$, poiché il punto $x=1$ appartiene al primo ramo.
 $$1 + a = 3 \quad \Longrightarrow \quad a = 2.$$
 
 In conclusione, $f$ è continua su tutto $\mathbb{R}$ se e solo se $a = 2$; per ogni altro valore di $a$ il punto $x=1$ è un punto di discontinuità (la classificazione di questo tipo di discontinuità sarà affrontata nella sezione successiva).
+:::
 
 :::image{src="assets/28b492c2-continuita-parametro.svg" alt="Grafico della funzione a tratti con a=2, i due rami si saldano in modo continuo nel punto (1,3)" caption="Fig. 5.1 — Il parametro a=2 salda senza salti i due rami nel punto di raccordo x=1"}
 :::
@@ -116,13 +130,16 @@ Distingueremo le discontinuità eliminabili, di prima specie (o di salto) e di s
 
 ### Discontinuità eliminabile
 
-**Definizione 5.3.** Un punto di discontinuità $x_0 \in \operatorname{dom}(f)$ si dice **eliminabile** se esiste finito il limite
+:::definition{id="5.3"}
+Un punto di discontinuità $x_0 \in \operatorname{dom}(f)$ si dice **eliminabile** se esiste finito il limite
 
 $$\lim_{x \to x_0} f(x) = l \in \mathbb{R}, \qquad \text{con } l \neq f(x_0).$$
+:::
 
 Se $x_0$ appartiene al dominio e il limite finito non coincide con $f(x_0)$, la discontinuità è eliminabile: assegnando a $f(x_0)$ il valore del limite si ottiene una funzione continua nel punto. Se invece $x_0$ è escluso dal dominio ma il limite finito esiste, si parla di **lacuna prolungabile**: definendo la funzione in $x_0$ con quel valore si ottiene un prolungamento continuo.
 
-**Esempio 5.3.** Consideriamo $f(x) = \dfrac{x^2 - 1}{x - 1}$, definita per $x \neq 1$. Per $x \neq 1$ possiamo scrivere
+:::example{id="5.3"}
+Consideriamo $f(x) = \dfrac{x^2 - 1}{x - 1}$, definita per $x \neq 1$. Per $x \neq 1$ possiamo scrivere
 
 $$f(x) = \frac{(x-1)(x+1)}{x-1} = x + 1,$$
 
@@ -135,6 +152,7 @@ Poiché $x_0 = 1$ non appartiene al dominio di $f$ ma il limite esiste finito, p
 $$\tilde{f}(x) = \begin{cases} \dfrac{x^2-1}{x-1} & \text{se } x \neq 1 \\ 2 & \text{se } x = 1 \end{cases}$$
 
 che risulta continua su tutto $\mathbb{R}$.
+:::
 
 :::image{src="assets/4890567d-discontinuita-eliminabile.svg" alt="retta y = x + 1 con un buco in x = 1 e il punto (1,2) evidenziato" caption="Fig. 5.2 — Discontinuità eliminabile: il buco in x = 1 si colma ponendo f(1) = 2"}
 :::
@@ -143,31 +161,39 @@ Un errore tipico è credere che, una volta semplificata l'espressione algebrica,
 
 ### Discontinuità di prima specie (salto)
 
-**Definizione 5.4.** Un punto di discontinuità $x_0$ è detto di **prima specie** (o **di salto**) quando esistono finiti entrambi i limiti laterali ma sono diversi fra loro:
+:::definition{id="5.4"}
+Un punto di discontinuità $x_0$ è detto di **prima specie** (o **di salto**) quando esistono finiti entrambi i limiti laterali ma sono diversi fra loro:
 
 $$\lim_{x \to x_0^+} f(x) = l_1 \in \mathbb{R}, \qquad \lim_{x \to x_0^-} f(x) = l_2 \in \mathbb{R}, \qquad \text{con } l_1 \neq l_2.$$
+:::
 
 Graficamente il grafico di $f$ presenta un vero e proprio "salto" verticale di ampiezza $|l_1 - l_2|$, detta **ampiezza del salto**. A differenza del caso eliminabile, qui non c'è alcun modo di ridefinire $f(x_0)$ per rendere la funzione continua in $x_0$: qualunque valore si scelga per $f(x_0)$, almeno uno dei due limiti laterali non potrà coincidere con esso.
 
-**Esempio 5.4.** Sia
+:::example{id="5.4"}
+Sia
 
 $$f(x) = \begin{cases} 0 & \text{se } x < 0 \\ 1 & \text{se } x \geq 0 \end{cases}$$
 
 Si ha $\lim_{x \to 0^-} f(x) = 0$ e $\lim_{x \to 0^+} f(x) = 1$. Poiché i due limiti laterali esistono finiti ma sono diversi, $x_0 = 0$ è un punto di discontinuità di salto.
+:::
 
 ### Discontinuità di seconda specie
 
-**Definizione 5.5.** Se $x_0$ è punto di accumulazione del dominio da entrambi i lati, un punto di discontinuità $x_0$ si dice di **seconda specie** quando almeno uno dei due limiti laterali non esiste, oppure è infinito ($+\infty$ o $-\infty$).
+:::definition{id="5.5"}
+Se $x_0$ è punto di accumulazione del dominio da entrambi i lati, un punto di discontinuità $x_0$ si dice di **seconda specie** quando almeno uno dei due limiti laterali non esiste, oppure è infinito ($+\infty$ o $-\infty$).
+:::
 
 È sufficiente che una sola delle due condizioni (limite laterale inesistente o infinito) si verifichi da un solo lato per classificare la discontinuità come di seconda specie: non è necessario che il comportamento patologico riguardi entrambi i lati, purché entrambi i limiti laterali siano comunque definiti, cioè $x_0$ sia punto di accumulazione del dominio sia a destra che a sinistra.
 
 Se invece $x_0$ è un estremo del dominio (per esempio l'estremo di un intervallo $\lbrack a,b\rbrack $) oppure, più in generale, $\operatorname{dom}(f)$ si accumula in $x_0$ solo da un lato, ha senso considerare un unico limite laterale, quello dal lato in cui il dominio si accumula. In questi punti la classificazione eliminabile/salto/seconda specie va riferita a quell'unico limite: la discontinuità è eliminabile se tale limite esiste finito e diverso da $f(x_0)$, ed è di seconda specie se quel limite non esiste oppure è infinito; la categoria di salto, che richiede per definizione due limiti laterali finiti e distinti, non si applica in questi punti. Per esempio, sulla funzione definita su $\lbrack 0,1\rbrack $ che vale $1$ in $x_0=0$ e $0$ altrove, il punto $0$ è un estremo del dominio: ha senso solo il limite destro, $\lim_{x \to 0^+} f(x) = 0 \neq f(0) = 1$, quindi la discontinuità in $0$ è eliminabile; non ha senso invece parlare di limite sinistro, perché il dominio non si accumula a sinistra di $0$, e dunque non si deve concludere che si tratti anche di una discontinuità di seconda specie.
 
-**Esempio 5.5.** Consideriamo
+:::example{id="5.5"}
+Consideriamo
 
 $$f(x) = \begin{cases} \dfrac{1}{x} & \text{se } x \neq 0 \\ 0 & \text{se } x = 0 \end{cases}$$
 
 Si ha $\lim_{x \to 0^-} f(x) = -\infty$ e $\lim_{x \to 0^+} f(x) = +\infty$: entrambi i limiti laterali sono infiniti, quindi $x_0 = 0$ è un punto di discontinuità di seconda specie.
+:::
 
 :::image{src="assets/4890567d-discontinuita-seconda-specie.svg" alt="iperbole y = 1/x con asintoto verticale in x = 0" caption="Fig. 5.3 — Discontinuità di seconda specie: i limiti laterali in x = 0 divergono a più e meno infinito"}
 :::
@@ -186,7 +212,9 @@ I due limiti laterali esistono finiti ma sono diversi, quindi ogni $n \in \mathb
 
 La funzione valore assoluto $f(x) = |x|$, al contrario, è **continua** su tutto $\mathbb{R}$, incluso $x_0 = 0$: non presenta alcuna discontinuità, ma solo un **punto angoloso**, cioè un punto in cui la funzione è continua ma non derivabile, perché le derivate destra e sinistra esistono finite ma sono diverse. Questo verrà approfondito nel capitolo sul calcolo differenziale; ricordiamo che derivabilità implica continuità, ma non vale il viceversa.
 
-**Errore tipico 5.1.** Molti studenti, trovandosi di fronte a un valore assoluto nel grafico della funzione, pensano automaticamente a una discontinuità. In realtà il valore assoluto non introduce mai discontinuità: $|f(x)|$ è continua ovunque $f$ sia continua, perché la funzione modulo è essa stessa continua su tutto $\mathbb{R}$ e la composizione di funzioni continue è continua. Analogamente, $f(x) = x|x|$ è continua con derivata prima continua su tutto $\mathbb{R}$ (è di classe $C^1(\mathbb{R})$), pur non essendo derivabile due volte in $x_0=0$: infatti $f'(x) = 2|x|$, che in $0$ non è derivabile (per $x \neq 0$ si ha $f''(x) = 2$ a destra e $f''(x) = -2$ a sinistra).
+:::mistake{id="5.1"}
+Molti studenti, trovandosi di fronte a un valore assoluto nel grafico della funzione, pensano automaticamente a una discontinuità. In realtà il valore assoluto non introduce mai discontinuità: $|f(x)|$ è continua ovunque $f$ sia continua, perché la funzione modulo è essa stessa continua su tutto $\mathbb{R}$ e la composizione di funzioni continue è continua. Analogamente, $f(x) = x|x|$ è continua con derivata prima continua su tutto $\mathbb{R}$ (è di classe $C^1(\mathbb{R})$), pur non essendo derivabile due volte in $x_0=0$: infatti $f'(x) = 2|x|$, che in $0$ non è derivabile (per $x \neq 0$ si ha $f''(x) = 2$ a destra e $f''(x) = -2$ a sinistra).
+:::
 
 **Funzioni definite a tratti con un parametro.** Un tipo di esercizio molto frequente consiste nel chiedere di determinare i valori di un parametro reale (spesso indicato con $k$ o $a$) affinché una funzione definita a tratti risulti continua in un punto di raccordo $x_0$. Il metodo è sempre lo stesso.
 
@@ -194,7 +222,8 @@ La funzione valore assoluto $f(x) = |x|$, al contrario, è **continua** su tutto
 2. Si impone che entrambi i limiti laterali coincidano con $f(x_0)$. Il valore di un'espressione in $x_0$ coincide automaticamente con il limite dal lato pertinente solo se quell'espressione è continua in $x_0$ da quel lato.
 3. Si risolve l'equazione o il sistema nel parametro.
 
-**Esempio 5.6.** Sia
+:::example{id="5.6"}
+Sia
 
 $$f(x) = \begin{cases} kx + 1 & \text{se } x \leq 0 \\ \dfrac{\sin x}{x} & \text{se } x > 0 \end{cases}$$
 
@@ -209,6 +238,7 @@ Se invece la funzione fosse
 $$g(x) = \begin{cases} kx^2 + 2 & \text{se } x \leq 1 \\ 3x - 1 & \text{se } x > 1 \end{cases}$$
 
 allora $g(1) = k + 2$ (valore dato dall'espressione per $x \leq 1$, che include $x_0=1$), mentre $\lim_{x \to 1^+} g(x) = 3 \cdot 1 - 1 = 2$. Imponendo l'uguaglianza $k + 2 = 2$ si ottiene $k = 0$: solo per questo valore del parametro $g$ risulta continua in $x_0 = 1$. Per ogni $k \neq 0$, $x_0=1$ è un punto di discontinuità di prima specie, con ampiezza del salto pari a $|k|$.
+:::
 
 ### Perché la classificazione conta
 
@@ -269,9 +299,13 @@ da cui necessariamente $f(c) = 0$. $\square$
 
 ### Osservazioni ed errori tipici
 
-**Errore tipico 5.2.** Il teorema garantisce l'esistenza di **almeno** un punto $c$ in cui $f(c) = 0$, ma non dice nulla sulla sua posizione esatta né sulla sua unicità: queste informazioni, se richieste, vanno dedotte con altri strumenti (tipicamente studiando il segno della derivata, come illustrato più sotto). Molti studenti scrivono "esiste un'unica soluzione" applicando solo il teorema degli zeri: questa conclusione è scorretta se non si aggiunge un argomento di monotonia.
+:::mistake{id="5.2"}
+Il teorema garantisce l'esistenza di **almeno** un punto $c$ in cui $f(c) = 0$, ma non dice nulla sulla sua posizione esatta né sulla sua unicità: queste informazioni, se richieste, vanno dedotte con altri strumenti (tipicamente studiando il segno della derivata, come illustrato più sotto). Molti studenti scrivono "esiste un'unica soluzione" applicando solo il teorema degli zeri: questa conclusione è scorretta se non si aggiunge un argomento di monotonia.
+:::
 
-**Osservazione 5.1.** Il teorema richiede che l'intervallo $\lbrack a,b\rbrack $ sia chiuso e limitato e che la continuità valga su tutto $\lbrack a,b\rbrack $, compresi gli estremi. In molti esercizi conviene lavorare su un intervallo illimitato o aperto: in tal caso si può ricorrere al seguente corollario, che sostituisce i valori $f(a)$, $f(b)$ con i limiti di $f$ agli estremi dell'intervallo.
+:::remark{id="5.1"}
+Il teorema richiede che l'intervallo $\lbrack a,b\rbrack $ sia chiuso e limitato e che la continuità valga su tutto $\lbrack a,b\rbrack $, compresi gli estremi. In molti esercizi conviene lavorare su un intervallo illimitato o aperto: in tal caso si può ricorrere al seguente corollario, che sostituisce i valori $f(a)$, $f(b)$ con i limiti di $f$ agli estremi dell'intervallo.
+:::
 
 :::formula{id="5.4" label="Esistenza di zeri con limiti discordi agli estremi"}
 $$\begin{aligned}
@@ -294,7 +328,8 @@ Questo corollario si ottiene applicando il teorema degli zeri alla funzione ausi
 
 ### Esempio svolto: esistenza e conteggio delle soluzioni
 
-**Esempio 5.7.** Dimostriamo che l'equazione
+:::example{id="5.7"}
+Dimostriamo che l'equazione
 
 $$x^3 - x - 1 = 0$$
 
@@ -313,12 +348,17 @@ $$f'(x) = 3x^2 - 1.$$
 Su $\lbrack 1,2\rbrack $ si ha $x^2 \ge 1$, quindi $3x^2 - 1 \ge 2 > 0$: la derivata è strettamente positiva su tutto l'intervallo, dunque $f$ è strettamente crescente su $\lbrack 1,2\rbrack $ e in particolare iniettiva. Una funzione strettamente monotona assume ogni valore al più una volta, quindi lo zero trovato è **unico** in $\lbrack 1,2\rbrack $.
 
 In conclusione, l'equazione $x^3 - x - 1 = 0$ ha esattamente una soluzione nell'intervallo $\lbrack 1,2\rbrack $.
+:::
 
 Questo schema — teorema degli zeri per l'esistenza, segno della derivata per l'unicità — è lo strumento standard per contare le soluzioni di un'equazione in un intervallo, e verrà ripreso sistematicamente nel capitolo sul calcolo differenziale, in particolare dopo l'introduzione dei [teoremi di Fermat, Rolle e Lagrange](ref:chapter/7#p4).
 
-**Osservazione 5.2.** Il teorema degli zeri, applicato a un polinomio reale di grado dispari, fornisce un risultato notevole già incontrato nel capitolo sui numeri complessi: ogni polinomio a coefficienti reali di grado dispari ha almeno una radice reale. Infatti, il comportamento agli infiniti del polinomio (che tende a $+\infty$ da un lato e a $-\infty$ dall'altro, o viceversa, a seconda del segno del coefficiente direttivo) garantisce segni discordi su un intervallo sufficientemente grande, e si applica il corollario sui limiti agli estremi.
+:::remark{id="5.2"}
+Il teorema degli zeri, applicato a un polinomio reale di grado dispari, fornisce un risultato notevole già incontrato nel capitolo sui numeri complessi: ogni polinomio a coefficienti reali di grado dispari ha almeno una radice reale. Infatti, il comportamento agli infiniti del polinomio (che tende a $+\infty$ da un lato e a $-\infty$ dall'altro, o viceversa, a seconda del segno del coefficiente direttivo) garantisce segni discordi su un intervallo sufficientemente grande, e si applica il corollario sui limiti agli estremi.
+:::
 
-**Errore tipico 5.3.** Un errore frequente consiste nel verificare $f(a) \cdot f(b) < 0$ su un intervallo in cui $f$ non è definita o non è continua in qualche punto interno (ad esempio per la presenza di un asintoto verticale o di un punto di discontinuità, discussi nella sezione sui [punti di discontinuità](ref:chapter/5#p3)): in tal caso il teorema non si può applicare, anche se i segni agli estremi sono discordi, perché manca l'ipotesi di continuità su tutto l'intervallo.
+:::mistake{id="5.3"}
+Un errore frequente consiste nel verificare $f(a) \cdot f(b) < 0$ su un intervallo in cui $f$ non è definita o non è continua in qualche punto interno (ad esempio per la presenza di un asintoto verticale o di un punto di discontinuità, discussi nella sezione sui [punti di discontinuità](ref:chapter/5#p3)): in tal caso il teorema non si può applicare, anche se i segni agli estremi sono discordi, perché manca l'ipotesi di continuità su tutto l'intervallo.
+:::
 
 ## p5 | Teorema di Weierstrass
 
@@ -326,7 +366,8 @@ Questo schema — teorema degli zeri per l'esistenza, segno della derivata per l
 
 Il [teorema di esistenza degli zeri](ref:chapter/5#p4) garantisce che una funzione continua che cambia segno agli estremi di un intervallo chiuso e limitato si annulla in un punto interno. Il teorema di Weierstrass risponde a una domanda complementare: una funzione continua su $\lbrack a,b\rbrack $ ammette sempre un valore massimo e un valore minimo, raggiunti effettivamente in qualche punto dell'intervallo? La risposta è affermativa, come anticipato nella sezione su [funzioni limitate e monotone](ref:chapter/3#p5). Qui enunciamo il teorema, ne discutiamo il ruolo delle ipotesi con controesempi e ne deduciamo una delle conseguenze più importanti, il teorema dei valori intermedi.
 
-**Teorema 5.3 (di Weierstrass).** Sia $f : \lbrack a,b\rbrack  \to \mathbb{R}$ una funzione continua, con $a, b \in \mathbb{R}$ e $a < b$. Allora $f$ è limitata su $\lbrack a,b\rbrack $ e ammette almeno un punto di minimo assoluto $x_m \in \lbrack a,b\rbrack $ e almeno un punto di massimo assoluto $x_M \in \lbrack a,b\rbrack $, cioè
+:::theorem{id="5.4" title="di Weierstrass"}
+Sia $f : \lbrack a,b\rbrack  \to \mathbb{R}$ una funzione continua, con $a, b \in \mathbb{R}$ e $a < b$. Allora $f$ è limitata su $\lbrack a,b\rbrack $ e ammette almeno un punto di minimo assoluto $x_m \in \lbrack a,b\rbrack $ e almeno un punto di massimo assoluto $x_M \in \lbrack a,b\rbrack $, cioè
 
 $$\exists\, x_m, x_M \in \lbrack a,b\rbrack  \ \text{tali che} \ \forall x \in \lbrack a,b\rbrack  \quad f(x_m) \le f(x) \le f(x_M).$$
 
@@ -334,11 +375,15 @@ $$\exists\, x_m, x_M \in \lbrack a,b\rbrack  \ \text{tali che} \ \forall x \in \
 $$f \in C(\lbrack a,b\rbrack ) \implies \exists x_m, x_M \in \lbrack a,b\rbrack : \ \forall x \in \lbrack a,b\rbrack , \ f(x_m) \le f(x) \le f(x_M)$$
 :::
 
+:::
+
 Le ipotesi del teorema sono tre, tutte essenziali: la funzione $f$ deve essere **continua**, il dominio deve essere un **intervallo chiuso** e l'intervallo deve essere **limitato**. Il teorema fornisce una condizione *sufficiente*: non dà alcuna informazione su come trovare $x_m$ e $x_M$, né esclude che il massimo o il minimo siano raggiunti in più punti.
 
 Un corollario immediato è che $f$ è limitata su $\lbrack a,b\rbrack $, con $m = f(x_m)$ e $M = f(x_M)$.
 
-**Osservazione 5.3 (idea della dimostrazione).** Per assurdo si mostra prima che $f$ è limitata superiormente su $\lbrack a,b\rbrack $: se non lo fosse, esisterebbe una successione $(x_n) \subseteq \lbrack a,b\rbrack $ con $f(x_n) \to +\infty$; per il teorema di Bolzano-Weierstrass (richiamato nella sezione sulle [successioni e sottosuccessioni](ref:chapter/4#p7)) $(x_n)$ ammette una sottosuccessione $(x_{n_k})$ convergente a un punto $x_0 \in \lbrack a,b\rbrack $ (qui è essenziale che $\lbrack a,b\rbrack $ sia chiuso e limitato), e la continuità di $f$ in $x_0$ costringerebbe $f(x_{n_k})$ a convergere a $f(x_0)$; ma la stessa sottosuccessione, essendo estratta da $(x_n)$, deve tendere anch'essa a $+\infty$, il che è assurdo. Essendo $f$ limitata superiormente, l'insieme $f(\lbrack a,b\rbrack )$ ammette estremo superiore finito $M$; usando ancora una successione che si approssima a $M$ e il medesimo argomento di estrazione, si prova che $M$ è effettivamente raggiunto, cioè è un massimo. Lo stesso argomento, applicato a $-f$, dà l'esistenza del minimo. $\square$
+:::remark{id="5.3" title="idea della dimostrazione"}
+Per assurdo si mostra prima che $f$ è limitata superiormente su $\lbrack a,b\rbrack $: se non lo fosse, esisterebbe una successione $(x_n) \subseteq \lbrack a,b\rbrack $ con $f(x_n) \to +\infty$; per il teorema di Bolzano-Weierstrass (richiamato nella sezione sulle [successioni e sottosuccessioni](ref:chapter/4#p7)) $(x_n)$ ammette una sottosuccessione $(x_{n_k})$ convergente a un punto $x_0 \in \lbrack a,b\rbrack $ (qui è essenziale che $\lbrack a,b\rbrack $ sia chiuso e limitato), e la continuità di $f$ in $x_0$ costringerebbe $f(x_{n_k})$ a convergere a $f(x_0)$; ma la stessa sottosuccessione, essendo estratta da $(x_n)$, deve tendere anch'essa a $+\infty$, il che è assurdo. Essendo $f$ limitata superiormente, l'insieme $f(\lbrack a,b\rbrack )$ ammette estremo superiore finito $M$; usando ancora una successione che si approssima a $M$ e il medesimo argomento di estrazione, si prova che $M$ è effettivamente raggiunto, cioè è un massimo. Lo stesso argomento, applicato a $-f$, dà l'esistenza del minimo. $\square$
+:::
 
 ### Il ruolo di ciascuna ipotesi: controesempi
 
@@ -360,145 +405,157 @@ $$f(x) = \begin{cases} \dfrac{1}{x} & x \ne 0 \\ 0 & x = 0 \end{cases}$$
 
 **L'intervallo non è limitato.** La funzione $f(x) = x$ è continua sull'intervallo chiuso $\lbrack 0, +\infty\lbrack $, ma $\lbrack 0,+\infty\lbrack $ non è limitato: $f$ ammette minimo assoluto in $x = 0$, ma non è limitata superiormente e dunque non ha massimo.
 
-**Errore tipico 5.4.** Uno sbaglio frequente è applicare il teorema di Weierstrass a un intervallo del tipo $\rbrack a,b\rbrack $ o $\lbrack a,b\lbrack $ semiaperto, oppure dimenticare di verificare la continuità su *tutto* $\lbrack a,b\rbrack $ (incluso agli estremi) prima di concludere l'esistenza di massimo e minimo: basta un solo punto di discontinuità, anche interno, per impedire l'applicazione del teorema. Ciò non significa che la funzione sia necessariamente priva di massimo o di minimo assoluto: una funzione discontinua può comunque ammetterli, ma la loro esistenza non è più garantita dal teorema di Weierstrass e va verificata con altri strumenti.
+:::mistake{id="5.4"}
+Uno sbaglio frequente è applicare il teorema di Weierstrass a un intervallo del tipo $\rbrack a,b\rbrack $ o $\lbrack a,b\lbrack $ semiaperto, oppure dimenticare di verificare la continuità su *tutto* $\lbrack a,b\rbrack $ (incluso agli estremi) prima di concludere l'esistenza di massimo e minimo: basta un solo punto di discontinuità, anche interno, per impedire l'applicazione del teorema. Ciò non significa che la funzione sia necessariamente priva di massimo o di minimo assoluto: una funzione discontinua può comunque ammetterli, ma la loro esistenza non è più garantita dal teorema di Weierstrass e va verificata con altri strumenti.
+:::
 
 ### Dal teorema di Weierstrass al teorema dei valori intermedi
 
 Combinando il teorema di Weierstrass con il [teorema di esistenza degli zeri](ref:chapter/5#p4) si ottiene un risultato che descrive completamente l'immagine di una funzione continua su un intervallo.
 
-**Teorema 5.4 (dei valori intermedi).** Sia $f : \lbrack a,b\rbrack  \to \mathbb{R}$ una funzione continua, con $a, b \in \mathbb{R}$ e $a < b$. Allora $f$ assume tutti i valori compresi tra $f(a)$ e $f(b)$: per ogni $y_0$ compreso tra $f(a)$ e $f(b)$ esiste $\bar{x} \in \lbrack a,b\rbrack $ tale che $f(\bar{x}) = y_0$.
+:::theorem{id="5.5" title="dei valori intermedi"}
+Sia $f : \lbrack a,b\rbrack  \to \mathbb{R}$ una funzione continua, con $a, b \in \mathbb{R}$ e $a < b$. Allora $f$ assume tutti i valori compresi tra $f(a)$ e $f(b)$: per ogni $y_0$ compreso tra $f(a)$ e $f(b)$ esiste $\bar{x} \in \lbrack a,b\rbrack $ tale che $f(\bar{x}) = y_0$.
 
 :::formula{id="5.7" label="Teorema dei valori intermedi"}
 $$f \ \text{continua su} \ \lbrack a,b\rbrack , \quad y_0 \ \text{compreso tra} \ f(a) \ \text{e} \ f(b) \ \implies \ \exists\, \bar{x} \in \lbrack a,b\rbrack  : f(\bar{x}) = y_0$$
 :::
 
-**Dimostrazione.** Se $y_0 = f(a)$ oppure $y_0 = f(b)$ la tesi è ovvia. Supponiamo $f(a) < y_0 < f(b)$ (il caso $f(a) > y_0 > f(b)$ è analogo) e definiamo $g(x) = f(x) - y_0$ su $\lbrack a,b\rbrack $. La funzione $g$ è continua, poiché differenza di funzioni continue, e soddisfa $g(a) = f(a) - y_0 < 0$ e $g(b) = f(b) - y_0 > 0$, dunque $g(a) \cdot g(b) < 0$. Per il teorema di esistenza degli zeri esiste $\bar{x} \in \rbrack a,b\lbrack $ tale che $g(\bar{x}) = 0$, cioè $f(\bar{x}) = y_0$. $\square$
+:::
+
+:::proof
+Se $y_0 = f(a)$ oppure $y_0 = f(b)$ la tesi è ovvia. Supponiamo $f(a) < y_0 < f(b)$ (il caso $f(a) > y_0 > f(b)$ è analogo) e definiamo $g(x) = f(x) - y_0$ su $\lbrack a,b\rbrack $. La funzione $g$ è continua, poiché differenza di funzioni continue, e soddisfa $g(a) = f(a) - y_0 < 0$ e $g(b) = f(b) - y_0 > 0$, dunque $g(a) \cdot g(b) < 0$. Per il teorema di esistenza degli zeri esiste $\bar{x} \in \rbrack a,b\lbrack $ tale che $g(\bar{x}) = 0$, cioè $f(\bar{x}) = y_0$. $\square$
+:::
 
 In realtà il teorema vale più in generale su un qualunque intervallo $I$ (non necessariamente chiuso o limitato): se $f : I \to \mathbb{R}$ è continua e assume i valori $y_1, y_2$, allora assume anche ogni valore intermedio. Da ciò segue un corollario molto utile: se $f$ è continua su un intervallo $I$, allora l'immagine $f(I)$ è a sua volta un intervallo, con estremi $\inf_I f$ e $\sup_I f$. Quando $I = \lbrack a,b\rbrack $, grazie al teorema di Weierstrass tali estremi sono raggiunti, e grazie al teorema dei valori intermedi appena dimostrato vengono assunti anche tutti i valori compresi tra essi: si ottiene quindi precisamente $f(\lbrack a,b\rbrack ) = \lbrack m, M\rbrack $ con $m = f(x_m)$ e $M = f(x_M)$.
 
 Una applicazione classica di questo corollario è la dimostrazione che ogni polinomio reale di grado dispari ha almeno una radice reale, già discussa nella sezione sui [polinomi ed equazioni in $\mathbb{C}$](ref:chapter/2#p5): poiché $\lim_{x \to -\infty} p(x)$ e $\lim_{x \to +\infty} p(x)$ hanno segni opposti, il teorema dei valori intermedi (nella sua versione per limiti agli estremi di un intervallo illimitato) garantisce l'esistenza di uno zero.
 
-**Esempio 5.8.** Si vuole mostrare che l'equazione $x^5 - 3x + 1 = 0$ ha almeno tre soluzioni reali distinte. Poniamo $f(x) = x^5 - 3x + 1$, funzione continua su tutto $\mathbb{R}$ (è un polinomio), e calcoliamo:
+:::example{id="5.8"}
+Si vuole mostrare che l'equazione $x^5 - 3x + 1 = 0$ ha almeno tre soluzioni reali distinte. Poniamo $f(x) = x^5 - 3x + 1$, funzione continua su tutto $\mathbb{R}$ (è un polinomio), e calcoliamo:
 
 $$f(-2) = -32 + 6 + 1 = -25 < 0, \qquad f(-1) = -1 + 3 + 1 = 3 > 0,$$
 
 $$f(0) = 1 > 0, \qquad f(1) = 1 - 3 + 1 = -1 < 0, \qquad f(2) = 32 - 6 + 1 = 27 > 0.$$
 
 Su ciascuno degli intervalli chiusi $\lbrack -2,-1\rbrack $, $\lbrack 0,1\rbrack $, $\lbrack 1,2\rbrack $ la funzione $f$ è continua e assume valori di segno opposto agli estremi; per il teorema di esistenza degli zeri esiste quindi almeno una soluzione in ciascuno di questi tre intervalli, e dunque l'equazione ha almeno tre soluzioni reali distinte: una nell'interno di ciascun intervallo, e questi interni sono disgiunti (gli estremi $-1$ e $1$, dove gli intervalli si toccano, non possono essere zeri perché $f$ vi assume valori non nulli). Si osservi che questo argomento prova l'*esistenza* di (almeno) tre radici, ma non la loro unicità all'interno di ciascun intervallo né il loro valore esatto: per queste informazioni servono strumenti del calcolo differenziale, come lo studio del segno della derivata.
+:::
 
-**Errore tipico 5.5.** Non bisogna confondere l'ipotesi del teorema dei valori intermedi (continuità su un intervallo) con la monotonia: la funzione può non essere monotona, e assumere comunque ogni valore intermedio anche più volte. Viceversa, non si può applicare il teorema a un dominio che non sia un intervallo (ad esempio un'unione di intervalli disgiunti), perché in tal caso la funzione potrebbe "saltare" valori intermedi senza violare la continuità su ciascun pezzo del dominio.
+:::mistake{id="5.5"}
+Non bisogna confondere l'ipotesi del teorema dei valori intermedi (continuità su un intervallo) con la monotonia: la funzione può non essere monotona, e assumere comunque ogni valore intermedio anche più volte. Viceversa, non si può applicare il teorema a un dominio che non sia un intervallo (ad esempio un'unione di intervalli disgiunti), perché in tal caso la funzione potrebbe "saltare" valori intermedi senza violare la continuità su ciascun pezzo del dominio.
+:::
 
 ## p6 | Come viene chiesto all'esame
 
-Il capitolo sulla continuità compare in 45 delle 83 sessioni d'esame passate. Il tipo di richiesta più frequente è il punto (b) del primo esercizio di studio di funzione, da 8 o 9 punti: «studiare la continuità e la derivabilità, individuando e classificando i punti di discontinuità». Per il resto ci sono domande di teoria (enunciare un teorema, trovare un controesempio, dimostrare una conseguenza) e il calcolo di un parametro o di un prolungamento. L'esame ha anche il test al calcolatore da 15 domande a risposta multipla. I quesiti elencati qui sono tutti della prova scritta, ma gli stessi concetti si possono incontrare anche nel test.
+Questo capitolo è chiesto spesso all'esame. Il caso più frequente è lo studio di una funzione, di solito l'esercizio 1 dello scritto da 9 punti (a volte 8), in cui un sottopunto chiede continuità e derivabilità con classificazione dei punti problematici. Il resto arriva come domanda di teoria, tipicamente nell'esercizio 2 (5 o 6 punti): enunciare un teorema, costruire un controesempio, dimostrare una proprietà di una funzione continua. Le stesse nozioni compaiono anche nel test a risposta multipla e, per la teoria, nell'orale.
 
-### Tipo 1: continuità e discontinuità nello studio di funzione
+### Continuità e classificazione dei punti di discontinuità in uno studio di funzione
 
-È il tipo dominante. Il punto (b) dell'esercizio 1 chiede di studiare continuità e derivabilità e di classificare i punti critici del dominio. La funzione è quasi sempre definita a tratti, oppure contiene un valore assoluto o un punto isolato con valore assegnato.
+**Cosa chiede l'esame.** Dopo dominio, simmetrie e limiti agli estremi, il testo chiede di «studiare la continuità e la derivabilità, individuando e classificando eventuali punti di discontinuità e di non derivabilità». Spesso la funzione è definita a tratti, oppure ha un valore «anomalo» assegnato in un punto, oppure contiene un valore assoluto o una radice.
 
-Metodo:
+**Metodo.**
 
-1. Scrivi il dominio e individua i **punti sospetti**. Sono i punti di raccordo, gli zeri dei denominatori e dei valori assoluti, e i punti in cui il valore è assegnato a parte. Negli altri punti la funzione è continua perché composta da funzioni elementari (vedi [Funzioni continue](ref:chapter/5#p2)).
-2. In ogni punto sospetto $x_0$ calcola i limiti laterali $\lim_{x\to x_0^-}f(x)$ e $\lim_{x\to x_0^+}f(x)$ e confrontali con $f(x_0)$.
-3. Classifica secondo [Punti di discontinuità](ref:chapter/5#p3):
-   - se il limite esiste finito ed è diverso da $f(x_0)$, la discontinuità è **eliminabile**;
-   - se i limiti laterali sono finiti e diversi tra loro, è un **salto**;
-   - se almeno uno è infinito o non esiste, è di **seconda specie**.
-4. Solo dopo passa alla derivabilità. Ricorda che la derivabilità implica la continuità, ma non il contrario: un punto di discontinuità non è mai derivabile (vedi [Punti di non derivabilità](ref:chapter/7#p3)).
+1. Determinare il dominio e i punti in cui la funzione è composta da funzioni elementari: lì è continua per i teoremi su somma, prodotto, composizione e inversa ([Funzioni continue](ref:chapter/5#p2)).
+2. Isolare i soli punti sospetti: i raccordi di una funzione a tratti, i punti dove si annulla un denominatore o un argomento di logaritmo, i punti in cui cambia il valore assoluto, il punto con il valore assegnato a parte.
+3. In ciascun punto sospetto $x_0$ calcolare i limiti laterali, usando algebra dei limiti, limiti notevoli e confronto tra infiniti ([Algebra dei limiti e forme indeterminate](ref:chapter/4#p6), [Limiti notevoli](ref:chapter/6#p2)).
+4. Confrontare i limiti con $f(x_0)$ e classificare ([Punti di discontinuità](ref:chapter/5#p3)):
+   - limite finito diverso da $f(x_0)$: discontinuità eliminabile;
+   - limiti laterali finiti e diversi: salto;
+   - almeno un limite laterale infinito o inesistente: seconda specie.
+5. Passare alla derivabilità negli stessi punti, calcolando i limiti della derivata o il rapporto incrementale, e distinguere punto angoloso, cuspide e flesso a tangente verticale ([Punti di non derivabilità](ref:chapter/7#p3)). Ricordare che la derivabilità richiede prima la continuità ([Derivata e retta tangente](ref:chapter/7#p2)).
 
-Errori tipici:
+**Errori tipici.**
 
-- Confondere limite e valore. Se il testo assegna $f(0)$ a parte, la funzione può essere discontinua anche con limite finito.
-- Dimenticare uno dei due limiti laterali.
-- Chiamare «di salto» una discontinuità con limite infinito.
-- Cercare discontinuità fuori dal dominio. Un punto in cui $f$ non è definita non è un punto di discontinuità, ma al più un punto in cui si può prolungare per continuità.
+- Dichiarare continua una funzione a tratti perché «ogni pezzo è continuo», senza controllare il raccordo.
+- Confrontare il limite con il valore della funzione nel punto sbagliato, oppure dimenticare che un valore isolato assegnato a parte può rendere discontinua una funzione altrimenti regolare.
+- Chiamare «salto» una discontinuità in cui un limite laterale è infinito: questa è di seconda specie.
+- Cercare discontinuità fuori dal dominio: un punto in cui $f$ non è definita non è un punto di discontinuità, ma la sua natura conta per un eventuale prolungamento.
+- Trattare $|x|$ come se fosse un problema di continuità: il valore assoluto è continuo, al più crea un punto angoloso.
+- Dedurre la derivabilità dalla continuità, o dimenticare di verificare la derivabilità dove la funzione ha una radice con indice pari o dispari.
 
-Esempi:
+**Esempi.**
 
-- **Esame del 22 gennaio 2025 - turno 2 - versione 1, esercizio 1**. La funzione è $\sqrt[4]{x^2(2-|x|)}$ per $x\neq 0$ e vale $1$ in $x=0$. Il limite per $x\to0$ è $0\neq 1$, quindi $x=0$ è una discontinuità eliminabile. Nelle altre versioni cambia solo il valore assegnato.
-- **Esame del 25 gennaio 2023 - turno 2, esercizio 1**. La funzione è $\exp\!\left(\frac{1}{\sin x}\right)$ sul dominio $\lbrack -\pi,\pi\rbrack $, con valore $0$ in $0$ e in $\pm\pi$. In $0$ il limite sinistro vale $0$ e il destro $+\infty$. Basta il limite infinito per avere una discontinuità di seconda specie.
-- **Esame del 11 aprile 2024, esercizio 1**. La funzione è $\arctan\frac{|x|+1}{|x|-1}$. In $x=\pm1$ i limiti laterali sono finiti e diversi (valgono $\mp\frac{\pi}{2}$), ma la funzione non è definita in quei punti. Nessuna assegnazione di un valore in $x=\pm1$ produce un prolungamento continuo.
-- **Esame del 15 settembre 2020, esercizio 1**. La funzione è $x^2$ per $x\le 0$ e $\left|1-\frac1x\right|$ per $x>0$. Il limite destro in $0$ è $+\infty$, quindi la discontinuità è di seconda specie, mentre il limite sinistro vale $0$.
+- Esame del 22 gennaio 2025 - turno 1 - versione 1, esercizio 1: $f(x)=e^{-x/6}\sqrt[3]{x-3}$. La funzione è continua su tutto il dominio per composizione e prodotto di elementari; l'unico punto delicato per la derivabilità è $x=3$, dove la radice cubica dà tangente verticale.
+- Esame del 22 gennaio 2025 - turno 2 - versione 1, esercizio 1: una radice quarta di $x^2(2-|x|)$ con valore $1$ assegnato in $0$. Il limite per $x\to 0$ vale $0$, quindi in $0$ c'è una discontinuità eliminabile; in $0$ la funzione non è derivabile. Agli estremi del dominio, $x=-2$ e $x=2$, si studia la derivabilità tramite i rapporti incrementali unilaterali.
+- Esame del 21 giugno 2024 - turno U - versione 1, esercizio 1: funzione definita a tratti con $e^{-1/x}x$ per $x>0$ e $0$ per $x\le 0$. Si calcola il limite destro in $0$ e lo si confronta con il valore $0$ per provare la continuità, poi si studia la derivata nel raccordo.
+- Esame dell'11 aprile 2024, esercizio 1: $f(x)=\arctan\frac{|x|+1}{|x|-1}$. I punti $x=\pm1$ sono fuori dal dominio: i limiti laterali sono finiti e diversi, quindi non esiste un prolungamento continuo in quei punti.
+- Esame del 25 gennaio 2023 - turno 2, esercizio 1: $\exp\left(\frac{1}{\sin x}\right)$ con valore $0$ in $\{\pm\pi,0\}$. Vicino a $0$ i limiti laterali sono $+\infty$ e $0$, quindi la discontinuità è di seconda specie.
 
-Altri casi dello stesso tipo sono gli esercizi del 21 giugno 2024 (funzione con $e^{\pm1/x}$ incollata a $0$) e quello del 25 gennaio 2024 - turno 2 ($|x+2|^{|x+2|}$ con valore $1$ in $-2$). Nel secondo il limite $t^t\to1$ per $t\to0^+$ coincide con il valore assegnato, quindi la funzione è continua. L'esercizio del 15 giugno 2021 ha un raccordo in $\pm1$ tra due radici e conviene verificare che i due rami tendano entrambi a $0$.
+### Parametri e prolungamento per continuità
 
-### Tipo 2: parametri e prolungamenti per continuità
+**Cosa chiede l'esame.** Due varianti dello stesso compito: determinare un parametro (spesso $k$) che renda continua la funzione sul suo dominio, oppure mostrare che $f$ è prolungabile per continuità in un punto fuori dal dominio e scrivere il prolungamento. Il risultato è poi la funzione su cui si lavora nei punti successivi (derivata, monotonia, grafico).
 
-Compare nello studio di funzione quando la funzione non è definita in un punto, oppure contiene un parametro $k$. Si chiede il valore di $k$ che rende $f$ continua, oppure il prolungamento continuo $g$ di $f$ e poi lo studio di $g$.
+**Metodo.**
 
-Metodo:
+1. Individuare il punto in cui si decide la continuità: il raccordo o il punto escluso dal dominio ([Funzioni continue](ref:chapter/5#p2)).
+2. Calcolare il limite, o i due limiti laterali se il punto è di raccordo, con limiti notevoli e confronto asintotico, e se serve de l'Hôpital ([Infiniti e infinitesimi](ref:chapter/6#p3), [Teorema di de l'Hôpital](ref:chapter/7#p5)).
+3. Imporre l'uguaglianza fra limiti laterali e valore della funzione: da essa si ricava il parametro. Per un prolungamento basta che il limite sia finito, e il prolungamento assume proprio quel valore ([Punti di discontinuità](ref:chapter/5#p3)).
+4. Scrivere esplicitamente la funzione ottenuta e proseguire con essa, controllando la derivabilità nel punto aggiunto.
 
-1. Individua il punto $x_0$ critico (il punto isolato o quello escluso dal dominio).
-2. Calcola il limite (o i due limiti laterali) di $f$ in $x_0$. Per i limiti usa i limiti notevoli e il confronto tra infiniti e infinitesimi (vedi [Limiti notevoli](ref:chapter/6#p2) e [Infiniti e infinitesimi](ref:chapter/6#p3)).
-3. Se il limite è finito, il valore da assegnare è proprio quel limite: $k=\lim_{x\to x_0}f(x)$, oppure $g(x_0)=\lim_{x\to x_0}f(x)$. Se è infinito o non esiste, il prolungamento non è possibile.
-4. Con il parametro fissato, riscrivi la funzione e verifica la derivabilità nel punto, di solito con il limite del rapporto incrementale.
+**Errori tipici.**
 
-Errori tipici:
+- Imporre l'uguaglianza solo tra un limite laterale e il valore della funzione, dimenticando l'altro.
+- Cercare di prolungare per continuità in un punto dove il limite è infinito o non esiste.
+- Dimenticare di riscrivere la funzione col parametro trovato prima di studiare la derivata.
+- Concludere la derivabilità del prolungamento dal solo fatto che è continuo.
 
-- Calcolare il limite solo da un lato.
-- Prolungare in un punto in cui il limite è infinito.
-- Dimenticare di scrivere la funzione prolungata come funzione a tratti, con il valore nel punto.
+**Esempi.**
 
-Esempi:
+- Esame del 30 gennaio 2019 - Io turno, esercizio 1: la funzione vale $2+e(x\ln|x|-x)$ per $x\ne0$ e $k$ in $0$. Si calcola $\lim_{x\to0}x\ln|x|=0$, quindi $k=2$ rende $f$ continua; si prosegue poi con la derivabilità in $0$.
+- Esame del 18 settembre 2018, esercizio 1: $f(x)=\frac{1}{(x-1)^2}e^{-1/(x-1)^2}$. Il limite per $x\to1$ è $0$, e il prolungamento $g$ vale $0$ in $1$.
+- Esame del 12 febbraio 2019 - IIo turno, esercizio 1: $f(x)=e^{-1/\log(x^2-4)}$. Si chiede in quali punti esiste un prolungamento continuo, si studiano i limiti ai punti esclusi dal dominio e si indica con $\tilde f$ il prolungamento.
+- Esame del 23 giugno 2016 - Io turno, esercizio 1: $f$ definita tramite arctan e valori assoluti. Si dimostra la prolungabilità in $x=4$ calcolando il limite.
 
-- **Esame del 30 gennaio 2019 - IIo turno, esercizio 1**. La funzione è $2+e^{x\ln|x|-x}$ per $x\neq0$ e vale $k$ in $0$. Si chiede il $k$ che rende $f$ continua. Dal limite $x\ln|x|\to0$ si ottiene $k=2+e^{0}=3$.
-- **Esame del 18 settembre 2018, esercizio 1**. La funzione è $\frac{1}{(x-1)^2}e^{-1/(x-1)^2}$ e si chiede di mostrare che ha un prolungamento continuo su $\mathbb{R}$. Con $t=\frac{1}{(x-1)^2}\to+\infty$ il limite di $te^{-t}$ è $0$. Il prolungamento si ottiene ponendo $g(1)=0$.
+### Teoremi sulle funzioni continue: zeri, Weierstrass, valori intermedi
 
-Dello stesso tipo sono l'esercizio del 23 giugno 2016 - Io turno (dimostrare che $f$ è prolungabile in $x=4$) e quello del 12 febbraio 2019 - IIo turno, dove si chiede di stabilire in quali punti è possibile prolungare $f$.
+**Cosa chiede l'esame.** È la tipica domanda di teoria da 5 o 6 punti, nell'esercizio 2. Di solito ha tre parti: un enunciato (zeri, valori intermedi, o una definizione come il massimo assoluto), un controesempio togliendo un'ipotesi, e un'applicazione da svolgere in modo rigoroso, per esempio provare che una funzione ha uno zero o non è iniettiva, oppure decidere se un'affermazione è vera o falsa.
 
-### Tipo 3: enunciati, controesempi e applicazioni dei teoremi sulle funzioni continue
+**Metodo.**
 
-È il secondo tipo per frequenza e di solito occupa l'esercizio 2 (5 o 6 punti). Ha la struttura «(a) enunciare, (b) controesempio o vero/falso, (c) dimostrare o applicare». Gli enunciati richiesti sono il teorema di esistenza degli zeri, il teorema dei valori intermedi e il teorema di Weierstrass. Le definizioni di massimo e minimo assoluto sono richieste insieme ai teoremi.
+1. Enunciare con tutte le ipotesi: $f$ continua su un intervallo $\lbrack a,b\rbrack $ chiuso e limitato, e per gli zeri $f(a)f(b)<0$ ([Teorema di esistenza degli zeri](ref:chapter/5#p4), [Teorema di Weierstrass](ref:chapter/5#p5)). Si può citare il {{formula:5.3}} o il {{formula:5.7}} con la stessa precisione.
+2. Per il controesempio, scegliere una funzione che violi esattamente un'ipotesi: per gli zeri e i valori intermedi una funzione a gradino, con un salto a cavallo del valore cercato. Per Weierstrass servono tre esempi distinti: intervallo non chiuso, intervallo non limitato, funzione non continua.
+3. Nelle applicazioni scegliere l'intervallo, calcolare i valori agli estremi (o i limiti all'infinito, con il corollario sui limiti discordi) e verificare la continuità: poi concludere sull'esistenza.
+4. Per l'unicità, o per il conteggio delle soluzioni, aggiungere la monotonia, tramite il segno della derivata ([Funzioni limitate e monotone](ref:chapter/3#p5)) oppure l'iniettività.
+5. Per «non iniettiva»: trovare tre punti $x_1<x_2<x_3$ con valori disposti in modo che un valore intermedio sia assunto due volte, e usare il teorema dei valori intermedi.
 
-Metodo:
+**Errori tipici.**
 
-1. Enuncia il teorema con **tutte** le ipotesi: $f$ continua, intervallo $\lbrack a,b\rbrack $ chiuso e limitato, e il segno o il valore intermedio. Vedi [Teorema di esistenza degli zeri](ref:chapter/5#p4) e [Teorema di Weierstrass](ref:chapter/5#p5).
-2. Se si chiede un controesempio, togli **una sola** ipotesi alla volta e costruisci la funzione più semplice possibile. Per la continuità, una funzione con un salto. Per il teorema dei valori intermedi e quello degli zeri, puoi usare un dominio che è unione di due intervalli disgiunti. Per Weierstrass, usa un dominio non chiuso o non limitato, come nei controesempi del capitolo.
-3. Per applicare il teorema, verifica la continuità sull'intervallo e i valori agli estremi. Concludi con l'esistenza.
-4. Per mostrare che una funzione **non è iniettiva**, cerca un valore assunto due volte. Se $f(1)=-3$, $f(2)=-2$ e $f(3)=-4$, il teorema dei valori intermedi applicato su $\lbrack 2,3\rbrack $ dà un punto in cui $f$ vale $-3$, già assunto in $1$.
-5. Per contare le soluzioni, usa l'esistenza (zeri) e poi l'unicità tramite la monotonia, come nell'esempio svolto nella sezione sugli zeri.
+- Dimenticare una ipotesi nell'enunciato (la continuità, o l'intervallo chiuso e limitato).
+- Concludere l'unicità dello zero dal solo teorema degli zeri, che garantisce soltanto l'esistenza.
+- Proporre come controesempio una funzione che in realtà verifica comunque la tesi: serve che la tesi fallisca davvero.
+- Applicare il teorema su un insieme non connesso, come un'unione di intervalli disgiunti, dove i valori intermedi possono non essere assunti.
+- Confondere un valore dell'immagine con un punto del dominio nell'applicazione dei teoremi.
 
-Errori tipici:
+**Esempi.**
 
-- Omettere dall'enunciato l'intervallo chiuso e limitato o la continuità.
-- Affermare che il teorema degli zeri dà l'unicità. Garantisce solo l'esistenza.
-- Applicare i teoremi a un dominio che non è un intervallo.
-- Dare per scontata la continuità quando il testo non la dice: l'enunciato può essere falso proprio per quello.
+- Esame del 25 gennaio 2023 - turno 1, esercizio 2, versione A: definizione di massimo assoluto, enunciato dei valori intermedi e prova che una continua $f:\lbrack 1,3\rbrack \to\mathbb{R}$ con $f(1)=-3$, $f(3)=-4$, $f(2)=-2$ non è iniettiva. Il valore $-3$ è assunto in $1$ e, per il teorema dei valori intermedi su $\lbrack 2,3\rbrack $, anche in un punto interno a $\rbrack 2,3\lbrack $.
+- Esame del 25 gennaio 2022 - IIo turno, esercizio 2: enunciato dei valori intermedi (o degli zeri), controesempio togliendo la continuità, e quesito su una funzione definita su due intervalli disgiunti.
+- Esame del 27 gennaio 2021 - Io turno, esercizio 2: enunciato degli zeri, poi un vero o falso su una funzione strettamente crescente con limiti $-\infty$ e $+\infty$: il corollario sui limiti discordi garantisce uno zero se la funzione è continua; senza continuità la conclusione può essere falsa.
+- Esame dell'11 febbraio 2020 - Io turno, esercizio 2, versione A: enunciato degli zeri e prova che $e^x+x^3$ si annulla in un solo punto: esistenza con il teorema, unicità con la monotonia.
+- Esame del 28 gennaio 2016 - Io turno, esercizio 2: se $f$ è continua su $\lbrack a,b\rbrack $ e $g$ è crescente, $g\circ f$ ha massimo e minimo assoluti. La monotonia di $g$ conserva i punti di massimo e minimo di $f$ forniti da Weierstrass.
 
-Esempi:
+### Dimostrazioni e definizioni sulla continuità
 
-- **Esame del 25 gennaio 2023 - turno 1, esercizio 2**, versioni A e B. Dopo la definizione di massimo (o minimo) assoluto e l'enunciato del teorema dei valori intermedi (o degli zeri), si chiede di dimostrare che una funzione continua con tre valori assegnati non è iniettiva. Si cerca un valore intermedio che viene assunto due volte e lo si trova applicando il teorema su un sottointervallo.
-- **Esame del 27 gennaio 2021 - Io turno, esercizio 2**. L'affermazione da giudicare riguarda una funzione strettamente crescente da $-\infty$ a $+\infty$ che si annulla. Il testo non richiede la continuità, quindi l'affermazione è falsa: basta una funzione crescente con un salto che scavalca lo zero. Con la continuità sarebbe vera per il corollario dei limiti discordi.
-- **Esame del 25 gennaio 2022 - IIo turno, esercizio 2**, versioni A e B. Si chiede di togliere la continuità dal teorema dei valori intermedi (o degli zeri) e di trovare un controesempio, poi di decidere se il teorema vale su un'unione di due intervalli disgiunti. Non vale, perché l'immagine non è più un intervallo.
-- **Esame del 11 febbraio 2020 - Io turno, esercizio 2A**. Si deve provare che $e^x+x^3$ ha un unico zero. L'esistenza viene dal teorema degli zeri e l'unicità dalla stretta crescita (derivata positiva).
+**Cosa chiede l'esame.** Una domanda teorica più ristretta: la definizione di continuità in un punto e su un intervallo, il teorema dei due carabinieri, oppure una breve dimostrazione che una funzione limitata da una funzione infinitesima è continua o derivabile in un punto.
 
-Appartengono a questo tipo anche l'esercizio del 19 settembre 2017 (condizioni per cui il valore $0$ appartiene all'immagine di una funzione che cambia segno, con $\operatorname{sgn}((x-1)(x+3))$ come caso da discutere) e quello del 28 gennaio 2016 - Io turno (per $g$ crescente, $g\circ f$ ha massimo e minimo su $\lbrack a,b\rbrack $ perché $f$ li ha per Weierstrass).
+**Metodo.**
 
-### Tipo 4: definizioni e dimostrazioni brevi sulla continuità
+1. Scrivere la definizione richiesta in forma di limite: $f$ continua in $x_0$ se e solo se $\lim_{x\to x_0}f(x)=f(x_0)$ ([Funzioni continue](ref:chapter/5#p2)).
+2. Per le maggiorazioni del tipo $|g(x)|\le|x-x_0|$, dedurre dal teorema dei due carabinieri che $g(x)\to0$ ([Teoremi sui limiti](ref:chapter/4#p4)); calcolando $g(x_0)$ dalla stessa disuguaglianza si ottiene $g(x_0)=0$, e quindi la continuità.
+3. Per la derivabilità, scrivere il rapporto incrementale in $x_0$ e stimarlo con la maggiorazione data ([Derivata e retta tangente](ref:chapter/7#p2)).
+4. Per un esempio richiesto (funzione continua con una proprietà di segno), partire da una funzione semplice come una potenza dispari.
 
-Sono richieste al punto di teoria e si risolvono con la definizione. Compaiono la definizione di continuità in un punto e in un intervallo, e la dimostrazione, tramite il teorema dei due carabinieri, che una funzione è continua o derivabile in un punto.
+**Errori tipici.**
 
-Metodo:
+- Usare i carabinieri senza verificare che anche la minorante tenda a $0$ (qui $-|x-x_0|\le g(x)$).
+- Dimenticare di mostrare $g(x_0)=0$, passaggio necessario per chiudere sulla continuità.
+- Scrivere la definizione $\varepsilon$-$\delta$ in modo scorretto, con quantificatori in ordine sbagliato.
 
-1. Per la definizione generale, $f$ è continua in $x_0$ se per ogni $\varepsilon>0$ esiste $\delta>0$ tale che, per ogni $x$ del dominio con $|x-x_0|<\delta$, si abbia $|f(x)-f(x_0)|<\varepsilon$. Se $x_0$ è un punto di accumulazione del dominio, questa condizione equivale a $\lim_{x\to x_0}f(x)=f(x_0)$ (vedi {{formula:5.1}}).
-2. Per le maggiorazioni del tipo $|g(x)|\le|x-x_0|$ ricava prima $g(x_0)=0$ ponendo $x=x_0$, poi applica i due carabinieri a $-|x-x_0|\le g(x)\le|x-x_0|$.
-3. Per concludere che la derivata in $x_0$ è nulla, è sufficiente verificare che $|g(x)-g(x_0)|=o(|x-x_0|)$. Una stima quadratica è un esempio sufficiente: se $|g(x)-g(x_0)|\le|x-x_0|^2$, allora $\left|\frac{g(x)-g(x_0)}{x-x_0}\right|\le|x-x_0|\to0$. Le stime quadratiche non sono necessarie.
+**Esempi.**
 
-Errori tipici:
+- Esame del 22 gennaio 2025 - turno 1 - versione 4, esercizio 2: enunciare i carabinieri, provare che $|g(x)|\le|x-2|$ implica la continuità in $x=2$, poi che $|g(x)|\le(x-2)^2$ implica la derivabilità in $x=2$.
+- Esame dell'11 febbraio 2020 - IIo turno, esercizio 2: definizione di continuità in $a$, un esempio di funzione continua con $(x-a)^3f(x)>0$ per $x\ne a$, e una dimostrazione sul comportamento di una $f$ continua in $a$ che soddisfa quella proprietà.
+- Esame del 28 giugno 2019, esercizio 2, versione B: definizione di continuità in un punto e su un intervallo.
 
-- Applicare i carabinieri senza aver mostrato che il valore $g(x_0)$ è $0$.
-- Usare la derivabilità per dedurre la continuità senza averla dimostrata, quando la domanda è proprio sulla continuità.
+Altre richieste compaiono più raramente. Il teorema della media integrale chiede di scegliere un intervallo e controllare la continuità (esame del 3 luglio 2017, esercizio 2, e del 13 febbraio 2015 - Io turno, esercizio 2). Un quesito di Taylor chiede di scrivere un polinomio di Maclaurin di una funzione costruita con un logaritmo (esame del 12 febbraio 2019 - IIo turno, esercizio 2).
 
-Esempi:
-
-- **Esame del 22 gennaio 2025 - turno 1 - versione 1, esercizio 2**. Dopo l'enunciato dei due carabinieri, si dimostra che $|g(x)|\le|x+1|$ implica $g$ continua in $-1$, e che $|g(x)|\le(x+1)^2$ implica $g$ derivabile in $-1$. Le altre versioni cambiano solo il punto.
-- **Esame del 11 febbraio 2020 - IIo turno, esercizio 2**. Dopo la definizione di continuità in $a$, si chiede un esempio di funzione continua con $(x-a)^3f(x)>0$ per $x\ne a$. Funziona $f(x)=(x-a)^3$, perché $(x-a)^3f(x)=(x-a)^6>0$.
-- **Esame del 28 giugno 2019, esercizio 2**, versione B. Chiede la definizione di continuità in un punto e in un intervallo.
-
-### Altri casi isolati
-
-Due sessioni (3 luglio 2017, esercizio 2 e 13 febbraio 2015 - Io turno, esercizio 2) usano la continuità solo come ipotesi del teorema della media integrale. Si chiede se la media integrale è un valore assunto dalla funzione: lo è se la funzione è continua, e può non esserlo se ha un salto, come nel primo esercizio. Uno studio dettagliato spetta al capitolo sull'integrale.
-
-### Come prepararsi
-
-Gli esercizi di studio di funzione ripetono sempre lo stesso schema (punti sospetti, limiti laterali, classificazione), quindi conviene allenarlo su più versioni dello stesso testo. Per la teoria, impara a memoria gli enunciati completi e almeno un controesempio per ogni ipotesi. Per il resto dello studio di funzione vedi [Studio di funzione completo](ref:chapter/8#p4).
+Le varianti di una stessa prova differiscono quasi solo per segni e costanti: cambiano un coefficiente, un esponente o il punto di raccordo, ma la struttura e il metodo restano gli stessi. Conviene quindi esercitarsi sul procedimento, non sulla singola funzione, e ripassare gli enunciati dei teoremi con tutte le ipotesi.

@@ -74,8 +74,7 @@ Il procedimento generale è il seguente:
 
 Quando il campo di forze è **uniforme** (costante in ogni punto del percorso), il calcolo si semplifica ulteriormente: la forza esce dall'integrale e il lavoro dipende solo dal vettore spostamento netto $\vec{r}_B - \vec{r}_A$, non dalla forma del cammino percorso.
 
-**Esempio 4.1** (lavoro di una forza costante lungo un tratto rettilineo)
-
+:::example{id="4.1" title="lavoro di una forza costante lungo un tratto rettilineo"}
 *Dati*: un punto materiale di massa $m = 0,9\ \text{kg}$ è soggetto a una forza costante $\vec{F} = (f_e, -mg)$, con $f_e = 50\ \text{N}$, somma di una spinta orizzontale costante e del peso. Il punto si sposta lungo una retta dal punto $A = (0\ \text{m}, 3\ \text{m})$ al punto $B = (1\ \text{m}, 5\ \text{m})$.
 
 *Schema*: il percorso è il segmento $AB$ nel piano $xy$; la forza ha due componenti costanti, una lungo $x$ e una lungo $y$.
@@ -99,6 +98,7 @@ Lo stesso risultato si ottiene parametrizzando il cammino con l'equazione della 
 $$W_{A\to B} = \int_{x_A}^{x_B} (F_x + F_y a)\,dx = (F_x + F_y a)(x_B - x_A),$$
 
 formula valida ogniqualvolta la forza è costante lungo un tratto rettilineo. Se il cammino è invece un arco di parabola o, più in generale, una curva $y=y(x)$ o $x=x(y)$, si procede allo stesso modo: si scrive $dy$ (o $dx$) in funzione del differenziale della variabile scelta e si integra tra i valori che essa assume agli estremi $A$ e $B$ del tratto.
+:::
 
 Quando il cammino è un arco di circonferenza di raggio $R$ descritto dall'angolo $\theta$, è naturale usare $\theta$ come parametro: con $d\vec{s} = R\,d\theta\,\hat{u}_\theta$, e ricordando che $\hat{u}_r \cdot \hat{u}_\theta = 0$, solo la componente tangenziale della forza (o dell'accelerazione, se si moltiplica per $m$) contribuisce al lavoro. Nel caso di un moto circolare uniformemente accelerato, con accelerazione tangenziale costante $a_\theta = R\alpha$, si ha
 
@@ -110,7 +110,9 @@ In modo equivalente, il lavoro nel moto circolare può essere espresso tramite i
 $$W = \int_{\theta_A}^{\theta_B} M\,d\theta$$
 :::
 
-**Errore tipico 4.1**. Nel ridurre l'integrale di linea a un integrale in una sola variabile, uno sbaglio frequente è confondere il vettore spostamento netto $\vec{r}_B - \vec{r}_A$ con la lunghezza dell'arco percorso: i due coincidono solo se il cammino è rettilineo. Per campi di forza uniformi il lavoro dipende solo dal primo, ma per campi di forza non uniformi occorre davvero integrare lungo la curva effettiva. Un secondo errore tipico, altrettanto diffuso, è scrivere $W = \vec{F}\cdot \vec{s}$ o $W = \vec{F}\, \Delta\vec{s}$ omettendo il segno di integrale: tali scritture sono dimensionalmente plausibili ma concettualmente sbagliate ogni volta che la forza non è costante lungo il percorso; la forma corretta resta sempre $W = \int \vec{F}\cdot d\vec{s}$.
+:::mistake{id="4.1"}
+Nel ridurre l'integrale di linea a un integrale in una sola variabile, uno sbaglio frequente è confondere il vettore spostamento netto $\vec{r}_B - \vec{r}_A$ con la lunghezza dell'arco percorso: i due coincidono solo se il cammino è rettilineo. Per campi di forza uniformi il lavoro dipende solo dal primo, ma per campi di forza non uniformi occorre davvero integrare lungo la curva effettiva. Un secondo errore tipico, altrettanto diffuso, è scrivere $W = \vec{F}\cdot \vec{s}$ o $W = \vec{F}\, \Delta\vec{s}$ omettendo il segno di integrale: tali scritture sono dimensionalmente plausibili ma concettualmente sbagliate ogni volta che la forza non è costante lungo il percorso; la forma corretta resta sempre $W = \int \vec{F}\cdot d\vec{s}$.
+:::
 
 ### Potenza di una forza
 
@@ -130,8 +132,7 @@ $$\bar{P} = \frac{W}{t}$$
 
 L'unità di misura della potenza è il watt: $\lbrack \text{potenza}\rbrack  = \lbrack W\rbrack /\lbrack T\rbrack  = \text{J/s} = \text{W}$. A parità di lavoro compiuto, è più potente il dispositivo che lo eroga in meno tempo.
 
-**Esempio 4.2** (potenza di trazione)
-
+:::example{id="4.2" title="potenza di trazione"}
 *Dati*: un corpo si muove con velocità costante $v = 20\ \text{m/s}$ sotto l'azione di una forza di trazione $\vec{F}$ parallela alla velocità, di modulo $F = 500\ \text{N}$.
 
 *Equazioni*: essendo $\vec{F}$ parallela a $\vec{v}$, $P = F_T v = F v$.
@@ -139,8 +140,11 @@ L'unità di misura della potenza è il watt: $\lbrack \text{potenza}\rbrack  = \
 *Numeri*: $P = 500\ \text{N} \times 20\ \text{m/s} = 1,0\cdot 10^4\ \text{W} = 10\ \text{kW}$.
 
 *Controllo*: le unità N $\times$ m/s $=$ J/s $=$ W sono corrette; l'ordine di grandezza (decine di kW) è tipico della potenza di trazione di un veicolo a velocità di crociera.
+:::
 
-**Errore tipico 4.2**. Si tende a confondere lavoro e potenza, in particolare a ritenere che una forza grande implichi necessariamente una potenza grande: la potenza dipende anche dalla velocità (o, equivalentemente, dal tempo impiegato), per cui la stessa forza può corrispondere a potenze molto diverse se applicata a velocità diverse. Una forza può inoltre avere potenza istantanea nulla in certi istanti del moto, quelli in cui risulta perpendicolare alla velocità, pur compiendo lavoro non nullo in altri tratti in cui la sua componente tangenziale è diversa da zero: solo se la forza è perpendicolare alla velocità in ogni istante del moto, allora la sua potenza e il suo lavoro lungo qualunque tratto sono entrambi nulli.
+:::mistake{id="4.2"}
+Si tende a confondere lavoro e potenza, in particolare a ritenere che una forza grande implichi necessariamente una potenza grande: la potenza dipende anche dalla velocità (o, equivalentemente, dal tempo impiegato), per cui la stessa forza può corrispondere a potenze molto diverse se applicata a velocità diverse. Una forza può inoltre avere potenza istantanea nulla in certi istanti del moto, quelli in cui risulta perpendicolare alla velocità, pur compiendo lavoro non nullo in altri tratti in cui la sua componente tangenziale è diversa da zero: solo se la forza è perpendicolare alla velocità in ogni istante del moto, allora la sua potenza e il suo lavoro lungo qualunque tratto sono entrambi nulli.
+:::
 
 ## p3 | Energia cinetica e teorema lavoro-energia
 
@@ -162,13 +166,17 @@ $$W_{AB,\gamma} = \int_{A,\gamma}^{B} \vec{F}\cdot d\vec{l}$$
 
 dove $\vec{F} = \vec{F}_{TOT}$ è la risultante di tutte le forze applicate al punto materiale.
 
-**Teorema 4.1** (dell'energia cinetica). Sia un punto materiale di massa $m$ costante che si sposta lungo una traiettoria $\gamma$ da un punto $A$ a un punto $B$, sotto l'azione di una forza risultante $\vec{F}$ qualunque (conservativa o no). Allora il lavoro totale compiuto da $\vec{F}$ nello spostamento da $A$ a $B$ è uguale alla variazione di energia cinetica del punto
+:::theorem{id="4.1" title="dell'energia cinetica"}
+Sia un punto materiale di massa $m$ costante che si sposta lungo una traiettoria $\gamma$ da un punto $A$ a un punto $B$, sotto l'azione di una forza risultante $\vec{F}$ qualunque (conservativa o no). Allora il lavoro totale compiuto da $\vec{F}$ nello spostamento da $A$ a $B$ è uguale alla variazione di energia cinetica del punto
 
 :::formula{id="4.10" label="Teorema dell'energia cinetica"}
 $$W_{AB,\gamma} = E_{k,B} - E_{k,A} = \Delta E_k$$
 :::
 
-**Dimostrazione.** Scrivendo lo spostamento infinitesimo come $d\vec{l} = \vec{v}\, dt = v\, dt\, \hat{u}_T$ e utilizzando il secondo principio della dinamica $\vec{F} = m\vec{a}$, l'accelerazione si scompone nelle sue componenti intrinseche già introdotte nel moto nel piano
+:::
+
+:::proof
+Scrivendo lo spostamento infinitesimo come $d\vec{l} = \vec{v}\, dt = v\, dt\, \hat{u}_T$ e utilizzando il secondo principio della dinamica $\vec{F} = m\vec{a}$, l'accelerazione si scompone nelle sue componenti intrinseche già introdotte nel moto nel piano
 
 $$\vec{a} = \frac{dv}{dt}\hat{u}_T + \frac{v^2}{\rho}\hat{u}_N$$
 
@@ -181,6 +189,7 @@ poiché $\hat{u}_T\cdot\hat{u}_T = 1$ e $\hat{u}_N\cdot\hat{u}_T = 0$ (il prodot
 $$W_{AB,\gamma} = \int_{A,\gamma}^{B}\vec{F}\cdot d\vec{l} = \int_{v_A}^{v_B} m\,v\,dv = \frac{1}{2}mv_B^2 - \frac{1}{2}mv_A^2 = E_{k,B} - E_{k,A}$$
 
 che è la tesi. $\blacksquare$
+:::
 
 Il teorema è valido indipendentemente dalla natura delle forze coinvolte, purché $\vec{F}$ sia la risultante di tutte le forze agenti (comprese eventuali reazioni vincolari e attriti), perché la dimostrazione usa solo il secondo principio della dinamica. Dal segno del lavoro totale si legge immediatamente l'evoluzione dell'energia cinetica tra gli estremi del percorso: se $W_{AB,\gamma} > 0$ l'energia cinetica finale è maggiore di quella iniziale, se $W_{AB,\gamma} < 0$ è minore, se $W_{AB,\gamma} = 0$ allora $E_{k,B} = E_{k,A}$. Quest'ultimo caso non implica che l'energia cinetica resti costante durante tutto il moto da $A$ a $B$: lungo il percorso essa può variare, salendo e scendendo, purché il bilancio complessivo si annulli. Per poter affermare che l'energia cinetica resta effettivamente costante in ogni istante del moto occorre invece che il lavoro sia nullo su ogni sottotratto del percorso.
 
@@ -220,7 +229,8 @@ Quando l'attrito dinamico agisce su una superficie ferma nel riferimento conside
 
 ### Esempio svolto
 
-**Esempio 4.3.** Un corpo di massa $m$ parte da fermo e scivola lungo un tratto di piano inclinato scabro, con angolo $\theta$ rispetto all'orizzontale e coefficiente di attrito dinamico $\mu_d$, percorrendo una lunghezza $\Delta s$ lungo il piano prima di raggiungere la base. Si vuole determinare la velocità $v_B$ alla fine del tratto usando il teorema dell'energia cinetica.
+:::example{id="4.3"}
+Un corpo di massa $m$ parte da fermo e scivola lungo un tratto di piano inclinato scabro, con angolo $\theta$ rispetto all'orizzontale e coefficiente di attrito dinamico $\mu_d$, percorrendo una lunghezza $\Delta s$ lungo il piano prima di raggiungere la base. Si vuole determinare la velocità $v_B$ alla fine del tratto usando il teorema dell'energia cinetica.
 
 *Dati.* Massa $m$; angolo $\theta$; coefficiente $\mu_d$; lunghezza percorsa $\Delta s$; velocità iniziale $v_A = 0$.
 
@@ -237,14 +247,21 @@ $$\frac{1}{2}mv_B^2 = mg\left(\sin\theta - \mu_d\cos\theta\right)\Delta s$$
 $$v_B = \sqrt{2g\Delta s\left(\sin\theta - \mu_d\cos\theta\right)}$$
 
 *Controllo.* Il risultato è dimensionalmente corretto, $\lbrack v_B\rbrack  = \sqrt{\lbrack \mathrm{m/s^2}\rbrack \lbrack \mathrm{m}\rbrack } = \mathrm{m/s}$; inoltre, se $\mu_d = 0$ si ritrova il risultato del piano inclinato liscio. La condizione $\mu_d < \tan\theta$ è necessaria per applicare questo esempio di discesa, poiché garantisce un radicando positivo; se invece, considerando il coefficiente di attrito statico $\mu_s$ (non dato in questo esempio), risulta $\mu_s \geq \tan\theta$, il corpo resta fermo e l'ipotesi di scivolamento da fermo non è applicabile, mentre un radicando negativo o nullo segnala soltanto che tale ipotesi non vale, senza di per sé dimostrare che l'attrito statico trattenga il corpo. Lo stesso bilancio, se il moto avviene su un tratto successivo dove interviene anche una forza elastica, si estende sommando il relativo lavoro della molla, $W_{el} = \frac{1}{2}k(\Delta l_A)^2 - \frac{1}{2}k(\Delta l_B)^2$, fra gli estremi dell'allungamento (nel caso particolare in cui la deformazione iniziale è nulla, $\Delta l_A = 0$, l'espressione si riduce a $-\frac{1}{2}k(\Delta l_B)^2$), come richiesto da un bilancio energetico con molla e attrito combinati.
+:::
 
 ### Errori tipici
 
-**Errore tipico 4.3** (dimenticare il segno del lavoro dissipativo). Il lavoro di una forza di attrito è sempre negativo quando questa agisce effettivamente nel verso opposto al moto. Scrivere $W_{att} = +\mu_d m g \cos\theta\, \Delta s$ invece che con il segno meno, o assegnare un lavoro positivo alle forze dissipative in un bilancio percentuale di energia, è un errore grave: equivale a far crescere l'energia meccanica del sistema invece di farla diminuire.
+:::mistake{id="4.3" title="dimenticare il segno del lavoro dissipativo"}
+Il lavoro di una forza di attrito è sempre negativo quando questa agisce effettivamente nel verso opposto al moto. Scrivere $W_{att} = +\mu_d m g \cos\theta\, \Delta s$ invece che con il segno meno, o assegnare un lavoro positivo alle forze dissipative in un bilancio percentuale di energia, è un errore grave: equivale a far crescere l'energia meccanica del sistema invece di farla diminuire.
+:::
 
-**Errore tipico 4.4** (energia cinetica calcolata con una sola componente della velocità). In un moto nel piano o nello spazio l'energia cinetica richiede il modulo al quadrato dell'intero vettore velocità, $E_k = \frac{1}{2}m(v_x^2 + v_y^2 + v_z^2)$, e non la sola componente orizzontale o verticale; nel moto nel piano si ha semplicemente $v_z = 0$, per cui l'espressione si riduce a $E_k = \frac{1}{2}m(v_x^2 + v_y^2)$. Trascurare una componente diversa da zero (errore frequente nel moto parabolico) porta a un valore di $E_k$ sistematicamente sbagliato.
+:::mistake{id="4.4" title="energia cinetica calcolata con una sola componente della velocità"}
+In un moto nel piano o nello spazio l'energia cinetica richiede il modulo al quadrato dell'intero vettore velocità, $E_k = \frac{1}{2}m(v_x^2 + v_y^2 + v_z^2)$, e non la sola componente orizzontale o verticale; nel moto nel piano si ha semplicemente $v_z = 0$, per cui l'espressione si riduce a $E_k = \frac{1}{2}m(v_x^2 + v_y^2)$. Trascurare una componente diversa da zero (errore frequente nel moto parabolico) porta a un valore di $E_k$ sistematicamente sbagliato.
+:::
 
-**Errore tipico 4.5** (confondere il teorema con il principio di conservazione). Il teorema dell'energia meccanica, $\Delta E_m = W_{nc}$, è sempre valido; il principio di conservazione dell'energia meccanica, $\Delta E_m = 0$, è invece un caso particolare, valido solo quando le forze non conservative non compiono lavoro (ad esempio assenza di attrito, oppure attrito che agisce perpendicolarmente al moto). Applicare la conservazione dell'energia meccanica in presenza di attrito porta a un bilancio energetico scorretto.
+:::mistake{id="4.5" title="confondere il teorema con il principio di conservazione"}
+Il teorema dell'energia meccanica, $\Delta E_m = W_{nc}$, è sempre valido; il principio di conservazione dell'energia meccanica, $\Delta E_m = 0$, è invece un caso particolare, valido solo quando le forze non conservative non compiono lavoro (ad esempio assenza di attrito, oppure attrito che agisce perpendicolarmente al moto). Applicare la conservazione dell'energia meccanica in presenza di attrito porta a un bilancio energetico scorretto.
+:::
 
 ## p4 | Forze conservative ed energia potenziale
 
@@ -252,7 +269,9 @@ Nella sezione precedente abbiamo visto che il lavoro della forza peso e della fo
 
 ### Forze conservative
 
-**Definizione 4.1** (forza conservativa). Una forza $\vec{F}(x,y,z)$ si dice conservativa se il lavoro compiuto lungo un cammino $\gamma$ che unisce due punti $A$ e $B$ non dipende dalla particolare traiettoria scelta, ma soltanto dai punti $A$ e $B$. Le forze per cui il lavoro non dipende dalla traiettoria vengono dette conservative.
+:::definition{id="4.1" title="forza conservativa"}
+Una forza $\vec{F}(x,y,z)$ si dice conservativa se il lavoro compiuto lungo un cammino $\gamma$ che unisce due punti $A$ e $B$ non dipende dalla particolare traiettoria scelta, ma soltanto dai punti $A$ e $B$. Le forze per cui il lavoro non dipende dalla traiettoria vengono dette conservative.
+:::
 
 Una conseguenza immediata di questa proprietà riguarda i percorsi chiusi. Se il lavoro da $A$ a $B$ non dipende dal cammino, allora il lavoro lungo un percorso chiuso (dove il punto finale coincide con quello iniziale) deve essere nullo, perché si può sempre spezzare il percorso chiuso in due tratti da $A$ a $B$ lungo cammini diversi, che devono dare lo stesso contributo con segno opposto. Lungo un percorso chiuso, il lavoro compiuto da forze di tipo conservativo è nullo. A livello infinitesimo, scomponendo il lavoro nelle sue componenti cartesiane, questa condizione si scrive come circuitazione nulla
 
@@ -267,7 +286,9 @@ Si dimostra che l'annullarsi della circuitazione su ogni percorso chiuso è cond
 
 È un errore tipico pensare che l'annullarsi del lavoro su un singolo percorso chiuso basti a concludere che la forza è conservativa. Se il lavoro lungo quel percorso è nullo, questo risultato non permette da solo di concludere la conservatività, perché per una forza conservativa il lavoro deve annullarsi su qualunque percorso chiuso, non solo su quello calcolato. Per avere la certezza occorre esibire esplicitamente la funzione energia potenziale, oppure far vedere che su un altro percorso chiuso il lavoro non è nullo, il che basta a escludere la conservatività.
 
-**Esempio 4.4.** Si considerino i due campi di forza $\vec{F}_1(x,y) = a\,xy\,\hat{u}_x + \frac{a}{2}x^2\,\hat{u}_y$, con $a = 1\ \text{N/m}^2$, e $\vec{F}_2(x,y) = a\,x^2\,\hat{u}_y$, con $a = 3\ \text{N/m}^2$. Si consideri il percorso triangolare chiuso $A\to B\to C\to A$ con $A=(0,0)$, $B=(x_B,2x_B)$ e $C=(x_B,0)$, dove $x_B = 1\ \text{m}$: il lato $AB$ sta sulla retta $y=2x$, il lato $BC$ è verticale e il lato $CA$ sta sull'asse $x$. Calcolando separatamente il lavoro sui tre lati, per $\vec{F}_1$ si trova $W_{AB} = a x_B^3$, $W_{BC} = -a x_B^3$, $W_{CA} = 0$, dunque $W_{A\to B\to C\to A} = 0$; per $\vec{F}_2$ si trova invece $W_{AB} = \tfrac{2}{3}a x_B^3$, $W_{BC} = -2a x_B^3$, $W_{CA} = 0$, dunque $W_{A\to B\to C\to A} = -\tfrac{4}{3}a x_B^3 \neq 0$. Per $\vec{F}_1$ si verifica poi che esiste effettivamente una funzione potenziale, $E_p(x,y) = -\tfrac{a}{2}x^2 y + \text{cost}$, che riproduce correttamente entrambe le componenti; $\vec{F}_1$ è dunque conservativa. Per $\vec{F}_2$, invece, il lavoro non nullo lungo un percorso chiuso basta a escludere la conservatività, e dunque non può esistere per essa alcuna energia potenziale.
+:::example{id="4.4"}
+Si considerino i due campi di forza $\vec{F}_1(x,y) = a\,xy\,\hat{u}_x + \frac{a}{2}x^2\,\hat{u}_y$, con $a = 1\ \text{N/m}^2$, e $\vec{F}_2(x,y) = a\,x^2\,\hat{u}_y$, con $a = 3\ \text{N/m}^2$. Si consideri il percorso triangolare chiuso $A\to B\to C\to A$ con $A=(0,0)$, $B=(x_B,2x_B)$ e $C=(x_B,0)$, dove $x_B = 1\ \text{m}$: il lato $AB$ sta sulla retta $y=2x$, il lato $BC$ è verticale e il lato $CA$ sta sull'asse $x$. Calcolando separatamente il lavoro sui tre lati, per $\vec{F}_1$ si trova $W_{AB} = a x_B^3$, $W_{BC} = -a x_B^3$, $W_{CA} = 0$, dunque $W_{A\to B\to C\to A} = 0$; per $\vec{F}_2$ si trova invece $W_{AB} = \tfrac{2}{3}a x_B^3$, $W_{BC} = -2a x_B^3$, $W_{CA} = 0$, dunque $W_{A\to B\to C\to A} = -\tfrac{4}{3}a x_B^3 \neq 0$. Per $\vec{F}_1$ si verifica poi che esiste effettivamente una funzione potenziale, $E_p(x,y) = -\tfrac{a}{2}x^2 y + \text{cost}$, che riproduce correttamente entrambe le componenti; $\vec{F}_1$ è dunque conservativa. Per $\vec{F}_2$, invece, il lavoro non nullo lungo un percorso chiuso basta a escludere la conservatività, e dunque non può esistere per essa alcuna energia potenziale.
+:::
 
 I corsi di Analisi mostrano che, quando $\vec{F}$ è definito e derivabile con continuità su un dominio semplicemente connesso, la condizione di circuitazione nulla equivale all'annullarsi del rotore di $\vec{F}$ in ogni punto
 
@@ -281,9 +302,11 @@ Questo criterio locale è spesso più comodo da verificare rispetto al calcolo d
 
 ### Energia potenziale e gradiente
 
-**Definizione 4.2** (energia potenziale). Data una forza conservativa $\vec{F}$, si chiama energia potenziale associata a $\vec{F}$ una funzione scalare $E_p(x,y,z)$, definita a meno di una costante additiva arbitraria, tale che
+:::definition{id="4.2" title="energia potenziale"}
+Data una forza conservativa $\vec{F}$, si chiama energia potenziale associata a $\vec{F}$ una funzione scalare $E_p(x,y,z)$, definita a meno di una costante additiva arbitraria, tale che
 
 $$F_x = -\frac{\partial E_p}{\partial x}, \qquad F_y = -\frac{\partial E_p}{\partial y}, \qquad F_z = -\frac{\partial E_p}{\partial z} .$$
+:::
 
 In forma compatta, usando il gradiente, questa relazione si scrive
 
@@ -335,14 +358,16 @@ $$W = \Delta E_k, \qquad W = -\Delta E_p .$$
 
 Uguagliando si ottiene $\Delta E_k + \Delta E_p = 0$, cioè la somma dell'energia cinetica e dell'energia potenziale resta costante durante il moto. Definendo l'energia meccanica come $E_m = E_k + E_p$, si enuncia il seguente risultato.
 
-**Teorema 4.2** (conservazione dell'energia meccanica). Se su un punto materiale agiscono soltanto forze conservative, la somma dell'energia cinetica e dell'energia potenziale si conserva durante il moto:
+:::theorem{id="4.2" title="conservazione dell'energia meccanica"}
+Se su un punto materiale agiscono soltanto forze conservative, la somma dell'energia cinetica e dell'energia potenziale si conserva durante il moto:
 
 :::formula{id="4.14" label="Conservazione dell'energia meccanica"}
 $$E_m = E_k + E_p = \text{costante}$$
 :::
 
-**Dimostrazione richiesta all'esame.**
+:::
 
+:::proof{title="richiesta all'esame"}
 Siano $A$ e $B$ due punti qualsiasi della traiettoria $\gamma$ del punto materiale, percorsa sotto l'azione delle sole forze conservative. Il teorema dell'energia cinetica dà il lavoro totale compiuto da $A$ a $B$:
 
 $$W_{A\to B,\gamma} = E_k(B) - E_k(A) .$$
@@ -356,6 +381,7 @@ Uguagliando le due espressioni:
 $$E_k(B) - E_k(A) = E_p(A) - E_p(B) \quad\Longrightarrow\quad E_k(A) + E_p(A) = E_k(B) + E_p(B) .$$
 
 I punti $A$ e $B$ sono arbitrari, quindi $E_m = E_k + E_p$ ha lo stesso valore in ogni punto della traiettoria, cioè è costante durante il moto. $\square$
+:::
 
 Il lavoro ottenuto a spese di una diminuzione di energia potenziale si traduce in un corrispondente aumento di energia cinetica, e viceversa, proprio perché la loro somma resta costante. Quando, come avviene in generale, agiscono sia forze conservative sia forze non conservative (per esempio l'attrito), il lavoro totale si scompone in $W = W_c + W_{nc}$, e ripetendo il calcolo precedente si trova che la variazione di energia meccanica è uguale al lavoro delle sole forze non conservative,
 
@@ -363,7 +389,8 @@ $$W_{nc} = E_{k,B} - E_{k,A} - E_{p,A} + E_{p,B} = E_{m,B} - E_{m,A} ,$$
 
 relazione già introdotta come {{formula:4.12}} nella sezione precedente: in presenza di forze non conservative l'energia meccanica non resta costante, e la sua variazione è data esattamente dal lavoro delle forze non conservative. Il principio di conservazione dell'energia meccanica è dunque un caso particolare di questo teorema più generale, quello in cui $W_{nc} = 0$.
 
-**Esempio 4.5.** Un corpo di massa $m = 1\ \text{kg}$ cade da un'altezza $H$ (da determinare, con $H>l_0$) su una molla verticale ideale di costante elastica $k = 500\ \text{N/m}$ e lunghezza a riposo $l_0 = 1\ \text{m}$, con l'estremo inferiore fissato a terra e l'estremo superiore libero, inizialmente non compressa, a quota $l_0$. Il corpo parte da fermo alla quota $z=H$, sopra l'estremo libero della molla. Si vuole trovare $H$ sapendo che, alla massima compressione, la molla si è ridotta a un terzo della sua lunghezza a riposo, cioè la quota del corpo rispetto all'estremo fisso della molla vale $z = l_0/3$.
+:::example{id="4.5"}
+Un corpo di massa $m = 1\ \text{kg}$ cade da un'altezza $H$ (da determinare, con $H>l_0$) su una molla verticale ideale di costante elastica $k = 500\ \text{N/m}$ e lunghezza a riposo $l_0 = 1\ \text{m}$, con l'estremo inferiore fissato a terra e l'estremo superiore libero, inizialmente non compressa, a quota $l_0$. Il corpo parte da fermo alla quota $z=H$, sopra l'estremo libero della molla. Si vuole trovare $H$ sapendo che, alla massima compressione, la molla si è ridotta a un terzo della sua lunghezza a riposo, cioè la quota del corpo rispetto all'estremo fisso della molla vale $z = l_0/3$.
 
 Schema: assumendo l'asse $z$ verticale verso l'alto con origine all'estremo fisso della molla, sul corpo agiscono solo peso e forza elastica, entrambe conservative; non c'è attrito, quindi l'energia meccanica si conserva durante tutta la caduta e la compressione.
 
@@ -388,6 +415,7 @@ Numericamente, con $m = 1\ \text{kg}$, $g = 9{,}81\ \text{m/s}^2$, $k = 500\ \te
 $$H = \frac{1}{3}\ \text{m} + \frac{500\ \text{N/m}}{2\cdot 1\ \text{kg}\cdot 9{,}81\ \text{m/s}^2}\left(\frac{2}{3}\ \text{m}\right)^2 \approx 0{,}33\ \text{m} + 11{,}33\ \text{m} \approx 11{,}7\ \text{m} .$$
 
 Controllo: le unità sono coerenti, poiché $\text{N}\cdot\text{s}^2/\text{kg} = \text{m}$ dato che $1\ \text{N} = 1\ \text{kg}\cdot\text{m/s}^2$; il risultato è dell'ordine di grandezza plausibile, dato che la molla è molto rigida e deve assorbire una caduta considerevole prima di arrestare il corpo.
+:::
 
 Lo studio della funzione $E_p(x)$ permette anche di individuare le posizioni di equilibrio e il tipo di moto nelle loro vicinanze, senza risolvere l'equazione del moto. Poiché $F(x) = -dE_p/dx$, un punto $x_0$ è di equilibrio se e solo se $dE_p/dx$ si annulla in $x_0$, cioè se $E_p$ ha in quel punto un punto stazionario. Se in un intorno di $x_0$ risulta $dE_p/dx<0$ per $x<x_0$ e $dE_p/dx>0$ per $x>x_0$, la forza è sempre diretta verso $x_0$ non appena il punto materiale se ne allontana di poco, e l'equilibrio è stabile: per piccoli spostamenti il moto è oscillatorio attorno a $x_0$, come già visto per la forza elastica, il cui potenziale $\tfrac{1}{2}kx^2$ ha minimo isolato in $x=0$ e verifica ovunque questa condizione sul segno della derivata. Il solo fatto che $x_0$ sia un minimo locale stretto di $E_p$ non basta, in generale, a garantire questo comportamento della forza in tutto un intorno, perché il potenziale potrebbe presentare piccole oscillazioni con altri punti stazionari arbitrariamente vicini a $x_0$; la condizione che garantisce con certezza il richiamo verso $x_0$ è quella sul segno della derivata appena enunciata. Analogamente, se in un intorno di $x_0$ risulta $dE_p/dx>0$ per $x<x_0$ e $dE_p/dx<0$ per $x>x_0$, la forza si allontana da $x_0$ appena il punto materiale viene spostato, e l'equilibrio è instabile; anche in questo caso il solo essere $x_0$ un massimo locale stretto non basta da solo a garantire tale comportamento in ogni punto dell'intorno. Diverso è il caso in cui $E_p$ resta costante su un intero tratto, non un minimo isolato ma un tratto piatto del grafico: in tal caso ogni punto del tratto è una posizione di equilibrio, perché la derivata di $E_p$ vi è ovunque nulla, ma non esiste alcuna forza di richiamo né alcun moto oscillatorio attorno a una posizione precisa, dato che il punto materiale resta semplicemente fermo dove si trova, senza essere né respinto né riportato verso un punto particolare.
 
@@ -422,102 +450,67 @@ La tensione è massima al passaggio per la verticale ($\theta = 0$), dove vale $
 
 Il punto percorre il lato interno di una guida unilaterale e resta a contatto fino in cima solo se $v_C^2 \geq gR$. Combinando questa condizione con $\frac{1}{2}mv_A^2 = \frac{1}{2}mv_C^2 + 2mgR$ si ottiene la velocità minima di ingresso, $v_{A,\min} = \sqrt{5gR} \approx 15{,}7$ m/s.
 
-**Errore tipico 4.6** (usare solo la conservazione dell'energia per la velocità minima nel giro della morte). Imporre $v_C = 0$ nella sola conservazione dell'energia dà $v_{A,\min} = \sqrt{4gR}$, un valore inferiore ma fisicamente impossibile per il punto sul lato interno di una guida unilaterale: sostituendo $v_C = 0$ nell'espressione della reazione [(3.29)](ref:formula/3.29) si ottiene $N_C = -mg < 0$, cioè una reazione diretta verso l'esterno, che la guida non può esercitare. La reazione vincolare non compie lavoro e perciò non compare nella conservazione dell'energia, ma resta la condizione che determina se il moto può restare circolare; il valore corretto è $v_{A,\min} = \sqrt{5gR}$, maggiore di $\sqrt{4gR}$.
+:::mistake{id="4.6" title="usare solo la conservazione dell'energia per la velocità minima nel giro della morte"}
+Imporre $v_C = 0$ nella sola conservazione dell'energia dà $v_{A,\min} = \sqrt{4gR}$, un valore inferiore ma fisicamente impossibile per il punto sul lato interno di una guida unilaterale: sostituendo $v_C = 0$ nell'espressione della reazione [(3.29)](ref:formula/3.29) si ottiene $N_C = -mg < 0$, cioè una reazione diretta verso l'esterno, che la guida non può esercitare. La reazione vincolare non compie lavoro e perciò non compare nella conservazione dell'energia, ma resta la condizione che determina se il moto può restare circolare; il valore corretto è $v_{A,\min} = \sqrt{5gR}$, maggiore di $\sqrt{4gR}$.
+:::
 
 ## p5 | Come viene chiesto all'esame
 
-Il capitolo è comparso in 5 delle 6 sessioni d'esame analizzate. Il tipo di esercizio più frequente è il problema strutturato in cui una massa percorre in successione tratti diversi (pista liscia, piano scabro, molla, filo) e si risolve con un bilancio di energia, spesso preceduto o seguito da un urto.
+Questo capitolo è chiesto quasi sempre all'esame, e di solito non da solo: compare come parte di un problema strutturato della prova scritta, dove il bilancio energetico dà una velocità o una quota che serve alle domande successive. Il tipo più frequente è il bilancio di energia con attrito e molla; molto comune è anche la combinazione di un tratto energetico con un urto. Più raramente il capitolo entra in domande di teoria, dove si chiede di enunciare e dimostrare il teorema dell'energia cinetica e di spiegare quando l'energia meccanica si conserva.
 
-Il capitolo non compare quasi mai da solo. Nei testi analizzati il lavoro e l'energia sono il mezzo per collegare le parti di un problema più lungo, in cui compaiono anche forze di attrito, forza elastica, urti, moto circolare o corpo rigido. Lo scritto è composto da problemi con più domande aperte, quindi conviene avere un metodo ordinato e ripeterlo identico a ogni passaggio. Alla prova scritta si può aggiungere una domanda di teoria, che può chiedere la dimostrazione del teorema dell'energia cinetica o l'equivalenza fra forza conservativa ed energia potenziale (vedi [Energia cinetica e teorema lavoro-energia](ref:chapter/4#p3) e [Forze conservative ed energia potenziale](ref:chapter/4#p4)).
+### Bilancio energetico con attrito, molla e tratti lisci
 
-### Tipo 1: tratti scabri e piano inclinato con attrito
-
-**Che cosa chiede l'esame.** Un corpo parte da fermo da una quota assegnata o scende lungo un piano inclinato scabro. Si chiede la velocità in un punto, lo spazio percorso o l'energia dissipata. È il tipo più diffuso: compare in tre esercizi su tre sessioni.
+**Cosa chiede l'esame.** Un corpo parte da fermo da una quota assegnata e percorre una pista composta da tratti diversi: guide circolari lisce, piani orizzontali con un breve tratto scabro, piani inclinati con attrito, una molla finale. Si chiedono la velocità in un punto, la compressione massima della molla, la distanza percorsa prima di fermarsi o la quota raggiunta.
 
 **Metodo.**
 
-1. Dividere il moto in tratti. Il cambio di tratto è il punto in cui cambiano le forze (liscio/scabro, piano inclinato/orizzontale, contatto con la molla).
-2. Per ogni tratto scegliere gli estremi A e B e scrivere le forze che compiono lavoro. La reazione normale non lavora, perché è perpendicolare allo spostamento.
-3. Calcolare il lavoro dell'attrito dinamico, $W_{att} = -\mu_d N\, s$, con $N$ ricavata dall'equilibrio perpendicolare al piano (per l'inclinato $N = mg\cos\theta$). Si veda {{formula:4.11}}.
-4. Scrivere il teorema dell'energia cinetica, {{formula:4.10}}, oppure, se si vuole trattare il peso come energia potenziale, il bilancio {{formula:4.12}} con $W_{nc} = \Delta E_m$.
-5. Risolvere in forma letterale, poi sostituire i numeri con le unità SI e controllare dimensioni e ordine di grandezza.
-
-La teoria di riferimento è nelle sezioni [Energia cinetica e teorema lavoro-energia](ref:chapter/4#p3) e [Forze di attrito](ref:chapter/3#p6).
+1. Dividere il percorso in tratti e, per ciascuno, elencare le forze che compiono lavoro: peso, attrito, forza elastica. La reazione normale non compie lavoro perché è perpendicolare allo spostamento ([Lavoro e integrali di linea](ref:chapter/4#p2)).
+2. Scegliere i due stati, iniziale e finale, tra cui scrivere il bilancio. Conviene prendere come stato finale quello in cui la grandezza richiesta compare da sola, per esempio la velocità in fondo alla discesa o la molla alla massima compressione, dove $v=0$.
+3. Scrivere il teorema dell'energia meccanica {{formula:4.12}}: $W_{nc}=\Delta E_m$. Il lavoro non conservativo è quello dell'attrito, $W_{nc}=-\mu_d N\,d$ con $d$ lunghezza del tratto scabro ([Energia cinetica e teorema lavoro-energia](ref:chapter/4#p3)). Sul piano inclinato $N=mg\cos\theta$, e la distanza percorsa è lungo il piano, non la quota ([Forze di attrito](ref:chapter/3#p6)).
+4. Scrivere l'energia potenziale in ogni stato: $mgz$ per il peso, $\frac{1}{2}kx^2$ per la molla, con $x$ misurato dalla lunghezza a riposo ([Forze conservative ed energia potenziale](ref:chapter/4#p4), [Forza elastica](ref:chapter/3#p7)).
+5. Risolvere in forma letterale, sostituire i numeri con le unità e controllare segno e ordine di grandezza. Una compressione negativa o una velocità immaginaria indicano che il corpo si ferma prima, per esempio nel tratto scabro.
 
 **Errori tipici.**
 
-- Dare segno positivo al lavoro dell'attrito. Il lavoro dissipativo è sempre negativo, perché la forza è opposta allo spostamento.
-- Usare $N = mg$ sul piano inclinato invece di $N = mg\cos\theta$.
-- Moltiplicare l'attrito per la quota $h$ invece che per la lunghezza percorsa lungo il piano. Il lavoro è un integrale lungo il cammino, non dipende solo dal dislivello.
-- Dimenticare che l'attrito agisce solo nel tratto scabro. Nel resto del percorso il lavoro dissipativo è nullo.
+- Dimenticare il lavoro dell'attrito, oppure metterlo con il segno sbagliato: è sempre negativo e fa diminuire $E_m$.
+- Usare come distanza di attrito la quota $h$ invece della lunghezza $h/\sin\theta$ del piano.
+- Applicare la conservazione dell'energia meccanica a un percorso che contiene un tratto scabro.
+- Misurare la compressione della molla dalla posizione di partenza del corpo e non dalla lunghezza a riposo, oppure dimenticare che durante la compressione il corpo scende o sale ancora.
+- Trascurare il caso in cui il corpo si fermi prima di raggiungere la molla.
 
 **Esempi.**
 
-- Esame del 25 giugno 2026, esercizio 1A. Il corpo parte da fermo su una pista circolare liscia, poi attraversa un tratto orizzontale scabro lungo $0,6$ m e infine incontra una molla. Il metodo procede per tratti: sulla pista l'energia meccanica si conserva, nel tratto AB si sottrae il lavoro dell'attrito $\mu_d m g \cdot 0,6$ m, e alla molla si impone l'uguaglianza fra energia residua ed energia elastica.
-- Prova scritta - TEMA ESAME 2025 - 1, esercizio 1. Un punto parte da fermo da una quota $h$ su un piano inclinato scabro e prosegue su un tratto orizzontale liscio. Il teorema dell'energia cinetica sul solo piano inclinato (peso e attrito) dà la velocità alla base, che resta invariata sul tratto liscio e diventa il dato per la parte successiva dell'esercizio.
+- Prova scritta del 25 giugno 2026, esercizio 1A: un corpo scende da una pista circolare liscia, attraversa un piano con un tratto scabro e arriva su una molla. Si applica il bilancio tra la partenza e la massima compressione, con il lavoro d'attrito del solo tratto $AB$.
+- Prova scritta del 23 giugno 2022, esercizio 1A: due punti con attrito diverso scendono su un piano inclinato. Con il teorema dell'energia cinetica si trova la velocità di ciascuno al momento dell'urto, poi si prosegue con la parte successiva del problema.
 
-### Tipo 2: conservazione dell'energia con molla, pista e pendolo
+### Energia e urto in sequenza
 
-**Che cosa chiede l'esame.** Tutte le forze che lavorano sono conservative (peso, forza elastica, tensione o reazione di una guida liscia che non lavorano). Si chiede una velocità in un punto o la compressione massima della molla. Compare in due sessioni.
+**Cosa chiede l'esame.** Il problema si divide in fasi: una fase energetica prima dell'urto, l'urto, una seconda fase energetica o dinamica dopo. Tipicamente un pendolo viene urtato da un proiettile o da un altro punto materiale e si chiedono la velocità subito dopo l'urto, la quota raggiunta o la tensione del filo. Oppure un corpo scende lungo un piano scabro e si conficca in un'asta.
 
 **Metodo.**
 
-1. Verificare che nel tratto considerato nessuna forza non conservativa compia lavoro (nessun attrito, nessun urto). Altrimenti tornare al tipo 1.
-2. Scegliere lo zero dell'energia potenziale gravitazionale e scrivere $E_p = mgz$. Per la molla usare [(3.23)](ref:formula/3.23) con l'allungamento misurato dalla lunghezza a riposo.
-3. Imporre $E_m$ nello stato iniziale uguale a $E_m$ nello stato finale, come in {{formula:4.14}}, e risolvere per l'incognita.
-4. Se il testo chiede una forza (tensione, reazione) in un punto del percorso circolare, usare il risultato in velocità nell'equazione della dinamica radiale. Si veda [Dinamica del moto curvilineo](ref:chapter/3#p8).
-
-I risultati sono nella sezione [Forze conservative ed energia potenziale](ref:chapter/4#p4), con la forza elastica in [Forza elastica](ref:chapter/3#p7).
-
-**Errori tipici.**
-
-- Conservare l'energia meccanica attraverso un urto o un tratto scabro. Il principio vale solo se $W_{nc} = 0$.
-- Misurare l'energia elastica dalla posizione sbagliata, cioè non dalla lunghezza a riposo.
-- Cambiare lo zero della quota a metà problema.
-
-**Esempi.**
-
-- Esame del 25 giugno 2026, esercizio 1A. La discesa sulla pista circolare liscia è il tratto a energia conservata che fornisce la velocità iniziale per il piano orizzontale.
-- Prova scritta - TEMA ESAME 2 - 2024, esercizio 1A. Il pendolo semplice viene lasciato libero e raggiunge la verticale. La velocità subito prima dell'urto si ricava dalla conservazione dell'energia, con dislivello determinato da $L$ e dall'angolo di partenza.
-
-### Tipo 3: energia combinata con urti
-
-**Che cosa chiede l'esame.** Un urto separa due fasi di moto. Prima o dopo l'urto si usa l'energia, durante l'urto la quantità di moto. Compare in quattro esercizi su quattro sessioni: è il collegamento più tipico di questo capitolo con gli altri.
-
 **Metodo.**
 
-1. Dividere il problema in tre fasi: prima dell'urto, urto, dopo l'urto.
-2. Prima e dopo l'urto usare l'energia (tipo 1 o 2) per passare dalla quota o dalla molla alla velocità, o viceversa.
-3. Nell'urto usare solo la quantità di moto, [(7.20)](ref:formula/7.20), perché le forze impulsive sono interne e l'energia in generale non si conserva. Scegliere la direzione in cui il sistema non riceve impulsi esterni (con un filo occorre ragionare con attenzione, mentre con un perno vincolante si usa il momento angolare rispetto al perno, che si conserva se nessun'altra forza impulsiva esterna ha momento rispetto a esso).
-4. Calcolare l'energia persa nell'urto con la differenza delle energie cinetiche, come in [(7.21)](ref:formula/7.21), se il testo la chiede.
-5. Usare la velocità subito dopo l'urto come condizione iniziale per la fase successiva.
-
-Si veda [Urti](ref:chapter/7#p7) e [Quantità di moto e impulso](ref:chapter/3#p4).
+1. Separare le fasi: durante l'urto l'energia meccanica in generale non si conserva, mentre prima e dopo si può usare il bilancio energetico. Conviene scrivere uno schema con tre istanti: subito prima dell'urto, subito dopo, stato finale.
+2. Nella fase che precede l'urto ricavare la velocità con il bilancio energetico (conservazione se la pista è liscia, teorema dell'energia meccanica se c'è attrito), come nel tipo precedente.
+3. Per l'urto usare la conservazione della quantità di moto, o del momento angolare se il corpo è vincolato a ruotare attorno a un perno ([Urti](ref:chapter/7#p7), [Urti con corpi rigidi](ref:chapter/9#p5)). L'energia si conserva solo se l'urto è elastico.
+4. Nella fase successiva riprendere il bilancio energetico a partire dalle velocità dopo l'urto. Se si chiede la tensione del filo o la reazione della guida, scrivere la seconda legge nella direzione normale, con l'accelerazione centripeta ([Dinamica del moto curvilineo](ref:chapter/3#p8)).
+5. Verificare che, in un urto passivo, l'energia dissipata sia non negativa: è nulla se l'urto è elastico e positiva se è anelastico. Controllare anche che i risultati siano compatibili, per esempio che la velocità finale del proiettile sia minore di quella iniziale.
 
 **Errori tipici.**
 
-- Applicare la conservazione dell'energia cinetica a un urto anelastico (completamente anelastico o con il proiettile che fuoriesce).
-- Scrivere un unico bilancio energetico dall'inizio alla fine, saltando la fase d'urto.
-- Dimenticare che dopo l'urto completamente anelastico la massa da considerare è la somma delle masse.
+**Errori tipici.**
+
+- Usare la conservazione dell'energia attraverso l'urto anelastico.
+- Applicare la conservazione della quantità di moto quando il perno o il vincolo esercita un impulso: in quel caso si conserva il momento angolare rispetto al perno.
+- Dimenticare che, per un pendolo con $\theta$ misurato dalla verticale inferiore, la tensione è $T=mg\cos\theta+\frac{mv^2}{l}$; soltanto nella posizione più bassa diventa $T=mg+\frac{mv^2}{l}$.
+- Scambiare velocità prima e dopo l'urto, o dimenticare che il proiettile continua a muoversi dopo aver attraversato il corpo.
 
 **Esempi.**
 
-- Esame del 23 giugno 2022, esercizio 1A. Due punti scendono lungo un piano inclinato con coefficienti di attrito diversi e si urtano restando attaccati. Il metodo calcola con il teorema dell'energia cinetica la velocità di ciascun punto prima dell'urto, applica la conservazione della quantità di moto per la velocità comune e riparte con l'energia per il moto successivo.
-- Esame dell'11 luglio 2022, esercizio 1A. Un proiettile colpisce un corpo appeso a un filo di lunghezza $l = 1$ m e ne fuoriesce con velocità $\vec{v}_0/2$. La quantità di moto dà la velocità del corpo subito dopo l'urto. L'energia dà poi la quota raggiungibile o la velocità lungo il moto circolare successivo.
-- Prova scritta - TEMA ESAME 2 - 2024, esercizio 1A. Il pendolo urta centralmente un secondo punto materiale quando arriva alla verticale. Il tratto di discesa si risolve con l'energia, l'urto con la quantità di moto.
+- Prova scritta del 11 luglio 2022, esercizio 1A: un proiettile attraversa un corpo appeso a un filo e ne esce con velocità $v_0/2$. La quantità di moto dà la velocità del corpo dopo l'urto, poi l'energia meccanica e l'equazione del moto circolare permettono di discutere il moto del pendolo.
+- Prova scritta - TEMA ESAME 2 - 2024, esercizio 1A: un pendolo in equilibrio a $60^\circ$ sotto una forza orizzontale viene lasciato libero. Si ricava il modulo di $F$ dall'equilibrio, la velocità alla verticale con la conservazione dell'energia, poi si imposta l'urto centrale con il secondo punto.
 
-### Altri casi che compaiono una sola volta
+Più raramente il capitolo si fonde con la dinamica del corpo rigido. Nella Prova scritta - TEMA ESAME 2025 - 1, esercizio 1, il punto scende su un piano scabro (teorema dell'energia meccanica per la velocità alla base) e poi si conficca in un'asta (conservazione del momento angolare). Nell'esercizio 2 della stessa prova un cilindro rotola sulla sommità di una superficie cilindrica: l'energia cinetica include anche il termine di rotazione, e si usa il bilancio energetico per la velocità in un punto del tragitto, insieme alla condizione di aderenza per stabilire dove avviene il distacco o lo slittamento ([Rotolamento](ref:chapter/9#p4), [Energia nel moto del corpo rigido](ref:chapter/9#p3)). Nel rotolamento puro l'attrito statico non compie lavoro e l'energia meccanica si conserva.
 
-Nella sola sessione del 2024 il testo apre con una domanda di statica: il pendolo tenuto fermo a $60^\circ$ da una forza orizzontale chiede il modulo di $\vec{F}$. Non serve energia, basta l'equilibrio delle forze sul punto (peso, tensione, forza orizzontale), come in [Reazioni vincolari ed equilibrio](ref:chapter/3#p5). Conviene quindi non cercare in ogni punto di un problema una soluzione energetica.
-
-Nella sola sessione del 2025 (Prova scritta - TEMA ESAME 2025 - 1, esercizio 2) un cilindro rotola senza strisciare su una superficie cilindrica fissa di raggio $R = 9r$. L'energia cinetica deve allora includere anche la rotazione. Questo caso è sviluppato nei capitoli sul corpo rigido, in particolare in [Energia nel moto del corpo rigido](ref:chapter/9#p3) e [Rotolamento](ref:chapter/9#p4). Il lavoro dell'attrito statico nel rotolamento puro è nullo, e per questo l'energia meccanica si può conservare anche in presenza di una superficie scabra.
-
-### Come usare questi tipi
-
-Prima di scrivere equazioni conviene classificare ogni tratto del moto con tre domande:
-
-1. Ci sono forze non conservative che lavorano? Allora serve il bilancio $W_{nc} = \Delta E_m$.
-2. C'è un urto? Allora, durante l'urto, serve la quantità di moto.
-3. C'è rotazione? Allora l'energia cinetica va completata con il termine rotazionale.
-
-Rispondere a queste domande nell'ordine del testo evita la maggior parte degli errori elencati e permette di assegnare in modo ordinato i passaggi richiesti da ogni sottodomanda.
+Per prepararsi conviene non memorizzare le singole soluzioni: i testi cambiano quote, masse, angoli e disposizione dei tratti scabri, ma la sequenza è sempre la stessa. Esercitarsi a dividere il percorso in fasi, a scegliere per ognuna lo strumento corretto (bilancio energetico, urto, equazione normale) e a scrivere la soluzione in forma letterale prima di inserire i numeri. Le domande di teoria sulla dimostrazione del teorema dell'energia cinetica vanno sapute a partire dal secondo principio della dinamica, passo per passo.

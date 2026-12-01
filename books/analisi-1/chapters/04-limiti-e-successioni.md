@@ -17,9 +17,11 @@ In questa sezione introduciamo il linguaggio degli **intorni**, che useremo sist
 
 ### Intorni in $\mathbb{R}$
 
-**Definizione 4.1 (Intorno).** Dato $x_0 \in \mathbb{R}$ e $r>0$, si chiama **intorno di centro $x_0$ e raggio $r$** l'intervallo aperto
+:::definition{id="4.1" title="Intorno"}
+Dato $x_0 \in \mathbb{R}$ e $r>0$, si chiama **intorno di centro $x_0$ e raggio $r$** l'intervallo aperto
 
 $$I_r(x_0) = \;\rbrack x_0-r,\, x_0+r\lbrack  \,.$$
+:::
 
 Osserviamo che
 
@@ -29,35 +31,51 @@ quindi un intorno è esattamente l'insieme dei punti che distano da $x_0$ meno d
 
 Si definiscono anche l'**intorno destro** $I^+_r(x_0) = \,\rbrack x_0, x_0+r\lbrack $ e l'**intorno sinistro** $I^-_r(x_0) = \,\rbrack x_0-r, x_0\lbrack $. Per $x_0 = +\infty$ (rispettivamente $-\infty$) un intorno è un insieme del tipo $\rbrack M,+\infty\lbrack $ (rispettivamente $\rbrack -\infty,M\lbrack $), con $M \in \mathbb{R}$.
 
-**Errore tipico 4.1.** Non bisogna confondere la nozione generale di *insieme* con quella di *intorno*: un intorno è sempre un intervallo aperto centrato nel punto (o una semiretta, se $x_0 = \pm\infty$), mentre un insieme qualsiasi $A \subseteq \mathbb{R}$ può avere una forma arbitraria.
+:::mistake{id="4.1"}
+Non bisogna confondere la nozione generale di *insieme* con quella di *intorno*: un intorno è sempre un intervallo aperto centrato nel punto (o una semiretta, se $x_0 = \pm\infty$), mentre un insieme qualsiasi $A \subseteq \mathbb{R}$ può avere una forma arbitraria.
+:::
 
 ### Punti interni, isolati, di accumulazione e di frontiera
 
 Fissiamo un insieme $A \subseteq \mathbb{R}$ e un punto $x_0 \in \mathbb{R}$. Le quattro nozioni seguenti classificano la posizione di $x_0$ rispetto ad $A$, usando come strumento gli intorni appena definiti.
 
-**Definizione 4.2 (Punto interno).** Diciamo che $x_0$ è un **punto interno** ad $A$ se esiste un intorno $I$ di $x_0$ tale che $I \subseteq A$, cioè se esiste $\delta>0$ con $\,\rbrack x_0-\delta, x_0+\delta\lbrack \, \subseteq A$. L'insieme dei punti interni di $A$ si chiama **parte interna** di $A$ e si indica con $\operatorname{int}(A)$; vale sempre $\operatorname{int}(A) \subseteq A$.
+:::definition{id="4.2" title="Punto interno"}
+Diciamo che $x_0$ è un **punto interno** ad $A$ se esiste un intorno $I$ di $x_0$ tale che $I \subseteq A$, cioè se esiste $\delta>0$ con $\,\rbrack x_0-\delta, x_0+\delta\lbrack \, \subseteq A$. L'insieme dei punti interni di $A$ si chiama **parte interna** di $A$ e si indica con $\operatorname{int}(A)$; vale sempre $\operatorname{int}(A) \subseteq A$.
+:::
 
-**Definizione 4.3 (Punto isolato).** Diciamo che $x_0$ è un **punto isolato** di $A$ se esiste un intorno $I$ di $x_0$ tale che $A \cap I = \{x_0\}$, cioè se $x_0 \in A$ ed esiste un intorno di $x_0$ che non contiene altri punti di $A$. Un insieme $A$ costituito solo da punti isolati si dice **discreto**.
+:::definition{id="4.3" title="Punto isolato"}
+Diciamo che $x_0$ è un **punto isolato** di $A$ se esiste un intorno $I$ di $x_0$ tale che $A \cap I = \{x_0\}$, cioè se $x_0 \in A$ ed esiste un intorno di $x_0$ che non contiene altri punti di $A$. Un insieme $A$ costituito solo da punti isolati si dice **discreto**.
+:::
 
-**Definizione 4.4 (Punto di accumulazione).** Diciamo che $x_0$ è un **punto di accumulazione** per $A$ se ogni intorno di $x_0$ contiene almeno un punto di $A$ diverso da $x_0$. In formule, per ogni $r>0$:
+:::definition{id="4.4" title="Punto di accumulazione"}
+Diciamo che $x_0$ è un **punto di accumulazione** per $A$ se ogni intorno di $x_0$ contiene almeno un punto di $A$ diverso da $x_0$. In formule, per ogni $r>0$:
 
 $$\left( I_r(x_0) \setminus \{x_0\} \right) \cap A \neq \emptyset.$$
+:::
 
 Questa nozione non richiede che $x_0$ appartenga ad $A$: un punto di accumulazione per $A$ può anche stare fuori da $A$. Essa è la condizione essenziale affinché abbia senso scrivere $\lim_{x \to x_0} f(x)$, come vedremo nella prossima sezione.
 
-**Definizione 4.5 (Punto di frontiera).** Diciamo che $x_0$ è un **punto di frontiera** per $A$ se per ogni intorno $I$ di $x_0$ si ha $A \cap I \neq \emptyset$ e $A^c \cap I \neq \emptyset$, cioè ogni intorno di $x_0$ contiene sia punti di $A$ che punti del complementare di $A$. L'insieme dei punti di frontiera si indica con $\operatorname{Fr}(A)$.
+:::definition{id="4.5" title="Punto di frontiera"}
+Diciamo che $x_0$ è un **punto di frontiera** per $A$ se per ogni intorno $I$ di $x_0$ si ha $A \cap I \neq \emptyset$ e $A^c \cap I \neq \emptyset$, cioè ogni intorno di $x_0$ contiene sia punti di $A$ che punti del complementare di $A$. L'insieme dei punti di frontiera si indica con $\operatorname{Fr}(A)$.
+:::
 
-**Osservazione 4.1.** Un punto interno ad $A$ appartiene necessariamente ad $A$ e non può essere di frontiera, perché un suo intorno è interamente contenuto in $A$. Un punto isolato di $A$ è sempre un punto di frontiera (ogni suo intorno contiene punti fuori da $A$) ma non è un punto di accumulazione per $A$: le due nozioni sono in un certo senso complementari rispetto ai punti di $A$ stesso.
+:::remark{id="4.1"}
+Un punto interno ad $A$ appartiene necessariamente ad $A$ e non può essere di frontiera, perché un suo intorno è interamente contenuto in $A$. Un punto isolato di $A$ è sempre un punto di frontiera (ogni suo intorno contiene punti fuori da $A$) ma non è un punto di accumulazione per $A$: le due nozioni sono in un certo senso complementari rispetto ai punti di $A$ stesso.
+:::
 
-**Esempio svolto 4.1.** Consideriamo $A = \,\rbrack 0,1\lbrack \, \cup \{2\} \subseteq \mathbb{R}$ e classifichiamo alcuni punti notevoli.
+:::example{id="4.1"}
+Consideriamo $A = \,\rbrack 0,1\lbrack \, \cup \{2\} \subseteq \mathbb{R}$ e classifichiamo alcuni punti notevoli.
 
 - Ogni $x_0 \in \,\rbrack 0,1\lbrack \,$ è un punto interno ad $A$: basta scegliere $\delta < \min\{x_0, 1-x_0\}$ per avere $\,\rbrack x_0-\delta, x_0+\delta[\, \subseteq \,]0,1\lbrack \, \subseteq A$.
 - $x_0 = 2$ è un punto isolato di $A$: per $r = 1$ l'intorno $\,\rbrack 1,3\lbrack $ interseca $A$ solo in $\{2\}$.
 - $x_0 = 0$ e $x_0 = 1$ sono punti di accumulazione per $A$ (ogni intorno contiene punti di $\,\rbrack 0,1\lbrack \,$ diversi da $x_0$) ma non appartengono ad $A$; sono anche punti di frontiera.
 - L'insieme dei punti di accumulazione di $A$ è l'intervallo chiuso $\lbrack 0,1\rbrack $: il punto $2$ non è di accumulazione perché, essendo isolato, esiste un suo intorno privo di altri punti di $A$.
 - $\operatorname{Fr}(A) = \{0,1,2\}$: i punti interni $\rbrack 0,1\lbrack $ non sono di frontiera, mentre $0$, $1$ (di accumulazione ma non interni) e $2$ (isolato) lo sono.
+:::
 
-**Errore tipico 4.2.** Uno sbaglio frequente consiste nel credere che un punto di accumulazione debba appartenere all'insieme $A$: non è così, come mostrano $x_0=0$ e $x_0=1$ nell'esempio precedente. Un secondo errore comune è pensare che un punto isolato non possa mai comparire come punto di frontiera: in realtà ogni punto isolato è automaticamente di frontiera, perché un suo intorno piccolo contiene sempre anche punti del complementare di $A$.
+:::mistake{id="4.2"}
+Uno sbaglio frequente consiste nel credere che un punto di accumulazione debba appartenere all'insieme $A$: non è così, come mostrano $x_0=0$ e $x_0=1$ nell'esempio precedente. Un secondo errore comune è pensare che un punto isolato non possa mai comparire come punto di frontiera: in realtà ogni punto isolato è automaticamente di frontiera, perché un suo intorno piccolo contiene sempre anche punti del complementare di $A$.
+:::
 
 Le nozioni di questa sezione sono il presupposto indispensabile per la [Definizione di limite](ref:chapter/4#p3): il limite $\lim_{x\to x_0} f(x)$ si potrà definire solo quando $x_0$ è un punto di accumulazione per il dominio di $f$, condizione che garantisce che esistano punti del dominio arbitrariamente vicini a $x_0$ (diversi da $x_0$ stesso) in cui valutare $f$.
 
@@ -69,10 +87,13 @@ Lo studio del comportamento di una funzione $f$ vicino a un punto che non necess
 
 La definizione di limite, nella sua forma più generale, si esprime in termini di intorni e vale simultaneamente per tutti i casi (punto finito o infinito, limite finito o infinito).
 
-**Definizione 4.6** (limite di una funzione). Siano $f: \operatorname{dom}(f) \to \mathbb{R}$, $x_0 \in \mathbb{R}^* = \mathbb{R} \cup \{-\infty,+\infty\}$ e $\ell \in \mathbb{R}^*$. Se $x_0$ è reale, supponiamo che sia un punto di accumulazione per $\operatorname{dom}(f)$, cioè che ogni intorno di $x_0$ contenga punti del dominio diversi da $x_0$. Se $x_0=+\infty$, supponiamo che $\operatorname{dom}(f)$ sia non limitato superiormente; se $x_0=-\infty$, supponiamo che sia non limitato inferiormente. Diciamo che $f$ ha limite $\ell$ per $x$ che tende a $x_0$ se e solo se per ogni intorno $I(\ell)$ esiste un intorno $I(x_0)$ tale che, per ogni $x \in \operatorname{dom}(f) \cap I(x_0)$ con $x \neq x_0$, si ha $f(x) \in I(\ell)$. In tal caso scriviamo $\lim_{x\to x_0} f(x) = \ell$.
+:::definition{id="4.6" title="limite di una funzione"}
+Siano $f: \operatorname{dom}(f) \to \mathbb{R}$, $x_0 \in \mathbb{R}^* = \mathbb{R} \cup \{-\infty,+\infty\}$ e $\ell \in \mathbb{R}^*$. Se $x_0$ è reale, supponiamo che sia un punto di accumulazione per $\operatorname{dom}(f)$, cioè che ogni intorno di $x_0$ contenga punti del dominio diversi da $x_0$. Se $x_0=+\infty$, supponiamo che $\operatorname{dom}(f)$ sia non limitato superiormente; se $x_0=-\infty$, supponiamo che sia non limitato inferiormente. Diciamo che $f$ ha limite $\ell$ per $x$ che tende a $x_0$ se e solo se per ogni intorno $I(\ell)$ esiste un intorno $I(x_0)$ tale che, per ogni $x \in \operatorname{dom}(f) \cap I(x_0)$ con $x \neq x_0$, si ha $f(x) \in I(\ell)$. In tal caso scriviamo $\lim_{x\to x_0} f(x) = \ell$.
 
 :::formula{id="4.1" label="Definizione di limite tramite intorni"}
 $$\forall I(\ell)\ \exists I(x_0) \text{ tale che } x \in \operatorname{dom}(f) \cap I(x_0),\ x \neq x_0 \implies f(x) \in I(\ell)$$
+:::
+
 :::
 
 L'eleganza di questa formulazione sta nel fatto che racchiude in un'unica frase tutti i casi possibili: basta esplicitare cosa significhi "intorno di $x_0$" e "intorno di $\ell$" a seconda che siano numeri reali oppure $\pm\infty$. Nella pratica degli esercizi, però, è indispensabile saper scrivere la definizione esplicitamente, caso per caso, con le disuguaglianze che ne derivano: è questo il contenuto della prossima sottosezione.
@@ -135,7 +156,8 @@ Un secondo esempio è $f(x) = 1/x$ per $x\neq 0$: si ha $\lim_{x\to 0^-} f(x) = 
 
 Verificare un limite "con la definizione" significa, dato candidato $\ell$ (e dato $x_0$), dimostrare che la proprietà $\varepsilon$-$\delta$ (o $\varepsilon$-$M$, a seconda del caso) è effettivamente soddisfatta per ogni scelta del parametro universale ($\varepsilon$ oppure $M$), esibendo esplicitamente il parametro esistenziale ($\delta$, $M$ o $N$) in funzione di esso.
 
-**Esempio 4.2.** Verifichiamo che $\displaystyle\lim_{x\to 3} (2x-1) = 5$ usando la Definizione 4.6 nella forma del Caso 1.
+:::example{id="4.2"}
+Verifichiamo che $\displaystyle\lim_{x\to 3} (2x-1) = 5$ usando la Definizione 4.6 nella forma del Caso 1.
 
 Fissiamo $\varepsilon>0$ arbitrario. Vogliamo trovare $\delta>0$ tale che
 
@@ -146,18 +168,23 @@ Calcoliamo $|(2x-1)-5| = |2x-6| = 2|x-3|$. La condizione da garantire diventa qu
 $$|(2x-1)-5| = 2|x-3| < 2\delta = \varepsilon,$$
 
 come richiesto. Poiché $\varepsilon>0$ era arbitrario, la definizione è verificata e il limite è confermato.
+:::
 
-**Esempio 4.3.** Verifichiamo che $\displaystyle\lim_{x\to+\infty} \frac{1}{x} = 0$, usando il Caso 3 (con $x_0=+\infty$, $\ell=0$).
+:::example{id="4.3"}
+Verifichiamo che $\displaystyle\lim_{x\to+\infty} \frac{1}{x} = 0$, usando il Caso 3 (con $x_0=+\infty$, $\ell=0$).
 
 Fissiamo $\varepsilon>0$. Vogliamo $M>0$ tale che $x>M \implies |1/x - 0|<\varepsilon$, cioè $1/x<\varepsilon$ (osservando che per $x>0$ si ha $1/x>0$), ossia $x>1/\varepsilon$. Basta scegliere $M=1/\varepsilon$: per ogni $x>M$ si ha
 
 $$\left|\frac{1}{x}\right| = \frac{1}{x} < \frac{1}{M} = \varepsilon.$$
 
 Questo conclude la verifica.
+:::
 
-**Esempio 4.4.** Verifichiamo che $\displaystyle\lim_{x\to 2} \frac{1}{(x-2)^2} = +\infty$, usando il Caso 2.
+:::example{id="4.4"}
+Verifichiamo che $\displaystyle\lim_{x\to 2} \frac{1}{(x-2)^2} = +\infty$, usando il Caso 2.
 
 Fissiamo $M>0$. Vogliamo $\delta>0$ tale che $0<|x-2|<\delta \implies \dfrac{1}{(x-2)^2}>M$. La disuguaglianza $\dfrac{1}{(x-2)^2}>M$ equivale, per $M>0$, a $(x-2)^2 < 1/M$, cioè $|x-2| < 1/\sqrt{M}$. Basta scegliere $\delta = 1/\sqrt{M}$: per ogni $x$ con $0<|x-2|<\delta$ si ha $(x-2)^2 < \delta^2 = 1/M$, da cui $\dfrac{1}{(x-2)^2} > M$, come richiesto.
+:::
 
 Questi tre esempi mostrano il metodo generale: si parte dalla disuguaglianza da garantire sul valore di $f$, la si manipola algebricamente fino a isolare $|x-x_0|$ (o $x$, nel caso di limiti all'infinito), e da questa manipolazione si legge direttamente la scelta di $\delta$ (o di $M$) in funzione del parametro iniziale.
 
@@ -177,53 +204,79 @@ I teoremi che seguono sono gli strumenti fondamentali per lavorare con i limiti 
 
 ### Unicità del limite
 
-**Teorema 4.1 (di unicità del limite).** Siano $f : \operatorname{dom}(f) \to \mathbb{R}$, $x_0 \in \mathbb{R} \cup \{\pm\infty\}$ un punto di accumulazione per $\operatorname{dom}(f)$, e supponiamo che esistano $l_1, l_2 \in \mathbb{R} \cup \{\pm\infty\}$ entrambi verificanti la definizione di $\lim_{x \to x_0} f(x)$. Allora $l_1 = l_2$.
+:::theorem{id="4.1" title="di unicità del limite"}
+Siano $f : \operatorname{dom}(f) \to \mathbb{R}$, $x_0 \in \mathbb{R} \cup \{\pm\infty\}$ un punto di accumulazione per $\operatorname{dom}(f)$, e supponiamo che esistano $l_1, l_2 \in \mathbb{R} \cup \{\pm\infty\}$ entrambi verificanti la definizione di $\lim_{x \to x_0} f(x)$. Allora $l_1 = l_2$.
+:::
 
-*Dimostrazione.* Supponiamo per assurdo che $l_1 \neq l_2$. Esistono allora intorni disgiunti $J_1$ e $J_2$ rispettivamente di $l_1$ e $l_2$: per due valori finiti distinti si possono scegliere intervalli aperti disgiunti; se uno dei valori è infinito, si sceglie una semiretta che non contiene l’altro; se sono $+\infty$ e $-\infty$, si scelgono due semirette disgiunte. Per la definizione di limite esistono intorni $U_1$ e $U_2$ di $x_0$ tali che $f(x) \in J_i$ per ogni $x \in \operatorname{dom}(f) \cap U_i$ con $x \neq x_0$, per $i=1, 2$. L’intersezione $U_1 \cap U_2$ è ancora un intorno di $x_0$. Poiché $x_0$ è punto di accumulazione di $\operatorname{dom}(f)$, esiste $\bar{x} \in \operatorname{dom}(f) \cap U_1 \cap U_2$ con $\bar{x} \neq x_0$. Ne seguirebbe $f(\bar{x}) \in J_1 \cap J_2$, impossibile perché gli intorni sono disgiunti. Dunque $l_1 = l_2$. $\square$
+:::proof
+Supponiamo per assurdo che $l_1 \neq l_2$. Esistono allora intorni disgiunti $J_1$ e $J_2$ rispettivamente di $l_1$ e $l_2$: per due valori finiti distinti si possono scegliere intervalli aperti disgiunti; se uno dei valori è infinito, si sceglie una semiretta che non contiene l’altro; se sono $+\infty$ e $-\infty$, si scelgono due semirette disgiunte. Per la definizione di limite esistono intorni $U_1$ e $U_2$ di $x_0$ tali che $f(x) \in J_i$ per ogni $x \in \operatorname{dom}(f) \cap U_i$ con $x \neq x_0$, per $i=1, 2$. L’intersezione $U_1 \cap U_2$ è ancora un intorno di $x_0$. Poiché $x_0$ è punto di accumulazione di $\operatorname{dom}(f)$, esiste $\bar{x} \in \operatorname{dom}(f) \cap U_1 \cap U_2$ con $\bar{x} \neq x_0$. Ne seguirebbe $f(\bar{x}) \in J_1 \cap J_2$, impossibile perché gli intorni sono disgiunti. Dunque $l_1 = l_2$. $\square$
+:::
 
-**Osservazione 4.2.** Questo teorema giustifica la scrittura $\lim_{x \to x_0} f(x) = l$ come uguaglianza tra oggetti ben definiti: se il limite esiste, non ha senso parlare "di un limite" tra più possibili, ne esiste uno solo.
+:::remark{id="4.2"}
+Questo teorema giustifica la scrittura $\lim_{x \to x_0} f(x) = l$ come uguaglianza tra oggetti ben definiti: se il limite esiste, non ha senso parlare "di un limite" tra più possibili, ne esiste uno solo.
+:::
 
 ### Permanenza del segno
 
-**Teorema 4.2 (di permanenza del segno).** Sia $f : \operatorname{dom}(f) \to \mathbb{R}$ e sia $x_0$ punto di accumulazione di $\operatorname{dom}(f)$. Se esiste $\lim_{x \to x_0} f(x) = l > 0$ (eventualmente $l = +\infty$), allora esiste un intorno $I(x_0)$ tale che
+:::theorem{id="4.2" title="di permanenza del segno"}
+Sia $f : \operatorname{dom}(f) \to \mathbb{R}$ e sia $x_0$ punto di accumulazione di $\operatorname{dom}(f)$. Se esiste $\lim_{x \to x_0} f(x) = l > 0$ (eventualmente $l = +\infty$), allora esiste un intorno $I(x_0)$ tale che
 
 $$
 f(x) > 0 \qquad \forall x \in \operatorname{dom}(f) \cap I(x_0) \setminus \{x_0\}.
 $$
 
 Analogamente, se $l < 0$ (eventualmente $l = -\infty$), esiste un intorno $I(x_0)$ in cui $f(x) < 0$ per ogni $x \neq x_0$.
+:::
 
-*Dimostrazione.* Se $l \in \mathbb{R}$ e $l > 0$, applichiamo la definizione di limite con l’intorno $I_r(l) = \rbrack l-r,l+r\lbrack $, scegliendo $r = \frac{l}{2} > 0$. Poiché $I_r(l) \subseteq \rbrack 0,+\infty\lbrack $, esiste un intorno $U$ di $x_0$ tale che $f(x) \in I_r(l)$ per ogni $x \in \operatorname{dom}(f) \cap U$ con $x \neq x_0$; quindi $f(x) > 0$. Se $l = +\infty$, usiamo come intorno del limite la semiretta $\rbrack 0,+\infty\lbrack $ e otteniamo la stessa conclusione. Per $l < 0$ finito si sceglie un intorno del limite contenuto in $\rbrack -\infty,0\lbrack $; per $l = -\infty$ si usa direttamente tale semiretta. In ogni caso l’intorno $U$ fornito dalla definizione è quello richiesto. $\square$
+:::proof
+Se $l \in \mathbb{R}$ e $l > 0$, applichiamo la definizione di limite con l’intorno $I_r(l) = \rbrack l-r,l+r\lbrack $, scegliendo $r = \frac{l}{2} > 0$. Poiché $I_r(l) \subseteq \rbrack 0,+\infty\lbrack $, esiste un intorno $U$ di $x_0$ tale che $f(x) \in I_r(l)$ per ogni $x \in \operatorname{dom}(f) \cap U$ con $x \neq x_0$; quindi $f(x) > 0$. Se $l = +\infty$, usiamo come intorno del limite la semiretta $\rbrack 0,+\infty\lbrack $ e otteniamo la stessa conclusione. Per $l < 0$ finito si sceglie un intorno del limite contenuto in $\rbrack -\infty,0\lbrack $; per $l = -\infty$ si usa direttamente tale semiretta. In ogni caso l’intorno $U$ fornito dalla definizione è quello richiesto. $\square$
+:::
 
-**Corollario 4.1.** Sia $f : \operatorname{dom}(f) \to \mathbb{R}$ e $x_0$ punto di accumulazione di $\operatorname{dom}(f)$. Se esiste un intorno $I(x_0)$ tale che $f(x) \geq 0$ per ogni $x \in I(x_0) \cap \operatorname{dom}(f)$, ed esiste $\lim_{x \to x_0} f(x) = l$, allora $l \geq 0$.
+:::theorem{id="4.3" kind="corollary"}
+Sia $f : \operatorname{dom}(f) \to \mathbb{R}$ e $x_0$ punto di accumulazione di $\operatorname{dom}(f)$. Se esiste un intorno $I(x_0)$ tale che $f(x) \geq 0$ per ogni $x \in I(x_0) \cap \operatorname{dom}(f)$, ed esiste $\lim_{x \to x_0} f(x) = l$, allora $l \geq 0$.
 
 Se esistesse $l < 0$, la permanenza del segno darebbe un intorno $U_1$ di $x_0$ nel quale $f(x) < 0$ per ogni $x \in \operatorname{dom}(f) \cap U_1$ con $x \neq x_0$. L’ipotesi fornisce un intorno $U_2$ in cui $f(x) \geq 0$ sui punti del dominio. L’intersezione $U_1 \cap U_2$ è un intorno di $x_0$ e, poiché $x_0$ è punto di accumulazione del dominio, contiene un punto del dominio diverso da $x_0$: lì le due disuguaglianze sarebbero incompatibili. Quindi $l \geq 0$.
+:::
 
-**Errore tipico 4.3.** Molti studenti credono che da $f(x) > 0$ in un intorno di $x_0$ segua $l > 0$ in senso stretto. Questo è falso: il corollario garantisce solo $l \geq 0$. Un controesempio tipico è $f(x) = x^2$ per $x \to 0$: si ha $f(x) > 0$ per ogni $x \neq 0$, ma $\lim_{x \to 0} f(x) = 0$, non strettamente positivo. La disuguaglianza stretta si "indebolisce" passando al limite.
+:::mistake{id="4.3"}
+Molti studenti credono che da $f(x) > 0$ in un intorno di $x_0$ segua $l > 0$ in senso stretto. Questo è falso: il corollario garantisce solo $l \geq 0$. Un controesempio tipico è $f(x) = x^2$ per $x \to 0$: si ha $f(x) > 0$ per ogni $x \neq 0$, ma $\lim_{x \to 0} f(x) = 0$, non strettamente positivo. La disuguaglianza stretta si "indebolisce" passando al limite.
+:::
 
 ### Limitatezza locale
 
-**Teorema 4.3 (di limitatezza locale).** Sia $f : \operatorname{dom}(f) \to \mathbb{R}$ e sia $x_0$ punto di accumulazione di $\operatorname{dom}(f)$. Se esiste $\lim_{x \to x_0} f(x) = l \in \mathbb{R}$, allora esiste un intorno $I(x_0)$ tale che $f$ è limitata su $\operatorname{dom}(f) \cap I(x_0)$.
+:::theorem{id="4.4" title="di limitatezza locale"}
+Sia $f : \operatorname{dom}(f) \to \mathbb{R}$ e sia $x_0$ punto di accumulazione di $\operatorname{dom}(f)$. Se esiste $\lim_{x \to x_0} f(x) = l \in \mathbb{R}$, allora esiste un intorno $I(x_0)$ tale che $f$ è limitata su $\operatorname{dom}(f) \cap I(x_0)$.
+:::
 
-*Dimostrazione.* Applichiamo la definizione di limite con l’intorno $\rbrack l-1,l+1\lbrack $: esiste un intorno $I(x_0)$ tale che $l-1 < f(x) < l+1$ per ogni $x \in \operatorname{dom}(f) \cap I(x_0)$ con $x \neq x_0$. Su questi punti vale quindi $|f(x)| < |l| + 1$. Se $x_0 \in \operatorname{dom}(f)$ si aggiunge il solo valore $f(x_0)$, e $|f(x)| \le \max\{|l|+1, |f(x_0)|\}$ su tutto $\operatorname{dom}(f) \cap I(x_0)$. $\square$
+:::proof
+Applichiamo la definizione di limite con l’intorno $\rbrack l-1,l+1\lbrack $: esiste un intorno $I(x_0)$ tale che $l-1 < f(x) < l+1$ per ogni $x \in \operatorname{dom}(f) \cap I(x_0)$ con $x \neq x_0$. Su questi punti vale quindi $|f(x)| < |l| + 1$. Se $x_0 \in \operatorname{dom}(f)$ si aggiunge il solo valore $f(x_0)$, e $|f(x)| \le \max\{|l|+1, |f(x_0)|\}$ su tutto $\operatorname{dom}(f) \cap I(x_0)$. $\square$
+:::
 
-**Osservazione 4.3.** L’ipotesi $l \in \mathbb{R}$ è necessaria: $f(x) = 1/x^2$ ha limite $+\infty$ per $x \to 0$ e non è limitata in nessun intorno di $0$. Il viceversa è falso: $f(x) = \sin(1/x)$ è limitata vicino a $0$, ma non ha limite per $x \to 0$.
+:::remark{id="4.3"}
+L’ipotesi $l \in \mathbb{R}$ è necessaria: $f(x) = 1/x^2$ ha limite $+\infty$ per $x \to 0$ e non è limitata in nessun intorno di $0$. Il viceversa è falso: $f(x) = \sin(1/x)$ è limitata vicino a $0$, ma non ha limite per $x \to 0$.
+:::
 
 ### Teoremi del confronto
 
 Il primo risultato permette di confrontare i limiti di due funzioni a partire da una disuguaglianza locale tra le funzioni stesse.
 
-**Teorema 4.4 (primo teorema del confronto).** Siano $f, g : A \to \mathbb{R}$, con $A \subseteq \mathbb{R}$, e $x_0 \in \mathbb{R} \cup \{\pm\infty\}$ punto di accumulazione per $A$. Supponiamo che:
+:::theorem{id="4.5" title="primo teorema del confronto"}
+Siano $f, g : A \to \mathbb{R}$, con $A \subseteq \mathbb{R}$, e $x_0 \in \mathbb{R} \cup \{\pm\infty\}$ punto di accumulazione per $A$. Supponiamo che:
 
 1. esista un intorno $I(x_0)$ tale che $f(x) \leq g(x)$ per ogni $x \in I(x_0) \cap A$;
 2. esista $\lim_{x \to x_0} f(x) = l$;
 3. esista $\lim_{x \to x_0} g(x) = m$.
 
 Allora $l \leq m$.
+:::
 
-*Dimostrazione (idea).* Supponiamo per assurdo che $l > m$. Esistono intorni disgiunti $J_l$ di $l$ e $J_m$ di $m$ tali che ogni elemento di $J_l$ sia maggiore di ogni elemento di $J_m$. Questo vale anche se uno o entrambi i limiti sono infiniti, scegliendo intervalli o semirette adeguati. Per la definizione dei due limiti e per l’ipotesi di confronto, esiste un intorno comune $U$ di $x_0$ in cui, per ogni $x \in A \cap U$ con $x \neq x_0$, si ha $f(x) \in J_l$, $g(x) \in J_m$ e $f(x) \leq g(x)$. Poiché $x_0$ è punto di accumulazione di $A$, tale intersezione contiene un punto $\bar{x} \neq x_0$; ma allora ogni elemento di $J_l$ è maggiore di ogni elemento di $J_m$, in contraddizione con $f(\bar{x}) \leq g(\bar{x})$. Pertanto $l \leq m$. $\square$
+:::proof{title="idea"}
+Supponiamo per assurdo che $l > m$. Esistono intorni disgiunti $J_l$ di $l$ e $J_m$ di $m$ tali che ogni elemento di $J_l$ sia maggiore di ogni elemento di $J_m$. Questo vale anche se uno o entrambi i limiti sono infiniti, scegliendo intervalli o semirette adeguati. Per la definizione dei due limiti e per l’ipotesi di confronto, esiste un intorno comune $U$ di $x_0$ in cui, per ogni $x \in A \cap U$ con $x \neq x_0$, si ha $f(x) \in J_l$, $g(x) \in J_m$ e $f(x) \leq g(x)$. Poiché $x_0$ è punto di accumulazione di $A$, tale intersezione contiene un punto $\bar{x} \neq x_0$; ma allora ogni elemento di $J_l$ è maggiore di ogni elemento di $J_m$, in contraddizione con $f(\bar{x}) \leq g(\bar{x})$. Pertanto $l \leq m$. $\square$
+:::
 
-**Osservazione 4.4.** Il risultato vale anche se l'ipotesi è una disuguaglianza stretta $f(x) < g(x)$: la conclusione resta comunque $l \leq m$, mai $l < m$. Non si può in generale rafforzare la conclusione.
+:::remark{id="4.4"}
+Il risultato vale anche se l'ipotesi è una disuguaglianza stretta $f(x) < g(x)$: la conclusione resta comunque $l \leq m$, mai $l < m$. Non si può in generale rafforzare la conclusione.
+:::
 
 **Variante per i limiti infiniti.** Siano $f, g : A \to \mathbb{R}$ e $x_0$ come sopra, con $f(x) \leq g(x)$ in un intorno di $x_0$ (escluso al più $x_0$).
 
@@ -232,28 +285,35 @@ Allora $l \leq m$.
 
 Questa variante è molto utile per stabilire limiti infiniti senza conoscere esplicitamente il valore della funzione più "difficile": basta minorarla (o maggiorarla) con una funzione più semplice che diverge.
 
-**Esempio 4.5.** Confrontiamo $f(x) = \sin x + 10$ e $g(x) = e^{-x} + 100$ su tutto $\mathbb{R}$. Poiché $\sin x \leq 1$ e $e^{-x} \geq 0$, si ha $f(x) \leq 11 \leq 100 \leq g(x)$ per ogni $x \in \mathbb{R}$, quindi $f(x) \leq g(x)$ ovunque. Se entrambe ammettono limite per $x \to x_0$ (per qualunque $x_0$ fissato), il primo teorema del confronto garantisce che il limite di $f$ non supera mai quello di $g$.
+:::example{id="4.5"}
+Confrontiamo $f(x) = \sin x + 10$ e $g(x) = e^{-x} + 100$ su tutto $\mathbb{R}$. Poiché $\sin x \leq 1$ e $e^{-x} \geq 0$, si ha $f(x) \leq 11 \leq 100 \leq g(x)$ per ogni $x \in \mathbb{R}$, quindi $f(x) \leq g(x)$ ovunque. Se entrambe ammettono limite per $x \to x_0$ (per qualunque $x_0$ fissato), il primo teorema del confronto garantisce che il limite di $f$ non supera mai quello di $g$.
+:::
 
 Quando invece una funzione è compresa tra **due** funzioni che tendono allo stesso limite finito, si parla del teorema dei carabinieri.
 
-**Teorema 4.5 (dei carabinieri, o secondo teorema del confronto).** Siano $A \subseteq \mathbb{R}$ non vuoto, $f, g, h : A \to \mathbb{R}$ e $x_0 \in \mathbb{R} \cup \{\pm\infty\}$ punto di accumulazione per $A$. Supponiamo che:
+:::theorem{id="4.6" title="dei carabinieri, o secondo teorema del confronto"}
+Siano $A \subseteq \mathbb{R}$ non vuoto, $f, g, h : A \to \mathbb{R}$ e $x_0 \in \mathbb{R} \cup \{\pm\infty\}$ punto di accumulazione per $A$. Supponiamo che:
 
 1. esista un intorno $I(x_0)$ tale che $f(x) \leq g(x) \leq h(x)$ per ogni $x \in A \cap I(x_0) \setminus \{x_0\}$;
 2. esistano $\lim_{x \to x_0} f(x) = \lim_{x \to x_0} h(x) = l \in \mathbb{R}$.
 
 Allora esiste anche $\lim_{x \to x_0} g(x) = l$.
+:::
 
-*Dimostrazione.* Fissiamo un intorno $I_\varepsilon(l) = \rbrack l-\varepsilon,l+\varepsilon\lbrack $. Per la definizione di limite applicata a $f$ e a $h$, esistono intorni $U_1$ e $U_2$ di $x_0$ tali che $f(x),h(x) \in I_\varepsilon(l)$ rispettivamente per ogni $x \in A \cap U_1$ e $x \in A \cap U_2$ diversi da $x_0$. Sia $U$ l’intersezione di $U_1$, $U_2$ e dell’intorno in cui vale $f(x) \leq g(x) \leq h(x)$. Per ogni $x \in A \cap U$ con $x \neq x_0$ si ha allora
+:::proof
+Fissiamo un intorno $I_\varepsilon(l) = \rbrack l-\varepsilon,l+\varepsilon\lbrack $. Per la definizione di limite applicata a $f$ e a $h$, esistono intorni $U_1$ e $U_2$ di $x_0$ tali che $f(x),h(x) \in I_\varepsilon(l)$ rispettivamente per ogni $x \in A \cap U_1$ e $x \in A \cap U_2$ diversi da $x_0$. Sia $U$ l’intersezione di $U_1$, $U_2$ e dell’intorno in cui vale $f(x) \leq g(x) \leq h(x)$. Per ogni $x \in A \cap U$ con $x \neq x_0$ si ha allora
 
 $$
 l - \varepsilon < f(x) \leq g(x) \leq h(x) < l + \varepsilon,
 $$
 
 perciò $g(x) \in I_\varepsilon(l)$. Questo prova che $\lim_{x \to x_0} g(x) = l$. $\square$
+:::
 
 Intuitivamente, la funzione $g$ è "schiacciata" tra $f$ e $h$: se le due funzioni estreme convergono allo stesso valore, anche quella intermedia è costretta a convergervi.
 
-**Esempio svolto 4.6.** Calcoliamo $\lim_{x \to 0} x^2 \sin\left(\frac{1}{x}\right)$. La funzione non ha limite immediato per sostituzione, perché $\sin(1/x)$ oscilla indefinitamente vicino a $x = 0$ e non ha limite. Tuttavia, per ogni $x \neq 0$ vale $-1 \leq \sin(1/x) \leq 1$, quindi, moltiplicando per $x^2 \geq 0$,
+:::example{id="4.6"}
+Calcoliamo $\lim_{x \to 0} x^2 \sin\left(\frac{1}{x}\right)$. La funzione non ha limite immediato per sostituzione, perché $\sin(1/x)$ oscilla indefinitamente vicino a $x = 0$ e non ha limite. Tuttavia, per ogni $x \neq 0$ vale $-1 \leq \sin(1/x) \leq 1$, quindi, moltiplicando per $x^2 \geq 0$,
 
 $$
 -x^2 \leq x^2 \sin\left(\frac{1}{x}\right) \leq x^2 \qquad \forall x \neq 0.
@@ -264,13 +324,16 @@ Poiché $\lim_{x \to 0} (-x^2) = \lim_{x \to 0} x^2 = 0$, il teorema dei carabin
 $$
 \lim_{x \to 0} x^2 \sin\left(\frac{1}{x}\right) = 0.
 $$
+:::
 
 :::image{src="assets/f3b5ae8c-teorema-carabinieri-esempio.svg" alt="Grafico di x^2 sin(1/x) compreso tra le parabole -x^2 e x^2 vicino a x=0" caption="Fig. 4.3 — La funzione g(x) = x² sin(1/x) è schiacciata tra f(x) = -x² e h(x) = x² in un intorno di x = 0"}
 :::
 
 Questa tecnica è esattamente quella alla base della dimostrazione del limite notevole del seno [(6.6)](ref:formula/6.6), ripresa nella sezione sui [Limiti notevoli](ref:chapter/6#p2).
 
-**Errore tipico 4.4.** Nell'applicare il teorema dei carabinieri si deve controllare che la disuguaglianza $f(x) \leq g(x) \leq h(x)$ valga davvero in un intorno di $x_0$ (eventualmente escluso $x_0$), non su tutto il dominio: basta che valga localmente. È inoltre indispensabile che i due limiti estremi coincidano; se $f$ e $h$ tendono a valori diversi, il teorema non si applica e non si può concludere nulla sul limite di $g$.
+:::mistake{id="4.4"}
+Nell'applicare il teorema dei carabinieri si deve controllare che la disuguaglianza $f(x) \leq g(x) \leq h(x)$ valga davvero in un intorno di $x_0$ (eventualmente escluso $x_0$), non su tutto il dominio: basta che valga localmente. È inoltre indispensabile che i due limiti estremi coincidano; se $f$ e $h$ tendono a valori diversi, il teorema non si applica e non si può concludere nulla sul limite di $g$.
+:::
 
 ## p5 | Limiti di funzioni monotone
 
@@ -280,28 +343,34 @@ In generale un limite può non esistere. Per le funzioni monotone, invece, l'esi
 
 ### Enunciato
 
-**Teorema 4.6** (limiti unilateri delle funzioni monotone). Sia $f$ definita e monotona in un intorno destro (rispettivamente sinistro) di $x_0$. Allora esiste il limite destro (rispettivamente sinistro) di $f$ in $x_0$, finito o infinito, ed è un estremo superiore o inferiore dei valori di $f$ su quell'intorno.
+:::theorem{id="4.7" title="limiti unilateri delle funzioni monotone"}
+Sia $f$ definita e monotona in un intorno destro (rispettivamente sinistro) di $x_0$. Allora esiste il limite destro (rispettivamente sinistro) di $f$ in $x_0$, finito o infinito, ed è un estremo superiore o inferiore dei valori di $f$ su quell'intorno.
 
 Più precisamente, sia $f$ monotona in $\rbrack x_0-r,x_0\lbrack $ e in $\rbrack x_0,x_0+r\lbrack $, con $r>0$. Se $f$ è crescente si ha
 
 $$\lim_{x\to x_0^-} f(x)=\sup_{x\in\,\rbrack x_0-r,\,x_0\lbrack } f(x),\qquad \lim_{x\to x_0^+} f(x)=\inf_{x\in\,\rbrack x_0,\,x_0+r\lbrack } f(x).$$
 
 Se $f$ è decrescente, $\sup$ e $\inf$ si scambiano.
+:::
 
 Il motivo è intuitivo. Avvicinandosi a $x_0$ da sinistra, una funzione crescente non può che salire. I suoi valori o restano limitati, e allora si accumulano sul loro estremo superiore, oppure crescono senza limite verso $+\infty$. Il caso $\sup=+\infty$ è incluso, perché gli estremi sono presi in $\mathbb{R}^*$. Lo stesso vale per $x_0=\pm\infty$ con gli intorni di $\pm\infty$.
 
-**Dimostrazione** (limite destro, $f$ crescente). Sia $\ell=\inf_{\rbrack x_0,x_0+r\lbrack } f$.
+:::proof{title="limite destro, $f$ crescente"}
+Sia $\ell=\inf_{\rbrack x_0,x_0+r\lbrack } f$.
 
 - Se $\ell\in\mathbb{R}$, fissiamo $\varepsilon>0$. Per la caratterizzazione dell'estremo inferiore esiste $x_1\in\,\rbrack x_0,x_0+r\lbrack $ con $f(x_1)<\ell+\varepsilon$. Per $x_0<x<x_1$ la monotonia dà $\ell\le f(x)\le f(x_1)<\ell+\varepsilon$, cioè $|f(x)-\ell|<\varepsilon$ in un intorno destro di $x_0$.
 - Se $\ell=-\infty$, per ogni $M$ esiste $x_1$ con $f(x_1)<M$. Per $x_0<x<x_1$ si ha $f(x)\le f(x_1)<M$.
 
 Gli altri casi sono analoghi. □
+:::
 
 ### Discontinuità delle funzioni monotone
 
-**Corollario 4.2.** Sia $f$ crescente in un intervallo $I$ e sia $x_0$ interno a $I$. Allora esistono finiti i limiti $\ell_- = \lim_{x\to x_0^-}f(x)$ e $\ell_+ = \lim_{x\to x_0^+}f(x)$, e vale
+:::theorem{id="4.8" kind="corollary"}
+Sia $f$ crescente in un intervallo $I$ e sia $x_0$ interno a $I$. Allora esistono finiti i limiti $\ell_- = \lim_{x\to x_0^-}f(x)$ e $\ell_+ = \lim_{x\to x_0^+}f(x)$, e vale
 
 $$\ell_-\le f(x_0)\le \ell_+.$$
+:::
 
 Di conseguenza $f$ è continua in $x_0$ se e solo se $\ell_- = \ell_+$. Se invece $\ell_- < \ell_+$, la discontinuità in $x_0$ è di prima specie, cioè di salto. Le discontinuità eliminabili e quelle di seconda specie non possono quindi comparire. Se $f$ è decrescente, si ha invece $\ell_-\ge f(x_0)\ge\ell_+$; in questo caso la discontinuità è di salto quando $\ell_->\ell_+$. La continuità equivale ancora a $\ell_- = \ell_+$.
 
@@ -312,19 +381,27 @@ Agli estremi dell'intervallo si considera solo il limite unilatero disponibile, 
 :::image{src="assets/212dc628-monotona-salto.svg" alt="Grafico di una funzione crescente con un salto in x = 1" caption="Fig. 4.4 — Funzione crescente con salto in x = 1: il limite sinistro è 1, il limite destro è 2 e il valore f(1) = 1,5 sta in mezzo."}
 :::
 
-**Esempio 4.7.** Sia $f(x)=x$ per $x<1$, $f(1)=\tfrac32$ e $f(x)=x+1$ per $x>1$. La funzione è crescente su $\mathbb{R}$. I limiti unilateri sono
+:::example{id="4.7"}
+Sia $f(x)=x$ per $x<1$, $f(1)=\tfrac32$ e $f(x)=x+1$ per $x>1$. La funzione è crescente su $\mathbb{R}$. I limiti unilateri sono
 
 $$\lim_{x\to1^-}f(x)=\sup_{x<1}x=1,\qquad \lim_{x\to1^+}f(x)=\inf_{x>1}(x+1)=2.$$
 
 Vale $1\le f(1)=\tfrac32\le 2$, come previsto dal corollario. Poiché $1\ne2$, in $x=1$ c'è una discontinuità di salto di ampiezza $2-1=1$.
+:::
 
 ### Errori tipici
 
-**Errore tipico 4.5.** Credere che il limite di una funzione monotone sia $f(x_0)$. Il teorema riguarda i limiti unilateri, che sono estremi dei valori vicini a $x_0$ e non coincidono necessariamente con $f(x_0)$. Si veda il valore $f(1)=\tfrac32$ nell'esempio.
+:::mistake{id="4.5"}
+Credere che il limite di una funzione monotone sia $f(x_0)$. Il teorema riguarda i limiti unilateri, che sono estremi dei valori vicini a $x_0$ e non coincidono necessariamente con $f(x_0)$. Si veda il valore $f(1)=\tfrac32$ nell'esempio.
+:::
 
-**Errore tipico 4.6.** Dimenticare l'ipotesi di monotonia in un intorno del punto. Se $f$ è monotona solo a tratti, il teorema si applica separatamente su ciascun tratto vicino a $x_0$. Per $\sin(1/x)$ vicino a $0$ non si può applicare, e infatti i limiti non esistono.
+:::mistake{id="4.6"}
+Dimenticare l'ipotesi di monotonia in un intorno del punto. Se $f$ è monotona solo a tratti, il teorema si applica separatamente su ciascun tratto vicino a $x_0$. Per $\sin(1/x)$ vicino a $0$ non si può applicare, e infatti i limiti non esistono.
+:::
 
-**Errore tipico 4.7.** Concludere che una funzione monotona è continua, oppure che il teorema vieti i salti. Il teorema esclude soltanto le discontinuità diverse dal salto.
+:::mistake{id="4.7"}
+Concludere che una funzione monotona è continua, oppure che il teorema vieti i salti. Il teorema esclude soltanto le discontinuità diverse dal salto.
+:::
 
 Per la classificazione generale dei punti di discontinuità si veda [Punti di discontinuità](ref:chapter/5#p3).
 
@@ -334,7 +411,8 @@ Dopo aver definito il limite e dimostrato i teoremi di unicità, permanenza del 
 
 ### Teoremi sull'algebra dei limiti
 
-**Teorema 4.7** (algebra dei limiti). Siano $f,g: A\to\mathbb{R}$, con $A\subseteq\mathbb{R}$, e sia $x_0\in\mathbb{R}\cup\{-\infty,+\infty\}$ un punto di accumulazione di $A$. Supponiamo che esistano
+:::theorem{id="4.9" title="algebra dei limiti"}
+Siano $f,g: A\to\mathbb{R}$, con $A\subseteq\mathbb{R}$, e sia $x_0\in\mathbb{R}\cup\{-\infty,+\infty\}$ un punto di accumulazione di $A$. Supponiamo che esistano
 
 $$
 \lim_{x\to x_0} f(x)=\ell_1,\qquad \lim_{x\to x_0} g(x)=\ell_2,\qquad \ell_1,\ell_2\in\mathbb{R}^*.
@@ -348,6 +426,8 @@ $$\lim_{x\to x_0}\big(f(x)+g(x)\big)=\ell_1+\ell_2,\qquad \lim_{x\to x_0}\big(f(
 
 :::formula{id="4.8" label="Limite del quoziente"}
 $$\lim_{x\to x_0}\frac{f(x)}{g(x)}=\frac{\ell_1}{\ell_2}\qquad(\ell_2\neq 0)$$
+:::
+
 :::
 
 Per il quoziente si richiede inoltre $\ell_2\ne0$. Per $\ell_2=0$ si veda più avanti. La dimostrazione, per $\ell_1,\ell_2$ finiti, si fa con la definizione di limite e la disuguaglianza triangolare. Non la riportiamo, perché il programma non la richiede.
@@ -375,9 +455,11 @@ Le ultime tre si ottengono dalle potenze $f^g=e^{g\log f}$ e si riconducono a $0
 - $x-x^2$ ha la stessa forma e il limite vale $-\infty$;
 - $(x+3)-x$ ha la stessa forma e il limite vale $3$.
 
-**Errore tipico 4.8.** Scrivere "$\infty-\infty=0$" oppure "$\frac{\infty}{\infty}=1$" oppure "$1^\infty=1$". Sono tutte forme indeterminate, e il loro valore dipende dalle funzioni coinvolte.
+:::mistake{id="4.8"}
+Scrivere "$\infty-\infty=0$" oppure "$\frac{\infty}{\infty}=1$" oppure "$1^\infty=1$". Sono tutte forme indeterminate, e il loro valore dipende dalle funzioni coinvolte.
 
 Un'altra trappola: $\frac{1}{0}$ **non** è una forma indeterminata, ma bisogna controllare il segno di $g$. Per esempio $\frac1x$ per $x\to0$ non ha limite (i limiti laterali sono $\pm\infty$), mentre $\frac1{x^2}\to+\infty$.
+:::
 
 ### Funzioni razionali
 
@@ -385,25 +467,31 @@ Per una funzione razionale $\frac{P(x)}{Q(x)}$ si distinguono due casi.
 
 **Caso $x\to\pm\infty$.** Si raccoglie al numeratore e al denominatore la potenza di grado massimo. Se $P$ ha grado $p$ e coefficiente direttivo $a$, e $Q$ ha grado $q$ e coefficiente direttivo $b$, il limite è $a/b$ se $p=q$, è $0$ se $p<q$, ed è $\pm\infty$ se $p>q$, con segno dato dai coefficienti e dal segno di $x^{p-q}$. Questo si basa sul principio di eliminazione dei termini trascurabili, che è trattato in dettaglio in [Infiniti e infinitesimi](ref:chapter/6#p3).
 
-**Esempio 4.8.** Calcoliamo $\displaystyle\lim_{x\to+\infty}\frac{3x^2-x+1}{2x^2+5}$. È della forma $\frac{\infty}{\infty}$. Raccogliendo $x^2$:
+:::example{id="4.8"}
+Calcoliamo $\displaystyle\lim_{x\to+\infty}\frac{3x^2-x+1}{2x^2+5}$. È della forma $\frac{\infty}{\infty}$. Raccogliendo $x^2$:
 
 $$
 \frac{x^2\left(3-\frac1x+\frac1{x^2}\right)}{x^2\left(2+\frac5{x^2}\right)}=\frac{3-\frac1x+\frac1{x^2}}{2+\frac5{x^2}}\longrightarrow\frac32.
 $$
 
 Qui l'ultimo passaggio usa il teorema sull'algebra dei limiti, perché numeratore e denominatore hanno ora limiti finiti con denominatore non nullo.
+:::
 
 **Caso $x\to x_0\in\mathbb{R}$.** Se $Q(x_0)\neq0$, il limite è $\frac{P(x_0)}{Q(x_0)}$. Se $P(x_0)=Q(x_0)=0$ (forma $\frac00$) si **scompone** il numeratore e il denominatore, perché entrambi contengono il fattore $(x-x_0)$, e si semplifica.
 
-**Esempio 4.9.** Calcoliamo $\displaystyle\lim_{x\to1}\frac{x^2-1}{x-1}$. Per $x\neq1$:
+:::example{id="4.9"}
+Calcoliamo $\displaystyle\lim_{x\to1}\frac{x^2-1}{x-1}$. Per $x\neq1$:
 
 $$
 \frac{x^2-1}{x-1}=\frac{(x-1)(x+1)}{x-1}=x+1,
 $$
 
 quindi il limite vale $1+1=2$. La semplificazione è lecita perché nel limite si considera sempre $x\neq x_0$.
+:::
 
-**Esempio 4.10.** Calcoliamo $\displaystyle\lim_{x\to2}\frac{x+1}{(x-2)^2}$. Il numeratore tende a $3\ne0$ e il denominatore tende a $0$ restando positivo: il limite è $+\infty$. Invece $\displaystyle\lim_{x\to2}\frac{x+1}{x-2}$ non esiste, perché il limite destro è $+\infty$ e il sinistro è $-\infty$.
+:::example{id="4.10"}
+Calcoliamo $\displaystyle\lim_{x\to2}\frac{x+1}{(x-2)^2}$. Il numeratore tende a $3\ne0$ e il denominatore tende a $0$ restando positivo: il limite è $+\infty$. Invece $\displaystyle\lim_{x\to2}\frac{x+1}{x-2}$ non esiste, perché il limite destro è $+\infty$ e il sinistro è $-\infty$.
+:::
 
 ### Funzioni irrazionali
 
@@ -412,7 +500,8 @@ Con le radici le forme indeterminate si risolvono di solito in due modi.
 1. **Razionalizzazione.** Per $\sqrt{a}-\sqrt{b}$ si moltiplica e si divide per $\sqrt a+\sqrt b$, usando $(\sqrt a-\sqrt b)(\sqrt a+\sqrt b)=a-b$.
 2. **Raccoglimento del termine dominante** sotto radice, ricordando che $\sqrt{x^2}=|x|$.
 
-**Esempio 4.11.** Calcoliamo $\displaystyle\lim_{x\to+\infty}\left(\sqrt{x^2+x}-x\right)$, che è della forma $+\infty-\infty$. Razionalizziamo:
+:::example{id="4.11"}
+Calcoliamo $\displaystyle\lim_{x\to+\infty}\left(\sqrt{x^2+x}-x\right)$, che è della forma $+\infty-\infty$. Razionalizziamo:
 
 $$
 \sqrt{x^2+x}-x=\frac{(x^2+x)-x^2}{\sqrt{x^2+x}+x}=\frac{x}{\sqrt{x^2+x}+x}.
@@ -423,14 +512,19 @@ Per $x>0$ si ha $\sqrt{x^2+x}=x\sqrt{1+\frac1x}$, quindi
 $$
 \frac{x}{x\sqrt{1+\frac1x}+x}=\frac{1}{\sqrt{1+\frac1x}+1}\longrightarrow\frac{1}{1+1}=\frac12.
 $$
+:::
 
-**Esempio 4.12.** Calcoliamo $\displaystyle\lim_{x\to-\infty}\frac{\sqrt{x^2+1}}{x}$. Per $x<0$ vale $\sqrt{x^2+1}=|x|\sqrt{1+\frac1{x^2}}=-x\sqrt{1+\frac1{x^2}}$. Quindi
+:::example{id="4.12"}
+Calcoliamo $\displaystyle\lim_{x\to-\infty}\frac{\sqrt{x^2+1}}{x}$. Per $x<0$ vale $\sqrt{x^2+1}=|x|\sqrt{1+\frac1{x^2}}=-x\sqrt{1+\frac1{x^2}}$. Quindi
 
 $$
 \frac{\sqrt{x^2+1}}{x}=-\sqrt{1+\frac1{x^2}}\longrightarrow-1.
 $$
+:::
 
-**Errore tipico 4.9.** Scrivere $\sqrt{x^2}=x$ quando $x\to-\infty$. La formula corretta è $\sqrt{x^2}=|x|$, che per $x<0$ vale $-x$. Dimenticarlo cambia il segno del risultato.
+:::mistake{id="4.9"}
+Scrivere $\sqrt{x^2}=x$ quando $x\to-\infty$. La formula corretta è $\sqrt{x^2}=|x|$, che per $x<0$ vale $-x$. Dimenticarlo cambia il segno del risultato.
+:::
 
 ### Metodo riassuntivo
 
@@ -441,7 +535,9 @@ Per calcolare un limite:
 3. se compare, si trasforma l'espressione (scomposizione, razionalizzazione, raccoglimento del termine dominante, termini trascurabili) fino a eliminarla;
 4. per altre tecniche si usano i [limiti notevoli](ref:chapter/6#p2) e il [teorema di de l'Hôpital](ref:chapter/7#p5).
 
-**Errore tipico 4.10.** Calcolare "a pezzi" una forma indeterminata, per esempio sostituire $x\to\infty$ solo in una parte di un'espressione e lasciare il resto. L'algebra dei limiti si applica solo quando **ogni** limite esiste e l'operazione ha senso.
+:::mistake{id="4.10"}
+Calcolare "a pezzi" una forma indeterminata, per esempio sostituire $x\to\infty$ solo in una parte di un'espressione e lasciare il resto. L'algebra dei limiti si applica solo quando **ogni** limite esiste e l'operazione ha senso.
+:::
 
 ## p7 | Successioni e sottosuccessioni
 
@@ -495,7 +591,8 @@ $$\begin{aligned}
 
 Se le disuguaglianze sono strette si parla di monotonia in senso stretto.
 
-**Teorema 4.8 (limite delle successioni monotone).** Sia $(a_n)$ una successione monotona. Allora $(a_n)$ ammette limite (finito o infinito) e
+:::theorem{id="4.10" title="limite delle successioni monotone"}
+Sia $(a_n)$ una successione monotona. Allora $(a_n)$ ammette limite (finito o infinito) e
 
 :::formula{id="4.13" label="Limite di una successione monotona"}
 $$\lim_{n\to+\infty} a_n =
@@ -505,15 +602,21 @@ $$\lim_{n\to+\infty} a_n =
 \end{cases}$$
 :::
 
+:::
+
 In particolare, se $(a_n)$ è crescente e superiormente limitata, il limite è finito e coincide con l'estremo superiore dell'insieme dei valori $\{a_n : n \in \mathbb{N}\}$, grazie al [principio dell'estremo superiore](ref:chapter/1#p6); se invece non è limitata superiormente, $a_n \to +\infty$. Il caso decrescente è analogo. Questo risultato è il caso particolare, per $x_0 = +\infty$, del teorema sul limite delle funzioni monotone.
 
-**Esempio 4.13.** La successione $a_n = \left(1 + \frac{1}{n}\right)^n$, definita per $n\in\mathbb{N}^+$, si dimostra essere crescente e superiormente limitata; per il Teorema 4.8 essa ammette dunque limite finito, che si definisce come il numero $e$:
+:::example{id="4.13"}
+La successione $a_n = \left(1 + \frac{1}{n}\right)^n$, definita per $n\in\mathbb{N}^+$, si dimostra essere crescente e superiormente limitata; per il Teorema 4.10 essa ammette dunque limite finito, che si definisce come il numero $e$:
 
 $$\lim_{n\to+\infty} \left(1+\frac{1}{n}\right)^n = e.$$
+:::
 
 Questo limite di successione riguarda soltanto valori agli indici interi e, da solo, non implica i corrispondenti limiti per una variabile reale. Per passare dai limiti notevoli delle successioni a quelli delle funzioni occorrono dimostrazioni specifiche, che si trovano nella sezione [Limiti notevoli](ref:chapter/6#p2).
 
-**Errore tipico 4.11.** Molti studenti credono che una successione monotona ma non limitata non abbia limite: in realtà il Teorema 4.8 garantisce *sempre* l'esistenza del limite per una successione monotona, eventualmente infinito. Ciò che il teorema non garantisce, in generale, è la finitezza del limite.
+:::mistake{id="4.11"}
+Molti studenti credono che una successione monotona ma non limitata non abbia limite: in realtà il Teorema 4.10 garantisce *sempre* l'esistenza del limite per una successione monotona, eventualmente infinito. Ciò che il teorema non garantisce, in generale, è la finitezza del limite.
+:::
 
 ### Sottosuccessioni
 
@@ -525,18 +628,25 @@ $$\text{Sia } (n_k)_{k\in\mathbb{N}} \text{ strettamente crescente in } \mathbb{
 
 Intuitivamente, una sottosuccessione "scarta" alcuni termini della successione originaria senza alterare l'ordine dei rimanenti; ad esempio $(a_{2k})_k$ è la sottosuccessione dei termini di indice pari.
 
-**Proposizione 4.1.** Se $a_n \to l \in \mathbb{R}^*$, allora ogni sottosuccessione $(a_{n_k})_k$ estratta da $(a_n)$ converge allo stesso limite: $a_{n_k} \to l$.
+:::theorem{id="4.11" kind="proposition"}
+Se $a_n \to l \in \mathbb{R}^*$, allora ogni sottosuccessione $(a_{n_k})_k$ estratta da $(a_n)$ converge allo stesso limite: $a_{n_k} \to l$.
+:::
 
 Questo fatto è lo strumento chiave per dimostrare che una successione **non** ammette limite: basta esibire due sottosuccessioni che convergono a limiti diversi, oppure una sola sottosuccessione che non ha limite.
 
-**Esempio 4.14 (non esistenza del limite).** Consideriamo $a_n = (-1)^n$. La sottosuccessione dei termini di indice pari è $a_{2k} = (-1)^{2k} = 1 \to 1$, mentre la sottosuccessione dei termini di indice dispari è $a_{2k+1} = (-1)^{2k+1} = -1 \to -1$. Poiché le due sottosuccessioni convergono a limiti distinti ($1 \ne -1$), per la Proposizione 4.1 la successione $(a_n)$ non può ammettere limite.
+:::example{id="4.14" title="non esistenza del limite"}
+Consideriamo $a_n = (-1)^n$. La sottosuccessione dei termini di indice pari è $a_{2k} = (-1)^{2k} = 1 \to 1$, mentre la sottosuccessione dei termini di indice dispari è $a_{2k+1} = (-1)^{2k+1} = -1 \to -1$. Poiché le due sottosuccessioni convergono a limiti distinti ($1 \ne -1$), per la Proposizione 4.11 la successione $(a_n)$ non può ammettere limite.
+:::
 
 Lo stesso principio vale per le funzioni: se $f(x) = \sin(1/x)$ per $x \to 0$, scegliendo $x_n = \frac{1}{2n\pi}$ per $n\in\mathbb{N}^+$ si ottiene $f(x_n) = 0 \to 0$, mentre scegliendo $y_n = \frac{1}{2n\pi + \pi/2}$ per $n\in\mathbb{N}^+$ si ottiene $f(y_n) = 1 \to 1$: dunque $\lim_{x\to 0} \sin(1/x)$ non esiste. Questa equivalenza è garantita dal teorema seguente, che lega limiti di funzione e limiti di successione.
 
-**Teorema 4.9 (caratterizzazione sequenziale del limite).** Sia $f: \operatorname{dom} f \to \mathbb{R}$ e sia $x_0$ punto di accumulazione di $\operatorname{dom} f$. Allora
+:::theorem{id="4.12" title="caratterizzazione sequenziale del limite"}
+Sia $f: \operatorname{dom} f \to \mathbb{R}$ e sia $x_0$ punto di accumulazione di $\operatorname{dom} f$. Allora
 
 :::formula{id="4.15" label="Caratterizzazione sequenziale del limite"}
 $$\lim_{x\to x_0} f(x) = l \iff \text{per ogni successione } (x_n) \text{ con } x_n \in \operatorname{dom} f \setminus \{x_0\},\ x_n \to x_0,\ \text{si ha } f(x_n) \to l.$$
+:::
+
 :::
 
 In particolare, se si trovano due successioni $x_n \to x_0$ e $y_n \to x_0$ tali che $f(x_n)$ e $f(y_n)$ convergono a limiti diversi, allora $\lim_{x\to x_0} f(x)$ non esiste: è esattamente questa l'idea usata nell'esempio con $\sin(1/x)$.
@@ -545,128 +655,128 @@ In particolare, se si trovano due successioni $x_n \to x_0$ e $y_n \to x_0$ tali
 
 Non ogni successione ammette limite, ma si può sempre dire qualcosa sulle sue sottosuccessioni.
 
-**Teorema 4.10 (estrazione monotona).** Ogni successione $(a_n)$ a valori reali possiede una sottosuccessione monotona.
+:::theorem{id="4.13" title="estrazione monotona"}
+Ogni successione $(a_n)$ a valori reali possiede una sottosuccessione monotona.
+:::
 
-**Teorema 4.11 (Bolzano-Weierstrass).** Ogni successione limitata $(a_n)$ possiede una sottosuccessione convergente.
+:::theorem{id="4.14" title="Bolzano-Weierstrass"}
+Ogni successione limitata $(a_n)$ possiede una sottosuccessione convergente.
 
-La dimostrazione combina i due risultati: per il Teorema 4.10 esiste una sottosuccessione $(a_{n_k})$ monotona; essendo $(a_n)$ limitata, anche $(a_{n_k})$ lo è, e per il Teorema 4.8 una successione monotona e limitata converge a un limite finito. $\square$
+La dimostrazione combina i due risultati: per il Teorema 4.13 esiste una sottosuccessione $(a_{n_k})$ monotona; essendo $(a_n)$ limitata, anche $(a_{n_k})$ lo è, e per il Teorema 4.10 una successione monotona e limitata converge a un limite finito. $\square$
+:::
 
 Il teorema di Bolzano-Weierstrass è utile quando si sa che una successione è limitata e si vuole garantire l'esistenza di una sottosuccessione convergente, senza determinarne il limite. Se l'insieme dei valori della successione è anche infinito, la sua limitatezza garantisce l'esistenza di un punto di accumulazione; un insieme limitato con un solo valore, invece, non ne ha.
 
-**Errore tipico 4.12.** Il teorema di Bolzano-Weierstrass garantisce l'esistenza di *una* sottosuccessione convergente, non la convergenza della successione intera: una successione limitata può benissimo essere oscillante, come $(-1)^n$, che è limitata ma non converge, pur avendo (ovviamente) sottosuccessioni convergenti (quella dei pari e quella dei dispari).
+:::mistake{id="4.12"}
+Il teorema di Bolzano-Weierstrass garantisce l'esistenza di *una* sottosuccessione convergente, non la convergenza della successione intera: una successione limitata può benissimo essere oscillante, come $(-1)^n$, che è limitata ma non converge, pur avendo (ovviamente) sottosuccessioni convergenti (quella dei pari e quella dei dispari).
+:::
 
 ## p8 | Come viene chiesto all'esame
 
-Delle 83 sessioni d'esame passate, 32 contengono almeno una domanda sugli argomenti di questo capitolo. Dall'elenco emergono due situazioni ricorrenti. La prima è il calcolo dei limiti agli estremi del dominio, che è il punto (a) dell'esercizio di studio di funzione. La seconda è l'esercizio teorico, che chiede di enunciare e usare un teorema del confronto. Le domande teoriche riguardano quasi sempre limiti, monotonia e confronto, e spesso chiedono di dimostrare o di smentire un'affermazione.
+Questo capitolo è chiesto spesso all'esame. Il tipo più comune è il calcolo dei limiti agli estremi del dominio e degli asintoti, che apre l'esercizio di studio di funzione (il primo esercizio, da 9 punti). Il capitolo compare poi nel secondo esercizio, da circa 5 o 6 punti, come domanda di teoria: un enunciato da ricordare, una dimostrazione breve e qualche limite da calcolare o da discutere. Nel test a risposta multipla ritornano le stesse idee in forma di domande teoriche.
 
-### Confronto e carabinieri: enunciare, dimostrare, applicare
+### Limiti agli estremi del dominio e asintoti
 
-**Cosa chiede l'esame.** Di solito è il secondo esercizio della prova e ha tre punti: enunciare un teorema del confronto, usarlo per dimostrare una proprietà di una funzione data per disuguaglianza, calcolare un limite con la mantissa o con una funzione limitata. Il teorema è quasi sempre quello dei carabinieri o una sua variante con limite finito o $+\infty$.
-
-**Metodo.**
-
-1. Scrivi l'enunciato con tutte le ipotesi: due funzioni (o successioni) con lo stesso limite $\ell$ e una terza compresa tra loro almeno in un intorno del punto. La terza funzione ha allora lo stesso limite $\ell$. Il teorema è nella sezione [Teoremi sui limiti](ref:chapter/4#p4).
-2. Traduci l'ipotesi data in una doppia disuguaglianza. Per esempio $|g(x)|\le h(x)$ equivale a $-h(x)\le g(x)\le h(x)$.
-3. Calcola i limiti dei due estremi e, se coincidono, concludi.
-4. Se l'esercizio chiede la continuità o la derivabilità in un punto $x_0$, ricorda che l'ipotesi fornisce anche il valore in $x_0$. Per la derivabilità porta il rapporto incrementale in modulo e maggioralo.
-5. Se uno dei due fattori è limitato (come $\cos x$ o la mantissa $M(x)\in\lbrack 0,1\lbrack $) e l'altro tende a $0$, i carabinieri danno limite $0$. Se invece il termine limitato si somma a uno che tende a $+\infty$, basta il confronto con limite infinito.
-
-**Errori tipici.**
-
-- Usare il teorema senza verificare che i due limiti esterni siano uguali.
-- Passare al limite in una disuguaglianza stretta, ottenendo ancora una disuguaglianza stretta.
-- Dimenticare che il risultato dipende dalle disuguaglianze valide in un intorno e non solo in un punto.
-- Scrivere "$\lim f\cdot g=0\cdot$ limitata" senza giustificare la limitatezza del secondo fattore.
-
-**Esempi.**
-
-- Esame del 22 gennaio 2025 - turno 1 - versione 4, esercizio 2: dopo aver enunciato i carabinieri, da $|g(x)|\le|x-2|$ si ottiene $g(2)=0$ e $g(x)\to0$, quindi $g$ è continua in $2$. Da $|g(x)|\le(x-2)^2$ si ha $\left|\frac{g(x)-g(2)}{x-2}\right|\le|x-2|\to0$, quindi $g'(2)=0$. Le altre versioni dello stesso esercizio cambiano soltanto il punto.
-- Esame del 31 gennaio 2018 - Io turno, esercizio 2, versione B: si mostra che $f(x)+M(x)\to+\infty$ se $f\to+\infty$. Basta osservare che $M(x)\ge0$, quindi $f(x)+M(x)\ge f(x)$, e applicare il confronto con limite infinito.
-- Esame del 1 febbraio 2017 - IIo turno, esercizio 2: se $f'(x)<-3$ per ogni $x$, il teorema di Lagrange su $\lbrack 0,x\rbrack $ dà $f(x)<f(0)-3x$. Il confronto con $-3x\to-\infty$ conclude.
-
-### Oscillazioni, mantissa e non esistenza del limite
-
-**Cosa chiede l'esame.** Una funzione periodica come la mantissa $M(kx)$, oppure un fattore del tipo $\sin x$ o $\cos x$ moltiplicato per una funzione che ha limite. Si chiede di dimostrare che un limite non esiste, oppure di calcolare "se esistono" alcuni limiti. In quest'ultimo caso almeno uno non esiste.
+**Cosa chiede l'esame.** Il punto (a) dello studio di funzione chiede dominio, simmetrie, limiti agli estremi del dominio e asintoti. Le funzioni sono prodotti di esponenziali e radici, funzioni definite a tratti, composizioni con $\arctan$ o con valori assoluti. I limiti valgono 9 punti insieme al resto dell'esercizio e sono la base per la continuità, la derivabilità e il grafico.
 
 **Metodo.**
 
-1. Se devi provare che non esiste $\lim_{x\to+\infty}M(kx)$, con $k>0$, scegli due successioni $x_n\to+\infty$ e $y_n\to+\infty$ su cui $M(kx)$ vale costantemente valori diversi. Per esempio $x_n=n/k$ dà $M(kx_n)=0$, mentre $y_n=(n+\tfrac12)/k$ dà $M(ky_n)=\tfrac12$.
-2. Concludi con la caratterizzazione sequenziale e con l'unicità del limite. Se il limite esistesse, tutte le successioni dovrebbero avere lo stesso limite. Gli strumenti sono in [Successioni e sottosuccessioni](ref:chapter/4#p7) e [Teoremi sui limiti](ref:chapter/4#p4).
-3. Per un limite come $x^6M(2x)+\sqrt[3]{x}$ non cercare l'oscillazione. Poiché $M\ge0$, la somma è maggiore o uguale a $\sqrt[3]{x}\to+\infty$, quindi il limite è $+\infty$.
-4. Per un quoziente come $\dfrac{x(\sin x-2)}{x-2}$ separa il fattore che converge, $\frac{x}{x-2}\to1$, dal fattore oscillante. Se il fattore oscillante non ha limite, nemmeno il prodotto ce l'ha. Lo si dimostra con due successioni lungo le quali $\sin x$ assume valori diversi, per esempio $x_n=\tfrac{\pi}{2}+2n\pi$ e $y_n=-\tfrac{\pi}{2}+2n\pi$ (con segno adeguato per $x\to-\infty$).
+1. Determinare il dominio e scrivere gli estremi in cui calcolare i limiti: estremi infiniti, punti esclusi, punti di raccordo se la funzione è definita a tratti. Per i punti esclusi servono i limiti destro e sinistro, come nella [definizione di limite](ref:chapter/4#p3).
+2. Sostituire e riconoscere se il limite è determinato oppure è una forma indeterminata, operando nei reali estesi come in [algebra dei limiti](ref:chapter/4#p6).
+3. Se c'è una forma indeterminata, raccogliere il termine dominante, razionalizzare oppure ricordare che $\sqrt{x^2}=|x|$, oppure usare i [limiti notevoli](ref:chapter/6#p2) e il confronto tra [infiniti e infinitesimi](ref:chapter/6#p3).
+4. Nei limiti con funzioni composte, controllare dove tende l'argomento interno prima di applicare la funzione esterna, come nel [principio di sostituzione](ref:chapter/6#p4).
+5. Dedurre gli asintoti: verticali dai limiti infiniti in un punto, orizzontali dai limiti finiti all'infinito, obliqui quando $f(x)/x$ ha limite finito non nullo e $f(x)-mx$ ha limite finito. Poi passare a [continuità](ref:chapter/5#p2) e [studio di funzione](ref:chapter/8#p4).
 
 **Errori tipici.**
 
-- Dire che un limite "non esiste perché oscilla" senza esibire le due successioni.
-- Applicare l'algebra dei limiti a un fattore privo di limite.
-- Scegliere due successioni per cui i valori della funzione hanno lo stesso limite non prova la non esistenza del limite.
-- Dimenticare che $-1\le\sin x\le1$ non basta se l'altro fattore non tende a $0$.
+**Errori tipici.**
+
+- Calcolare solo il limite bilatero in un punto in cui la funzione cambia espressione, o in cui compare $1/x$ in un esponenziale: i limiti laterali vanno controllati separatamente perché possono essere diversi.
+- Scrivere $\sqrt{x^2}=x$ invece di $|x|$ quando $x\to-\infty$.
+- Dichiarare «forma indeterminata, il limite non esiste» invece di eliminare l'indeterminazione.
+- Cercare l'asintoto obliquo senza verificare che $f$ sia un infinito di ordine $1$ rispetto a $x$, oppure dimenticare l'asintoto a $-\infty$ perché si è studiato solo $+\infty$.
 
 **Esempi.**
 
-- Esame del 22 gennaio 2025 - turno 2 - versione 1, esercizio 2: la domanda è la definizione di funzione periodica, poi la non esistenza di $\lim_{x\to+\infty}M(2x)$ con le successioni $n/2$ e $(n+\tfrac12)/2$. Infine un limite che si risolve per confronto e uno senza limite per la presenza di $\sin x-2$.
-- Esame del 31 gennaio 2018 - Io turno, esercizio 2, versione A: richiede il confronto per limite finito e un quoziente con $M(4^{-x})$. Per $x\to-\infty$ l'argomento $4^{-x}\to+\infty$ e il quoziente va studiato con il confronto, mentre per $x\to+\infty$ l'argomento tende a $0$ e il comportamento è diverso. Vanno quindi distinti i due casi.
+- Esame del 22 gennaio 2025 - turno 1 - versione 4, esercizio 1: si studia $f(x)=-e^{x/10}\sqrt[5]{x+2}$. Il dominio è tutto $\mathbb{R}$. A $+\infty$ l'esponenziale domina sulla radice, a $-\infty$ l'esponenziale tende a $0$ più velocemente di quanto la radice cresca. Da qui si leggono gli asintoti.
+- Esame del 21 giugno 2024 - turno U - versione 1, esercizio 1: la funzione vale $e^{-1/x}x$ per $x>0$ e $0$ per $x\le 0$. I limiti in $0^+$ e a $+\infty$ si ottengono con la sostituzione $t=1/x$ e si discute poi il raccordo in $0$.
+- Esame del 25 gennaio 2023 - turno 1, esercizio 1: con $f(x)=\sqrt{x^2+3x}-|x|$ i due limiti agli estremi del dominio si calcolano per razionalizzazione, tenendo conto del segno di $x$ nel valore assoluto.
 
-### Limiti agli estremi del dominio nello studio di funzione
+### Teoremi del confronto e dimostrazioni brevi
 
-**Cosa chiede l'esame.** Il punto (a) dell'esercizio 1 (9 punti) chiede dominio, simmetrie, limiti agli estremi del dominio e asintoti. Compare in tutte le sessioni dal 2023 al 2025 presenti nell'elenco. Le funzioni contengono esponenziali, radici, valori assoluti o logaritmi.
+**Cosa chiede l'esame.** Nel secondo esercizio si chiede di enunciare il teorema dei carabinieri o un teorema del confronto e di usarlo in una dimostrazione. Tipicamente: una funzione $g$ con $|g(x)|\le |x-x_0|$ è continua in $x_0$; se $|g(x)|\le (x-x_0)^2$ è anche derivabile in $x_0$; oppure se $f\to 0$ e $M$ è la mantissa, allora $f\,M\to 0$. Sono domande da 2 o 3 punti.
 
 **Metodo.**
 
-1. Determina il dominio e individua gli estremi, finiti e infiniti, in cui servono i limiti. Per le funzioni definite a tratti, studia a parte ogni ramo.
-2. Semplifica prima di calcolare: per esempio $e^{\frac12\log x}=\sqrt{x}$ per $x>0$, oppure $|x|=x$ o $-x$ a seconda del segno.
-3. Calcola ogni limite con l'algebra dei limiti e riconosci le forme indeterminate ([Algebra dei limiti e forme indeterminate](ref:chapter/4#p6)). Se compaiono radici con differenza, razionalizza.
-4. Quando serve confrontare esponenziali, potenze e logaritmi, usa la gerarchia degli infiniti e i confronti tra funzioni studiati nella sezione [Infiniti e infinitesimi](ref:chapter/6#p3).
-5. Nei punti in cui il comportamento a destra e a sinistra differisce (valori assoluti, $e^{1/x}$, denominatori che si annullano) calcola i due limiti unilateri separatamente ([Definizione di limite](ref:chapter/4#p3)).
-6. Per individuare tutti gli asintoti orizzontali, studia separatamente i limiti per $x\to-\infty$ e per $x\to+\infty$. Ogni limite finito in uno di questi versi dà un asintoto orizzontale da quel lato; ogni limite infinito in un punto finito dà un asintoto verticale.
+1. Enunciare il teorema con tutte le ipotesi, per limiti finiti o infiniti, come in [teoremi sui limiti](ref:chapter/4#p4).
+2. Individuare la funzione limitata o la disuguaglianza da cui partire. Per $g(x_0)$ si ricava $g(x_0)=0$ dalla disuguaglianza valutata in $x_0$.
+3. Costruire le due funzioni che incorniciano l'espressione (per esempio $-|x-x_0|\le g(x)\le |x-x_0|$) e verificare che abbiano lo stesso limite.
+4. Tradurre la tesi in un limite: la continuità in $x_0$ come $\lim_{x\to x_0}g(x)=g(x_0)$, la derivabilità come limite del rapporto incrementale $\dfrac{g(x)-g(x_0)}{x-x_0}$, che si maggiora in modulo con $|x-x_0|$. Si veda [derivata e retta tangente](ref:chapter/7#p2).
+5. Se la disuguaglianza vale solo definitivamente, scriverlo: il teorema richiede che valga in un intorno del punto.
 
 **Errori tipici.**
 
-- Scambiare $\sqrt{x^2}$ con $x$ invece di $|x|$, specie per $x\to-\infty$.
-- Lasciare una forma $+\infty-\infty$ senza razionalizzare.
-- Calcolare solo il limite bilatero in un punto dove i limiti unilateri differiscono.
-- Considerare un asintoto orizzontale a $-\infty$ sufficiente per individuare tutti gli asintoti orizzontali senza studiare il limite a $+\infty$.
+- Applicare il confronto con un solo lato: servono due funzioni con lo stesso limite.
+- Dimenticare il valore assoluto, e quindi i due lati della disuguaglianza.
+- Per la derivabilità, calcolare il limite di $g(x)$ invece di quello del rapporto incrementale.
+- Confondere il confronto tra funzioni con la conservazione di una disuguaglianza *stretta* al limite: al limite la disuguaglianza diventa debole.
 
 **Esempi.**
 
-- Esame del 25 gennaio 2023 - turno 1, esercizio 1: con $f(x)=\sqrt{x^2+3x}-|x|$, il dominio è $\rbrack -\infty,-3\rbrack \cup\lbrack 0,+\infty\lbrack $. Per $x\to+\infty$ si razionalizza e si ottiene $\frac{3x}{\sqrt{x^2+3x}+x}\to\frac32$. Per $x\to-\infty$ si ha $|x|=-x$ e il limite vale $-\frac32$.
-- Esame dell'11 aprile 2024, esercizio 1: con $\arctan\frac{|x|+1}{|x|-1}$ i limiti a $\pm\infty$ valgono $\frac{\pi}{4}$. Vicino a $x=\pm1$ i limiti unilateri danno $\pm\frac{\pi}{2}$ perché $|x|-1$ cambia segno.
-- Esame del 21 giugno 2024 - turno U - versione 1, esercizio 1: la funzione è definita a tratti, con un ramo contenente $e^{-1/x}$ e un ramo nullo. L'esame richiede i limiti agli estremi e in $0$ ramo per ramo.
-- Esame del 22 gennaio 2025 - turno 1 - versione 1, esercizio 1: per $f(x)=e^{-x/6}\sqrt[3]{x-3}$ il dominio è tutto $\mathbb{R}$. A $+\infty$ la gerarchia degli infiniti fa vincere l'esponenziale e dà l'asintoto $y=0$.
+- Esame del 22 gennaio 2025 - turno 1 - versione 1, esercizio 2: enunciato dei carabinieri, poi continuità e derivabilità di $g$ in $x=-1$ a partire da $|g(x)|\le|x+1|$ e $|g(x)|\le(x+1)^2$; si applicano i punti 2-4 del metodo.
+- Esame del 31 gennaio 2018 - Io turno, esercizio 2A: si enuncia un teorema del confronto con limite finito e si mostra che $f(x)M(x)\to 0$ quando $f\to0$, perché $0\le M(x)<1$ e quindi $|f M|\le |f|$.
+- Esame del 23 giugno 2016 - Io turno, esercizio 2: si chiede di riconoscere quale teorema permette di calcolare $\lim b_n$ se $a_n\le b_n\le c_n$ e i limiti estremi coincidono, di enunciarlo e di usarlo per successioni con $\cos n\pi$ al numeratore.
 
-### Affermazioni vere o false su monotonia, limitatezza e successioni
+### Non esistenza del limite e funzioni limitate
 
-**Cosa chiede l'esame.** Una proposizione da dimostrare o smentire, spesso con "vera o falsa?". Si usa quasi sempre il teorema sul limite delle funzioni o successioni monotone. In altri casi si cerca un controesempio o si studia una successione concreta.
+**Cosa chiede l'esame.** Si chiede di dimostrare che un limite non esiste, tipicamente per $M(kx)$ con $M$ la mantissa, oppure di calcolare, se esistono, limiti in cui compare una funzione limitata moltiplicata o sommata a una funzione che tende all'infinito. La stessa idea ritorna nella domanda teorica sul comportamento di $f+g$, $fg$, $f/g$ quando $f$ è limitata e $g\to+\infty$.
 
 **Metodo.**
 
-1. Decidi per prima cosa se l'affermazione è plausibile. Una successione limitata non è convergente in generale; per una funzione monotona, il teorema garantisce il limite appropriato a un estremo dell'intervallo oppure il limite della successione per $n\to+\infty$.
-2. Se è vera, scrivi le ipotesi e applica il teorema sul limite di una funzione o successione monotona. Per una successione monotona definita su tutti gli indici naturali, il limite per $n\to+\infty$ coincide con il suo estremo superiore se è crescente e con il suo estremo inferiore se è decrescente. Per una funzione monotona su un intervallo, il limite è l'estremo superiore o inferiore dei valori assunti secondo il verso di avvicinamento: una funzione crescente su $\rbrack a,b\lbrack $ ha limite destro in $a$ pari all'estremo inferiore e limite sinistro in $b$ pari all'estremo superiore; per una funzione decrescente vale il contrario. Si veda [Successioni e sottosuccessioni](ref:chapter/4#p7). Poi confronta con altri valori, per esempio con $f(1)$ o con un valore interno.
-3. Se è falsa, costruisci un controesempio esplicito e verifica tutte le ipotesi. Spesso funziona $(-1)^n$ o una funzione come $1-x$.
-4. Per la monotonia di una composizione, studia come cambiano le disuguaglianze: crescente seguita da decrescente dà decrescente.
-5. Per una successione concreta, studia monotonia e limite, poi determina massimo, minimo o estremi dell'insieme dei valori.
+1. Capire se la parte limitata è davvero irrilevante. Se somma o prodotto con una funzione divergente la domina, si usa il confronto: per esempio $x^6M(2x)+\sqrt[3]{x}\ge\sqrt[3]{x}$ perché $M\ge0$, e il secondo membro tende a $+\infty$.
+2. Se la funzione limitata oscilla e moltiplica un termine che non tende a $0$, cercare due successioni $x_n\to\pm\infty$ lungo le quali i valori sono diversi. Per $M(2x)$ bastano $x_n=n/2$ e $x_n'=n/2+1/4$, che danno $0$ e $1/2$.
+3. Concludere con la [caratterizzazione sequenziale e le sottosuccessioni](ref:chapter/4#p7): due successioni con limiti diversi escludono l'esistenza del limite, per l'unicità.
+4. Per i quozienti, raccogliere il termine dominante e ridursi a un fattore con limite e uno limitato che oscilla, come in [algebra dei limiti](ref:chapter/4#p6).
+5. Ricordare le proprietà della mantissa nella sezione sulle [funzioni particolari](ref:chapter/3#p4): $0\le M<1$ e periodicità $1$.
 
 **Errori tipici.**
 
-- Pensare che una funzione positiva e decrescente abbia limite strettamente positivo: il limite può essere $0$.
-- Affermare che il limite sia uguale al valore in un estremo, mentre il teorema dà solo una disuguaglianza.
-- Confondere estremo inferiore e minimo, quando l'estremo non è raggiunto.
-- Dimostrare con un solo esempio un'affermazione vera in generale.
+- Dire che una funzione limitata che oscilla «tende a zero» perché ha un limite medio.
+- Concludere che $\dfrac{x(\sin x-2)}{x-2}$ ha limite perché $x/(x-2)\to1$: il fattore $\sin x-2$ oscilla tra $-3$ e $-1$, quindi non c'è limite.
+- Scegliere due successioni lungo le quali i valori della funzione hanno lo stesso limite, oppure scegliere argomenti che non tendono al punto richiesto.
+- Usare il confronto con una funzione che ha il limite giusto ma che non maggiora o minora davvero.
 
 **Esempi.**
 
-- Esame del 28 gennaio 2016 - IIIo turno, esercizio 2: per ogni $f$ crescente su $\rbrack 0,1\rbrack $ si prova $\lim_{x\to1^-}f(x)\le f(1)$ usando il teorema di monotonia.
-- Esame del 13 febbraio 2018, esercizio 2: per mostrare che $\lim_{x\to3^+}f(x)\ne+\infty$ con $f$ crescente su $\rbrack 3,5\lbrack $, osserva che il limite è l'estremo inferiore di $f$ su $\rbrack 3,5\lbrack $, che è minore o uguale a $f(4)$. Questo esclude che il limite sia $+\infty$, ma non ne prova la finitezza.
-- Esame del 30 gennaio 2019 - Io turno, esercizio 2A: nella successione $a_n=\arctan\frac{2n+3}{n+1}$, l'argomento $2+\frac1{n+1}$ è decrescente, quindi la successione è decrescente. Il primo termine è il massimo, mentre l'estremo inferiore è il limite $\arctan2$, non raggiunto.
-- Esame del 28 gennaio 2016 - IIo turno, esercizio 2: per smentire "una successione compresa fra $1$ e $3$ ha limite" basta $a_n=2+(-1)^n$ e le due sottosuccessioni di indice pari e dispari.
+- Esame del 22 gennaio 2025 - turno 2 - versione 1, esercizio 2: dopo la definizione di funzione periodica, si dimostra con due successioni che $\lim_{x\to+\infty}M(2x)$ non esiste e si calcolano due limiti, uno con confronto e uno con la funzione oscillante.
+- Esame del 9 febbraio 2021, esercizio 2: con $f$ limitata e $g\to+\infty$ si discute l'esistenza dei limiti di somma, prodotto e quoziente. La somma tende a $+\infty$, il quoziente a $0$, il prodotto può non avere limite.
+- Esame del 31 gennaio 2018 - Io turno, esercizio 2B: si mostra che $f+M\to+\infty$ se $f\to+\infty$, poi si calcolano due limiti con $M(2^x)$ a $\pm\infty$; la mantissa si controlla separatamente nei due casi.
 
-### Altri argomenti, in breve
+### Monotonia, successioni e limiti
 
-Gli argomenti elencati compaiono con frequenza diversa: alcuni in una sola sessione, altri in più sessioni. Non richiedono un metodo dedicato.
+**Cosa chiede l'esame.** Domande su funzioni o successioni monotone: dare la definizione di funzione crescente, studiare la monotonia di una composizione, dimostrare che un limite unilatero non può essere $+\infty$ o che $\lim_{x\to1^-}f(x)\le f(1)$ per $f$ crescente, studiare la monotonia di una successione come $\arctan\frac{2n+3}{n+1}$ e determinarne estremo inferiore e superiore.
 
-- La definizione di o-piccolo e di ordine di infinito o infinitesimo rispetto a un campione ([Infiniti e infinitesimi](ref:chapter/6#p3)) appare in tre esercizi: Esame del 1 febbraio 2017 - Io turno, esercizio 2, Esame del 12 febbraio 2019 - Io turno, esercizio 2 (con anche la definizione di asintoto obliquo) ed Esame del 28 gennaio 2016 - IIo turno, esercizio 2.
-- La limitatezza di una funzione moltiplicata per una che tende a $+\infty$ compare in Esame del 9 febbraio 2021, esercizio 2 (punto (a)).
-- La definizione di continuità con il limite compare in Esame dell'11 febbraio 2020 - IIo turno, esercizio 2.
-- L'esistenza del limite di $G(x)=\int_2^x g(t)\,dt$ per $g$ positiva, per monotonia, compare in Esame del 25 gennaio 2022 - Io turno, esercizio 2.
+**Metodo.**
 
-In tutti questi casi la tecnica è la stessa: scrivi la definizione con gli intorni e riconduci la domanda a un teorema già visto in questo capitolo.
+1. Scrivere la definizione di monotonia e usarla sulle disuguaglianze, come in [limiti di funzioni monotone](ref:chapter/4#p5).
+2. Per una funzione crescente, il limite destro e il limite sinistro in un punto sono rispettivamente estremo inferiore ed estremo superiore dei valori dal lato corrispondente. Questo dà subito $l_-\le f(x_0)\le l_+$.
+3. Fissare $c\in\rbrack 3,5\lbrack $. Per $3<x<c$, la monotonia dà $f(x)\le f(c)$, quindi il limite in $3^+$ non può essere $+\infty$.
+4. Per una successione, studiare il segno di $a_{n+1}-a_n$ oppure comporre funzioni monotone, e applicare il teorema sul limite delle [successioni monotone](ref:chapter/4#p7). Una successione limitata non ha per forza limite se non è monotona.
+5. Per estremo inferiore e superiore dell'insieme dei valori, confrontare il primo termine con il limite.
+
+**Errori tipici.**
+
+- Invertire il verso della monotonia in una composizione: $g\circ f$ con $f$ crescente e $g$ decrescente è decrescente.
+- Dire che una successione limitata ha limite, o che un limite unilatero coincide con il valore della funzione nel punto.
+- Scambiare estremo e massimo: l'estremo inferiore di $\{a_n\}$ è un minimo solo se viene assunto.
+- Dimostrare con un solo esempio un'affermazione che richiede una dimostrazione generale.
+
+**Esempi.**
+
+- Esame del 13 febbraio 2018, esercizio 2: definizione di funzione crescente, monotonia di $g\circ f$ e dimostrazione che $\lim_{x\to3^+}f(x)\neq+\infty$ se $f$ è crescente su $\rbrack 3,5\lbrack $.
+- Esame del 28 gennaio 2016 - IIIo turno, esercizio 2: un controesempio per una funzione decrescente e positiva su $\rbrack 0,1\lbrack $ con limite nullo in $1^-$, poi la dimostrazione di $\lim_{x\to1^-}f(x)\le f(1)$ per $f$ crescente e la discussione di una variante.
+- Esame del 30 gennaio 2019 - Io turno, esercizio 2A: definizione di estremo inferiore, monotonia di $a_n=\arctan\frac{2n+3}{n+1}$ e determinazione di minimo ed estremo dell'insieme dei valori.
+
+Una definizione di tipo diverso compare più raramente: l'asintoto obliquo, la relazione di $o$-piccolo con la sua conseguenza sugli esponenziali, o l'ordine di infinitesimo di una successione. Basta la definizione precisa, accompagnata da un controesempio se l'affermazione proposta è falsa.
+
+Le versioni di uno stesso esame cambiano soprattutto segni e costanti: $M(2x)$, $M(3x)$, $M(4x)$, $\sin$ o $\cos$, $x\pm2$. Conviene quindi imparare il metodo di ogni tipo, soprattutto la scelta delle due successioni e l'uso del confronto, e non memorizzare le singole funzioni.

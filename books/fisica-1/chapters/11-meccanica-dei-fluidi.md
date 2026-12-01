@@ -33,19 +33,26 @@ $$
 
 In un fluido in equilibrio gli sforzi di taglio sono assenti e restano solo le forze normali; negli stati di moto compaiono anche sforzi di taglio, legati alla viscosità.
 
-**Definizione 11.1** (pressione in un fluido in quiete). In un fluido in quiete, la pressione in un punto è il rapporto tra la componente normale della forza agente su una superficie infinitesima che circonda il punto e l'area della superficie stessa, $p = dF_n/dS$. In questa condizione gli sforzi di taglio sono assenti, per cui la componente normale della forza non dipende dall'orientazione della superficie e la pressione è una grandezza scalare univocamente definita. Nei fluidi in moto la componente normale dello sforzo su una superficie può invece includere anche un contributo viscoso che dipende dall'orientazione della superficie stessa, e in generale non coincide più con la pressione; questo aspetto viene ripreso nella sezione su [viscosità e regimi di flusso](ref:chapter/11#p4).
+:::definition{id="11.1" title="pressione in un fluido in quiete"}
+In un fluido in quiete, la pressione in un punto è il rapporto tra la componente normale della forza agente su una superficie infinitesima che circonda il punto e l'area della superficie stessa, $p = dF_n/dS$. In questa condizione gli sforzi di taglio sono assenti, per cui la componente normale della forza non dipende dall'orientazione della superficie e la pressione è una grandezza scalare univocamente definita. Nei fluidi in moto la componente normale dello sforzo su una superficie può invece includere anche un contributo viscoso che dipende dall'orientazione della superficie stessa, e in generale non coincide più con la pressione; questo aspetto viene ripreso nella sezione su [viscosità e regimi di flusso](ref:chapter/11#p4).
 
 :::formula{id="11.1" label="Pressione in un fluido"}
 $$p = \lim_{\Delta S \to 0} \frac{\Delta F_n}{\Delta S} = \frac{dF_n}{dS}.$$
 :::
 
+:::
+
 Se la pressione è costante su una superficie finita $S$ si ha semplicemente $p = F/S$. La pressione è una grandezza scalare: non dipende dall'orientazione della superficie su cui viene misurata, una proprietà che discende dall'assenza di sforzi di taglio in condizioni statiche. Dimensionalmente $\lbrack p\rbrack  = \lbrack ML^{-1}T^{-2}\rbrack $ e l'unità SI è il pascal, $1\ \text{Pa} = 1\ \text{N}\cdot\text{m}^{-2}$; si usano anche $1\ \text{bar} = 10^5\ \text{Pa}$ e $1\ \text{atm} = 1{,}013\cdot 10^5\ \text{Pa} = 760\ \text{Torr}$.
 
-**Errore tipico 11.1.** Confondere la pressione con una forza, o scriverla come vettore: $p$ è uno scalare, mentre $dF_n = p\,dS\,\hat{u}_n$ è la forza corrispondente, diretta come la normale alla superficie.
+:::mistake{id="11.1"}
+Confondere la pressione con una forza, o scriverla come vettore: $p$ è uno scalare, mentre $dF_n = p\,dS\,\hat{u}_n$ è la forza corrispondente, diretta come la normale alla superficie.
+:::
 
 ### Equilibrio idrostatico e legge di Stevino
 
-**Definizione 11.2** (fluido in quiete). Un fluido si dice in quiete, o in equilibrio idrostatico, se tutti i suoi elementi hanno velocità e accelerazione nulle in un riferimento inerziale.
+:::definition{id="11.2" title="fluido in quiete"}
+Un fluido si dice in quiete, o in equilibrio idrostatico, se tutti i suoi elementi hanno velocità e accelerazione nulle in un riferimento inerziale.
+:::
 
 Consideriamo un elemento di fluido a forma di cilindretto di sezione $A$ e altezza $dy$, con asse $y$ orientato verso l'alto. Su di esso agiscono la forza peso $dF_V = -g\,dm = -g\rho A\,dy$ e le forze di pressione dovute al fluido circostante, $dF_p = pA - (p+dp)A$. La condizione di equilibrio $dF_p + dF_V = 0$ dà
 
@@ -59,7 +66,8 @@ In forma vettoriale, per una generica forza di volume per unità di massa $\vec{
 $$\frac{dp}{dy} = -\rho g$$
 :::
 
-**Teorema 11.1** (legge di Stevino). In un fluido di densità $\rho$ costante, soggetto alla sola forza peso, la pressione cresce linearmente con la profondità. Integrando l'equazione dell'equilibrio idrostatico tra due quote $y_1$ e $y_2$,
+:::theorem{id="11.1" title="legge di Stevino"}
+In un fluido di densità $\rho$ costante, soggetto alla sola forza peso, la pressione cresce linearmente con la profondità. Integrando l'equazione dell'equilibrio idrostatico tra due quote $y_1$ e $y_2$,
 
 $$
 \int_{p_1}^{p_2} dp = -\rho g \int_{y_1}^{y_2} dy \;\Longrightarrow\; p_2 - p_1 = -\rho g (y_2 - y_1).
@@ -69,6 +77,8 @@ Se $y_2$ è sulla superficie libera del fluido, dove la pressione vale $p_0$ (ti
 
 :::formula{id="11.3" label="Legge di Stevino"}
 $$p(h) = p_0 + \rho g h.$$
+:::
+
 :::
 
 :::image{src="assets/c1377d84-legge-stevino-ph.svg" alt="Retta crescente della pressione in funzione della profondità, con intercetta p0 e pendenza rho g." caption="Fig. 11.1 — Andamento della pressione p(h) con la profondità h secondo la legge di Stevino: la crescita è lineare, con pendenza ρg, a partire dal valore p0 sulla superficie libera."}
@@ -100,7 +110,8 @@ $$
 
 il liquido più denso raggiunge l'altezza minore. Questo è anche il principio di funzionamento del manometro a tubo aperto, dove la differenza di quota $h$ fornisce la pressione differenziale $p_1 - p_0 = \rho g h$.
 
-**Esempio svolto 11.1** (forza e momento su una parete verticale). Una parete verticale, larga $l = 5{,}0\ \text{m}$ e alta $h = 3{,}0\ \text{m}$, separa l'acqua ($\rho = 1{,}0\cdot 10^3\ \text{kg/m}^3$) dall'aria a pressione $p_0$. Si vuole calcolare la forza totale esercitata sulla parete e a quale altezza dal fondo bisogna applicare una forza esterna uguale e contraria perché la parete resti in equilibrio.
+:::example{id="11.1" title="forza e momento su una parete verticale"}
+Una parete verticale, larga $l = 5{,}0\ \text{m}$ e alta $h = 3{,}0\ \text{m}$, separa l'acqua ($\rho = 1{,}0\cdot 10^3\ \text{kg/m}^3$) dall'aria a pressione $p_0$. Si vuole calcolare la forza totale esercitata sulla parete e a quale altezza dal fondo bisogna applicare una forza esterna uguale e contraria perché la parete resti in equilibrio.
 
 Schema: asse $z$ verticale, diretto verso il basso, con $z=0$ sulla superficie libera. Per la legge di Stevino, $p(z) = p_0 + \rho g z$.
 
@@ -137,17 +148,23 @@ d = \frac{l\rho g h^3/6}{\rho g l h^2/2} = \frac{h}{3}.
 $$
 
 Il punto di applicazione effettivo della spinta idrostatica (centro di spinta) si trova quindi a un terzo dell'altezza dal fondo, non a metà altezza come si potrebbe erroneamente credere ragionando solo sulla pressione media.
+:::
 
 :::image{src="assets/c1377d84-pressione-netta-parete-centro-spinta.svg" alt="Distribuzione triangolare della pressione netta con la profondità sulla parete, con il centro di spinta segnato a due terzi dell'altezza dalla superficie." caption="Fig. 11.2 — Pressione netta (acqua meno aria) sulla parete verticale dell'esempio, in funzione della profondità z dalla superficie libera: cresce linearmente da zero, e il centro di spinta, dove si può pensare applicata la forza risultante, si trova a z = 2h/3, cioè a h/3 dal fondo."}
 :::
 
-**Errore tipico 11.2.** Calcolare la forza su una superficie verticale come $p_{\text{media}}\cdot S$ senza poi verificare dove tale forza va effettivamente applicata: il punto di applicazione (centro di spinta) non coincide in generale con il centro geometrico della superficie, proprio perché la pressione non è uniforme.
+:::mistake{id="11.2"}
+Calcolare la forza su una superficie verticale come $p_{\text{media}}\cdot S$ senza poi verificare dove tale forza va effettivamente applicata: il punto di applicazione (centro di spinta) non coincide in generale con il centro geometrico della superficie, proprio perché la pressione non è uniforme.
+:::
 
 ### Principio di Archimede e galleggiamento
 
-**Teorema 11.2** (principio di Archimede). Un corpo immerso in un fluido riceve una spinta verso l'alto pari al peso del fluido spostato.
+:::theorem{id="11.2" title="principio di Archimede"}
+Un corpo immerso in un fluido riceve una spinta verso l'alto pari al peso del fluido spostato.
+:::
 
-**Dimostrazione.** Isoliamo idealmente, in un fluido in equilibrio sotto l'azione della gravità, un volume finito $V$ di forma qualsiasi, di massa $m = \rho V$ (con $\rho$ densità del fluido). Poiché quel volume di fluido è in equilibrio, la risultante delle forze di pressione esercitate su di esso dal fluido circostante, $\vec{F}_p$, deve bilanciare esattamente il suo peso:
+:::proof
+Isoliamo idealmente, in un fluido in equilibrio sotto l'azione della gravità, un volume finito $V$ di forma qualsiasi, di massa $m = \rho V$ (con $\rho$ densità del fluido). Poiché quel volume di fluido è in equilibrio, la risultante delle forze di pressione esercitate su di esso dal fluido circostante, $\vec{F}_p$, deve bilanciare esattamente il suo peso:
 
 $$
 \vec{F}_p + m\vec{g} = 0 \;\Longrightarrow\; \vec{F}_p = -m\vec{g} = -\rho V \vec{g}.
@@ -166,6 +183,7 @@ $$F_A = \rho\, V_{\text{imm}}\, g,$$
 :::
 
 dove $\rho$ è la densità del fluido e $V_{\text{imm}}$ il volume di fluido spostato dal corpo (il volume della parte immersa). Per un corpo completamente immerso, $V_{\text{imm}}$ coincide con il volume totale del corpo; per un corpo che galleggia, solo la parte sotto la superficie libera contribuisce.
+:::
 
 Per un corpo omogeneo di densità $\rho_c$ che galleggia in equilibrio in un fluido di densità $\rho$, la spinta deve bilanciare esattamente il peso, $\rho\, V_{\text{imm}}\, g = \rho_c\, V_{\text{tot}}\, g$, da cui la frazione di volume immerso
 
@@ -178,7 +196,8 @@ Per esempio, un pezzo di ghiaccio ($\rho_c \approx 920\ \text{kg/m}^3$) che gall
 :::image{src="assets/c1377d84-ghiaccio-galleggiante.jpg" alt="Blocco di ghiaccio che galleggia in acqua con la maggior parte del volume sommersa." caption="Fig. 11.3 — Un pezzo di ghiaccio che galleggia in acqua: come previsto dal principio di Archimede, solo una piccola frazione del volume emerge, mentre circa il 92% resta immerso sotto la superficie libera. Foto: AlKalenski / Pixabay"}
 :::
 
-**Esempio svolto 11.2** (densità di un liquido tramite una molla). Una sfera di massa $m = 0{,}80\ \text{kg}$ e raggio $R = 4{,}1\ \text{cm}$ è appesa a una molla di costante elastica $k = 125\ \text{N/m}$. In aria, all'equilibrio, la molla si allunga di $\Delta z_0$ tale che $mg = k\Delta z_0$ (asse verticale, verso il basso positivo). Immergendo la sfera in un liquido, la posizione di equilibrio cambia di $\Delta z = 2{,}0\ \text{cm}$ rispetto al caso in aria; si vuole ricavare la densità del liquido.
+:::example{id="11.2" title="densità di un liquido tramite una molla"}
+Una sfera di massa $m = 0{,}80\ \text{kg}$ e raggio $R = 4{,}1\ \text{cm}$ è appesa a una molla di costante elastica $k = 125\ \text{N/m}$. In aria, all'equilibrio, la molla si allunga di $\Delta z_0$ tale che $mg = k\Delta z_0$ (asse verticale, verso il basso positivo). Immergendo la sfera in un liquido, la posizione di equilibrio cambia di $\Delta z = 2{,}0\ \text{cm}$ rispetto al caso in aria; si vuole ricavare la densità del liquido.
 
 Schema delle forze sulla sfera immersa: peso $mg$ (verso il basso), forza elastica $k(\Delta z_0 - \Delta z)$ (verso l'alto, poiché la molla si allunga meno a causa della spinta), spinta di Archimede $F_A = \rho_{\text{liq}} V g$ (verso l'alto), con $V = \frac{4}{3}\pi R^3$ volume della sfera.
 
@@ -201,8 +220,11 @@ $$
 $$
 
 un valore plausibile per un liquido meno denso dell'acqua (per esempio un olio). Il controllo dimensionale è immediato: $\lbrack \text{N/m}\cdot\text{m}\rbrack /\lbrack \text{m}^3\cdot\text{m/s}^2\rbrack  = \lbrack \text{kg/m}^3\rbrack $.
+:::
 
-**Errore tipico 11.3.** Dimenticare che, con il corpo immerso, il nuovo allungamento della molla non è più $mg/k$: occorre scrivere di nuovo l'equilibrio delle tre forze (peso, forza elastica, spinta di Archimede) e non limitarsi a sottrarre la spinta dal peso senza passare per l'equazione di equilibrio completa. Un secondo errore frequente è usare per $V$ il volume totale del corpo anche quando questo galleggia solo parzialmente, invece del volume della sola parte immersa, che è l'unico a determinare la spinta di Archimede.
+:::mistake{id="11.3"}
+Dimenticare che, con il corpo immerso, il nuovo allungamento della molla non è più $mg/k$: occorre scrivere di nuovo l'equilibrio delle tre forze (peso, forza elastica, spinta di Archimede) e non limitarsi a sottrarre la spinta dal peso senza passare per l'equazione di equilibrio completa. Un secondo errore frequente è usare per $V$ il volume totale del corpo anche quando questo galleggia solo parzialmente, invece del volume della sola parte immersa, che è l'unico a determinare la spinta di Archimede.
+:::
 
 ## p3 | Fluidodinamica
 
@@ -210,7 +232,9 @@ La sezione precedente ha trattato i fluidi in quiete; qui ci occupiamo dei fluid
 
 ### Fluido ideale e regime stazionario
 
-**Definizione 11.3** (fluido ideale). Un fluido si dice ideale se ha viscosità nulla ($\eta = 0$, cioè non c'è attrito interno fra gli strati di fluido) e densità costante $\rho = \text{costante}$ (cioè è incompressibile). Si tratta di un modello limite: in un fluido reale si ha sempre $\eta \neq 0$, e la viscosità viene trattata separatamente nella sezione su [viscosità e regimi di flusso](ref:chapter/11#p4).
+:::definition{id="11.3" title="fluido ideale"}
+Un fluido si dice ideale se ha viscosità nulla ($\eta = 0$, cioè non c'è attrito interno fra gli strati di fluido) e densità costante $\rho = \text{costante}$ (cioè è incompressibile). Si tratta di un modello limite: in un fluido reale si ha sempre $\eta \neq 0$, e la viscosità viene trattata separatamente nella sezione su [viscosità e regimi di flusso](ref:chapter/11#p4).
+:::
 
 Per descrivere il moto si usa la rappresentazione euleriana: si fissa l'attenzione su un punto $P$ dello spazio e si studia la velocità $\vec v$ delle particelle di fluido che transitano per $P$ in funzione del tempo. Si dice che il moto è in **regime stazionario** se la velocità, pur potendo variare da punto a punto, non dipende dal tempo in nessun punto fissato: tutti gli elementi di fluido che passano per $P$ in istanti diversi hanno lì sempre la stessa velocità, cioè $\vec v = \vec v(x,y,z)$.
 
@@ -218,21 +242,25 @@ In regime stazionario si possono tracciare le **linee di corrente**, linee tange
 
 ### Portata e equazione di continuità
 
-**Definizione 11.4** (portata). Si consideri una sezione infinitesima $dS$ di un tubo di flusso, ortogonale alle linee di corrente, dove il fluido ha velocità (in modulo) $v$. La portata del tubo attraverso $dS$ è
+:::definition{id="11.4" title="portata"}
+Si consideri una sezione infinitesima $dS$ di un tubo di flusso, ortogonale alle linee di corrente, dove il fluido ha velocità (in modulo) $v$. La portata del tubo attraverso $dS$ è
 
 :::formula{id="11.5" label="Portata di un tubo di flusso"}
 $$dQ_v = v\, dS$$
 :::
 
 e rappresenta il volume di fluido che attraversa $dS$ nell'unità di tempo; si misura quindi in $\mathrm{m^3/s}$. La portata totale $Q_v$ attraverso una sezione finita si ottiene sommando i contributi infinitesimi $dQ_v$.
+:::
 
-**Teorema 11.3** (equazione di continuità, o di Leonardo). Si consideri un tubo di flusso di un fluido ideale (incompressibile, densità costante) in regime stazionario. Allora la portata è la stessa in ogni sezione del tubo:
+:::theorem{id="11.3" title="equazione di continuità, o di Leonardo"}
+Si consideri un tubo di flusso di un fluido ideale (incompressibile, densità costante) in regime stazionario. Allora la portata è la stessa in ogni sezione del tubo:
 
 :::formula{id="11.6" label="Equazione di continuità"}
 $$Q_v = v_1 S_1 = v_2 S_2 = \text{costante}$$
 :::
 
 dove $v_1, v_2$ sono le velocità medie e $S_1, S_2$ le aree di due sezioni qualunque del tubo; $Q_v$ è la portata volumica totale.
+:::
 
 La dimostrazione si basa su un bilancio di massa: tra due sezioni $S_1$ e $S_2$ fissate, per il regime stazionario il fluido può entrare e uscire solo attraverso le due sezioni (non attraverso la superficie laterale), e per l'incomprimibilità non può accumularsi né rarefarsi all'interno del tubo. In un intervallo $\Delta t$ il volume entrante da $S_1$ deve quindi uguagliare quello uscente da $S_2$:
 
@@ -246,17 +274,18 @@ Dall'equazione di continuità segue la conseguenza qualitativa più usata nelle 
 
 Vogliamo ora legare la velocità del fluido alla pressione e alla quota. Il risultato si ottiene applicando il [teorema dell'energia cinetica](ref:chapter/4#p3) a una porzione di fluido ideale che scorre in regime stazionario lungo un tubo di sezione variabile e non necessariamente orizzontale.
 
-**Teorema 11.4** (di Bernoulli). Sia un fluido ideale (incompressibile, non viscoso, $\eta = 0$) in moto in regime stazionario lungo un tubo di flusso, sottoposto alla sola forza peso (assunta uniforme) e privo di pompe, turbine o altri dispositivi che aggiungano o sottraggano energia al flusso. Allora lungo ogni linea di corrente vale
+:::theorem{id="11.4" title="di Bernoulli"}
+Sia un fluido ideale (incompressibile, non viscoso, $\eta = 0$) in moto in regime stazionario lungo un tubo di flusso, sottoposto alla sola forza peso (assunta uniforme) e privo di pompe, turbine o altri dispositivi che aggiungano o sottraggano energia al flusso. Allora lungo ogni linea di corrente vale
 
 :::formula{id="11.7" label="Teorema di Bernoulli"}
 $$p + \rho g y + \frac12 \rho v^2 = \text{costante}$$
 :::
 
 ossia la somma di pressione, densità di energia potenziale gravitazionale ($\rho g y$) e densità di energia cinetica ($\tfrac12 \rho v^2$) è costante lungo la linea di corrente.
+:::
 
-**Dimostrazione richiesta all'esame.**
-
-*Dimostrazione.* Si considerino due sezioni qualunque $S_1$ e $S_2$ del tubo di flusso, a quote $y_1$ e $y_2$, e la massa di fluido compresa fra di esse al tempo $t$. Dopo un intervallo $\Delta t$ breve questa massa occupa la regione compresa fra $S_1'$ e $S_2'$, dove $S_1'$ dista $\Delta l_1 = v_1\Delta t$ da $S_1$ e $S_2'$ dista $\Delta l_2 = v_2\Delta t$ da $S_2$. Il fluido compreso fra $S_1'$ e $S_2$ è comune alle due configurazioni e, essendo il regime stazionario, ha in ogni suo punto la stessa velocità e la stessa quota: la sua energia non cambia. La variazione di energia cinetica dell'intera massa è quindi quella che si avrebbe se la massa $\Delta m_1$ contenuta fra $S_1$ e $S_1'$, con velocità $v_1$ e quota $y_1$, venisse sostituita dalla massa $\Delta m_2$ contenuta fra $S_2$ e $S_2'$, con velocità $v_2$ e quota $y_2$. Per l'incomprimibilità i due volumi sono uguali, $\Delta V = S_1\Delta l_1 = S_2\Delta l_2$ (equazione di continuità), e quindi $\Delta m_1 = \Delta m_2 = \Delta m = \rho\,\Delta V$. Si ha
+:::proof{title="richiesta all'esame"}
+Si considerino due sezioni qualunque $S_1$ e $S_2$ del tubo di flusso, a quote $y_1$ e $y_2$, e la massa di fluido compresa fra di esse al tempo $t$. Dopo un intervallo $\Delta t$ breve questa massa occupa la regione compresa fra $S_1'$ e $S_2'$, dove $S_1'$ dista $\Delta l_1 = v_1\Delta t$ da $S_1$ e $S_2'$ dista $\Delta l_2 = v_2\Delta t$ da $S_2$. Il fluido compreso fra $S_1'$ e $S_2$ è comune alle due configurazioni e, essendo il regime stazionario, ha in ogni suo punto la stessa velocità e la stessa quota: la sua energia non cambia. La variazione di energia cinetica dell'intera massa è quindi quella che si avrebbe se la massa $\Delta m_1$ contenuta fra $S_1$ e $S_1'$, con velocità $v_1$ e quota $y_1$, venisse sostituita dalla massa $\Delta m_2$ contenuta fra $S_2$ e $S_2'$, con velocità $v_2$ e quota $y_2$. Per l'incomprimibilità i due volumi sono uguali, $\Delta V = S_1\Delta l_1 = S_2\Delta l_2$ (equazione di continuità), e quindi $\Delta m_1 = \Delta m_2 = \Delta m = \rho\,\Delta V$. Si ha
 
 $$\Delta E_k = \frac12 \Delta m\, v_2^2 - \frac12 \Delta m\, v_1^2$$
 
@@ -277,6 +306,7 @@ cioè, portando i termini con indice 1 a sinistra e quelli con indice 2 a destra
 $$p_1 + \rho g y_1 + \frac12 \rho v_1^2 = p_2 + \rho g y_2 + \frac12 \rho v_2^2$$
 
 Poiché le sezioni $S_1$ e $S_2$ sono arbitrarie, la grandezza $p + \rho g y + \tfrac12 \rho v^2$ assume lo stesso valore in ogni sezione del tubo di flusso, che è l'enunciato. $\blacksquare$
+:::
 
 Se il condotto è orizzontale ($y = \text{costante}$) la relazione si riduce a $p + \tfrac12 \rho v^2 = \text{costante}$, cosicché, confrontando due sezioni, a un aumento di velocità corrisponde necessariamente una diminuzione di pressione. Se invece il fluido è fermo ($v=0$ ovunque) il teorema di Bernoulli si riduce alla legge di Stevino già vista nella sezione sulla [statica dei fluidi](ref:chapter/11#p2): $p + \rho g y = \text{costante}$.
 
@@ -293,17 +323,20 @@ $$v_1 = \frac{A_2}{\sqrt{A_1^2 - A_2^2}}\sqrt{\frac{2\,\Delta p}{\rho}}$$
 
 Una delle applicazioni più importanti del teorema di Bernoulli riguarda lo svuotamento di un serbatoio.
 
-**Teorema 11.5** (di Torricelli). Si consideri un serbatoio aperto all'atmosfera, pieno di liquido ideale fino a una quota $y_a$, con un piccolo foro a quota $y_b$, con $h = y_a - y_b$ e sezione del foro trascurabile rispetto alla sezione del recipiente. Allora il liquido fuoriesce dal foro con velocità
+:::theorem{id="11.5" title="di Torricelli"}
+Si consideri un serbatoio aperto all'atmosfera, pieno di liquido ideale fino a una quota $y_a$, con un piccolo foro a quota $y_b$, con $h = y_a - y_b$ e sezione del foro trascurabile rispetto alla sezione del recipiente. Allora il liquido fuoriesce dal foro con velocità
 
 :::formula{id="11.8" label="Teorema di Torricelli"}
 $$v_b = \sqrt{2gh}$$
 :::
 
 cioè con la stessa velocità che avrebbe un corpo in caduta libera da un'altezza $h$.
+:::
 
 Per la dimostrazione si applica il teorema di Bernoulli fra il punto $a$ sulla superficie libera e il punto $b$ al foro: $p_a + \rho g y_a + \tfrac12 \rho v_a^2 = p_b + \rho g y_b + \tfrac12 \rho v_b^2$. Poiché la sezione del recipiente è molto maggiore di quella del foro, per l'equazione di continuità $v_a \ll v_b$ e si pone $v_a \approx 0$; inoltre entrambi i punti $a$ e $b$ sono in comunicazione con l'atmosfera, quindi $p_a = p_b = p_{\text{atm}}$ e questi termini si elidono. Resta $g y_a = g y_b + \tfrac12 v_b^2$, da cui $v_b = \sqrt{2g(y_a-y_b)} = \sqrt{2gh}$. Si noti che la velocità di efflusso non dipende né dalla densità del liquido né dalla pressione iniziale, ma solo dalla profondità $h$ del foro rispetto al pelo libero.
 
-**Esempio 11.3.** Un grande serbatoio cilindrico, aperto in alto, contiene acqua ($\rho = 1,0\cdot 10^3$ kg/m³) fino a un'altezza di $2,0$ m sopra un piccolo foro praticato sulla parete laterale. Calcolare la velocità di efflusso dell'acqua e la portata se il foro ha area $S_f = 1,0\,\mathrm{cm^2} = 1,0\cdot 10^{-4}\,\mathrm{m^2}$.
+:::example{id="11.3"}
+Un grande serbatoio cilindrico, aperto in alto, contiene acqua ($\rho = 1,0\cdot 10^3$ kg/m³) fino a un'altezza di $2,0$ m sopra un piccolo foro praticato sulla parete laterale. Calcolare la velocità di efflusso dell'acqua e la portata se il foro ha area $S_f = 1,0\,\mathrm{cm^2} = 1,0\cdot 10^{-4}\,\mathrm{m^2}$.
 
 Dati: $h = 2,0$ m, $S_f = 1,0\cdot 10^{-4}\,\mathrm{m^2}$, $g = 9,81\,\mathrm{m/s^2}$.
 
@@ -312,6 +345,7 @@ Schema: serbatoio con superficie libera a quota $y_a$, foro a quota $y_b = y_a -
 Per {{formula:11.8}}:
 
 $$v_b = \sqrt{2gh} = \sqrt{2 \cdot 9,81\,\mathrm{m/s^2}\cdot 2,0\,\mathrm{m}} = \sqrt{39,2\,\mathrm{m^2/s^2}} \approx 6,3\,\mathrm{m/s}$$
+:::
 
 :::image{src="assets/c9687187-torricelli-velocita-altezza.svg" alt="Curva v_b = radice di 2gh crescente con h, con punto evidenziato a h=2m, v=6,3 m/s" caption="Fig. 11.5 — Velocità di efflusso v_b in funzione dell'altezza h del pelo libero sopra il foro, secondo il teorema di Torricelli; il punto segnato corrisponde all'esempio con h = 2,0 m."}
 :::
@@ -322,7 +356,9 @@ $$Q_v = v_b\, S_f = 6,3\,\mathrm{m/s} \cdot 1,0\cdot 10^{-4}\,\mathrm{m^2} \appr
 
 Controllo: le unità tornano ($\sqrt{(\mathrm{m/s^2})(\mathrm{m})} = \mathrm{m/s}$, e $\mathrm{m/s}\cdot\mathrm{m^2} = \mathrm{m^3/s}$); l'ordine di grandezza è ragionevole per un foro piccolo a due metri di profondità, e la velocità coincide con quella di un grave caduto da 2,0 m, come previsto dal teorema.
 
-**Errore tipico 11.4**. Applicare il teorema di Bernoulli, e con esso il teorema di Torricelli, a fluidi reali con viscosità apprezzabile senza verificarne la validità: entrambi i risultati valgono solo per il modello di fluido ideale ($\eta = 0$); in presenza di attrito interno significativo compaiono perdite di carico che riducono la velocità di efflusso rispetto al valore $\sqrt{2gh}$, come si vedrà nella sezione su [viscosità e regimi di flusso](ref:chapter/11#p4). Un secondo errore frequente è confondere il ruolo di sezione e velocità nell'equazione di continuità, scrivendo $v_1 S_1 = v_2 S_2$ ma poi applicando il risultato con sezione e velocità proporzionali invece che inversamente proporzionali. Un terzo errore è dimenticare che, nell'applicazione del teorema di Torricelli, l'approssimazione $v_a \approx 0$ richiede esplicitamente che la sezione del serbatoio sia molto maggiore di quella del foro: se le due sezioni sono confrontabili occorre tenere entrambe le velocità nell'equazione di Bernoulli, accoppiandola con l'equazione di continuità.
+:::mistake{id="11.4"}
+Applicare il teorema di Bernoulli, e con esso il teorema di Torricelli, a fluidi reali con viscosità apprezzabile senza verificarne la validità: entrambi i risultati valgono solo per il modello di fluido ideale ($\eta = 0$); in presenza di attrito interno significativo compaiono perdite di carico che riducono la velocità di efflusso rispetto al valore $\sqrt{2gh}$, come si vedrà nella sezione su [viscosità e regimi di flusso](ref:chapter/11#p4). Un secondo errore frequente è confondere il ruolo di sezione e velocità nell'equazione di continuità, scrivendo $v_1 S_1 = v_2 S_2$ ma poi applicando il risultato con sezione e velocità proporzionali invece che inversamente proporzionali. Un terzo errore è dimenticare che, nell'applicazione del teorema di Torricelli, l'approssimazione $v_a \approx 0$ richiede esplicitamente che la sezione del serbatoio sia molto maggiore di quella del foro: se le due sezioni sono confrontabili occorre tenere entrambe le velocità nell'equazione di Bernoulli, accoppiandola con l'equazione di continuità.
+:::
 
 ## p4 | Viscosità e regimi di flusso
 
@@ -410,6 +446,6 @@ $$Re = \frac{\rho\, v_m\, R}{\eta} = \frac{1,0\cdot10^3\ \text{kg/m}^3 \cdot 0,7
 
 Poiché $Re \approx 3900 > 1200$, il moto non è laminare: l'ipotesi alla base della legge di Hagen-Poiseuille non è verificata, e il risultato per $q$ va considerato solo indicativo, perché in regime turbolento la portata non è più proporzionale al gradiente di pressione. Il controllo del numero di Reynolds a posteriori è quindi un passo obbligato ogni volta che si usa la legge di Hagen-Poiseuille.
 
-**Errore tipico 11.5**
-
+:::mistake{id="11.5"}
 Uno sbaglio frequente è applicare la legge di Hagen-Poiseuille a un condotto senza verificare il numero di Reynolds: la formula per $q$ resta valida solo se il moto è effettivamente laminare, condizione che va sempre controllata tramite il numero di Reynolds, anche per raggi molto piccoli, poiché una differenza di pressione sufficientemente grande può portare il moto in regime turbolento pure in un condotto stretto. Un secondo errore è dimenticare che, in presenza di attrito viscoso, il lavoro delle forze dissipative va introdotto con il segno negativo nel teorema dell'energia meccanica (non nel principio di conservazione, che non si applica), come già segnalato in [Forza elastica](ref:chapter/3#p7) e in [Forze di attrito](ref:chapter/3#p6): trascurare questo segno porta a concludere erroneamente che l'energia meccanica si conservi.
+:::

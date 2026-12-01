@@ -33,9 +33,13 @@ Qui $f$ è definita in $\Omega=I\times D$, dove $I$ e $D$ sono intervalli aperti
 
 ### Esistenza e unicità
 
-**Teorema 9.1** (di Peano). Se $f$ è continua in $\Omega$ e $(t_0,y_0)$ è interno a $\Omega$, esiste un intervallo $\lbrack t_0-\alpha,t_0+\alpha\rbrack $, con $\alpha>0$, e una funzione $y$ derivabile con continuità, a valori in $D$, che risolve il problema di Cauchy. Il teorema non dice nulla sull'unicità: con la sola continuità possono esistere infinite soluzioni.
+:::theorem{id="9.1" title="di Peano"}
+Se $f$ è continua in $\Omega$ e $(t_0,y_0)$ è interno a $\Omega$, esiste un intervallo $\lbrack t_0-\alpha,t_0+\alpha\rbrack $, con $\alpha>0$, e una funzione $y$ derivabile con continuità, a valori in $D$, che risolve il problema di Cauchy. Il teorema non dice nulla sull'unicità: con la sola continuità possono esistere infinite soluzioni.
+:::
 
-**Teorema 9.2** (di Cauchy–Lipschitz, versione locale). Se $f$ è continua in $\Omega$, il dato iniziale $(t_0,y_0)$ è interno a $\Omega$ ed $f$ è localmente lipschitziana rispetto a $y$ (ad esempio se $f_y$ esiste ed è continua), il problema di Cauchy ha una e una sola soluzione in un intorno di $t_0$.
+:::theorem{id="9.2" title="di Cauchy–Lipschitz, versione locale"}
+Se $f$ è continua in $\Omega$, il dato iniziale $(t_0,y_0)$ è interno a $\Omega$ ed $f$ è localmente lipschitziana rispetto a $y$ (ad esempio se $f_y$ esiste ed è continua), il problema di Cauchy ha una e una sola soluzione in un intorno di $t_0$.
+:::
 
 Per le equazioni lineari vale un risultato globale. Se $A(t)$ e $b(t)$ sono continue su un intervallo aperto $I$, il problema $y'=A(t)y+b(t)$, $y(t_0)=y_0$ ha una e una sola soluzione definita su tutto $I$.
 
@@ -49,13 +53,15 @@ Sia $y'=a(t)y+b(t)$ con $a,b$ continue su un intervallo $I$. Detta $A(t)$ una pr
 $$y(t)=e^{A(t)}\left(c+\int e^{-A(t)}\,b(t)\,dt\right),\qquad c\in\mathbb{R}$$
 :::
 
-**Esempio 9.1.** Risolviamo $y'=2y+e^{t}$, $y(0)=1$.
+:::example{id="9.1"}
+Risolviamo $y'=2y+e^{t}$, $y(0)=1$.
 
 1. Qui $a(t)=2$, quindi $A(t)=2t$, e $b(t)=e^t$.
 2. Calcoliamo $\int e^{-2t}e^{t}\,dt=\int e^{-t}\,dt=-e^{-t}$.
 3. L'integrale generale è $y=e^{2t}(c-e^{-t})=c\,e^{2t}-e^{t}$.
 4. Dalla condizione $y(0)=c-1=1$ si ottiene $c=2$, quindi $y(t)=2e^{2t}-e^{t}$.
 5. Verifica: $y'=4e^{2t}-e^t$ e $2y+e^t=4e^{2t}-e^t$, quindi l'equazione è soddisfatta.
+:::
 
 La soluzione è definita su tutto $\mathbb{R}$, come prevede il risultato sui sistemi lineari.
 
@@ -68,17 +74,21 @@ Un'equazione del tipo $y'=g(t)\,h(y)$, con $g$ continua e $h$ di classe $C^1$, s
 $\displaystyle \int\frac{dy}{h(y)}=\int g(t)\,dt$
 Si ricava poi $y$ in funzione di $t$.
 
-**Esempio 9.2.** Risolviamo $y'=t\,y^2$, $y(0)=1$.
+:::example{id="9.2"}
+Risolviamo $y'=t\,y^2$, $y(0)=1$.
 
 1. La soluzione costante $y=0$ non è accettabile, perché non soddisfa $y(0)=1$.
 2. Per $y\neq0$ si ha $\int y^{-2}\,dy=\int t\,dt$, cioè $-\dfrac1y=\dfrac{t^2}{2}+c$.
 3. Da $y(0)=1$ segue $-1=c$, quindi
 $\displaystyle y(t)=\frac{1}{1-\frac{t^2}{2}}=\frac{2}{2-t^2}$
 4. Questa funzione è soluzione solo nell'intervallo $(-\sqrt2,\sqrt2)$, che contiene $t_0=0$. Agli estremi diverge.
+:::
 
 Il secondo membro $t\,y^2$ è regolare su tutto il piano, eppure la soluzione non è globale. Questo non contraddice i teoremi: l'equazione non è lineare e il risultato globale non si applica.
 
-**Errore tipico 9.1.** Dividere per $h(y)$ senza controllare i suoi zeri fa perdere le soluzioni costanti. Dopo l'integrazione bisogna poi stabilire l'intervallo massimale di definizione, quello che contiene $t_0$ e su cui la formula trovata ha senso. Spesso è più piccolo di quanto la formula lasci pensare.
+:::mistake{id="9.1"}
+Dividere per $h(y)$ senza controllare i suoi zeri fa perdere le soluzioni costanti. Dopo l'integrazione bisogna poi stabilire l'intervallo massimale di definizione, quello che contiene $t_0$ e su cui la formula trovata ha senso. Spesso è più piccolo di quanto la formula lasci pensare.
+:::
 
 ## p3 | Equazioni lineari di ordine n
 
@@ -107,10 +117,12 @@ $$
 
 cioè a $\mathbf{y}'=A\mathbf{y}+\mathbf{b}(t)$, e la prima componente di $\mathbf{y}$ è la soluzione dell'equazione di partenza. Da questa equivalenza discende il risultato fondamentale.
 
-**Teorema 9.3** (struttura delle soluzioni). Siano $a_1,\dots,a_n,b$ continue sull'intervallo $I$.
+:::theorem{id="9.3" title="struttura delle soluzioni"}
+Siano $a_1,\dots,a_n,b$ continue sull'intervallo $I$.
 
 1. L'insieme $S_0$ delle soluzioni dell'equazione omogenea è uno spazio vettoriale di dimensione $n$.
 2. L'insieme $S_b$ delle soluzioni dell'equazione completa è lo spazio affine $S_b=y_p+S_0$, dove $y_p$ è una qualunque soluzione dell'equazione completa.
+:::
 
 La prima parte si deve alla linearità: ogni combinazione lineare di soluzioni omogenee è ancora una soluzione omogenea. Concretamente, se $y_1,\dots,y_n$ è una base di $S_0$ (un **sistema fondamentale**), l'**integrale generale** è
 
@@ -135,9 +147,11 @@ Dunque $e^{\lambda t}$ risolve l'omogenea se e solo se $\chi(\lambda)=0$. Il pol
 
 Le funzioni reali nascono dalle parti reale e immaginaria di $e^{(\alpha+i\beta)t}=e^{\alpha t}(\cos\beta t+i\sin\beta t)$. Le molteplicità si sommano a $n$ (teorema fondamentale dell'algebra), quindi si ottengono esattamente $n$ funzioni, linearmente indipendenti.
 
-**Esempio 9.3.** Per $y'''+y''-2y=0$ il polinomio caratteristico è $\chi(\lambda)=\lambda^3+\lambda^2-2$, con la radice reale $\lambda_1=1$. Dividendo si ottiene $\chi(\lambda)=(\lambda-1)(\lambda^2+2\lambda+2)$, da cui le radici complesse coniugate $\lambda_{2,3}=-1\pm i$. L'integrale generale reale è
+:::example{id="9.3"}
+Per $y'''+y''-2y=0$ il polinomio caratteristico è $\chi(\lambda)=\lambda^3+\lambda^2-2$, con la radice reale $\lambda_1=1$. Dividendo si ottiene $\chi(\lambda)=(\lambda-1)(\lambda^2+2\lambda+2)$, da cui le radici complesse coniugate $\lambda_{2,3}=-1\pm i$. L'integrale generale reale è
 
 $$y(t)=c_1e^{t}+c_2e^{-t}\cos t+c_3e^{-t}\sin t,\qquad c_1,c_2,c_3\in\mathbb{R}.$$
+:::
 
 ### Soluzione particolare: il metodo di somiglianza
 
@@ -206,7 +220,9 @@ $$
 y(t)=\tfrac7{36}\big(e^{3t}-e^{-3t}\big)-\tfrac16\,te^{-3t}.
 $$
 
-**Errore tipico 9.2.** Si impongono le condizioni iniziali alla sola soluzione omogenea $c_1e^{-3t}+c_2e^{3t}$ e solo dopo si aggiunge $y_p$. Le costanti $c_1,c_2$ vanno determinate sull'integrale generale completo $y_0+y_p$, derivando anche $y_p$: qui $y_p'(0)=-\tfrac16\neq0$ cambia il risultato. Un altro errore frequente è dimenticare il fattore $t^s$ in caso di risonanza. Provare $y_p=\alpha e^{-3t}$ darebbe $\alpha(9-9)e^{-3t}=0\ne e^{-3t}$, e non si troverebbe nessun $\alpha$ accettabile.
+:::mistake{id="9.2"}
+Si impongono le condizioni iniziali alla sola soluzione omogenea $c_1e^{-3t}+c_2e^{3t}$ e solo dopo si aggiunge $y_p$. Le costanti $c_1,c_2$ vanno determinate sull'integrale generale completo $y_0+y_p$, derivando anche $y_p$: qui $y_p'(0)=-\tfrac16\neq0$ cambia il risultato. Un altro errore frequente è dimenticare il fattore $t^s$ in caso di risonanza. Provare $y_p=\alpha e^{-3t}$ darebbe $\alpha(9-9)e^{-3t}=0\ne e^{-3t}$, e non si troverebbe nessun $\alpha$ accettabile.
+:::
 
 ### Risonanza con forzante trigonometrica
 
@@ -221,7 +237,9 @@ Con la sostituzione si ottiene $y_p''+y_p=2\beta\cos t-2\alpha\sin t$. Dunque $\
 :::image{src="assets/2ae3ff66-risonanza-t-seno.svg" alt="Grafico di t sin(t)/2 con le rette tratteggiate t/2 e -t/2" caption="Fig. 9.1 — Risonanza: la soluzione particolare t sin(t)/2 oscilla con ampiezza che cresce linearmente, racchiusa tra le rette t/2 e -t/2."}
 :::
 
-**Errore tipico 9.3.** Si usa nell'ansatz soltanto la funzione che compare in $b$: per $b=\cos t$ si prova $\alpha\cos t$, ma l'ansatz deve contenere sempre **entrambi** $\cos$ e $\sin$ (con $P,Q$ completi), perché le derivate scambiano le due funzioni.
+:::mistake{id="9.3"}
+Si usa nell'ansatz soltanto la funzione che compare in $b$: per $b=\cos t$ si prova $\alpha\cos t$, ma l'ansatz deve contenere sempre **entrambi** $\cos$ e $\sin$ (con $P,Q$ completi), perché le derivate scambiano le due funzioni.
+:::
 
 ## p4 | Trasformata di Laplace: definizione e proprietà
 
@@ -229,13 +247,15 @@ Con la sostituzione si ottiene $y_p''+y_p=2\beta\cos t-2\alpha\sin t$. Dunque $\
 
 La trasformata di Laplace associa a una funzione $f(t)$ della variabile temporale $t\ge 0$ una nuova funzione $F(s)$. Derivare in $t$ diventa moltiplicare per $s$, e un'equazione differenziale lineare a coefficienti costanti diventa un'equazione algebrica. Questa sezione fissa la definizione e le regole di calcolo. L'antitrasformata e le equazioni differenziali sono trattate nelle sezioni [Antitrasformata e convoluzione](ref:chapter/9#p5) e [Problemi di Cauchy con la trasformata di Laplace](ref:chapter/9#p6).
 
-**Definizione 9.1** (trasformata di Laplace). Sia $f:\lbrack 0,+\infty)\to\mathbb{R}$ integrabile su ogni intervallo $\lbrack 0,R\rbrack $. La sua trasformata di Laplace è la funzione
+:::definition{id="9.1" title="trasformata di Laplace"}
+Sia $f:\lbrack 0,+\infty)\to\mathbb{R}$ integrabile su ogni intervallo $\lbrack 0,R\rbrack $. La sua trasformata di Laplace è la funzione
 
 :::formula{id="9.4" label="Trasformata di Laplace"}
 $$\mathcal{L}\lbrack f\rbrack (s)=F(s)=\int_0^{+\infty} e^{-st}f(t)\,dt$$
 :::
 
 definita per i valori di $s$ per cui l'integrale improprio converge. Nel corso si considera $s$ reale; la definizione ha senso anche per $s$ complesso, con $\operatorname{Re} s$ al posto di $s$.
+:::
 
 Poiché l'integrale parte da $0$, i valori di $f$ per $t<0$ non contano. Per questo ogni funzione si intende nulla per $t<0$, cioè moltiplicata per il gradino di Heaviside $H(t)$.
 
@@ -243,9 +263,13 @@ Poiché l'integrale parte da $0$, i valori di $f$ per $t<0$ non contano. Per que
 
 Il fattore $e^{-st}$ decresce tanto più in fretta quanto più $s$ è grande. Se l'integrale converge assolutamente per un certo $s_1$, converge assolutamente anche per ogni $s>s_1$. Più in generale, se converge per $s_1$, converge per ogni $s>s_1$; l'insieme di convergenza è dunque una semiretta.
 
-**Definizione 9.2** (ascissa di convergenza). Il numero $\sigma_0\in[-\infty,+\infty]$ tale che l'integrale converge per $s>\sigma_0$ e non converge per $s<\sigma_0$ si chiama ascissa di convergenza di $f$.
+:::definition{id="9.2" title="ascissa di convergenza"}
+Il numero $\sigma_0\in[-\infty,+\infty]$ tale che l'integrale converge per $s>\sigma_0$ e non converge per $s<\sigma_0$ si chiama ascissa di convergenza di $f$.
+:::
 
-**Teorema 9.4** (ordine esponenziale). Se $f$ è continua a tratti su $\lbrack 0,+\infty)$ e esistono $M>0$, $a\in\mathbb{R}$ tali che $|f(t)|\le Me^{at}$ per ogni $t\ge 0$, allora $\mathcal{L}\lbrack f\rbrack (s)$ converge per ogni $s>a$, e $F(s)\to 0$ per $s\to+\infty$.
+:::theorem{id="9.4" title="ordine esponenziale"}
+Se $f$ è continua a tratti su $\lbrack 0,+\infty)$ e esistono $M>0$, $a\in\mathbb{R}$ tali che $|f(t)|\le Me^{at}$ per ogni $t\ge 0$, allora $\mathcal{L}\lbrack f\rbrack (s)$ converge per ogni $s>a$, e $F(s)\to 0$ per $s\to+\infty$.
+:::
 
 Ciò segue dal confronto: $|e^{-st}f(t)|\le Me^{-(s-a)t}$, che è integrabile su $\lbrack 0,+\infty)$ se $s>a$. Polinomi, esponenziali, seno e coseno sono tutti di ordine esponenziale. La funzione $e^{t^2}$ invece cresce più di ogni esponenziale e non ammette trasformata per alcun $s$.
 
@@ -304,27 +328,34 @@ La prima si ottiene integrando per parti: $\int_0^{R}e^{-st}f'\,dt=\left[e^{-st}
 
 ### Esempi svolti
 
-**Esempio 9.4.** Calcolare $\mathcal{L}\lbrack 3t^2-2e^{-t}+5\sin 2t\rbrack $ e l'ascissa di convergenza.
+:::example{id="9.4"}
+Calcolare $\mathcal{L}\lbrack 3t^2-2e^{-t}+5\sin 2t\rbrack $ e l'ascissa di convergenza.
 
 Per linearità, con le formule elementari ($a=-1$, $\omega=2$):
 
 $$F(s)=3\cdot\frac{2}{s^3}-\frac{2}{s+1}+5\cdot\frac{2}{s^2+4}=\frac{6}{s^3}-\frac{2}{s+1}+\frac{10}{s^2+4}.$$
 
 I tre addendi convergono per $s>0$, $s>-1$, $s>0$ rispettivamente: l'ascissa della somma è $\sigma_0=0$, la maggiore.
+:::
 
-**Esempio 9.5.** Calcolare $\mathcal{L}\lbrack e^{2t}\cos 3t\rbrack $.
+:::example{id="9.5"}
+Calcolare $\mathcal{L}\lbrack e^{2t}\cos 3t\rbrack $.
 
 Si ha $\mathcal{L}\lbrack \cos 3t\rbrack =\dfrac{s}{s^2+9}$. Per la traslazione in $s$ con $a=2$ si sostituisce $s$ con $s-2$:
 
 $$\mathcal{L}\lbrack e^{2t}\cos 3t\rbrack =\frac{s-2}{(s-2)^2+9},\qquad s>2.$$
+:::
 
-**Esempio 9.6.** Calcolare $\mathcal{L}\lbrack \sin^2 t\rbrack $ usando la derivata.
+:::example{id="9.6"}
+Calcolare $\mathcal{L}\lbrack \sin^2 t\rbrack $ usando la derivata.
 
 Sia $f(t)=\sin^2t$, con $f(0)=0$ e $f'(t)=2\sin t\cos t=\sin 2t$. Allora $\mathcal{L}\lbrack f'\rbrack =\dfrac{2}{s^2+4}$, e per la regola della derivata $sF(s)-f(0)=sF(s)$. Perciò
 
 $$F(s)=\frac{2}{s\,(s^2+4)}.$$
+:::
 
-**Esempio 9.7.** Calcolare $\mathcal{L}\lbrack H(t-2)\,t^2\rbrack $.
+:::example{id="9.7"}
+Calcolare $\mathcal{L}\lbrack H(t-2)\,t^2\rbrack $.
 
 La traslazione nel tempo richiede che la funzione sia scritta come funzione di $t-2$. Si sviluppa $t^2=\big((t-2)+2\big)^2=(t-2)^2+4(t-2)+4$, quindi
 
@@ -333,14 +364,21 @@ $$H(t-2)\,t^2=H(t-2)\big[(t-2)^2+4(t-2)+4\big].$$
 Posto $f(\tau)=\tau^2+4\tau+4$, si ha $F(s)=\dfrac{2}{s^3}+\dfrac{4}{s^2}+\dfrac{4}{s}$, e infine
 
 $$\mathcal{L}\lbrack H(t-2)\,t^2\rbrack =e^{-2s}\left(\frac{2}{s^3}+\frac{4}{s^2}+\frac4s\right).$$
+:::
 
 In modo analogo, la finestra $H(t-1)-H(t-3)$, uguale a $1$ per $1\le t<3$ e a $0$ altrove, ha trasformata $\dfrac{e^{-s}-e^{-3s}}{s}$.
 
-**Errore tipico 9.4.** Nella traslazione nel tempo si scrive $\mathcal{L}\lbrack H(t-t_0)f(t)\rbrack =e^{-st_0}F(s)$. La formula vale solo se la funzione traslata è $f(t-t_0)$. Nell'esempio sopra, $e^{-2s}\cdot 2/s^3$ non è la trasformata di $H(t-2)t^2$: bisogna prima riscrivere $t$ come $(t-2)+2$.
+:::mistake{id="9.4"}
+Nella traslazione nel tempo si scrive $\mathcal{L}\lbrack H(t-t_0)f(t)\rbrack =e^{-st_0}F(s)$. La formula vale solo se la funzione traslata è $f(t-t_0)$. Nell'esempio sopra, $e^{-2s}\cdot 2/s^3$ non è la trasformata di $H(t-2)t^2$: bisogna prima riscrivere $t$ come $(t-2)+2$.
+:::
 
-**Errore tipico 9.5.** Nella trasformata della derivata si dimentica il termine $-f(0)$, oppure, per la derivata seconda, il termine $-f'(0)$. Un altro scambio frequente è confondere $F(s-a)$ con $F(s)-a$: la traslazione in $s$ sostituisce l'argomento, non sottrae una costante al risultato.
+:::mistake{id="9.5"}
+Nella trasformata della derivata si dimentica il termine $-f(0)$, oppure, per la derivata seconda, il termine $-f'(0)$. Un altro scambio frequente è confondere $F(s-a)$ con $F(s)-a$: la traslazione in $s$ sostituisce l'argomento, non sottrae una costante al risultato.
+:::
 
-**Errore tipico 9.6.** Si lascia $e^{-st_0}$ fuori dal conto delle ascisse: moltiplicare per $e^{-st_0}$ non cambia $\sigma_0$, mentre moltiplicare $f$ per $e^{at}$ lo sposta di $a$. Non vanno confusi i due effetti.
+:::mistake{id="9.6"}
+Si lascia $e^{-st_0}$ fuori dal conto delle ascisse: moltiplicare per $e^{-st_0}$ non cambia $\sigma_0$, mentre moltiplicare $f$ per $e^{at}$ lo sposta di $a$. Non vanno confusi i due effetti.
+:::
 
 ## p5 | Antitrasformata e convoluzione
 
@@ -348,7 +386,9 @@ Dopo aver calcolato trasformate, in questa sezione si percorre la strada opposta
 
 ### L'antitrasformata
 
-**Definizione 9.3** (antitrasformata). Data $F$, si dice antitrasformata di $F$ una funzione $f$ tale che $\mathcal{L}\lbrack f\rbrack (s)=F(s)$. Si scrive $f=\mathcal{L}^{-1}\lbrack F\rbrack $.
+:::definition{id="9.3" title="antitrasformata"}
+Data $F$, si dice antitrasformata di $F$ una funzione $f$ tale che $\mathcal{L}\lbrack f\rbrack (s)=F(s)$. Si scrive $f=\mathcal{L}^{-1}\lbrack F\rbrack $.
+:::
 
 Due funzioni continue su $\lbrack 0,+\infty)$ con la stessa trasformata coincidono. L'antitrasformata di una funzione continua è dunque unica, e come in tutto il capitolo le funzioni si intendono nulle per $t<0$. L'operatore $\mathcal{L}^{-1}$ è lineare, perché lo è $\mathcal{L}$:
 
@@ -375,7 +415,8 @@ Si fattorizza $Q$ in $\mathbb{R}$ e a ogni fattore si associano i fratti semplic
 
 I coefficienti si trovano per confronto dei polinomi o valutando in punti opportuni. Per un fattore quadratico semplice ($m=1$) si completa il quadrato, $s^2+ps+q=(s-a)^2+\omega^2$, e si scrive il numeratore come $B(s-a)+D$. Così i termini diventano $\dfrac{s-a}{(s-a)^2+\omega^2}$ e $\dfrac{\omega}{(s-a)^2+\omega^2}$, che si antitrasformano in $e^{at}\cos\omega t$ ed $e^{at}\sin\omega t$. Per $m\ge2$ i termini con $j\ge2$ si antitrasformano con la convoluzione.
 
-**Esempio 9.8.** Antitrasformare
+:::example{id="9.8"}
+Antitrasformare
 
 $$
 F(s)=\frac{1}{s\,(s^2+2s+2)}.
@@ -406,18 +447,23 @@ f(t)=\frac12-\frac12\,e^{-t}\,(\cos t+\sin t),\qquad t\ge 0.
 $$
 
 Come controllo, $F(s)\sim 1/s^3$ per $s\to\infty$, quindi ci si aspetta $f(0)=f'(0)=0$. Infatti $f(0)=\tfrac12-\tfrac12=0$ e $f'(t)=e^{-t}\sin t$, che vale $0$ in $t=0$.
+:::
 
 **Radice multipla.** Per $F(s)=\dfrac{1}{s^2(s+1)}$ si pone $\dfrac{A}{s}+\dfrac{B}{s^2}+\dfrac{C}{s+1}$. Si ottiene $B=1$, $C=1$, $A=-1$, e quindi $f(t)=t-1+e^{-t}$.
 
-**Errore tipico 9.7.** Con una radice di molteplicità $m$ si scrive un solo fratto $\dfrac{A}{(s-a)^m}$, dimenticando i termini con le potenze più basse. Il sistema allora non ha soluzione. Un altro errore è lasciare al numeratore del fratto quadratico solo una costante, o non completare il quadrato, e poi non riconoscere seno e coseno traslati.
+:::mistake{id="9.7"}
+Con una radice di molteplicità $m$ si scrive un solo fratto $\dfrac{A}{(s-a)^m}$, dimenticando i termini con le potenze più basse. Il sistema allora non ha soluzione. Un altro errore è lasciare al numeratore del fratto quadratico solo una costante, o non completare il quadrato, e poi non riconoscere seno e coseno traslati.
+:::
 
 ### Convoluzione
 
-**Definizione 9.4** (convoluzione). Date $f,g$ continue a tratti su $\lbrack 0,+\infty)$, il loro prodotto di convoluzione è
+:::definition{id="9.4" title="convoluzione"}
+Date $f,g$ continue a tratti su $\lbrack 0,+\infty)$, il loro prodotto di convoluzione è
 
 $$
 (f*g)(t)=\int_0^t f(u)\,g(t-u)\,du,\qquad t\ge0.
 $$
+:::
 
 La convoluzione è commutativa, associativa e distributiva rispetto alla somma. Si ha $f*g=g*f$, come si vede col cambio di variabile $u\mapsto t-u$.
 
@@ -427,15 +473,19 @@ $$\mathcal{L}\lbrack f*g\rbrack (s)=F(s)\,G(s)$$
 
 Vale per $s$ maggiore delle ascisse di convergenza di $f$ e $g$. Il prodotto $F\,G$ si antitrasforma quindi nella convoluzione, non nel prodotto $f\,g$.
 
-**Esempio 9.9.** Antitrasformare $\dfrac{1}{s(s^2+1)}$. Si riconosce $\dfrac1s=\mathcal{L}\lbrack 1\rbrack $ e $\dfrac{1}{s^2+1}=\mathcal{L}\lbrack \sin t\rbrack $, quindi
+:::example{id="9.9"}
+Antitrasformare $\dfrac{1}{s(s^2+1)}$. Si riconosce $\dfrac1s=\mathcal{L}\lbrack 1\rbrack $ e $\dfrac{1}{s^2+1}=\mathcal{L}\lbrack \sin t\rbrack $, quindi
 
 $$
 f(t)=(1*\sin)(t)=\int_0^t \sin(t-u)\,du=\int_0^t\sin w\,dw=1-\cos t.
 $$
 
 Lo stesso risultato si ottiene con i fratti semplici: $\dfrac1{s(s^2+1)}=\dfrac1s-\dfrac{s}{s^2+1}$.
+:::
 
-**Errore tipico 9.8.** Scrivere $\mathcal{L}^{-1}\lbrack FG\rbrack =fg$. Ad esempio $\mathcal{L}^{-1}\!\left[\frac{1}{s}\cdot\frac{1}{s^2+1}\right]$ non è $1\cdot\sin t$. Nell'integrale di convoluzione, poi, l'argomento di $g$ è $t-u$ e gli estremi sono $0$ e $t$, non $0$ e $+\infty$.
+:::mistake{id="9.8"}
+Scrivere $\mathcal{L}^{-1}\lbrack FG\rbrack =fg$. Ad esempio $\mathcal{L}^{-1}\!\left[\frac{1}{s}\cdot\frac{1}{s^2+1}\right]$ non è $1\cdot\sin t$. Nell'integrale di convoluzione, poi, l'argomento di $g$ è $t-u$ e gli estremi sono $0$ e $t$, non $0$ e $+\infty$.
+:::
 
 ### Gradino di Heaviside e traslazioni nel tempo
 
@@ -447,16 +497,20 @@ $$\mathcal{L}^{-1}\!\left[e^{-st_0}F(s)\right]=H(t-t_0)\,f(t-t_0),\qquad t_0>0.$
 
 Quando compare un fattore $e^{-st_0}$, si antitrasforma il resto, si sostituisce $t$ con $t-t_0$ ovunque nell'espressione e si moltiplica per $H(t-t_0)$.
 
-**Esempio 9.10.** Antitrasformare $F(s)=\dfrac{e^{-2s}}{s(s+1)}$. Si scompone $\dfrac{1}{s(s+1)}=\dfrac1s-\dfrac1{s+1}$, che ha antitrasformata $g(t)=1-e^{-t}$. Con $t_0=2$:
+:::example{id="9.10"}
+Antitrasformare $F(s)=\dfrac{e^{-2s}}{s(s+1)}$. Si scompone $\dfrac{1}{s(s+1)}=\dfrac1s-\dfrac1{s+1}$, che ha antitrasformata $g(t)=1-e^{-t}$. Con $t_0=2$:
 
 $$
 f(t)=H(t-2)\left(1-e^{-(t-2)}\right)=\begin{cases}0 & 0\le t<2,\\[2pt] 1-e^{-(t-2)} & t\ge2.\end{cases}
 $$
+:::
 
 :::image{src="assets/f09fb713-antitrasformata-ritardo-grafico.svg" alt="Grafico di f(t) = H(t-2)(1-e^{-(t-2)}) e della funzione non ritardata 1-e^{-t}" caption="Fig. 9.2 — La curva continua è la funzione ritardata: nulla fino a t = 2, poi uguale a 1 - e^{-(t-2)}. La curva tratteggiata è 1 - e^{-t}: la prima è la seconda traslata a destra di 2."}
 :::
 
-**Errore tipico 9.9.** Scrivere $f(t)=H(t-2)\left(1-e^{-t}\right)$, traslando il gradino ma non l'argomento della funzione. Si ottiene una funzione che salta da $0$ a $1-e^{-2}$ in $t=2$, mentre il risultato corretto è continuo e vale $0$ in $t=2$. Occorre sostituire $t-t_0$ in tutta $g$.
+:::mistake{id="9.9"}
+Scrivere $f(t)=H(t-2)\left(1-e^{-t}\right)$, traslando il gradino ma non l'argomento della funzione. Si ottiene una funzione che salta da $0$ a $1-e^{-2}$ in $t=2$, mentre il risultato corretto è continuo e vale $0$ in $t=2$. Occorre sostituire $t-t_0$ in tutta $g$.
+:::
 
 Con più esponenziali, ad esempio $\dfrac{1-e^{-s}}{s^2}$, si antitrasforma termine per termine, ciascuno con il proprio ritardo: $t-H(t-1)(t-1)$. Questo è il modo per trattare i termini noti discontinui nei problemi di Cauchy.
 
@@ -508,7 +562,8 @@ Il procedimento è il seguente.
 
 ### Esempio con termine noto esponenziale
 
-**Esempio 9.11.** Risolviamo
+:::example{id="9.11"}
+Risolviamo
 
 $$
 \begin{cases}
@@ -550,8 +605,11 @@ y(t)=\frac16 e^{-t}+\frac32 e^{t}-\frac23 e^{2t},\qquad t\ge 0 .
 $$
 
 Verifica: $y(0)=\frac16+\frac32-\frac23=1$ e $y'(0)=-\frac16+\frac32-\frac43=0$.
+:::
 
-**Errore tipico 9.10.** Dimenticare i termini dovuti ai dati iniziali, oppure sbagliarne i segni, è l'errore più frequente. Nell'esempio, $\mathcal{L}\lbrack -3y'\rbrack =-3(sY-y_0)$ produce $+3y_0$ e quindi il termine $-3$ in $s-3$ (che compare perché $y_0=1$); chi scrive $-3sY$ senza il contributo di $y_0$ trova una soluzione che non soddisfa $y(0)=1$. Il controllo finale su $y(0)$ e $y'(0)$ richiede pochi secondi ed è la protezione migliore. Un altro errore è applicare la formula $s^2Y-sy_0-y_1$ con $y_0,y_1$ scambiati: $y_0$ moltiplica $s$, $y_1$ no.
+:::mistake{id="9.10"}
+Dimenticare i termini dovuti ai dati iniziali, oppure sbagliarne i segni, è l'errore più frequente. Nell'esempio, $\mathcal{L}\lbrack -3y'\rbrack =-3(sY-y_0)$ produce $+3y_0$ e quindi il termine $-3$ in $s-3$ (che compare perché $y_0=1$); chi scrive $-3sY$ senza il contributo di $y_0$ trova una soluzione che non soddisfa $y(0)=1$. Il controllo finale su $y(0)$ e $y'(0)$ richiede pochi secondi ed è la protezione migliore. Un altro errore è applicare la formula $s^2Y-sy_0-y_1$ con $y_0,y_1$ scambiati: $y_0$ moltiplica $s$, $y_1$ no.
+:::
 
 ### Termini noti discontinui
 
@@ -574,7 +632,8 @@ tH(t-1)=\bigl((t-1)+1\bigr)H(t-1),\qquad
 \mathcal{L}\bigl[tH(t-1)\bigr]=e^{-s}\left(\frac1{s^2}+\frac1s\right).
 $$
 
-**Esempio 9.12.** Un sistema smorzato è forzato da un impulso unitario di durata $1$:
+:::example{id="9.12"}
+Un sistema smorzato è forzato da un impulso unitario di durata $1$:
 
 $$
 \begin{cases}
@@ -615,12 +674,71 @@ Esplicitiamo i due tratti.
 - Per $t\ge 1$: $y(t)=g(t)-g(t-1)=(e-1)e^{-t}+\dfrac{1-e^2}{2}\,e^{-2t}$.
 
 Controlli. Nel primo tratto $y(0)=0$ e $y'(0)=e^{-0}-e^{0}=0$. Nel punto di raccordo il secondo tratto vale $1-e^{-1}+\frac{e^{-2}}{2}-\frac12=\frac12-e^{-1}+\frac12e^{-2}=g(1)$: la soluzione è continua in $t=1$, come deve essere. Anche $y'$ è continua in $t=1$ (infatti $g'(0)=0$, quindi $y'(1^+)=g'(1)$), mentre il salto di $f$ si riflette in un salto di $y''$.
+:::
 
 :::image{src="assets/25a729d0-laplace-impulso-risposta.svg" alt="Grafico della risposta y(t) a un impulso rettangolare e del termine noto f(t)" caption="Fig. 9.3 — La risposta y(t) (continua) cresce durante l'impulso f(t) (tratteggiata, uguale a 1 per 0 ≤ t < 1), poi continua a crescere fino al massimo in t = ln(e+1) ≈ 1,31 e decade a zero: nel punto di raccordo t = 1 la curva non ha punti angolosi, perché y e y' sono continue; il salto di f compare solo in y''."}
 :::
 
-**Errore tipico 9.11.** Antitrasformare $e^{-s}G(s)$ scrivendo semplicemente $g(t)$, oppure $H(t-1)g(t)$, trascurando il ritardo nell'argomento. La risposta corretta è $H(t-1)\,g(t-1)$: la soluzione "parte" all'istante $1$ come se il tempo fosse ricominciato da $0$. Un indizio che qualcosa non va: se $y$ ottenuta non è continua nel punto di raccordo, mentre $y$ e $y'$ devono esserlo per un'equazione del secondo ordine con $f$ limitata, il ritardo è stato sbagliato. Un secondo errore è scrivere il termine noto a tratti senza gradino, per esempio $f(t)=1$ per $t<1$ e poi "dimenticarsi" di annullarlo: occorre sempre $1-H(t-1)$, non $1$.
+:::mistake{id="9.11"}
+Antitrasformare $e^{-s}G(s)$ scrivendo semplicemente $g(t)$, oppure $H(t-1)g(t)$, trascurando il ritardo nell'argomento. La risposta corretta è $H(t-1)\,g(t-1)$: la soluzione "parte" all'istante $1$ come se il tempo fosse ricominciato da $0$. Un indizio che qualcosa non va: se $y$ ottenuta non è continua nel punto di raccordo, mentre $y$ e $y'$ devono esserlo per un'equazione del secondo ordine con $f$ limitata, il ritardo è stato sbagliato. Un secondo errore è scrivere il termine noto a tratti senza gradino, per esempio $f(t)=1$ per $t<1$ e poi "dimenticarsi" di annullarlo: occorre sempre $1-H(t-1)$, non $1$.
+:::
 
 ### Quando conviene il metodo
 
 La trasformata di Laplace è preferibile alla somiglianza in tre situazioni: i dati iniziali sono assegnati in $t_0=0$ e vanno inglobati subito; il termine noto è a tratti o è una somma di molte componenti; interessa la sola soluzione per $t\ge 0$. Per l'equazione omogenea o con termini noti semplici, la ricerca dell'integrale generale con il polinomio caratteristico è in genere altrettanto rapida e dà l'integrale generale, non solo la soluzione di un problema di Cauchy.
+
+## p7 | Come viene chiesto all'esame
+
+Questo capitolo è chiesto spesso all'esame, e il tipo di esercizio più frequente è un quesito a risposta chiusa da 3 punti su trasformata o antitrasformata di Laplace. Il quesito ha quattro alternative e non si può usare né calcolatrice né formulario. Lo stesso lavoro algebrico serve anche per risolvere un problema di Cauchy con Laplace, come richiede l'esercizio a risposta aperta da 9 punti.
+
+### Trasformata di Laplace di una funzione data
+
+**Cosa chiede l'esame.** Viene data una funzione elementare moltiplicata per costanti ed esponenziali, per esempio $\frac{1}{3}e^{2t}\sin(3t)$, e si chiede di scegliere tra quattro espressioni la sua trasformata $F(s)$. Le alternative differiscono per il segno dello spostamento ($s-2$ oppure $s+2$) e per il fattore moltiplicativo davanti alla frazione.
+
+**Metodo.**
+
+1. Riconosci i blocchi della funzione: costante moltiplicativa, esponenziale $e^{at}$, funzione di base ($\sin\omega t$, $\cos\omega t$, $t^n$). Le regole sono nella sezione [Trasformata di Laplace: definizione e proprietà](ref:chapter/9#p4).
+2. Scrivi la trasformata della sola funzione di base con {{formula:9.6}}: per $\sin\omega t$ si ottiene $\frac{\omega}{s^2+\omega^2}$.
+3. Applica la traslazione in s con {{formula:9.7}}: moltiplicare per $e^{at}$ sostituisce $s$ con $s-a$ ovunque compaia.
+4. Riporta in fondo le costanti moltiplicative, sfruttando la linearità.
+5. Confronta il risultato con le alternative. Se non coincide con nessuna, controlla soprattutto il segno dello spostamento e il numeratore.
+
+**Errori tipici.**
+
+- Scambiare il segno della traslazione: $e^{2t}$ dà $s-2$, non $s+2$.
+- Dimenticare il numeratore $\omega$ nella trasformata del seno e scrivere $\frac{1}{s^2+\omega^2}$.
+- Perdere la costante davanti alla funzione, oppure moltiplicarla due volte, per esempio mettendo un fattore $\frac{1}{3}$ aggiuntivo quando il $3$ del numeratore l'ha già compensato.
+- Traslare solo il termine $s^2$ del denominatore e non l'intera variabile $s$.
+
+**Esempi.**
+
+- Appello 2, esercizio 1: si chiede la trasformata di $\frac{1}{3}e^{2t}\sin(3t)$. Il seno dà $\frac{3}{s^2+9}$, la traslazione lo trasforma in $\frac{3}{(s-2)^2+9}$ e il fattore $\frac{1}{3}$ lo riduce a $\frac{1}{(s-2)^2+9}$, che è l'alternativa [A].
+
+### Antitrasformata di una funzione razionale
+
+**Cosa chiede l'esame.** Data una funzione razionale come $F(s)=\frac{3s^3-s^2-4}{s^4+4s^2}$, si chiede di individuare tra quattro funzioni del tempo quella che ha $F$ come trasformata. Il denominatore contiene di solito un fattore $s^2$ (radice doppia in zero) e un fattore quadratico irriducibile; le alternative differiscono per seno o coseno e per il segno dei termini.
+
+**Metodo.**
+
+**Metodo.**
+
+1. Fattorizza il denominatore, mettendo in evidenza i fattori comuni: $s^4+4s^2=s^2(s^2+4)$. Verifica che il grado del numeratore sia minore di quello del denominatore.
+2. Imposta la scomposizione in fratti semplici, come spiegato in [Antitrasformata e convoluzione](ref:chapter/9#p5): un termine $\frac{A}{s}+\frac{B}{s^2}$ per la radice doppia e $\frac{Cs+D}{s^2+4}$ per il fattore quadratico.
+3. Riduci allo stesso denominatore e confronta i coefficienti delle potenze di $s$ per ricavare $A,B,C,D$.
+4. Antitrasforma termine a termine con le trasformate elementari ({{formula:9.5}} e {{formula:9.6}}): $\frac{1}{s^2}$ corrisponde a $t$, $\frac{s}{s^2+4}$ a $\cos 2t$ e $\frac{2}{s^2+4}$ a $\sin 2t$.
+5. Come controllo veloce, confronta con le alternative il comportamento per $t=0$: vale $\lim_{s\to+\infty}sF(s)=f(0)$, quindi il limite di $sF(s)$ fissa il valore iniziale. Con questo si escludono spesso due alternative senza fare altri conti.
+
+**Errori tipici.**
+
+- Dimenticare il termine $\frac{A}{s}$ quando c'è un fattore $s^2$ e impostare solo $\frac{B}{s^2}$.
+- Confondere $\frac{s}{s^2+4}$ (coseno) con $\frac{2}{s^2+4}$ (seno); nel secondo caso va ricostruito il numeratore $\omega=2$.
+- Sbagliare il segno di un coefficiente nel sistema, in particolare per il termine noto del numeratore ($-4$).
+- Antitrasformare $\frac{1}{s^2}$ come costante $1$ invece che come $t$.
+
+**Esempi.**
+
+- Appello 1, esercizio 1: si chiede l'antitrasformata di $\frac{3s^3-s^2-4}{s^4+4s^2}$. Dalla scomposizione si trova $A=0$, $B=-1$, $C=3$, $D=0$, cioè $F(s)=-\frac{1}{s^2}+\frac{3s}{s^2+4}$, che dà $-t+3\cos(2t)$, alternativa [A].
+
+### Come prepararsi
+
+Nei quesiti a risposta chiusa conta il metodo più che la singola funzione. Cambiano la funzione di base, la costante, il segno dello spostamento o la molteplicità delle radici, mentre i passaggi restano gli stessi. Esercitati a svolgere i conti a mano e a controllare il risultato con un test rapido, come il valore in $t=0$, perché una risposta sbagliata costa $-1$ punto e senza strumenti di calcolo un errore di segno è facile. Conviene anche saper scrivere a memoria le trasformate elementari e le regole di traslazione, che si usano in ogni quesito di questo capitolo. Per i problemi di Cauchy con termine noto discontinuo, che compaiono nell'esercizio aperto, rivedi [Problemi di Cauchy con la trasformata di Laplace](ref:chapter/9#p6).

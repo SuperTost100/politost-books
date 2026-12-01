@@ -137,7 +137,8 @@ e passando al limite, usando {{formula:6.6}} e la continuità del coseno, si ott
 
 I limiti notevoli sono quasi sempre scritti con una variabile che tende a $0$ (o, nel caso esponenziale, anche a $\pm\infty$). Quando l'argomento della funzione non è esattamente $x$ ma una funzione $\varphi(x)$ infinitesima nello stesso punto, si introduce la nuova variabile $t = \varphi(x)$ e si applica il teorema sul cambio di variabile enunciato in apertura, verificando che $\varphi(x) \to 0$ (o $\to \pm\infty$, secondo il caso) quando $x \to x_0$.
 
-**Esempio 6.1.** Calcoliamo
+:::example{id="6.1"}
+Calcoliamo
 
 $$\lim_{x\to 0} \frac{e^{2x}-1}{\sin(3x)}.$$
 
@@ -152,8 +153,10 @@ $$\lim_{x\to 0} \frac{e^{2x}-1}{2x} = \lim_{t\to 0}\frac{e^t - 1}{t} = 1, \qquad
 per {{formula:6.4}} e per {{formula:6.6}} (nella forma reciproca). Quindi
 
 $$\lim_{x\to 0} \frac{e^{2x}-1}{\sin(3x)} = 1 \cdot 1 \cdot \frac{2}{3} = \frac{2}{3}.$$
+:::
 
-**Esempio 6.2.** Calcoliamo
+:::example{id="6.2"}
+Calcoliamo
 
 $$\lim_{x\to+\infty} \left(\frac{x+2}{x}\right)^{3x} = \lim_{x\to+\infty} \left(1+\frac{2}{x}\right)^{3x}.$$
 
@@ -162,6 +165,7 @@ Poniamo $t = \frac{x}{2}$, cosicché $x = 2t$ e $t\to+\infty$ quando $x\to+\inft
 $$\left(1+\frac{1}{t}\right)^{6t} = \left[\left(1+\frac{1}{t}\right)^{t}\right]^{6} \longrightarrow e^{6}$$
 
 per {{formula:6.1}} e la continuità della funzione potenza. Il limite richiesto vale dunque $e^6$.
+:::
 
 ### Errore tipico
 
@@ -187,13 +191,15 @@ $$
 
 ### Ordini e parte principale
 
-**Definizione 6.1 (ordine relativo).** Siano $f, g$ entrambe infinitesime (oppure entrambe infinite) per $x \to x_0$. Diciamo che:
+:::definition{id="6.1" title="ordine relativo"}
+Siano $f, g$ entrambe infinitesime (oppure entrambe infinite) per $x \to x_0$. Diciamo che:
 
 - $f$ è un infinitesimo di **ordine superiore** rispetto a $g$ se $f, g$ sono infinitesime per $x\to x_0$ e $\displaystyle \lim_{x\to x_0} \frac{f(x)}{g(x)} = 0$; equivalentemente, $g$ è di **ordine inferiore** rispetto a $f$;
 - $f$ è un infinito di **ordine inferiore** rispetto a $g$ se $f, g$ sono infinite per $x\to x_0$ e $\displaystyle \lim_{x\to x_0} \frac{f(x)}{g(x)} = 0$; equivalentemente, $g$ è di **ordine superiore** rispetto a $f$;
 - $f$ e $g$ hanno lo **stesso ordine** se $\displaystyle \lim_{x\to x_0} \frac{f(x)}{g(x)} = l \in \mathbb{R} \setminus \{0\}$;
 - in particolare, se $l = 1$, diciamo che $f$ e $g$ sono **asintoticamente equivalenti** e scriviamo $f \sim g$ per $x \to x_0$;
 - se il rapporto $f/g$ tende a $\pm\infty$, allora equivalentemente $g/f \to 0$ e le due funzioni restano confrontabili, con $g$ di ordine inferiore o superiore rispetto a $f$ secondo i casi appena descritti; soltanto se né $f/g$ né $g/f$ ammettono limite, $f$ e $g$ si dicono **non confrontabili**.
+:::
 
 Il caso in cui il rapporto tende a $0$ si codifica con il **simbolo di Landau** "o piccolo": scriviamo
 
@@ -209,13 +215,15 @@ f = o(g), \ x\to x_0 \quad \Longleftrightarrow \quad \lim_{x\to x_0} \frac{f(x)}
 $$
 :::
 
-**Esempio 6.3.** Siano $p(x) = x^2$ e $q(x) = x^{10}$ per $x \to 0$. Entrambe tendono a $0$, dunque sono infinitesime. Calcoliamo
+:::example{id="6.3"}
+Siano $p(x) = x^2$ e $q(x) = x^{10}$ per $x \to 0$. Entrambe tendono a $0$, dunque sono infinitesime. Calcoliamo
 
 $$
 \lim_{x\to 0} \frac{q(x)}{p(x)} = \lim_{x\to 0} \frac{x^{10}}{x^2} = \lim_{x\to 0} x^8 = 0.
 $$
 
 "Vince" il denominatore $p(x)$: la funzione $q(x) = x^{10}$ tende a $0$ più velocemente, quindi è un infinitesimo di ordine superiore rispetto a $p(x)$, e scriviamo $q(x) = o(p(x))$ per $x \to 0$. Per $x \to +\infty$, invece, le stesse due funzioni sono infinite e la gerarchia si inverte: $\displaystyle \lim_{x\to+\infty}\frac{p(x)}{q(x)} = \lim_{x\to+\infty}\frac{1}{x^8} = 0$, quindi $p(x) = o(q(x))$, cioè $x^2$ è un infinito di ordine inferiore rispetto a $x^{10}$.
+:::
 
 :::image{src="assets/30e1b09e-confronto-infinitesimi.svg" alt="Grafici di x^2 e x^10 vicino a zero, con x^10 che si avvicina a zero più rapidamente" caption="Fig. 6.2 — Confronto tra gli infinitesimi x² e x¹⁰ per x→0: x¹⁰ si annulla più rapidamente, quindi x¹⁰ = o(x²)."}
 :::
@@ -228,7 +236,8 @@ Per dare un significato *numerico* preciso all'ordine di infinitesimo o di infin
 
 In sintesi, il campione positivo $|x-x_0|$ (o $|x|$) è sempre utilizzabile, qualunque sia l'esponente reale $\alpha$ scelto, mentre il campione con segno $x-x_0$ (o $x$) si può usare soltanto quando la potenza $\varphi^\alpha$ resta ben definita su entrambi i lati di $x_0$. Non è invece richiesto che il campione abbia lo stesso segno di $f$: nella definizione di ordine e parte principale il coefficiente $l$ può essere negativo, l'unica condizione è che sia diverso da zero.
 
-**Definizione 6.2 (ordine e parte principale).** Sia $f$ infinitesima (o infinita) per $x \to c$, e sia $\varphi$ l'infinitesimo (o infinito) campione in $c$. Se esiste $\alpha > 0$ tale che
+:::definition{id="6.2" title="ordine e parte principale"}
+Sia $f$ infinitesima (o infinita) per $x \to c$, e sia $\varphi$ l'infinitesimo (o infinito) campione in $c$. Se esiste $\alpha > 0$ tale che
 
 $$
 \lim_{x\to c} \frac{f(x)}{\varphi(x)^\alpha} = l \in \mathbb{R}\setminus\{0\},
@@ -241,6 +250,7 @@ p(x) = l\,\varphi(x)^\alpha
 $$
 
 si dice **parte principale** di $f$ in $c$ rispetto a $\varphi$. Per costruzione $f \sim p$ per $x \to c$, cioè in un intorno sufficientemente piccolo di $c$ la parte principale descrive il comportamento di $f$ con la stessa precisione di $f$ stessa.
+:::
 
 :::formula{id="6.10" label="Ordine e parte principale rispetto al campione"}
 $$
@@ -252,23 +262,29 @@ $$
 
 In pratica, per determinare ordine e parte principale di $f$ si parte proprio da questo limite e si cerca il valore di $\alpha$ che lo rende finito e non nullo; una volta trovato $\alpha$, la parte principale si scrive esplicitamente sostituendo $l$ e $\varphi^\alpha$ nella definizione.
 
-**Esempio 6.4.** Determiniamo ordine e parte principale di $f(x) = \sin x$ per $x \to 0$. L'infinitesimo campione per $x_0 = 0$ è $\varphi(x) = x$. Usando il limite notevole fondamentale $\lim_{x\to 0} \frac{\sin x}{x} = 1$, prendiamo $\alpha = 1$:
+:::example{id="6.4"}
+Determiniamo ordine e parte principale di $f(x) = \sin x$ per $x \to 0$. L'infinitesimo campione per $x_0 = 0$ è $\varphi(x) = x$. Usando il limite notevole fondamentale $\lim_{x\to 0} \frac{\sin x}{x} = 1$, prendiamo $\alpha = 1$:
 
 $$
 \lim_{x\to 0} \frac{\sin x}{x} = 1 \neq 0,
 $$
 
 quindi $\sin x$ ha ordine $1$ rispetto a $x$, con parte principale $p(x) = x$, cioè $\sin x \sim x$ per $x \to 0$.
+:::
 
-**Esempio 6.5.** Determiniamo ordine e parte principale di $f(x) = 1 - \cos x$ per $x \to 0$. Proviamo con $\alpha = 2$, usando il limite notevole
+:::example{id="6.5"}
+Determiniamo ordine e parte principale di $f(x) = 1 - \cos x$ per $x \to 0$. Proviamo con $\alpha = 2$, usando il limite notevole
 
 $$
 \lim_{x\to 0} \frac{1-\cos x}{x^2} = \frac{1}{2} \neq 0,
 $$
 
 quindi $1-\cos x$ ha ordine $2$ rispetto a $x$, con parte principale $p(x) = \dfrac{1}{2}x^2$, cioè $1 - \cos x \sim \dfrac{1}{2}x^2$ per $x \to 0$.
+:::
 
-**Errore tipico 6.1.** Molti studenti scrivono $f = o(g)$ e $g = o(f)$ indifferentemente, confondendo la direzione del simbolo. Ricorda che $f = o(g)$ significa che $f$ è *trascurabile* rispetto a $g$, cioè nel rapporto $\frac{f}{g}$ il numeratore sparisce: il termine "piccolo" si riferisce a $f$, che scompare rispetto a $g$. Un secondo errore frequente è usare il campione con segno $\varphi(x) = x - x_0$ (o $\varphi(x) = x$) anche quando l'esponente $\alpha$ scelto non è intero: in tal caso $\varphi(x)^\alpha$ può semplicemente non essere definita per i valori di $\varphi$ negativi, e il limite del rapporto perde significato a monte, indipendentemente dal segno di $f$. In questi casi occorre passare al campione positivo $|x-x_0|$ (o $|x|$), che resta definito per qualunque esponente reale.
+:::mistake{id="6.1"}
+Molti studenti scrivono $f = o(g)$ e $g = o(f)$ indifferentemente, confondendo la direzione del simbolo. Ricorda che $f = o(g)$ significa che $f$ è *trascurabile* rispetto a $g$, cioè nel rapporto $\frac{f}{g}$ il numeratore sparisce: il termine "piccolo" si riferisce a $f$, che scompare rispetto a $g$. Un secondo errore frequente è usare il campione con segno $\varphi(x) = x - x_0$ (o $\varphi(x) = x$) anche quando l'esponente $\alpha$ scelto non è intero: in tal caso $\varphi(x)^\alpha$ può semplicemente non essere definita per i valori di $\varphi$ negativi, e il limite del rapporto perde significato a monte, indipendentemente dal segno di $f$. In questi casi occorre passare al campione positivo $|x-x_0|$ (o $|x|$), che resta definito per qualunque esponente reale.
+:::
 
 ### Gerarchie degli infiniti
 
@@ -292,7 +308,8 @@ $$
 
 In termini di simboli di Landau, la gerarchia si legge, per esempio, come $(\log x)^{100} = o(x^{0{,}01})$ oppure $x^{1000} = o(2^x)$: una qualunque potenza del logaritmo è sempre trascurabile rispetto a una qualunque potenza positiva di $x$ (per quanto piccolo sia l'esponente), ogni potenza di $x$ è trascurabile rispetto a ogni esponenziale $c^x$ con base $c>1$ (per quanto grande sia l'esponente), e così via salendo nella catena fino al fattoriale e alla funzione $x^x$. Questa gerarchia resta valida anche sommando più termini dello stesso "livello", purché i termini dominanti non si cancellino a vicenda: ad esempio $x^3 + x^2$ ha ancora ordine inferiore rispetto a $2^x$. Per i prodotti, invece, l'affermazione non è in generale corretta, e la funzione ottenuta va confrontata di nuovo con gli altri livelli della gerarchia: ad esempio $(n!)^2$ cresce più rapidamente di $n^n$, pur essendo $n!$ di ordine inferiore a $n^n$, quindi moltiplicare due termini del livello fattoriale può far "salire" la funzione oltre il livello successivo della gerarchia.
 
-**Esempio 6.6.** Studiamo $\displaystyle\lim_{x\to+\infty} \frac{e^x + x}{e^{2x} + \log x}$. Confrontando i singoli addendi con la gerarchia degli infiniti, osserviamo che
+:::example{id="6.6"}
+Studiamo $\displaystyle\lim_{x\to+\infty} \frac{e^x + x}{e^{2x} + \log x}$. Confrontando i singoli addendi con la gerarchia degli infiniti, osserviamo che
 
 $$
 \lim_{x\to+\infty} \frac{x}{e^x} = 0 \implies x = o(e^x), \qquad
@@ -305,9 +322,13 @@ $$
 \lim_{x\to+\infty} \frac{e^x + x}{e^{2x} + \log x} = \lim_{x\to+\infty} \frac{e^x}{e^{2x}} = \lim_{x\to+\infty} \frac{1}{e^x} = 0.
 $$
 
+:::
+
 Questo esempio mostra perché conoscere bene gli ordini di infinito (e la gerarchia che li confronta) è così importante negli esercizi d'esame: individuare rapidamente la parte principale di numeratore e denominatore permette di trasformare un limite apparentemente complicato in uno immediato.
 
-**Errore tipico 6.2.** Un errore comune è applicare la gerarchia degli infiniti anche a fattori con segno variabile senza verificare le ipotesi, oppure confrontare direttamente $x^q$ con $c^x$ senza controllare che $c > 1$: se $0 < c < 1$, infatti, $c^x$ è infinitesimo (non infinito) per $x \to +\infty$, e il confronto non ha senso nei termini della gerarchia sopra scritta. È bene inoltre ricordare che la gerarchia riguarda il comportamento per $x \to +\infty$: per $x \to 0^+$ il logaritmo $\log x$ tende a $-\infty$ più lentamente di qualunque potenza negativa di $x$, e le relazioni di ordine vanno ridiscusse separatamente.
+:::mistake{id="6.2"}
+Un errore comune è applicare la gerarchia degli infiniti anche a fattori con segno variabile senza verificare le ipotesi, oppure confrontare direttamente $x^q$ con $c^x$ senza controllare che $c > 1$: se $0 < c < 1$, infatti, $c^x$ è infinitesimo (non infinito) per $x \to +\infty$, e il confronto non ha senso nei termini della gerarchia sopra scritta. È bene inoltre ricordare che la gerarchia riguarda il comportamento per $x \to +\infty$: per $x \to 0^+$ il logaritmo $\log x$ tende a $-\infty$ più lentamente di qualunque potenza negativa di $x$, e le relazioni di ordine vanno ridiscusse separatamente.
+:::
 
 ## p4 | Principio di sostituzione e calcolo dei limiti
 
@@ -315,7 +336,7 @@ Nella sezione precedente abbiamo imparato a confrontare infiniti e infinitesimi 
 
 ### Il principio di eliminazione dei termini trascurabili
 
-**Teorema 6.1 (Principio di eliminazione dei termini trascurabili, P.E.T.T.)**
+:::theorem{id="6.1" title="Principio di eliminazione dei termini trascurabili, P.E.T.T."}
 Siano $f, g : A \to \mathbb{R}$ e $h_1, h_2 : A \to \mathbb{R}$, con $A \subseteq \mathbb{R}$, e sia $x_0$ un punto di accumulazione di $A$ (eventualmente $x_0 = \pm\infty$). Supponiamo che $f(x) \neq 0$ e $g(x) \neq 0$ per ogni $x \in A$ sufficientemente vicino a $x_0$, escluso $x_0$. Se $h_1(x) = o(f(x))$ e $h_2(x) = o(g(x))$ per $x \to x_0$, allora
 
 :::formula{id="6.12" label="Principio di eliminazione dei termini trascurabili"}
@@ -323,6 +344,7 @@ $$\lim_{x\to x_0} \frac{f(x) + h_1(x)}{g(x) + h_2(x)} = \lim_{x\to x_0} \frac{f(
 :::
 
 purché il secondo membro esista in $\mathbb{R}^*$.
+:::
 
 L'idea geometrica è semplice: raccogliendo $f(x)$ al numeratore e $g(x)$ al denominatore si ottiene
 
@@ -352,7 +374,8 @@ Il principio di eliminazione dei termini trascurabili ha permesso di passare da 
 
 Il principio appena visto vale per **rapporti** (e, come conseguenza, per prodotti e quozienti), ma **non si estende automaticamente a una somma o a una differenza che si trovi isolatamente** al numeratore o al denominatore, quando i termini che la compongono tendono a cancellarsi. Questo è l'errore più comune nell'uso degli asintotici.
 
-**Errore tipico 6.3.** Si vuole calcolare
+:::mistake{id="6.3"}
+Si vuole calcolare
 
 $$\lim_{x\to 0} \frac{\sin x - x}{x^3}.$$
 
@@ -369,6 +392,7 @@ e quando si sostituisce in una differenza come $\sin x - x$ il termine principal
 $$\sin x - x = \big(x + o(x)\big) - x = o(x).$$
 
 Il limite diventa quindi $\lim_{x\to 0} \frac{o(x)}{x^3}$, un'espressione che **non è determinata** finché non si conosce esattamente il resto: il simbolo $o(x)$ nasconde infiniti comportamenti diversi, e in questo caso specifico il resto vale $-\frac{x^3}{6} + o(x^3)$, da cui il vero limite $-\frac{1}{6}$.
+:::
 
 **Regola pratica.** La condizione corretta che governa la sostituzione di un termine con il suo asintotico in una somma algebrica è quantitativa, non un semplice divieto legato all'apparenza della cancellazione. Se $f(x) \sim f_1(x)$ per $x \to x_0$, si ha
 
@@ -401,131 +425,116 @@ In sintesi, il principio di eliminazione dei termini trascurabili è uno strumen
 
 ## p5 | Come viene chiesto all'esame
 
-Il capitolo è comparso in 38 delle 83 sessioni d'esame passate. Il tipo di esercizio più frequente è il calcolo dei limiti agli estremi del dominio e degli asintoti all'interno dello studio di funzione, che è sempre l'esercizio 1 dello scritto. Gli altri esercizi sono domande di teoria su $o$ piccolo, ordine e parte principale, e verifiche vero/falso con controesempio. In alcune sessioni compaiono anche confronti asintotici negli integrali impropri.
+Questo capitolo è chiesto spesso all'esame. Compare soprattutto dentro l'Esercizio 1 dello scritto, lo studio di funzione da 8 o 9 punti, dove i limiti notevoli e il confronto asintotico servono per i limiti agli estremi, gli asintoti e i prolungamenti per continuità. Compare anche nell'Esercizio 2, di taglio più teorico (5 o 6 punti), con definizioni di ordine, parte principale e o piccolo, affermazioni da dichiarare vere o false e limiti da calcolare con i teoremi di confronto. Le stesse idee tornano nelle domande a risposta multipla del test al calcolatore.
 
-### Tipo 1: limiti, asintoti e prolungamenti nello studio di funzione
+### Limiti agli estremi e asintoti in uno studio di funzione
 
-È il tipo più frequente. Il punto (a) dell'esercizio 1 chiede quasi sempre dominio, limiti agli estremi del dominio ed eventuali asintoti. In alcune sessioni chiede anche le simmetrie. I limiti agli estremi sono il pezzo in cui entra questo capitolo.
+**Cosa chiede l'esame.** Il punto (a) dell'Esercizio 1 chiede dominio, limiti agli estremi e asintoti di una funzione che combina logaritmi, esponenziali, radici, valori assoluti e arcotangenti. Spesso le forme indeterminate sono nascoste: $\infty-\infty$ con logaritmi, $0\cdot\infty$ in $x\log|x|$, potenze del tipo $|x|^{|x|}$. A volte si chiede di dimostrare che $f$ si prolunga per continuità in un punto, oppure di trovare la parte principale all'infinito rispetto al campione $x$.
 
-Metodo:
+**Metodo.**
 
-1. Scrivere il dominio e individuare ogni punto in cui si deve calcolare un limite: gli estremi finiti esclusi dal dominio, gli estremi infiniti, i punti in cui compaiono valori assoluti o logaritmi.
-2. Sostituire il punto nell'espressione e riconoscere la forma. Se non è indeterminata, il limite si legge con l'[algebra dei limiti](ref:chapter/4#p6).
-3. Se la forma è indeterminata, cercare un cambio di variabile che riporti a un limite notevole (vedi [Limiti notevoli](ref:chapter/6#p2)). Per esempio si pone $t = \frac{1}{x}$ oppure $t = e^x - 1$ e si usano i limiti notevoli {{formula:6.3}} e {{formula:6.4}}.
-4. Nelle somme tra infiniti, individuare il termine dominante con la gerarchia degli infiniti {{formula:6.11}} e applicare il [principio di eliminazione dei termini trascurabili](ref:chapter/6#p4).
-5. Per un asintoto obliquo per $x\to\pm\infty$, calcolare $m=\lim_{x\to\pm\infty}\frac{f(x)}{x}$ e poi $q=\lim_{x\to\pm\infty}\big(f(x)-mx\big)$. Per $q$ serve spesso la parte principale: vedi [(8.7)](ref:formula/8.7).
-6. Se il punto escluso dal dominio dà un limite finito, la funzione si prolunga per continuità. Se compare un parametro $k$, si impone $k=\lim f$.
+1. Si determina il dominio e si individuano gli estremi in cui calcolare i limiti, compresi i punti di esclusione isolati e gli estremi all'infinito ([Studio di funzione completo](ref:chapter/8#p4)).
+2. Si calcola ogni limite con l'algebra dei limiti, riconoscendo le forme indeterminate ([Algebra dei limiti e forme indeterminate](ref:chapter/4#p6)).
+3. Se la forma è indeterminata, si porta il limite a un limite notevole con un cambio di variabile, per esempio $t=1/x$ oppure $t=x-x_0$ ([Limiti notevoli](ref:chapter/6#p2)).
+4. In alternativa si sostituiscono gli asintotici ai fattori e si eliminano i termini trascurabili nelle somme, applicando {{formula:6.12}} ([Principio di sostituzione e calcolo dei limiti](ref:chapter/6#p4)).
+5. Per confrontare termini che divergono a velocità diverse si usa la gerarchia degli infiniti, in particolare $\log x \ll x^\alpha \ll e^x$ ([Infiniti e infinitesimi](ref:chapter/6#p3)).
+6. Con i limiti ottenuti si scrivono gli asintoti verticali, orizzontali e obliqui. Per l'asintoto obliquo si calcolano $m=\lim f(x)/x$ e poi $q=\lim (f(x)-mx)$.
+7. Se serve il prolungamento per continuità, si calcola il limite nel punto escluso e lo si assegna come valore ([Funzioni continue](ref:chapter/5#p2)).
 
-Errori tipici:
+**Errori tipici.**
 
-- Sostituire un asintotico dentro una somma o una differenza. Si ottiene $0$ al posto del limite vero, perché i termini principali si cancellano: sono necessari gli sviluppi successivi.
-- Dimenticare che $|x|$, $\sqrt[3]{\cdot}$ e $|x|^{|x|}$ vanno trattati separatamente per $x\to+\infty$ e $x\to-\infty$, oppure a destra e a sinistra del punto.
-- Scrivere $0^0$, $\infty^0$ o $1^\infty$ come se fossero un valore. Vanno riscritte come $e^{g\log f}$ e si studia l'esponente.
-- Calcolare solo il limite per $x\to+\infty$ e dimenticare quello per $x\to-\infty$, e quindi un secondo asintoto.
+- Sostituire un asintotico dentro una somma o una differenza e perdere così il termine che sopravvive dopo la cancellazione (ad esempio in $f(x)-x$ con $f(x)\sim x$).
+- Dimenticare il valore assoluto nei logaritmi e nelle radici, e quindi studiare un solo ramo della funzione quando i limiti a $+\infty$ e a $-\infty$ sono diversi.
+- Usare un limite notevole senza che l'argomento tenda a zero: $\sin t/t\to1$ vale solo per $t\to0$.
+- Scrivere un asintoto obliquo dopo aver calcolato $m$ ma senza verificare che $q$ sia finito.
+- Dichiarare un asintoto verticale senza controllare il limite da entrambi i lati del punto.
 
-Esempi:
+**Esempi.**
 
-- Esame del 25 gennaio 2024 (turno 2), esercizio 1: la funzione è $|x+2|^{|x+2|}$, con valore $1$ in $x=-2$. Nel punto $-2$ la forma è $0^0$: si scrive $e^{|x+2|\log|x+2|}$ e si usa il limite notevole $y\log y\to 0$ per $y\to 0^+$.
-- Esame del 9 settembre 2021, esercizio 1: la funzione contiene un fattore $\sqrt[3]{1-e^{-x}}$. I limiti agli estremi si ottengono con la gerarchia esponenziale e con $1-e^{-x}\sim x$ per $x\to 0$.
-- Esame del 13 giugno 2025 (turno U, versioni 1-4), esercizio 1: la funzione è $\pm x\sqrt[3]{(\log|2x|)^2}$, o la stessa con $|x|$. Servono le simmetrie e il confronto tra $x$ e una potenza di $\log$, per cui si usa la gerarchia degli infiniti. I limiti in $0$ e a $\pm\infty$ vanno distinti.
-- Esame del 7 febbraio 2025 (turno 1, versioni 1-4), esercizio 1: la funzione contiene $\arctan\frac{1}{x|x|}$ e $\frac14\log(1+x^4)$ con segni diversi nelle varie versioni. I limiti a $0^\pm$ e a $\pm\infty$ si ottengono con la continuità dell'arcotangente e con $\log(1+x^4)\sim 4\log|x|$.
-- Esame del 10 febbraio 2016 (primo turno), esercizio 1, ed Esame del 9 settembre 2015, esercizio 1: chiedono di dimostrare che $f$ si prolunga per continuità in un punto, rispettivamente $x=0$ e $x=3$. Si calcola il limite nel punto con un cambio di variabile e si controlla che sia finito.
-- Esame del 30 gennaio 2019 (secondo turno), esercizio 1: il valore di $k$ che rende $f$ continua si trova imponendo che sia uguale al limite per $x\to 0$.
+- Esame del 13 giugno 2025, esercizio 1: la funzione contiene $x\sqrt[3]{(\log|x|)^2}$; i limiti agli estremi e in $0$ si ottengono con la gerarchia degli infiniti e con $x^\alpha\log^\beta|x|\to0$, mentre la simmetria dispari permette di studiare un solo ramo.
+- Esame del 7 febbraio 2025, esercizio 1: la funzione unisce $\arctan\frac{1}{x|x|}$ e $\frac14\log(1+x^4)$; i limiti all'infinito e in $0^\pm$ si calcolano con $\arctan t\to\pm\pi/2$ per $t\to\pm\infty$ e con $\log(1+x^4)\sim x^4$ vicino a zero. Per gli asintoti obliqui si usa il confronto con $\log x$.
+- Esame del 25 gennaio 2024, esercizio 2... (si veda) Esame del 25 gennaio 2024, turno 2, esercizio 1: la funzione $|x+2|^{|x+2|}$ si riscrive come $e^{|x+2|\log|x+2|}$, e il limite in $-2$ segue da $t\log t\to0$ per $t\to0^+$.
+- Esame del 15 giugno 2015, esercizio 1: la funzione $x\,e^{1/\log 2x}$ richiede limiti ai bordi del dominio con cambio di variabile $t=1/\log 2x$ e poi il prolungamento continuo.
 
-Per le fasi successive dello studio di funzione (continuità, derivabilità, monotonia) rimandiamo a [Studio di funzione completo](ref:chapter/8#p4) e a [Punti di non derivabilità](ref:chapter/7#p3).
+### Ordine di infinitesimo, ordine di infinito e parte principale
 
-### Tipo 2: definizioni e teoria su ordine, parte principale, $\sim$ e $o$
+**Cosa chiede l'esame.** Si assegna una funzione, spesso con esponenziali, coseni e radici, e si chiede ordine e parte principale per $x\to0$ rispetto al campione $x$, oppure per $x\to+\infty$ rispetto a $x$. Capita anche la parte principale all'infinito di una funzione irrazionale come $x^2\sqrt[3]{x+1}$. Segue spesso una domanda di conseguenza: cosa si può dire di $f+g$, o dell'esistenza di un asintoto obliquo.
 
-Questo tipo compare in quasi ogni anno, spesso come esercizio 2 e a volte in più versioni. Si chiede di enunciare una definizione e poi di decidere una frase vera o falsa. La risposta va sempre motivata, con una dimostrazione o con un controesempio.
+**Metodo.**
 
-Metodo:
+1. Si scrive la definizione di ordine e parte principale, con campione $\varphi$ e costante $c\neq0$, come in {{formula:6.10}} ([Infiniti e infinitesimi](ref:chapter/6#p3)).
+2. Si sceglie il campione indicato: $x-x_0$ per $x\to x_0$, $1/x$ per un infinitesimo all'infinito, $x$ per un infinito.
+3. Si sviluppano le funzioni elementari con i limiti notevoli o con Taylor con resto di Peano, fermandosi al primo ordine che non si cancella ([Polinomio e formula di Taylor](ref:chapter/8#p2)).
+4. Si sommano gli sviluppi e si cerca il termine che domina. Per un infinitesimo, cioè per potenze di un campione che tende a zero, si prende il termine di grado minimo che non si annulla. Per un infinito, cioè per potenze di un campione che tende a infinito, si prende il termine di grado massimo (per $x^2+x$ con $x\to+\infty$ la parte principale è $x^2$ e l'ordine è $2$). Quel termine è la parte principale $c\,\varphi^\alpha$, e $\alpha$ è l'ordine.
+5. Si verifica con $\lim f/\varphi^\alpha=c\in\mathbb{R}\setminus\{0\}$ ([Limiti notevoli](ref:chapter/6#p2)).
+6. Per l'eventuale asintoto obliquo si usa la parte principale: un infinito di ordine $1$ rispetto a $x$ ha $f(x)\sim mx$, ma serve ancora il calcolo di $q$ ([Principio di sostituzione e calcolo dei limiti](ref:chapter/6#p4)).
 
-1. Scrivere la definizione completa, con il punto $x_0$ (finito o infinito) e il campione indicati. Per le definizioni si veda [Infiniti e infinitesimi](ref:chapter/6#p3), in particolare {{formula:6.9}} e {{formula:6.10}}.
-2. Tradurre ogni ipotesi in un limite. Per esempio $f=o(g)$ significa $\lim\frac{f}{g}=0$ e $f\sim g$ significa $\lim\frac{f}{g}=1$.
-3. Decidere. Se la frase è vera, partire da quei limiti e usare l'algebra dei limiti. Se è falsa, cercare un caso in cui un termine principale si cancella, per esempio $f=g$.
-4. Dopo aver deciso, concludere in modo esplicito: "vera, perché…" oppure "falsa: controesempio…".
+**Errori tipici.**
 
-Errori tipici:
+- Fermarsi troppo presto nello sviluppo: se i termini di ordine basso si cancellano, un'approssimazione al primo ordine dà $0$ invece della parte principale.
+- Dare come parte principale solo il coefficiente, o solo la potenza, invece del termine completo $c\,x^\alpha$.
+- Confondere ordine di infinitesimo e ordine di infinito: con il campione $1/x$ l'ordine si legge sull'esponente di $1/x$, non su quello di $x$.
+- Scrivere $f\sim g$ quando in realtà vale solo $f=o(g)$, o viceversa.
+- Concludere che un infinito di ordine $1/2$ rispetto a un campione quadratico abbia un asintoto obliquo senza controllare l'ordine rispetto a $x$.
 
-- Dimenticare che la differenza di due infinitesimi dello stesso ordine può avere ordine maggiore, o addirittura essere nulla. La somma e la differenza non conservano in generale l'ordine.
-- Confondere $f=o(g)$ con $f\sim g$, oppure trattare $o(\cdot)$ come una funzione precisa che si può semplificare.
-- Dare per vera una proprietà di $o$ senza specificare il punto: $o(x^2)$ per $x\to0$ e per $x\to+\infty$ sono oggetti diversi.
+**Esempi.**
 
-Esempi:
+- Esame del 9 settembre 2022, esercizio 2: per $f(x)=(e^x+\cos x)^2-4-4x+x^3$ si chiedono ordine e parte principale per $x\to0$ rispetto a $x$; si sviluppa la somma, si eleva al quadrato e si individua il primo termine che sopravvive alla cancellazione.
+- Esame del 15 settembre 2020, esercizio 2: parte principale di $e^{\sqrt{1+x}}-e$ per $x\to0$ rispetto a $x$, con lo sviluppo di $\sqrt{1+x}$ dentro l'esponenziale e il limite notevole di $e^t-1$.
+- Esame del 3 luglio 2018, esercizio 1: la parte principale di $x^2\sqrt[3]{x+1}$ per $x\to\pm\infty$ rispetto al campione $x$ si ottiene mettendo in evidenza la potenza dominante sotto radice.
+- Esame del 12 febbraio 2019 - Io turno, esercizio 2: definizione di asintoto obliquo e determinazione della parte principale e dell'ordine di una funzione con radice, collegate dalla domanda vero/falso sull'asintoto.
 
-- Esame del 21 giugno 2024 (turno U, versioni 1-4), esercizio 2: si chiede la definizione di infinitesimo di ordine $\alpha$ rispetto al campione e poi di decidere se la somma o la differenza di due infinitesimi di ordine fissato ha lo stesso ordine. Il campione cambia tra le versioni ($x-x_0$, oppure $\frac1x$ per $x\to\pm\infty$). Si risponde con la definizione, e il controesempio si ottiene scegliendo $f$ e $g$ che si elidono.
-- Esame del 9 settembre 2021, esercizio 2: dati $f=o(x^2)$ e $g=o(x^5)$, si chiede se due limiti di quozienti con $x^3+2x^2$ si calcolano con le sole informazioni date, a $0$ e a $+\infty$. Il punto è ridurre numeratore e denominatore al termine dominante nel punto considerato: a $0$ il denominatore è $\sim 2x^2$ e il limite si determina, a $+\infty$ no.
-- Esame del 1 febbraio 2017 (primo turno), esercizio 2: chiede la definizione di $f(x)=o(2x^2-1)$ per $x\to+\infty$, con un esempio, e poi se ne segua $e^{f(x)}=o\big(e^{2x^2-1}\big)$. Si riscrive il rapporto come $e^{f-(2x^2-1)}$ e si studia l'esponente.
-- Esame del 15 settembre 2020, esercizio 2 (punto a): chiede le definizioni di $f\sim h$ e di $g=o(h)$ per $x\to x_0$ finito o infinito.
+### Definizioni e affermazioni su o piccolo, asintotici e ordini
 
-### Tipo 3: ordine e parte principale di una funzione assegnata
+**Cosa chiede l'esame.** Nell'Esercizio 2 si chiede di scrivere una definizione ($f=o(g)$, $f\sim g$, ordine di infinitesimo rispetto a un campione) e di stabilire se un'affermazione sia vera o falsa, dimostrandola o fornendo un controesempio. Le affermazioni tipiche riguardano la somma o la differenza di infinitesimi dello stesso ordine, oppure l'esponenziale di un $o(\cdot)$. A volte si chiede se un limite si possa calcolare con le sole informazioni date, per esempio $2f+g$ con $f=o(x^2)$ e $g=o(x^5)$.
 
-Compare in sessioni diverse, sia come punto di un esercizio di teoria sia dentro lo studio di funzione. Si chiede la parte principale e l'ordine di una funzione data, rispetto a un campione indicato.
+**Metodo.**
 
-Metodo:
+1. Si scrive la definizione con tutte le ipotesi: l'intorno del punto, la funzione al denominatore non nulla, il limite del rapporto ([{{formula:@o-piccolo-definizione}}](ref:chapter/6#p3)).
+2. Si traduce l'affermazione in termini di limiti dei rapporti con il campione.
+3. Si cerca un controesempio semplice con potenze: $f=x^k+x^{k+1}$ e $g=-x^k$, oppure $f=x^k$ e $g=-x^k$ (per le somme che si annullano).
+4. Se l'affermazione è vera, si dimostra con l'algebra dei limiti e con le proprietà dell'o piccolo ([Algebra dei limiti e forme indeterminate](ref:chapter/4#p6)).
+5. Per i limiti da calcolare «con le informazioni disponibili», si dividono numeratore e denominatore per la potenza dominante nel punto richiesto e si verifica che il risultato non dipenda dalle funzioni ignote.
 
-1. Fissare il punto e il campione ($x$ per $x\to0$, oppure $x$ come infinito campione per $x\to\pm\infty$).
-2. Sviluppare le funzioni elementari con la [formula di Taylor](ref:chapter/8#p2) e con la formula [(8.2)](ref:formula/8.2), fino all'ordine in cui si ottiene il primo termine non nullo.
-3. Se compaiono cancellazioni, aumentare l'ordine dello sviluppo di un grado alla volta, finché il primo termine non nullo sopravvive.
-4. Scrivere il risultato nella forma $f(x)\sim c\,\varphi(x)^{\alpha}$, con $c\neq0$. La parte principale è $c\,\varphi^\alpha$, l'ordine è $\alpha$.
-5. Controllare con $\lim\frac{f}{c\varphi^\alpha}=1$.
+**Errori tipici.**
 
-Errori tipici:
+- Dimenticare che la somma di due infinitesimi di ordine $\alpha$ ha ordine almeno $\alpha$, non esattamente $\alpha$: i coefficienti principali possono cancellarsi.
+- Trattare $o(\cdot)$ come una funzione specifica, per esempio scrivere $o(x)-o(x)=0$.
+- Dedurre da $f=o(g)$ che $e^f=o(e^g)$: la relazione non si conserva sotto composizione con l'esponenziale.
+- Dimostrare con un solo esempio un'affermazione generale, o rifiutarla senza costruire un controesempio esplicito.
+- Calcolare un limite per $x\to0$ con la potenza dominante all'infinito, e viceversa.
 
-- Fermarsi troppo presto con lo sviluppo: se i termini si elidono, l'ordine è più alto di quello apparente.
-- Scrivere la parte principale senza il coefficiente $c$, oppure con il resto $o(\cdot)$ incluso.
-- Per $x\to\pm\infty$, calcolare la parte principale per un solo segno quando la funzione ha radici o valori assoluti.
+**Esempi.**
 
-Esempi:
+- Esame del 21 giugno 2024, esercizio 2: definizione di infinitesimo di ordine $\alpha$ rispetto al campione e verdetto su somma o differenza di due infinitesimi dello stesso ordine; il controesempio nasce da $f$ e $-f$ con termine principale uguale.
+- Esame del 1 febbraio 2017, esercizio 2: definizione di $f(x)=o(2x^2-1)$ per $x\to+\infty$ e verifica che in questo caso segue $e^{f}=o(e^{2x^2-1})$: infatti $f-(2x^2-1)=(2x^2-1)\left(\frac{f}{2x^2-1}-1\right)\to-\infty$, quindi $e^{f}/e^{2x^2-1}\to0$. L'implicazione generale $f=o(g)\Rightarrow e^f=o(e^g)$ resta invece falsa, e il controesempio va cercato con $g$ limitata o con $x\to0$.
+- Esame del 9 settembre 2021, esercizio 2: si dice se due limiti con numeratore $2f+g$ e denominatore $x^3+2x^2$ siano calcolabili in $0$ e in $+\infty$, distinguendo la potenza dominante nei due punti.
 
-- Esame del 9 settembre 2022, esercizio 2: la funzione è $(e^x+\cos x)^2-4-4x+x^3$ per $x\to0$ rispetto a $x$. Si sviluppano esponenziale e coseno, e i termini di grado basso si elidono, come previsto dal testo.
-- Esame del 15 settembre 2020, esercizio 2 (punti b e c): la funzione è $e^{\sqrt{1+x}}-e$ per $x\to0$, rispetto all'infinitesimo campione $x$. Si sviluppa la radice e poi l'esponenziale per ottenere il primo termine non nullo.
-- Esame del 12 febbraio 2019 (primo turno), esercizio 2, ed Esame del 3 luglio 2018, esercizio 1: chiedono la parte principale e l'ordine rispetto a un infinito campione, per $x\to+\infty$ (e nel secondo caso anche per $x\to-\infty$). Si raccoglie il termine dominante e si sviluppa il resto. Nella sessione del 2019 compare anche la definizione di asintoto obliquo, e si chiede di dimostrare o confutare che un infinito di ordine $\frac12$ rispetto a $x^2+1$ abbia un asintoto obliquo.
+### Limiti con confronto, funzioni limitate e mantissa
 
-### Tipo 4: confronto e teoremi sui limiti
+**Cosa chiede l'esame.** Sono domande teoriche da Esercizio 2 su limiti di prodotti e quozienti con una funzione limitata, o con la mantissa $M(x)$, e sul teorema del confronto (dei due carabinieri). Si chiede di enunciare il teorema, dimostrare un limite generale e calcolare limiti concreti con $M$, con $\cos n\pi$ o con $n\log n$.
 
-In parecchie sessioni il chiedere "calcolare, se esistono, i limiti" si lega alla teoria dei limiti: teorema del confronto, limitatezza per infinitesimo o per infinito. Qui la tecnica asintotica si usa insieme ai teoremi di [Teoremi sui limiti](ref:chapter/4#p4) e di [Successioni e sottosuccessioni](ref:chapter/4#p7).
+**Metodo.**
 
-Metodo:
+1. Si individua il fattore limitato (per esempio $0\le M(x)<1$ o $|\cos n\pi|\le1$) e il fattore con limite noto ([Funzioni parte intera e mantissa](ref:chapter/3#p4)).
+2. Si sceglie la forma del teorema giusta: limite finito (carabinieri) oppure limite infinito (confronto con $+\infty$) ([Teoremi sui limiti](ref:chapter/4#p4)).
+3. Si scrivono le due disuguaglianze di confronto e si calcolano i limiti dei due membri esterni.
+4. Se un limite non esiste, si esibiscono due sottosuccessioni o due rami con limiti diversi ([Successioni e sottosuccessioni](ref:chapter/4#p7)).
+5. Per i limiti con esponenziali si usa la gerarchia degli infiniti, per esempio $4^{-x}\to+\infty$ per $x\to-\infty$ e $\to0$ per $x\to+\infty$ ([Infiniti e infinitesimi](ref:chapter/6#p3)).
 
-1. Enunciare per intero il teorema richiesto, con tutte le ipotesi.
-2. Per un limite con una funzione limitata (mantissa, seno, coseno), isolare il fattore limitato e quello con limite noto.
-3. Applicare il confronto: scrivere una doppia disuguaglianza con due funzioni che hanno lo stesso limite.
-4. Per i limiti con funzioni di tipo $4^{-x}$ o $2^x$, distinguere $x\to+\infty$ e $x\to-\infty$ e studiare i due casi.
+**Errori tipici.**
 
-Errori tipici:
+- Dire che «limitata per infinitesima fa zero» senza scrivere la maggiorazione con il valore assoluto.
+- Applicare il teorema del confronto con una disuguaglianza valida solo in alcuni punti, mentre deve valere definitivamente nell'intorno del punto limite.
+- Considerare $M(x)$ continua: ha salti negli interi, e il limite di $M(g(x))$ dipende da come $g$ si avvicina agli interi.
+- Ritenere che il quoziente di una funzione limitata per un infinito dia sempre zero senza verificare che il denominatore non si annulli.
 
-- Dire che "limitata per infinitesima" dà sempre limite $0$ senza citare il teorema.
-- Usare il confronto dimenticando di verificare che la disuguaglianza valga definitivamente.
-- Fare un'unica ipotesi per i due limiti a $\pm\infty$.
+**Esempi.**
 
-Esempi:
+- Esame del 31 gennaio 2018 - Io turno, esercizio 2A: enunciato del confronto, dimostrazione che $f(x)M(x)\to0$ se $f\to0$, e due limiti con $M(4^{-x})$ ai due estremi.
+- Esame del 9 febbraio 2021, esercizio 2: esistenza e valore di $f+g$, $fg$ e $f/g$ quando $f$ è limitata e $g\to+\infty$, con una motivazione per ciascun caso.
+- Esame del 23 giugno 2016 - Io turno, esercizio 2: teorema dei carabinieri per successioni e limiti con $a_n=n\log n$ e $\cos n\pi$.
 
-- Esame del 31 gennaio 2018 (primo turno), esercizio 2, versioni A e B: si enuncia un teorema del confronto, si mostra che $f(x)M(x)\to0$ (oppure $f(x)+M(x)\to+\infty$) con $M$ la mantissa, e poi si calcolano due limiti con $4^{-x}$ (oppure $2^x$) a $\pm\infty$.
-- Esame del 9 febbraio 2021, esercizio 2: chiede cosa si può dire sui limiti di somma, prodotto e quoziente quando $f$ è limitata e $g\to+\infty$.
-- Esame del 23 giugno 2016 (primo turno), esercizio 2: chiede il teorema dei due carabinieri per le successioni e limiti con $a_n=n\log n$.
+Altri tipi di domanda compaiono più raramente. Gli integrali impropri sul confronto asintotico, per esempio $\int_2^{+\infty}e^{-4x^3}\,dx$ (esame del 10 febbraio 2023, esercizio 2) o $\int_1^{+\infty}\frac{\sin x}{x^2}\,dx$ (esame del 10 febbraio 2016 - Io turno, esercizio 2), si risolvono confrontando l'integrando con un campione e usando [i criteri di convergenza](ref:chapter/10#p4). La formula di Taylor con resto di Peano su una funzione composta, come $g(x)=x+\log f(x)$ (esame del 12 febbraio 2019 - IIo turno, esercizio 2), richiede la composizione dei polinomi di Maclaurin. Per le successioni, come nell'esame del 28 gennaio 2016 - IIo turno, esercizio 2, si dimostra $a_n=o(1/n)$ con il confronto dei termini dominanti.
 
-### Tipo 5: confronto asintotico negli integrali impropri
-
-Compare con minore frequenza, dentro esercizi sugli integrali impropri o sullo studio di funzione. Il confronto asintotico si usa per decidere la convergenza, quindi serve conoscere le parti principali di questo capitolo.
-
-Metodo:
-
-1. Individuare i punti in cui l'integranda non è limitata o l'intervallo è illimitato.
-2. Per ciascun punto, cercare un confronto con un'integranda semplice, per esempio $\frac{1}{x^\alpha}$, usando limiti notevoli, sviluppi o disuguaglianze.
-3. Applicare il criterio del confronto asintotico [(10.9)](ref:formula/10.9) oppure il confronto diretto, verificando le ipotesi e la convergenza dell'integrale di riferimento, come spiegato in [Criteri di convergenza](ref:chapter/10#p4).
-
-Errori tipici: confrontare con $\frac{1}{x^\alpha}$ nel punto sbagliato (a $0$ e a $+\infty$ l'esponente critico dà esiti opposti) e applicare il criterio a funzioni di segno non costante.
-
-Esempi:
-
-- Esame del 10 febbraio 2023, esercizio 2: si studia $\int_2^{+\infty}e^{-4x^3}\,dx$, dove l'esponenziale decade più in fretta di ogni potenza.
-- Esame del 10 febbraio 2016 (primo turno), esercizio 2: si studia $\int_1^{+\infty}\frac{\sin x}{x^2}\,dx$. Poiché $\left\lvert\frac{\sin x}{x^2}\right\rvert\leq\frac{1}{x^2}$ e $\int_1^{+\infty}\frac{1}{x^2}\,dx$ converge, l'integrale converge assolutamente.
-
-### Tipi che compaiono una volta sola
-
-Alcune domande compaiono in una sola sessione e non meritano un metodo a parte. L'Esame del 12 febbraio 2019 (secondo turno), esercizio 2, unisce Taylor di secondo grado di $g(x)=x+\log f(x)$ e continuità. L'Esame del 25 gennaio 2023 (turno 2), esercizio 1, riguarda $\exp\frac{1}{\sin x}$ con limiti unilateri agli estremi. L'Esame del 28 gennaio 2016 (secondo turno), esercizio 2, chiede di dimostrare che una successione definita con radici e logaritmi è $o\big(\frac1n\big)$.
-
-### Come prepararsi
-
-Nel punto (a) dello studio di funzione scrivi i limiti uno per uno, con la forma indeterminata e il metodo scelto. Nelle domande di teoria scrivi per prima la definizione, poi traduci ogni ipotesi in un limite. Se un'affermazione sembra vera, prova a cercare un caso in cui due termini principali si elidono prima di dimostrarla.
+Per prepararsi conviene non memorizzare la singola funzione: nelle prove, versioni dello stesso esercizio cambiano segni, costanti e funzioni, ma il metodo resta quello. Allenati a calcolare limiti e parti principali con almeno due strade (limite notevole e sviluppo di Taylor), a scrivere per esteso le definizioni di o piccolo, asintotico e ordine, e a cercare sempre un controesempio semplice prima di dichiarare vera un'affermazione.

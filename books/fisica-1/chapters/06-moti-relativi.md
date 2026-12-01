@@ -29,11 +29,13 @@ $$\vec{v} = \vec{v}_{O'} + \vec{v}\,', \qquad \vec{a} = \vec{a}_{O'} + \vec{a}\,
 
 come caso particolare (con $\vec{\omega}=\vec{0}$) del teorema generale che enunceremo nella sottosezione successiva. La velocità (e l'accelerazione) assoluta è semplicemente la somma vettoriale della velocità (accelerazione) relativa e di quella dell'origine mobile: non compaiono né termine centripeto né termine di Coriolis, perché entrambi richiedono una rotazione degli assi. Si parla propriamente di **trasformazioni di Galileo** soltanto quando $\vec{v}_{O'}$ è costante nel tempo, cosicché entrambi i riferimenti risultano inerziali; se invece l'origine mobile accelera, le stesse relazioni restano valide come semplici relazioni cinematiche tra riferimenti in traslazione, ma non collegano due riferimenti inerziali.
 
-**Esempio 6.1** (attraversamento di un fiume con corrente non uniforme). Un nuotatore attraversa un fiume di larghezza $L = 20\ \text{m}$ partendo dal punto $A$ e puntando sempre in direzione normale alle sponde. Rispetto all'acqua la sua velocità relativa è costante e pari a $v_y = 3{,}6\ \text{km/h} = 1{,}0\ \text{m/s}$, diretta lungo $y$ (perpendicolare alla corrente). La corrente ha una velocità di trascinamento che varia con la distanza $y$ dalla sponda di partenza secondo $v(y)=\lambda y(L-y)$, con $\lambda = 5{,}0\cdot10^{-3}\ \text{m}^{-1}\text{s}^{-1}$. Si vuole determinare la coordinata $x_B$ del punto di arrivo.
+:::example{id="6.1" title="attraversamento di un fiume con corrente non uniforme"}
+Un nuotatore attraversa un fiume di larghezza $L = 20\ \text{m}$ partendo dal punto $A$ e puntando sempre in direzione normale alle sponde. Rispetto all'acqua la sua velocità relativa è costante e pari a $v_y = 3{,}6\ \text{km/h} = 1{,}0\ \text{m/s}$, diretta lungo $y$ (perpendicolare alla corrente). La corrente ha una velocità di trascinamento che varia con la distanza $y$ dalla sponda di partenza secondo $v(y)=\lambda y(L-y)$, con $\lambda = 5{,}0\cdot10^{-3}\ \text{m}^{-1}\text{s}^{-1}$. Si vuole determinare la coordinata $x_B$ del punto di arrivo.
 
 Si scelgono gli assi con $x$ lungo la corrente e $y$ lungo la direzione di attraversamento; la velocità assoluta del nuotatore ha quindi le due componenti
 
 $$\frac{dy}{dt} = v_y = \text{costante}, \qquad \frac{dx}{dt} = v(y) = \lambda y(L-y),$$
+:::
 
 :::image{src="assets/77388cff-profilo-velocita-corrente-fiume.svg" alt="Grafico a campana della velocità della corrente in funzione della distanza dalla sponda di partenza" caption="Fig. 6.1 — Velocità di trascinamento della corrente v(y) = λy(L−y) lungo la larghezza del fiume: nulla alle due sponde, massima a metà"}
 :::
@@ -51,23 +53,26 @@ mentre $y_B = L = 20\ \text{m}$. Il controllo dimensionale è immediato: $\lbrac
 :::image{src="assets/77388cff-traiettoria-nuotatore-fiume.svg" alt="Curva della posizione x in funzione di y per il nuotatore che attraversa il fiume" caption="Fig. 6.2 — Traiettoria del nuotatore nel piano xy: la deriva x(y) dovuta alla corrente, da A (y=0) a B (y=L=20 m, x_B ≈ 6,7 m)"}
 :::
 
-**Errore tipico 6.1** è applicare le trasformazioni di Galileo anche quando gli assi mobili ruotano, dimenticando i termini aggiuntivi legati a $\vec{\omega}$ che vengono introdotti nella sottosezione seguente; un altro errore frequente è confondere la velocità di trascinamento (quella dell'origine o del punto del riferimento mobile coincidente con $P$) con la velocità relativa del corpo rispetto al mezzo.
+:::mistake{id="6.1"}
+è applicare le trasformazioni di Galileo anche quando gli assi mobili ruotano, dimenticando i termini aggiuntivi legati a $\vec{\omega}$ che vengono introdotti nella sottosezione seguente; un altro errore frequente è confondere la velocità di trascinamento (quella dell'origine o del punto del riferimento mobile coincidente con $P$) con la velocità relativa del corpo rispetto al mezzo.
+:::
 
 ### Riferimenti in rotazione
 
 Se il riferimento mobile ruota, con velocità angolare $\vec{\omega}$, rispetto al riferimento fisso, i versori $\hat{u}_{x'},\hat{u}_{y'},\hat{u}_{z'}$ non sono più costanti: la loro derivata è data dalle formule di Poisson [(1.13)](ref:formula/1.13), già introdotte in [Vettori e versori](ref:chapter/1#p3), che qui si scrivono riferite al sistema mobile come $d\hat{u}_{x'}/dt=\vec{\omega}\times\hat{u}_{x'}$ e analoghe per $\hat{u}_{y'},\hat{u}_{z'}$. Derivando $\vec{r}=\vec{OO'}+\vec{r}\,'$ e tenendo conto di questi termini si ottiene il risultato fondamentale di questa sezione.
 
-**Teorema 6.1** (delle velocità relative). Siano $Oxyz$ un riferimento fisso e $O'x'y'z'$ un riferimento mobile che ruota con velocità angolare $\vec{\omega}(t)$ rispetto al primo. Per un punto materiale $P$ vale
+:::theorem{id="6.1" title="delle velocità relative"}
+Siano $Oxyz$ un riferimento fisso e $O'x'y'z'$ un riferimento mobile che ruota con velocità angolare $\vec{\omega}(t)$ rispetto al primo. Per un punto materiale $P$ vale
 
 :::formula{id="6.2" label="Teorema delle velocità relative"}
 $$\vec{v} = \vec{v}_{O'} + \vec{v}\,' + \vec{\omega}\times \vec{r}\,'$$
 :::
 
 dove $\vec{v}$ è la velocità assoluta, $\vec{v}_{O'}$ la velocità dell'origine mobile, $\vec{v}\,'$ la velocità relativa e $\vec{\omega}\times\vec{r}\,'$ il termine correttivo legato alla rotazione degli assi mobili. Si noti che $d\vec{r}\,'/dt \neq \vec{v}\,'$ in generale: la derivata completa della posizione relativa include anche la rotazione dei versori, mentre $\vec{v}\,'$ per definizione tiene conto solo della variazione delle componenti $x',y',z'$.
+:::
 
-**Dimostrazione richiesta all'esame.**
-
-*Dimostrazione.* Si deriva rispetto al tempo la relazione $\vec{r}=\vec{OO'}+x'\hat{u}_{x'}+y'\hat{u}_{y'}+z'\hat{u}_{z'}$, applicando la regola del prodotto a ciascun termine in cui compaiono componenti e versori:
+:::proof{title="richiesta all'esame"}
+Si deriva rispetto al tempo la relazione $\vec{r}=\vec{OO'}+x'\hat{u}_{x'}+y'\hat{u}_{y'}+z'\hat{u}_{z'}$, applicando la regola del prodotto a ciascun termine in cui compaiono componenti e versori:
 
 $$\vec{v}=\frac{d\vec{OO'}}{dt}+\left(\frac{dx'}{dt}\hat{u}_{x'}+\frac{dy'}{dt}\hat{u}_{y'}+\frac{dz'}{dt}\hat{u}_{z'}\right)+x'\frac{d\hat{u}_{x'}}{dt}+y'\frac{d\hat{u}_{y'}}{dt}+z'\frac{d\hat{u}_{z'}}{dt}.$$
 
@@ -76,6 +81,7 @@ Il primo termine è $\vec{v}_{O'}$ e il secondo gruppo è $\vec{v}\,'$ per defin
 $$x'(\vec{\omega}\times\hat{u}_{x'})+y'(\vec{\omega}\times\hat{u}_{y'})+z'(\vec{\omega}\times\hat{u}_{z'})=\vec{\omega}\times(x'\hat{u}_{x'}+y'\hat{u}_{y'}+z'\hat{u}_{z'})=\vec{\omega}\times\vec{r}\,',$$
 
 e si ottiene $\vec{v}=\vec{v}_{O'}+\vec{v}\,'+\vec{\omega}\times\vec{r}\,'$. Dalla stessa derivazione segue anche $d\vec{r}\,'/dt=\vec{v}\,'+\vec{\omega}\times\vec{r}\,'$. $\square$
+:::
 
 Si definisce **velocità di trascinamento** la velocità che il punto $P$ avrebbe se fosse fermo rispetto al riferimento mobile, cioè la differenza tra velocità assoluta e velocità relativa:
 
@@ -87,13 +93,15 @@ Essa è la somma di un termine traslatorio $\vec{v}_{O'}$ e di un termine rotato
 
 Derivando ancora una volta rispetto al tempo si ottiene il teorema analogo per le accelerazioni.
 
-**Teorema 6.2** (delle accelerazioni relative). Con le stesse ipotesi del teorema precedente, l'accelerazione assoluta del punto $P$ vale
+:::theorem{id="6.2" title="delle accelerazioni relative"}
+Con le stesse ipotesi del teorema precedente, l'accelerazione assoluta del punto $P$ vale
 
 :::formula{id="6.4" label="Teorema delle accelerazioni relative"}
 $$\vec{a} = \vec{a}\,' + \vec{a}_{O'} + \vec{\omega}\times(\vec{\omega}\times \vec{r}\,') + \frac{d\vec{\omega}}{dt}\times \vec{r}\,' + 2\vec{\omega}\times \vec{v}\,'$$
 :::
 
 dove $\vec{a}$ è l'accelerazione assoluta, $\vec{a}\,'$ l'accelerazione relativa, $\vec{a}_{O'}$ l'accelerazione dell'origine mobile. È conveniente raggruppare i termini in tre contributi, scrivendo
+:::
 
 $$\vec{a} = \vec{a}\,' + \vec{a}_T + \vec{a}_{Co},$$
 
@@ -109,8 +117,7 @@ e l'**accelerazione di Coriolis** (o complementare) dipende invece dal moto di $
 $$\vec{a}_{Co} = 2\vec{\omega}\times \vec{v}\,'$$
 :::
 
-**Dimostrazione richiesta all'esame.**
-
+:::proof{title="richiesta all'esame"}
 *Dimostrazione del teorema delle accelerazioni relative.* Si parte dal teorema delle velocità relative $\vec{v}=\vec{v}_{O'}+\vec{v}\,'+\vec{\omega}\times\vec{r}\,'$ e lo si deriva termine a termine. Il primo termine dà $d\vec{v}_{O'}/dt=\vec{a}_{O'}$.
 
 Per il secondo, $\vec{v}\,'=\frac{dx'}{dt}\hat{u}_{x'}+\frac{dy'}{dt}\hat{u}_{y'}+\frac{dz'}{dt}\hat{u}_{z'}$, quindi
@@ -126,10 +133,12 @@ Sommando i tre contributi i due termini $\vec{\omega}\times\vec{v}\,'$ si unisco
 $$\vec{a}=\vec{a}\,'+\vec{a}_{O'}+\vec{\omega}\times(\vec{\omega}\times\vec{r}\,')+\frac{d\vec{\omega}}{dt}\times\vec{r}\,'+2\vec{\omega}\times\vec{v}\,',$$
 
 cioè $\vec{a}=\vec{a}\,'+\vec{a}_T+\vec{a}_{Co}$. $\square$
+:::
 
 Nell'accelerazione di trascinamento il termine $\vec{a}_{O'}$ è traslatorio puro, mentre il termine $\vec{\omega}\times(\vec{\omega}\times\vec{r}\,')$ è detto **termine centripeto**, perché punta verso l'asse di rotazione con modulo $\omega^2 r'_\perp$, dove $r'_\perp$ è la distanza di $P$ dall'asse di rotazione, cioè la componente di $\vec r\,'$ ortogonale a $\vec\omega$. La corrispondente **accelerazione (o forza) centrifuga**, che compare come termine apparente nell'equazione del moto scritta nel riferimento rotante, ha segno opposto, $-\vec{\omega}\times(\vec{\omega}\times\vec{r}\,')$, e punta verso l'esterno; si veda la sezione sulle [forze apparenti](ref:chapter/6#p3). Il termine $\dfrac{d\vec{\omega}}{dt}\times\vec{r}\,'$ compare solo se la velocità angolare non è costante (in modulo o direzione). Come nel caso delle velocità, nei casi limite si semplifica: se il riferimento mobile non ruota durante l'intervallo di tempo considerato, cioè $\vec{\omega}=\vec{0}$ e $d\vec{\omega}/dt=\vec{0}$, resta solo $\vec{a}=\vec{a}\,'+\vec{a}_{O'}$ (se invece $\vec{\omega}$ si annulla soltanto nell'istante considerato ma $d\vec{\omega}/dt\neq\vec{0}$, nell'accelerazione resta comunque il termine $(d\vec{\omega}/dt)\times\vec{r}\,'$); se $\vec{v}_{O'}=\vec{0}$ e $\vec{\omega}=\text{costante}$ (pura rotazione uniforme attorno a un punto fisso) resta $\vec{a}=\vec{a}\,'+\vec{\omega}\times(\vec{\omega}\times\vec{r}\,')+2\vec{\omega}\times\vec{v}\,'$.
 
-**Esempio 6.2** (due punti su circonferenze concentriche con la stessa velocità angolare e la stessa fase). Due punti materiali 1 e 2 percorrono, con la stessa velocità angolare costante $\omega$ e la stessa fase iniziale, due circonferenze concentriche di raggio $r_1$ e $R$ nel piano $xy$; essendo $\omega$ identica e la fase comune, la coordinata angolare $\theta(t)$ dei due punti coincide in ogni istante, e dunque anche i versori polari $\hat{u}_r(t)$ e $\hat{u}_\theta(t)$, calcolati rispetto al centro comune, sono gli stessi per entrambi. Le velocità e le accelerazioni nel riferimento fisso sono, per il moto circolare uniforme, puramente tangenziali e puramente centripete, [vedi la sezione sul moto circolare](ref:chapter/2#p6):
+:::example{id="6.2" title="due punti su circonferenze concentriche con la stessa velocità angolare e la stessa fase"}
+Due punti materiali 1 e 2 percorrono, con la stessa velocità angolare costante $\omega$ e la stessa fase iniziale, due circonferenze concentriche di raggio $r_1$ e $R$ nel piano $xy$; essendo $\omega$ identica e la fase comune, la coordinata angolare $\theta(t)$ dei due punti coincide in ogni istante, e dunque anche i versori polari $\hat{u}_r(t)$ e $\hat{u}_\theta(t)$, calcolati rispetto al centro comune, sono gli stessi per entrambi. Le velocità e le accelerazioni nel riferimento fisso sono, per il moto circolare uniforme, puramente tangenziali e puramente centripete, [vedi la sezione sul moto circolare](ref:chapter/2#p6):
 
 $$\vec{v}_1 = r_1\omega\,\hat{u}_\theta, \quad \vec{v}_2 = R\omega\,\hat{u}_\theta, \qquad \vec{a}_1 = -r_1\omega^2\,\hat{u}_r, \quad \vec{a}_2 = -R\omega^2\,\hat{u}_r.$$
 
@@ -138,8 +147,11 @@ Poiché, grazie alla fase comune, i due punti condividono in ogni istante gli st
 $$\vec{v} = \vec{v}_2 - \vec{v}_1 = (R-r_1)\,\omega\,\hat{u}_\theta, \qquad \vec{a} = \vec{a}_2 - \vec{a}_1 = -(R-r_1)\,\omega^2\,\hat{u}_r$$
 
 . Il controllo di coerenza è immediato: se $R=r_1$ i due punti coincidono sempre e sia $\vec{v}$ sia $\vec{a}$ relative si annullano, come deve essere.
+:::
 
-**Errore tipico 6.2** è scrivere $\vec{v} = \vec{v}_{O'} + \vec{v}\,'$ dimenticando il termine $\vec{\omega}\times\vec{r}\,'$ non appena il riferimento mobile ruota (per esempio una piattaforma girevole), oppure, simmetricamente, applicare il termine di Coriolis $2\vec{\omega}\times\vec{v}\,'$ anche quando il punto è in quiete nel riferimento mobile ($\vec{v}\,'=\vec{0}$), caso in cui tale termine è identicamente nullo. Un altro errore frequente è confondere il termine centripeto $\vec{\omega}\times(\vec{\omega}\times\vec{r}\,')$, che ha modulo $\omega^2 r'_\perp$, con $r'_\perp$ distanza di $P$ dall'asse di rotazione, ed è diretto verso l'asse di rotazione (il termine centrifugo, apparente, ha lo stesso modulo ma segno opposto), con l'accelerazione di Coriolis, che invece è ortogonale sia a $\vec{\omega}$ sia a $\vec{v}\,'$ e si annulla per un punto fermo rispetto al riferimento mobile. Queste scomposizioni dell'accelerazione sono il punto di partenza per interpretare, nella sezione successiva, i termini $-m\vec{a}_T$ e $-m\vec{a}_{Co}$ come [forze apparenti](ref:chapter/6#p3) in un riferimento non inerziale.
+:::mistake{id="6.2"}
+è scrivere $\vec{v} = \vec{v}_{O'} + \vec{v}\,'$ dimenticando il termine $\vec{\omega}\times\vec{r}\,'$ non appena il riferimento mobile ruota (per esempio una piattaforma girevole), oppure, simmetricamente, applicare il termine di Coriolis $2\vec{\omega}\times\vec{v}\,'$ anche quando il punto è in quiete nel riferimento mobile ($\vec{v}\,'=\vec{0}$), caso in cui tale termine è identicamente nullo. Un altro errore frequente è confondere il termine centripeto $\vec{\omega}\times(\vec{\omega}\times\vec{r}\,')$, che ha modulo $\omega^2 r'_\perp$, con $r'_\perp$ distanza di $P$ dall'asse di rotazione, ed è diretto verso l'asse di rotazione (il termine centrifugo, apparente, ha lo stesso modulo ma segno opposto), con l'accelerazione di Coriolis, che invece è ortogonale sia a $\vec{\omega}$ sia a $\vec{v}\,'$ e si annulla per un punto fermo rispetto al riferimento mobile. Queste scomposizioni dell'accelerazione sono il punto di partenza per interpretare, nella sezione successiva, i termini $-m\vec{a}_T$ e $-m\vec{a}_{Co}$ come [forze apparenti](ref:chapter/6#p3) in un riferimento non inerziale.
+:::
 
 ## p3 | Forze apparenti
 
@@ -153,11 +165,13 @@ $$\vec{F}-m\vec{a}_T-m\vec{a}_{Co}=m\vec{a}'$$
 
 che riscriviamo come un'equazione formalmente analoga alla seconda legge di Newton, ma valida nel riferimento mobile.
 
-**Definizione 6.1** (forza apparente). In un sistema di riferimento non inerziale, il prodotto della massa del punto materiale per l'accelerazione misurata in quel sistema è uguale alla forza vera agente sul punto più le *forze apparenti*, dette anche forze d'inerzia:
+:::definition{id="6.1" title="forza apparente"}
+In un sistema di riferimento non inerziale, il prodotto della massa del punto materiale per l'accelerazione misurata in quel sistema è uguale alla forza vera agente sul punto più le *forze apparenti*, dette anche forze d'inerzia:
 
 $$m\vec{a}' = \vec{F} + \vec{F}_{\text{app}}, \qquad \vec{F}_{\text{app}} = -m\vec{a}_T - m\vec{a}_{Co}$$
 
 dove $\vec{F}$ è la risultante delle sole forze vere. Le forze apparenti non derivano da alcuna interazione fondamentale: esistono esclusivamente perché il sistema di riferimento è accelerato, e scompaiono identicamente in qualunque sistema inerziale.
+:::
 
 Non bisogna però credere che qualunque accelerazione del riferimento modifichi la lettura di una bilancia: se l'ascensore accelera orizzontalmente, la normale esercitata dal piatto su un corpo appoggiato può restare $N = mg$, perché la componente verticale dell'accelerazione resta nulla. Occorre allora distinguere la somma delle forze vere e apparenti, $\vec{F} + \vec{F}_{\text{app}} = m\vec{a}'$, dalla forza esercitata da un particolare sostegno (bilancia, sedile, filo): la forza del sostegno si ricava dall'equazione completa, tenendo conto di tutte le forze vere e apparenti. Definiamo *peso apparente* la forza $\vec{N}$ che un sostegno orizzontale (una bilancia) esercita su un corpo in quiete rispetto a esso: proiettando $m\vec{a}' = m\vec{g} + \vec{N} + \vec{F}_{\text{app}}$ lungo la direzione di misura (verticale) si ottiene $N$ in funzione della sola componente di $\vec{a}_T$ lungo quella direzione, cioè dell'accelerazione del riferimento proiettata sulla direzione in cui la bilancia misura.
 
@@ -304,7 +318,8 @@ $$\vec{a}' = \vec{g} + 2\omega v'\cos\phi\,\hat{u}_x'$$
 
 dove il termine in $2\omega v'\cos\phi$ è l'accelerazione di Coriolis, diretta lungo $+\hat{u}_x'$ (cioè verso est, essendo $\hat{u}_y'$ stato definito verso nord), responsabile di una caduta dei gravi deviata verso est rispetto alla verticale.
 
-**Esempio 6.3** (deviazione verso est di un grave in caduta libera). Un corpo viene lasciato cadere da fermo da un'altezza $h$ a latitudine $\phi$. Si vuole stimare lo spostamento verso est accumulato durante la caduta, trascurando la resistenza dell'aria e il piccolo contributo centrifugo rispetto a quello di Coriolis (termine di ordine superiore).
+:::example{id="6.3" title="deviazione verso est di un grave in caduta libera"}
+Un corpo viene lasciato cadere da fermo da un'altezza $h$ a latitudine $\phi$. Si vuole stimare lo spostamento verso est accumulato durante la caduta, trascurando la resistenza dell'aria e il piccolo contributo centrifugo rispetto a quello di Coriolis (termine di ordine superiore).
 
 In prima approssimazione la velocità relativa resta quella del moto verticale non perturbato, $v'(t) \approx g t$ (diretta verso il basso), così che l'accelerazione orizzontale verso est vale
 
@@ -321,10 +336,13 @@ $$x'(t^\ast) = \frac{1}{3}\omega\cos\phi\sqrt{\frac{8h^3}{g}}$$
 Per $h = 100\ \text{m}$ e $\phi = 45°$ si ha $t^\ast = \sqrt{2\cdot 100/9,81}\ \text{s} \approx 4,52\ \text{s}$ e
 
 $$x'(t^\ast) \approx \frac{1}{3}\cdot 7,29\cdot 10^{-5}\ \text{s}^{-1}\cdot \cos 45° \cdot \sqrt{\frac{8\cdot (100\ \text{m})^3}{9,81\ \text{m/s}^2}} \approx 1,6\ \text{cm}$$
+:::
 
 :::image{src="assets/d33fbe37-deviazione-est-caduta.svg" alt="Grafico della deviazione verso est in funzione del tempo durante una caduta libera di 100 metri a latitudine 45 gradi" caption="Fig. 6.6 — Deviazione verso est x'(t) durante la caduta libera dell'esempio (h = 100 m, φ = 45°): la crescita è cubica nel tempo e raggiunge circa 1,6 cm all'istante di impatto t* ≈ 4,52 s"}
 :::
 
 un effetto piccolissimo ma non nullo, coerente con l'ordine di grandezza di $\omega$: nessun esperimento di laboratorio ordinario lo rivela, ma esso è misurabile con strumenti di precisione ed è la stessa causa fisica della deviazione dei venti e delle correnti oceaniche su scala planetaria (effetto Coriolis). Il controllo dimensionale conferma $\lbrack \omega\rbrack \lbrack g\rbrack \lbrack t^3\rbrack  = \text{s}^{-1}\cdot\text{m/s}^2\cdot\text{s}^3 = \text{m}$, coerente con una lunghezza.
 
-**Errore tipico 6.3.** Un errore frequente consiste nel trascurare completamente gli effetti della rotazione terrestre anche quando l'esercizio richiede esplicitamente una stima quantitativa (confondendo "piccolo" con "nullo"), oppure nel sommare scalarmente i moduli di $\vec{g}_0$ e del termine centrifugo senza tenerne conto come vettori con direzioni diverse a latitudine intermedia, un errore analogo a quello già segnalato per la scomposizione della forza peso sul piano inclinato. Un secondo errore tipico è introdurre la forza di Coriolis anche quando si risolve il problema nel riferimento inerziale (ad esempio un osservatore fuori dalla Terra): le forze apparenti compaiono solo nelle equazioni scritte nel riferimento non inerziale.
+:::mistake{id="6.3"}
+Un errore frequente consiste nel trascurare completamente gli effetti della rotazione terrestre anche quando l'esercizio richiede esplicitamente una stima quantitativa (confondendo "piccolo" con "nullo"), oppure nel sommare scalarmente i moduli di $\vec{g}_0$ e del termine centrifugo senza tenerne conto come vettori con direzioni diverse a latitudine intermedia, un errore analogo a quello già segnalato per la scomposizione della forza peso sul piano inclinato. Un secondo errore tipico è introdurre la forza di Coriolis anche quando si risolve il problema nel riferimento inerziale (ad esempio un osservatore fuori dalla Terra): le forze apparenti compaiono solo nelle equazioni scritte nel riferimento non inerziale.
+:::

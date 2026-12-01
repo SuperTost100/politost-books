@@ -143,8 +143,7 @@ $$a = \frac{v_2^2 - v_1^2}{2\,\Delta x},$$
 
 che è un riarrangiamento della formula {{formula:2.8}}; da qui, sostituendo $v_1 = 1{,}9$ m/s, $v_2 = 8{,}2$ m/s, $\Delta x = 10$ m, si trova $a = 3{,}18$ m/s² e, dalla relazione $v_2 = v_1 + a t^*$, $t^* = 1{,}98$ s.
 
-**Errore tipico 2.1**
-
+:::mistake{id="2.1"}
 Un errore frequente è scrivere un'uguaglianza in cui un membro è un numero puro e l'altro una grandezza dimensionata, ad esempio calcolare una componente di forza come
 
 $$F_x = mg\sin\theta = 5\cdot 9{,}81\cdot \frac{1}{2}\text{ \lbrack numero puro\rbrack } = 24{,}5\text{ N \lbrack forza\rbrack } \qquad \textbf{SBAGLIATO},$$
@@ -152,6 +151,7 @@ $$F_x = mg\sin\theta = 5\cdot 9{,}81\cdot \frac{1}{2}\text{ \lbrack numero puro\
 dove il passaggio intermedio confonde un fattore adimensionale con il risultato finale in newton. Ogni singola uguaglianza di una catena di passaggi deve essere dimensionalmente corretta, non solo il primo e l'ultimo membro: un controllo dimensionale sistematico, come discusso in [Metodo sperimentale e misure](ref:chapter/1#p2), permette di scartare subito formule come $a = (v_2-v_1)/(2\Delta x)$ (dimensionalmente errata) a favore di $a = (v_2^2-v_1^2)/(2\Delta x)$.
 
 Un secondo errore tipico riguarda il moto **vario** (accelerazione non costante nel tempo, ad esempio accelerazione $a_1$ fino a un istante $t_1$ e poi $a_2$): la legge oraria per il secondo tratto va scritta usando come condizioni iniziali la posizione e la velocità raggiunte alla fine del primo tratto, cioè $x(t) = x_1 + v_1(t-t_1) + \tfrac12 a_2(t-t_1)^2$, e **non** $x(t) = x_1 + v_1 t + \tfrac12 a_2 t^2$: quest'ultima scrittura non soddisfa la condizione $x(t_1) = x_1$ e introduce un errore sistematico nella legge oraria.
+:::
 
 :::image{src="assets/477930f8-velocita-moto-vario-due-tratti.svg" alt="Grafico di v in funzione di t formato da due segmenti con pendenze diverse che si raccordano senza salti nel punto t1" caption="Fig. 2.3 — Velocità in funzione del tempo per un moto vario con accelerazione a1 fino a t1 = 2 s e poi a2: il secondo tratto parte correttamente dal valore v1 raggiunto a t1, senza discontinuità"}
 :::
@@ -216,8 +216,7 @@ Il segno negativo indica che, al momento dell'impatto, il corpo si muove verso i
 :::image{src="assets/3c11527e-quota-sasso-lanciato.svg" alt="Legge oraria della quota del sasso lanciato verso l'alto da un'altezza iniziale, con il massimo evidenziato" caption="Fig. 2.5 — Quota z(t) di un grave lanciato verso l'alto da h0 = 2 m con v0 = 10 m/s: la quota massima si raggiunge quando la velocità si annulla"}
 :::
 
-**Esempio 2.1** (sasso lanciato verticalmente)
-
+:::example{id="2.1" title="sasso lanciato verticalmente"}
 Un uomo lancia verso l'alto, lungo l'asse $z$, un sasso da un'altezza $h_0 = 2 \ \text{m}$ dal suolo, con velocità iniziale $v_0 = 10 \ \text{m/s}$. Si vuole determinare la quota massima raggiunta e la velocità di impatto al suolo.
 
 Si scelga l'asse $z$ orientato verso l'alto, con origine al suolo, e come istante iniziale $t = 0$ quello del lancio. Il moto è uniformemente accelerato con accelerazione $-g$, quota iniziale $h_0 = 2 \ \text{m}$ e velocità iniziale $v_0 = 10 \ \text{m/s}$.
@@ -233,12 +232,13 @@ La velocità di impatto al suolo si ottiene da {{formula:2.13}}:
 $$v^{*} = -\sqrt{v_0^2 + 2 g h_0} = -\sqrt{(10 \ \text{m/s})^2 + 2 \cdot 9{,}81 \ \text{m/s}^2 \cdot 2 \ \text{m}} = -\sqrt{139{,}24} \ \text{m/s} \approx -11{,}8 \ \text{m/s}.$$
 
 Il modulo della velocità di impatto, $11{,}8 \ \text{m/s}$, è maggiore di quello della velocità di lancio, $10 \ \text{m/s}$, come ci si deve aspettare: la caduta dalla quota massima $z_{\max}$ fino al suolo accelera il sasso oltre la velocità con cui era partito. Il controllo dimensionale è immediato: sotto radice si somma un termine in $\text{m}^2/\text{s}^2$ con un termine $g h_0$ che ha le stesse dimensioni, e il risultato finale è in $\text{m/s}$, come richiesto.
+:::
 
-**Errore tipico 2.2**
-
+:::mistake{id="2.2"}
 L'errore più frequente nel moto verticale è dimenticare il segno meno nell'accelerazione di gravità quando l'asse è orientato verso l'alto, scrivendo $z(t) = h_0 + v_0 t + \tfrac{1}{2} g t^2$ al posto della forma corretta: questo produce una quota sempre crescente, fisicamente assurda per un corpo lanciato in alto.
 
 Un secondo errore tipico, non specifico del moto verticale ma particolarmente insidioso nei calcoli con $g$, consiste nell'omettere le unità di misura nei passaggi intermedi: scrivere semplicemente $H = \tfrac12 \cdot 9{,}81 \cdot 2^2 = 19{,}6$ senza unità non permette di controllare la coerenza dimensionale del risultato, e può nascondere errori di impostazione della formula. Riportare sempre le unità in ogni passaggio, come indicato in [Metodo sperimentale e misure](ref:chapter/1#p2), è l'unico modo sicuro per accorgersi di questi errori prima del risultato finale.
+:::
 
 ## p4 | Moto armonico
 
@@ -246,13 +246,15 @@ Il moto armonico è uno dei moti periodici più importanti della meccanica, perc
 
 ### Legge oraria, periodo e frequenza
 
-**Definizione 2.1** (Moto armonico semplice). Un punto materiale che si muove lungo un asse compie un moto armonico semplice quando la sua legge oraria è del tipo
+:::definition{id="2.1" title="Moto armonico semplice"}
+Un punto materiale che si muove lungo un asse compie un moto armonico semplice quando la sua legge oraria è del tipo
 
 :::formula{id="2.14" label="Legge oraria del moto armonico semplice"}
 $$x(t) = A \sin(\omega t + \varphi)$$
 :::
 
 dove $A$, $\omega$, $\varphi$ sono costanti: $A > 0$ è l'**ampiezza** del moto (in metri), ossia il massimo spostamento dalla posizione centrale $x = 0$, essendo il moto compreso nell'intervallo $\lbrack -A, A\rbrack $ con ampiezza totale $2A$; $\omega t + \varphi$ è la **fase** (in radianti); $\varphi$ è la **fase iniziale** e $\omega > 0$ è la **pulsazione** (o frequenza angolare), con dimensioni di un reciproco di tempo. Si richiede $\omega > 0$: il caso $\omega = 0$ non descrive un moto oscillante, mentre un valore negativo di $\omega$ darebbe una fase decrescente nel tempo, descrivibile in modo equivalente con $\omega > 0$ e una fase iniziale opportuna, per cui questa scelta non comporta perdita di generalità. Cambiare $\varphi$ equivale semplicemente a traslare l'origine dei tempi.
+:::
 
 Poiché il seno è periodico di periodo $2\pi$, basta porre $t_1 = t_0 + \frac{2\pi}{\omega}$ per verificare che $x(t_1) = x(t_0)$ per ogni $t_0$: il moto si ripete identicamente dopo un tempo
 
@@ -298,16 +300,17 @@ utile per trovare rapidamente la velocità in un punto senza passare per la legg
 
 ### Equazione differenziale e soluzione generale
 
-**Teorema 2.1** (Equazione differenziale del moto armonico). Un moto rettilineo diverso dalla quiete nell'origine è armonico semplice se e solo se la sua accelerazione è, istante per istante, proporzionale allo spostamento dalla posizione di equilibrio con costante di proporzionalità negativa, cioè se e solo se $x(t)$ soddisfa
+:::theorem{id="2.1" title="Equazione differenziale del moto armonico"}
+Un moto rettilineo diverso dalla quiete nell'origine è armonico semplice se e solo se la sua accelerazione è, istante per istante, proporzionale allo spostamento dalla posizione di equilibrio con costante di proporzionalità negativa, cioè se e solo se $x(t)$ soddisfa
 
 :::formula{id="2.20" label="Equazione differenziale del moto armonico"}
 $$\frac{d^2x}{dt^2} + \omega^2 x = 0$$
 :::
 
 per ogni $t$, con $\omega$ costante reale positiva.
+:::
 
-**Dimostrazione richiesta all'esame.**
-
+:::proof{title="richiesta all'esame"}
 ($\Rightarrow$) Se il moto è armonico, $x(t) = A\sin(\omega t + \varphi)$. Derivando una volta si ha $v(t) = \omega A\cos(\omega t + \varphi)$ e derivando ancora
 
 $$a(t) = \frac{d^2x}{dt^2} = -\omega^2 A\sin(\omega t + \varphi) = -\omega^2 x(t),$$
@@ -319,6 +322,7 @@ cioè $\frac{d^2x}{dt^2} + \omega^2 x = 0$ per ogni $t$.
 $$A = \sqrt{x_0^2 + \left(\frac{v_0}{\omega}\right)^2} > 0$$
 
 e si sceglie $\varphi$ tale che $A\sin\varphi = x_0$ e $A\omega\cos\varphi = v_0$. Un tale $\varphi$ esiste sempre: i numeri $x_0/A$ e $v_0/(A\omega)$ hanno somma dei quadrati uguale a $1$, quindi sono seno e coseno di uno stesso angolo. La funzione $A\sin(\omega t + \varphi)$ è allora una soluzione armonica con $x(0) = x_0$ e $v(0) = v_0$, cioè con le stesse condizioni iniziali di $x(t)$. Per l'unicità della soluzione del problema di Cauchy per l'equazione lineare, $x(t)$ coincide con essa per ogni $t$: ogni moto con $a = -\omega^2 x$ è dunque armonico semplice. $\blacksquare$
+:::
 
 Questa è una condizione necessaria e sufficiente: ogni legge oraria sinusoidale del tipo $A\sin(\omega t + \varphi)$ la soddisfa (verifica diretta per sostituzione); viceversa, a parte la soluzione di equilibrio costante $x(t) = 0$ per ogni $t$ — che si può interpretare come il caso degenere $A = 0$, escluso dalla definizione di moto armonico semplice che richiede $A > 0$ — ogni altra soluzione dell'equazione differenziale è necessariamente di questa forma. Una forma equivalente, spesso più comoda per imporre le condizioni iniziali, è
 
@@ -328,7 +332,9 @@ $$x(t) = C \cos(\omega t) + D \sin(\omega t)$$
 
 con $C$ e $D$ costanti reali da determinare. Le due scritture sono equivalenti: sviluppando $A\sin(\omega t + \varphi) = A\cos\varphi \sin(\omega t) + A\sin\varphi \cos(\omega t)$ si vede che $D = A\cos\varphi$ e $C = A\sin\varphi$. Se il centro di oscillazione non coincide con l'origine dell'asse ma con una posizione $x_c$, basta traslare: $x(t) = x_c + C\cos(\omega t) + D\sin(\omega t)$.
 
-**Errore tipico 2.3.** Non ogni moto oscillante è armonico: per concludere che un moto è armonico occorre verificare che la sua legge oraria soddisfi l'equazione $\ddot{x} + \omega^2 x = 0$ per **tutti** gli istanti $t$, non solo in alcuni punti particolari. Ad esempio una legge oraria come $x(t) = u\,t\,(1 - 2\sin\omega t)$ oscilla ma, calcolando $\ddot{x} + \omega^2 x$, si trova un'espressione che non si annulla identicamente: quel moto non è armonico, anche se contiene un termine sinusoidale.
+:::mistake{id="2.3"}
+Non ogni moto oscillante è armonico: per concludere che un moto è armonico occorre verificare che la sua legge oraria soddisfi l'equazione $\ddot{x} + \omega^2 x = 0$ per **tutti** gli istanti $t$, non solo in alcuni punti particolari. Ad esempio una legge oraria come $x(t) = u\,t\,(1 - 2\sin\omega t)$ oscilla ma, calcolando $\ddot{x} + \omega^2 x$, si trova un'espressione che non si annulla identicamente: quel moto non è armonico, anche se contiene un termine sinusoidale.
+:::
 
 L'esempio più importante di questa equazione è il sistema massa-molla: applicando la seconda legge della dinamica a una massa $m$ attaccata a una molla di costante elastica $k$, con $x$ pari all'allungamento rispetto alla posizione di riposo, si ha $-kx = m\ddot{x}$, cioè $\ddot{x} = -\frac{k}{m}x$, che è l'equazione del moto armonico con pulsazione $\omega = \sqrt{k/m}$ e periodo $T = 2\pi\sqrt{m/k}$ (si veda la sezione sulla [forza elastica](ref:chapter/3#p7) per la derivazione completa della forza di richiamo).
 
@@ -356,7 +362,9 @@ $$A = \sqrt{x_0^2 + \left(\frac{v_0}{\omega}\right)^2}$$
 
 Se $A = 0$ (cioè $x_0 = 0$ e $v_0 = 0$) il punto è fermo nell'origine, il moto si riduce alla quiete $x(t) = 0$ e la fase $\varphi$ non ha significato. Se invece $A > 0$, la fase si ricava dai segni di $\sin\varphi = x_0/A$ e $\cos\varphi = v_0/(A\omega)$: quando $v_0 \neq 0$ si può scrivere $\operatorname{tg}\varphi = \dfrac{x_0\,\omega}{v_0}$ e scegliere, tra le due soluzioni che differiscono di $\pi$, quella compatibile con i segni di $\sin\varphi$ e $\cos\varphi$, ricordando che $\operatorname{arctg}$ restituisce per convenzione valori in $\left\rbrack -\frac{\pi}{2}, \frac{\pi}{2}\right\lbrack $; se invece $v_0 = 0$ (con $x_0 \neq 0$) la tangente non è definita e si pone direttamente $\varphi = \frac{\pi}{2}$ se $x_0 > 0$, oppure $\varphi = -\frac{\pi}{2}$ se $x_0 < 0$, coerentemente con $\cos\varphi = 0$.
 
-**Errore tipico 2.4.** Calcolare $\varphi = \operatorname{arctg}\left(\frac{x_0 \omega}{v_0}\right)$ e fermarsi lì, senza controllare il quadrante: se $\sin\varphi > 0$ e $\cos\varphi < 0$ (cioè $x_0 > 0$ e $v_0 < 0$), la fase corretta si trova nel secondo quadrante e vale $\varphi = \pi + \operatorname{arctg}\left(\frac{x_0\omega}{v_0}\right)$, non il valore restituito direttamente dalla calcolatrice.
+:::mistake{id="2.4"}
+Calcolare $\varphi = \operatorname{arctg}\left(\frac{x_0 \omega}{v_0}\right)$ e fermarsi lì, senza controllare il quadrante: se $\sin\varphi > 0$ e $\cos\varphi < 0$ (cioè $x_0 > 0$ e $v_0 < 0$), la fase corretta si trova nel secondo quadrante e vale $\varphi = \pi + \operatorname{arctg}\left(\frac{x_0\omega}{v_0}\right)$, non il valore restituito direttamente dalla calcolatrice.
+:::
 
 ### Esempio svolto
 
@@ -390,7 +398,7 @@ $$v(t) = v_0\, e^{-kt}$$
 
 La corrispondente legge oraria si trova integrando ulteriormente; assumendo $x(0) = 0$, si ottiene $x(t) = \frac{v_0}{k}\left(1 - e^{-kt}\right)$, e la velocità in funzione della posizione è $v(x) = v_0 - kx$: il punto si arresta asintoticamente nella posizione $x = v_0/k$. Per una posizione iniziale $x_0$ generica basta traslare la legge oraria, ottenendo $x(t) - x_0 = \frac{v_0}{k}\left(1 - e^{-kt}\right)$, mentre la relazione tra velocità e posizione diventa $v(x) = v_0 - k(x - x_0)$.
 
-Quando invece è presente sia la forza di richiamo elastica sia l'attrito viscoso, si parla propriamente di **oscillatore armonico smorzato**: la posizione tipica ha la forma di una sinusoide moltiplicata per un fattore esponenziale decrescente, del tipo $x(t) = A\sin(\omega t)\, e^{-\gamma t}$, dove $\gamma = 1/\tau$ è legato al tempo caratteristico di smorzamento $\tau$. A differenza del caso di sola attrito viscoso, qui la velocità dell'oscillatore, ottenuta derivando questa legge oraria, cambia periodicamente segno a ogni oscillazione e non segue in generale un singolo andamento esponenziale. La posizione resta invece racchiusa tra le due curve inviluppo $\pm A\,e^{-\gamma t}$, che decrescono esponenzialmente nel tempo. A seconda del rapporto tra l'intensità dell'attrito e la forza di richiamo elastica si distinguono qualitativamente tre regimi: lo **smorzamento debole** (o sottocritico), in cui il sistema oscilla con ampiezza che decresce lentamente nel tempo; lo **smorzamento critico**, caso di transizione in cui il sistema ritorna all'equilibrio nel modo più rapido possibile senza oscillare; e lo **smorzamento forte** (o sovracritico), in cui il sistema ritorna all'equilibrio lentamente e senza oscillare.
+Quando è presente sia la forza di richiamo elastica sia l'attrito viscoso, si parla propriamente di **oscillatore armonico smorzato**. Nel regime di smorzamento debole (o sottocritico), la posizione ha la forma di una sinusoide moltiplicata per un fattore esponenziale decrescente, del tipo $x(t) = A\sin(\omega t)\, e^{-\gamma t}$, dove $\gamma = 1/\tau$ è legato al tempo caratteristico di smorzamento $\tau$. In questo regime la velocità cambia periodicamente segno a ogni oscillazione e la posizione resta racchiusa tra le curve inviluppo $\pm A\,e^{-\gamma t}$, che decrescono esponenzialmente nel tempo. A seconda del rapporto tra l'intensità dell'attrito e la forza di richiamo elastica si distinguono qualitativamente tre regimi: lo **smorzamento debole** (o sottocritico), in cui il sistema oscilla con ampiezza che decresce lentamente nel tempo; lo **smorzamento critico**, caso di transizione in cui il sistema ritorna all'equilibrio nel modo più rapido possibile senza oscillare; e lo **smorzamento forte** (o sovracritico), in cui il sistema ritorna all'equilibrio lentamente e senza oscillare.
 
 :::formula{id="2.24" label="Curve inviluppo nel moto smorzato"}
 $$x_{\pm}(t) = \pm A\, e^{-\gamma t}, \qquad \gamma = \frac{1}{\tau}$$
@@ -433,7 +441,9 @@ $$\Omega_r = \sqrt{\omega_0^2 - 2\gamma^2}$$
 
 Per $\gamma \ge \omega_0/\sqrt{2}$ l'ampiezza decresce monotonicamente con $\Omega$ e non c'è picco. Nel limite $\gamma \to 0$ si ha $\Omega_r \to \omega_0$ e, per $\Omega \to \omega_0$, il denominatore tende a zero: l'ampiezza diverge, come accade per un oscillatore privo di attrito forzato alla sua frequenza propria.
 
-**Esempio 2.2.** Una massa $m = 1\,\mathrm{kg}$ su una molla con $k = 100\,\mathrm{N/m}$ ha $\omega_0 = 10\,\mathrm{s}^{-1}$. Con $\gamma = 1\,\mathrm{s}^{-1}$ e $F_0 = 2\,\mathrm{N}$ la risonanza cade a $\Omega_r = \sqrt{100\,\mathrm{s}^{-2} - 2\,\mathrm{s}^{-2}} \approx 9{,}90\,\mathrm{s}^{-1}$, dove $A \approx (2\,\mathrm{m/s^2})/(19{,}9\,\mathrm{s}^{-2}) \approx 0{,}10\,\mathrm{m}$ (per $\Omega = \omega_0$ si ha $A = (F_0/m)/(2\gamma\omega_0) = (2\,\mathrm{m/s^2})/(2\cdot1\,\mathrm{s}^{-1}\cdot10\,\mathrm{s}^{-1}) = 0{,}10\,\mathrm{m}$ e $\varphi = \pi/2$), contro una deformazione statica $F_0/k = (2\,\mathrm{N})/(100\,\mathrm{N/m}) = 0{,}02\,\mathrm{m}$. Per $\Omega = 20\,\mathrm{s}^{-1}$ si ottiene invece $A \approx (2\,\mathrm{m/s^2})/(302{,}7\,\mathrm{s}^{-2}) \approx 0{,}0066\,\mathrm{m}$ e, poiché $\omega_0^2 - \Omega^2 = -300\,\mathrm{s}^{-2} < 0$, $\varphi = \pi + \operatorname{arctg}(-0{,}133) \approx 3{,}01\,\mathrm{rad}$, cioè quasi in opposizione di fase con la forzante.
+:::example{id="2.2"}
+Una massa $m = 1\,\mathrm{kg}$ su una molla con $k = 100\,\mathrm{N/m}$ ha $\omega_0 = 10\,\mathrm{s}^{-1}$. Con $\gamma = 1\,\mathrm{s}^{-1}$ e $F_0 = 2\,\mathrm{N}$ la risonanza cade a $\Omega_r = \sqrt{100\,\mathrm{s}^{-2} - 2\,\mathrm{s}^{-2}} \approx 9{,}90\,\mathrm{s}^{-1}$, dove $A \approx (2\,\mathrm{m/s^2})/(19{,}9\,\mathrm{s}^{-2}) \approx 0{,}10\,\mathrm{m}$ (per $\Omega = \omega_0$ si ha $A = (F_0/m)/(2\gamma\omega_0) = (2\,\mathrm{m/s^2})/(2\cdot1\,\mathrm{s}^{-1}\cdot10\,\mathrm{s}^{-1}) = 0{,}10\,\mathrm{m}$ e $\varphi = \pi/2$), contro una deformazione statica $F_0/k = (2\,\mathrm{N})/(100\,\mathrm{N/m}) = 0{,}02\,\mathrm{m}$. Per $\Omega = 20\,\mathrm{s}^{-1}$ si ottiene invece $A \approx (2\,\mathrm{m/s^2})/(302{,}7\,\mathrm{s}^{-2}) \approx 0{,}0066\,\mathrm{m}$ e, poiché $\omega_0^2 - \Omega^2 = -300\,\mathrm{s}^{-2} < 0$, $\varphi = \pi + \operatorname{arctg}(-0{,}133) \approx 3{,}01\,\mathrm{rad}$, cioè quasi in opposizione di fase con la forzante.
+:::
 
 ## p5 | Moto nel piano
 
@@ -496,13 +506,17 @@ $$\vec{a} = \left(\ddot r - r\dot\theta^2\right)\hat{u}_r + \left(2\dot r\dot\th
 
 Il primo termine è l'accelerazione radiale, il secondo l'accelerazione trasversa; si noti che il termine $-r\dot\theta^2\,\hat{u}_r$ compare anche quando $r$ è costante (moto circolare), e sarà centrale nel prossimo capitolo.
 
-**Errore tipico 2.5.** Nelle coordinate polari non si deve confondere $\dot r$ (variazione del modulo del raggio vettore) con il modulo della velocità $v = |\vec{v}|$: in generale $v \neq \dot r$, perché anche la componente trasversa contribuisce al modulo. Allo stesso modo l'accelerazione radiale $a_r = \ddot r - r\dot\theta^2$ non coincide con $\ddot r$ se il punto cambia direzione angolare.
+:::mistake{id="2.5"}
+Nelle coordinate polari non si deve confondere $\dot r$ (variazione del modulo del raggio vettore) con il modulo della velocità $v = |\vec{v}|$: in generale $v \neq \dot r$, perché anche la componente trasversa contribuisce al modulo. Allo stesso modo l'accelerazione radiale $a_r = \ddot r - r\dot\theta^2$ non coincide con $\ddot r$ se il punto cambia direzione angolare.
+:::
 
 ### Coordinate intrinseche: velocità e accelerazione
 
 Quando la traiettoria è nota a priori, conviene descrivere il moto con le coordinate intrinseche (o naturali). Si fissa un punto origine O sulla traiettoria e si definisce $s(t)$, l'ascissa curvilinea orientata, cioè la lunghezza, presa con segno, dell'arco di curva percorso a partire da O secondo un verso di percorrenza stabilito una volta per tutte; a ogni istante si definiscono anche due versori legati alla traiettoria.
 
-**Definizione 2.2** (coordinate intrinseche). Dato un punto P sulla traiettoria a distanza curvilinea $s(t)$ da un'origine O fissata sulla curva, si definiscono: il versore tangente $\hat{u}_T(t)$, tangente alla traiettoria nel verso di $s$ crescente; il versore normale $\hat{u}_N(t)$, perpendicolare a $\hat{u}_T$ e orientato verso la concavità della curva (verso il centro del cerchio osculatore); il raggio di curvatura $\rho(t)$, raggio della circonferenza (cerchio osculatore) che meglio approssima la traiettoria nel punto considerato.
+:::definition{id="2.2" title="coordinate intrinseche"}
+Dato un punto P sulla traiettoria a distanza curvilinea $s(t)$ da un'origine O fissata sulla curva, si definiscono: il versore tangente $\hat{u}_T(t)$, tangente alla traiettoria nel verso di $s$ crescente; il versore normale $\hat{u}_N(t)$, perpendicolare a $\hat{u}_T$ e orientato verso la concavità della curva (verso il centro del cerchio osculatore); il raggio di curvatura $\rho(t)$, raggio della circonferenza (cerchio osculatore) che meglio approssima la traiettoria nel punto considerato.
+:::
 
 La velocità è sempre tangente alla traiettoria, perché lo spostamento infinitesimo $d\vec{s}$ avviene lungo la curva stessa.
 
@@ -555,7 +569,8 @@ Il modulo dell'accelerazione, essendo $\hat{u}_T \perp \hat{u}_N$, si ottiene pe
 $$a = \sqrt{a_T^2 + a_N^2} = \sqrt{\left(\frac{dv}{dt}\right)^2 + \frac{v^4}{\rho^2}}$$
 :::
 
-**Esempio 2.3.** Un punto materiale si muove con velocità istantanea di componenti cartesiane $v_x = 18,6$ m/s e $v_y = -19,8$ m/s, mentre è soggetto alla sola accelerazione di gravità $\vec{a} = -g\,\hat{u}_y$, con $g = 9,81$ m/s². Si vogliono trovare le componenti tangenziale e normale dell'accelerazione in quell'istante.
+:::example{id="2.3"}
+Un punto materiale si muove con velocità istantanea di componenti cartesiane $v_x = 18,6$ m/s e $v_y = -19,8$ m/s, mentre è soggetto alla sola accelerazione di gravità $\vec{a} = -g\,\hat{u}_y$, con $g = 9,81$ m/s². Si vogliono trovare le componenti tangenziale e normale dell'accelerazione in quell'istante.
 
 *Schema.* La direzione tangente alla traiettoria coincide, istante per istante, con la direzione di $\vec{v}$; l'accelerazione $\vec{a}$, essendo costante e verticale, va proiettata su $\hat{u}_T$ (parallelo a $\vec{v}$) e sulla direzione ortogonale $\hat{u}_N$.
 
@@ -572,8 +587,11 @@ $$a_T = g\,\frac{|v_y|}{\sqrt{v_x^2+v_y^2}}, \qquad a_N = g\,\frac{v_x}{\sqrt{v_
 $$a_T = 9{,}81\ \frac{\text{m}}{\text{s}^2}\cdot\frac{19{,}8\ \text{m/s}}{27{,}2\ \text{m/s}} = 7{,}14\ \frac{\text{m}}{\text{s}^2}, \qquad a_N = 9{,}81\ \frac{\text{m}}{\text{s}^2}\cdot\frac{18{,}6\ \text{m/s}}{27{,}2\ \text{m/s}} = 6{,}71\ \frac{\text{m}}{\text{s}^2}.$$
 
 *Controllo.* $\sqrt{a_T^2+a_N^2} = \sqrt{7{,}14^2+6{,}71^2}\ \text{m/s}^2 = 9{,}80$ m/s², in accordo (a meno degli arrotondamenti) con $g$: era atteso, perché $a_T$ e $a_N$ non sono altro che le due proiezioni ortogonali del medesimo vettore $\vec{g}$.
+:::
 
-**Errore tipico 2.6.** È sbagliato scrivere $\vec{a} = a_T + a_N$ senza i versori, oppure confondere $a_T$ e $a_N$ con il vettore $\vec{a}$ stesso: un'uguaglianza tra un vettore e uno scalare (o tra due vettori con direzioni diverse) è priva di significato fisico, non soltanto numericamente sbagliata. È altrettanto scorretto, nel calcolo con le coordinate polari, scambiare l'accelerazione radiale $a_r$ (in m/s²) con l'accelerazione angolare $\ddot\theta$ (in s$^{-2}$): le due grandezze hanno dimensioni diverse e non sono intercambiabili in un'uguaglianza.
+:::mistake{id="2.6"}
+È sbagliato scrivere $\vec{a} = a_T + a_N$ senza i versori, oppure confondere $a_T$ e $a_N$ con il vettore $\vec{a}$ stesso: un'uguaglianza tra un vettore e uno scalare (o tra due vettori con direzioni diverse) è priva di significato fisico, non soltanto numericamente sbagliata. È altrettanto scorretto, nel calcolo con le coordinate polari, scambiare l'accelerazione radiale $a_r$ (in m/s²) con l'accelerazione angolare $\ddot\theta$ (in s$^{-2}$): le due grandezze hanno dimensioni diverse e non sono intercambiabili in un'uguaglianza.
+:::
 
 Le tre descrizioni — cartesiana, polare, intrinseca — sono equivalenti e si traducono l'una nell'altra; la scelta dipende da cosa è noto nel problema. Se la traiettoria è un cerchio, le coordinate polari e intrinseche si semplificano notevolmente, come si vedrà in dettaglio nella sezione dedicata al [moto circolare](ref:chapter/2#p6); se invece il moto è la composizione di due moti rettilinei indipendenti, come nella caduta di un proiettile, conviene partire dalle coordinate cartesiane, come si farà nella sezione sul [moto parabolico](ref:chapter/2#p7).
 
@@ -583,7 +601,8 @@ Il moto circolare è il caso più importante di moto curvilineo piano: la traiet
 
 ### Grandezze angolari
 
-**Definizione 2.3** (angolo al centro e sue derivate). Se un punto si muove lungo una circonferenza di raggio $R$ con centro O, la posizione angolare $\theta(t)$ è legata allo spazio percorso $s(t)$ da
+:::definition{id="2.3" title="angolo al centro e sue derivate"}
+Se un punto si muove lungo una circonferenza di raggio $R$ con centro O, la posizione angolare $\theta(t)$ è legata allo spazio percorso $s(t)$ da
 
 $$s(t) = R\,\theta(t) \quad\Longleftrightarrow\quad \theta(t) = \frac{s(t)}{R},$$
 
@@ -604,6 +623,7 @@ dove $a_T$ è la componente tangenziale dell'accelerazione, definita con il prop
 $$a_N = \frac{v^2}{R} = \omega^2 R,$$
 
 e non è mai nulla, essendo sempre diversa da zero finché il punto percorre la circonferenza.
+:::
 
 :::formula{id="2.39" label="Velocità angolare e sua relazione con v"}
 $$\omega = \frac{d\theta}{dt} = \frac{1}{R}\frac{ds}{dt}, \qquad v = |\omega|\,R$$
@@ -699,7 +719,8 @@ equivalente, per il moto circolare, alla notazione in coordinate intrinseche $\v
 
 ### Esempio svolto
 
-**Esempio 2.4** (moto circolare uniformemente decelerato). Un punto materiale si muove con moto circolare uniforme lungo una circonferenza di raggio $R = 40\ \text{cm}$. A un certo istante, quando $\theta = 0$ e $\omega = \omega_0 = 5\ \text{s}^{-1}$, il punto inizia a frenare con decelerazione angolare costante e si ferma dopo aver percorso esattamente un giro. Si chiede il tempo $t_f$ impiegato a fermarsi, la posizione angolare e il modulo dell'accelerazione all'istante $t_f/2$.
+:::example{id="2.4" title="moto circolare uniformemente decelerato"}
+Un punto materiale si muove con moto circolare uniforme lungo una circonferenza di raggio $R = 40\ \text{cm}$. A un certo istante, quando $\theta = 0$ e $\omega = \omega_0 = 5\ \text{s}^{-1}$, il punto inizia a frenare con decelerazione angolare costante e si ferma dopo aver percorso esattamente un giro. Si chiede il tempo $t_f$ impiegato a fermarsi, la posizione angolare e il modulo dell'accelerazione all'istante $t_f/2$.
 
 Dati: $R = 0{,}40\ \text{m}$, $\omega_0 = 5\ \text{s}^{-1}$, $\theta_0 = 0$, decelerazione angolare costante $-\alpha$ (con $\alpha > 0$ incognita), $\theta(t_f) = 2\pi$, $\omega(t_f) = 0$.
 
@@ -731,6 +752,7 @@ mentre la posizione angolare si ottiene da $\theta(t_f/2) = \omega_0 (t_f/2) - \
 $$|a_T| = \alpha R \approx 1{,}99\ \text{s}^{-2} \cdot 0{,}40\ \text{m} \approx 0{,}80\ \text{m/s}^2, \qquad a_N = \omega^2\!\left(\frac{t_f}{2}\right) R \approx (2{,}5\ \text{s}^{-1})^2 \cdot 0{,}40\ \text{m} \approx 2{,}5\ \text{m/s}^2,$$
 
 $$a = \sqrt{a_T^2 + a_N^2} \approx \sqrt{0{,}80^2 + 2{,}5^2}\ \text{m/s}^2 \approx 2{,}6\ \text{m/s}^2.$$
+:::
 
 :::image{src="assets/4c7aba5d-omega-t-frenata-circolare.svg" alt="Grafico della velocità angolare in funzione del tempo per il moto circolare uniformemente decelerato dell'esempio" caption="Fig. 2.11 — Velocità angolare ω(t) durante la frenata dell'esempio: decresce linearmente da ω₀ = 5 s⁻¹ a zero in t_f ≈ 2,51 s; a metà di questo intervallo vale ancora 2,5 s⁻¹"}
 :::
@@ -739,7 +761,9 @@ Controllo: le unità sono coerenti ($\text{s}^{-2}\cdot\text{m} = \text{m/s}^2$)
 
 ### Errore tipico
 
-**Errore tipico 2.7.** Confondere l'accelerazione angolare $\alpha$ (dimensionalmente $\text{s}^{-2}$) con l'accelerazione tangenziale $a_T$ (dimensionalmente $\text{m/s}^2$): le due grandezze sono legate da $a_T = \alpha R$, ma non sono la stessa cosa, e un controllo dimensionale rapido evita l'errore. Allo stesso modo, è un errore frequente applicare le leggi orarie del moto circolare uniforme ($a_T = 0$) a un moto in cui l'accelerazione angolare non è nulla: va sempre verificato, dal testo del problema, se $\omega$ (o $v$) è davvero costante prima di scegliere le formule da usare. Infine, nella relazione vettoriale $\vec{v} = \vec{\omega}\times\vec{r}$ bisogna rispettare l'ordine del prodotto vettoriale e il verso di $\vec{\omega}$ dato dalla regola della mano destra: scambiare i due vettori o sbagliarne il verso produce un vettore con direzione opposta o comunque errata, un errore che tradisce una lacuna sulla definizione stessa di prodotto vettoriale.
+:::mistake{id="2.7"}
+Confondere l'accelerazione angolare $\alpha$ (dimensionalmente $\text{s}^{-2}$) con l'accelerazione tangenziale $a_T$ (dimensionalmente $\text{m/s}^2$): le due grandezze sono legate da $a_T = \alpha R$, ma non sono la stessa cosa, e un controllo dimensionale rapido evita l'errore. Allo stesso modo, è un errore frequente applicare le leggi orarie del moto circolare uniforme ($a_T = 0$) a un moto in cui l'accelerazione angolare non è nulla: va sempre verificato, dal testo del problema, se $\omega$ (o $v$) è davvero costante prima di scegliere le formule da usare. Infine, nella relazione vettoriale $\vec{v} = \vec{\omega}\times\vec{r}$ bisogna rispettare l'ordine del prodotto vettoriale e il verso di $\vec{\omega}$ dato dalla regola della mano destra: scambiare i due vettori o sbagliarne il verso produce un vettore con direzione opposta o comunque errata, un errore che tradisce una lacuna sulla definizione stessa di prodotto vettoriale.
+:::
 
 ## p7 | Moto parabolico
 
@@ -814,7 +838,7 @@ Notiamo infine che, quando punto di lancio e punto di arrivo si trovano alla ste
 
 ### Esempio svolto
 
-**Esempio 2.5** (lancio da un'altezza $h$).
+:::example{id="2.5" title="lancio da un'altezza $h$"}
 Un oggetto viene lanciato dal balcone di una finestra con velocità iniziale di modulo $v_0 = 15\text{ m/s}$, ad un angolo $\theta = 60°$ rispetto all'orizzontale. La finestra si trova a un'altezza $h = 8\text{ m}$ dal suolo. Si vogliono determinare l'altezza massima raggiunta, il tempo di caduta al suolo e la distanza orizzontale di caduta.
 
 *Schema e riferimento.* Si scelga l'origine $(0,0)$ nel punto di lancio, con $\hat{u}_x$ orizzontale e $\hat{u}_y$ verticale verso l'alto, e l'istante del lancio come $t=0$. Il suolo si trova a quota $y = -h$.
@@ -834,62 +858,85 @@ $$t^* = \frac{v_{0y} + \sqrt{v_{0y}^2 + 2gh}}{g} = \frac{15\sin(60°)\ \text{m/s
 $$d = x(t^*) = v_{0x}t^* = v_0\cos\theta \cdot t^* = 15\text{ m/s} \cdot \cos(60°) \cdot 3,16\text{ s} \approx 23,7\text{ m}.$$
 
 *Controllo.* Ogni termine ha le dimensioni corrette (una lunghezza $d$, una lunghezza $h_{max}$, un tempo $t^*$), e gli ordini di grandezza sono ragionevoli per un lancio a mano da un primo piano: altezza massima di circa il doppio dell'altezza di partenza, tempo di volo di pochi secondi, distanza orizzontale dell'ordine di $20$–$25\text{ m}$. Si noti che, trovandosi qui il punto di lancio e il punto di caduta ad altezze diverse, non si poteva applicare direttamente la formula {{formula:2.51}}, valida solo per lanci e cadute alla stessa quota.
+:::
 
 :::image{src="assets/d8b70a99-traiettoria-lancio-da-altezza.svg" alt="Grafico della traiettoria parabolica con punto di lancio, vertice e punto di caduta a quota diversa" caption="Fig. 2.13 — Traiettoria del lancio dal balcone (esempio): quota massima 8,6 m sopra il punto di lancio, caduta al suolo a 23,7 m di distanza e 8 m più in basso del lancio"}
 :::
 
 ### Errori tipici
 
-**Errore tipico 2.8** (segno dell'accelerazione di gravità).
+:::mistake{id="2.8" title="segno dell'accelerazione di gravità"}
 Un errore frequente è dimenticare il segno meno davanti a $g$ nella legge oraria verticale, scrivendo $y(t) = y_0 + v_{0y}t + \frac{1}{2}gt^2$ invece di $y(t) = y_0 + v_{0y}t - \frac{1}{2}gt^2$: con gli assi orientati verso l'alto, l'accelerazione di gravità è negativa.
+:::
 
-**Errore tipico 2.9** (uso della gittata fuori dalle sue ipotesi).
+:::mistake{id="2.9" title="uso della gittata fuori dalle sue ipotesi"}
 La formula {{formula:2.51}} vale solo quando punto di lancio e punto di caduta sono alla stessa quota. Se le quote sono diverse (lancio da un balcone, da una scogliera, eccetera) occorre ripartire dalle leggi orarie complete e risolvere $y(t^*) = 0$ rispetto alla quota del punto di arrivo, come nell'esempio precedente.
+:::
 
-**Errore tipico 2.10** (caduta libera applicata a un corpo con velocità iniziale non nulla).
+:::mistake{id="2.10" title="caduta libera applicata a un corpo con velocità iniziale non nulla"}
 La formula del tempo di caduta libera $t_{cl} = \sqrt{2h/g}$ vale solo se la velocità verticale iniziale è nulla; non si può applicarla al tempo totale di volo di un proiettile lanciato con componente verticale della velocità iniziale $v_{0y} \ne 0$, perché in quel caso all'istante del lancio la componente verticale della velocità non è nulla. Se invece il proiettile è lanciato con velocità iniziale interamente orizzontale, cioè $v_{0y} = 0$, il tempo di caduta da un'altezza $h$ coincide proprio con $\sqrt{2h/g}$.
+:::
 
-**Errore tipico 2.11** (energia cinetica scritta come somma dei moduli).
+:::mistake{id="2.11" title="energia cinetica scritta come somma dei moduli"}
 Quando si calcola l'energia cinetica $E_k = \frac{1}{2}m|\vec{v}|^2$ di un proiettile, occorre usare $|\vec{v}|^2 = v_x^2(t) + v_y^2(t)$, somma dei quadrati delle componenti; è un errore grave sommare i moduli delle due componenti invece dei loro quadrati.
+:::
 
 ## p8 | Come viene chiesto all'esame
 
-Questo capitolo è comparso in 3 delle 6 sessioni d'esame passate. Il tipo che si incontra più spesso è il problema strutturato in cui un corpo si muove su una traiettoria circolare (il pendolo, dopo un urto o a partire dall'equilibrio). Una volta, invece, ha richiesto il moto armonico.
+Questo capitolo è chiesto spesso all'esame, ma di rado come esercizio a sé: la cinematica compare dentro i problemi strutturati della prova scritta, come passaggio che collega la dinamica, l'energia e gli urti. Il caso più comune è il moto circolare di un punto appeso a un filo, subito prima o subito dopo un urto. Più raramente si incontra il moto armonico di un sistema con molla, di cui si chiedono pulsazione, periodo e legge oraria. Nelle domande di teoria possono comparire le dimostrazioni svolte a lezione, per esempio la soluzione dell'equazione del moto armonico.
 
-La cinematica del punto non compare mai come esercizio a sé: è un passaggio dentro un problema più lungo, in cui si mescolano urti, energia e dinamica. Il test informatizzato e la prova scritta con due problemi a domande aperte sono quindi il luogo naturale di questi quesiti. Alla prova scritta si aggiungono domande aperte di teoria, che possono includere le dimostrazioni viste a lezione.
+### Moto circolare di un pendolo con urto
 
-### Pendolo e moto circolare dentro un problema con urto
+**Cosa chiede l'esame.** Un corpo puntiforme appeso a un filo ideale viene colpito da un proiettile oppure rilasciato da un angolo assegnato. Si chiede la velocità subito dopo l'urto, la tensione del filo in un punto della traiettoria, la velocità minima perché il corpo compia il giro completo, oppure la forza orizzontale che lo tiene fermo a un certo angolo. La cinematica serve a scrivere l'accelerazione centripeta e a leggere la traiettoria circolare.
 
-**Cosa chiede l'esame.** Un corpo appeso a un filo ideale viene colpito, oppure è lasciato oscillare e poi urta un altro corpo. Si chiedono velocità e grandezze legate alla traiettoria circolare subito prima o subito dopo l'urto. La parte cinematica è breve, ma senza di essa non si risponde alle domande successive.
+**Metodo.**
 
-**Metodo passo per passo.**
+**Metodo.**
 
-1. Scrivi i dati con le unità SI. Scegli il riferimento e l'origine: di solito il perno, con il filo di lunghezza $l$ che fissa il raggio della traiettoria.
-2. Se il corpo è in equilibrio sotto una forza orizzontale, imposta l'equilibrio delle forze (peso, tensione, forza applicata) con le componenti lungo gli assi. Per i richiami vedi [Reazioni vincolari ed equilibrio](ref:chapter/3#p5) e [Principi della dinamica](ref:chapter/3#p2).
-3. Per la discesa fino alla verticale usa la conservazione dell'energia meccanica, scrivendo l'energia potenziale rispetto a una quota di riferimento dichiarata. Vedi [Forze conservative ed energia potenziale](ref:chapter/4#p4).
-4. Nell'urto alla verticale considera la quantità di moto lungo la direzione tangenziale, con il segno corretto per ogni velocità. Questa componente si conserva se l'impulso esterno lungo tale direzione è trascurabile durante l'urto; verifica che il vincolo del perno non eserciti un impulso tangenziale significativo. Vedi [Urti](ref:chapter/7#p7).
-5. Subito prima e subito dopo l'urto il corpo è su una circonferenza. Ricava la velocità angolare con $\omega = v/l$ e l'accelerazione centripeta con $a_N = v^2/l$, come nel [moto circolare](ref:chapter/2#p6). Sulla traiettoria circolare vale sempre la scomposizione in componente tangenziale e normale, $a_T = dv/dt$ e $a_N = v^2/\rho$, come in [Moto nel piano](ref:chapter/2#p5).
-6. Per la tensione del filo scrivi la seconda legge di Newton lungo la direzione radiale, includendo il termine centripeto. Vedi [Dinamica del moto curvilineo](ref:chapter/3#p8).
-7. Svolgi il calcolo in forma letterale e solo alla fine inserisci i numeri. Controlla le unità e l'ordine di grandezza.
+1. Disegnare il filo, la traiettoria e le forze in gioco (peso e tensione), e scegliere un riferimento con origine nel perno, come nelle [reazioni vincolari ed equilibrio](ref:chapter/3#p5)...
+2. Se il corpo è fermo a un angolo assegnato, imporre l'equilibrio delle forze (vedi [Reazioni vincolari ed equilibrio](ref:chapter/3#p5)).
+3. Per la fase che precede l'urto, usare la conservazione dell'energia meccanica tra la posizione di partenza e la verticale ([Forze conservative ed energia potenziale](ref:chapter/4#p4)).
+4. Durante l'urto il filo è verticale e la quantità di moto orizzontale si conserva: si ricava così la velocità subito dopo ([Urti](ref:chapter/7#p7)).
+5. Subito dopo l'urto il corpo percorre una circonferenza di raggio $L$. Scomporre l'accelerazione in componente tangenziale e centripeta, $a_N = v^2/L$, come in {{formula:2.37}} ([Moto nel piano](ref:chapter/2#p5) e [Moto circolare](ref:chapter/2#p6)).
+6. Scrivere la seconda legge di Newton lungo la direzione del filo: la somma delle componenti radiali delle forze è uguale a $m v^2/L$, e da qui si ricava la tensione ([Dinamica del moto curvilineo](ref:chapter/3#p8)).
+7. Per il giro completo, richiedere che la tensione nel punto più alto sia non negativa, da cui $v_c^2 \ge gL$, dove $v_c$ è la velocità in cima. Tra il punto più basso dopo l'urto e la sommità, la conservazione dell'energia dà $v_b^2 = v_c^2 + 4gL$, dove $v_b$ è la velocità subito dopo l'urto; dunque $v_{b,\min} = \sqrt{5gL}$. Verificare il risultato con le unità e con l'ordine di grandezza.
 
 **Errori tipici.**
 
-- Dimenticare l'accelerazione centripeta nell'equazione radiale e scrivere che la tensione è uguale al peso. Sulla verticale, con il corpo in movimento, la tensione è maggiore del peso.
-- Applicare la conservazione dell'energia meccanica attraverso l'urto senza sapere che l'urto è elastico. L'energia totale si conserva sempre, ma l'energia meccanica si conserva solo se l'urto è elastico; in generale nell'urto si conserva la quantità di moto (con i vincoli del caso), mentre l'energia meccanica si usa prima e dopo l'urto, non attraverso di esso.
-- Confondere la velocità del corpo con una sua componente. Subito dopo l'urto la velocità è tangente alla circonferenza.
-- Usare gradi e radianti in modo incoerente, ad esempio inserendo $60^\circ$ in una formula che richiede radianti.
+- Applicare la conservazione dell'energia meccanica attraverso l'urto, che invece conserva solo la quantità di moto (anelastico o parzialmente elastico).
+- Scrivere la tensione come $mv^2/L$, dimenticando di sommare o sottrarre la componente del peso lungo il filo.
+- Confondere la quantità di moto totale dopo l'urto con quella del solo corpo appeso, trascurando il proiettile che fuoriesce.
+- Usare la velocità prima dell'urto invece di quella subito dopo nella legge radiale, o dimenticare che il vincolo del filo cambia le componenti conservate.
 
-**Esempi dall'esame.**
+**Esempi.**
 
-- Prova scritta del 11 luglio 2022, esercizio 1A. Un proiettile attraversa un corpo puntiforme appeso a un filo di lunghezza $l = 1\ \text{m}$ ed esce con velocità $\vec{v}_0/2$. Il metodo parte dalla conservazione della quantità di moto nell'urto, per ricavare la velocità del corpo subito dopo. Questo valore dà poi il moto circolare con raggio $l$ che segue.
-- Prova scritta - TEMA ESAME 2 - 2024, esercizio 1A. Un pendolo semplice è tenuto a $60^\circ$ dalla verticale da una forza orizzontale, della quale si chiede il modulo. Il metodo usa prima l'equilibrio delle forze. Poi, rimossa la forza, la conservazione dell'energia dà la velocità alla verticale, dove il pendolo urta centralmente un secondo corpo.
+- Esame del 11 luglio 2022, esercizio 1A: un proiettile attraversa un corpo appeso a un filo e ne esce con metà della velocità iniziale. Si ricava la velocità del corpo con la conservazione della quantità di moto e poi si studia il suo moto circolare con energia e seconda legge radiale.
+- Prova scritta, Tema Esame 2 del 2024, esercizio 1A: un pendolo è tenuto a $60^\circ$ da una forza orizzontale, poi rilasciato, e urta un secondo corpo quando passa per la verticale. Si risolve con l'equilibrio statico per la forza, l'energia per la velocità alla verticale e la quantità di moto per l'urto.
 
-### Moto armonico in un sistema con molla
+### Moto armonico di un sistema con molla
 
-Un solo esercizio, in una sola sessione, riguarda il moto armonico. È la Prova scritta - TEMA ESAME 1 - 2024, esercizio 2A: una molla orizzontale è fissata a una parete e collegata all'asse di un disco che poggia su una superficie scabra. Qui il moto armonico compare insieme a rotolamento, attrito statico e dinamica rotazionale. Il legame con questo capitolo è l'equazione differenziale $\ddot{x} + \omega^2 x = 0$ e la determinazione di ampiezza e fase dalle condizioni iniziali, come in [Moto armonico](ref:chapter/2#p4). Poiché è un caso isolato, non ne ricavo uno schema generale. Resta valida la regola di fondo: prima si scrive l'equazione del moto del sistema, poi si identifica la pulsazione, infine si usano le condizioni iniziali.
+**Cosa chiede l'esame.** Un corpo, come un disco che rotola su un piano scabro, è collegato a una molla e viene lasciato libero da una posizione di partenza assegnata. Si chiede di riconoscere che il moto è armonico, calcolare pulsazione e periodo, scrivere la legge oraria con ampiezza e fase dalle condizioni iniziali e verificare che l'attrito statico basti a mantenere il puro rotolamento.
 
-### Che cosa portare a casa
+**Metodo.**
 
-- Prepara bene le basi cinematiche: nell'esame compaiono nascoste dentro problemi di dinamica, energia e urti.
-- Esercitati a passare da una grandezza lineare a una angolare ($v = \omega r$, $a_N = v^2/r$) e a scomporre l'accelerazione in tangenziale e centripeta.
-- Per le domande di teoria ripassa le dimostrazioni di questo capitolo, in particolare quelle sulle leggi orarie e sull'accelerazione in coordinate intrinseche.
+1. Scrivere le equazioni del moto del centro di massa, tenendo conto della forza elastica ([Forza elastica](ref:chapter/3#p7)) e della forza di attrito ([Forze di attrito](ref:chapter/3#p6)).
+2. Se il corpo è rigido ed è in rotolamento, aggiungere l'equazione della rotazione attorno all'asse e la condizione di puro rotolamento ([Rotolamento](ref:chapter/9#p4)).
+3. Eliminare l'incognita di attrito e portare l'equazione a forma $d^2x/dt^2 + \omega^2 x = 0$, riconoscendo {{formula:2.20}} e leggendo $\omega^2$ come rapporto tra costante elastica e massa efficace ([Moto armonico](ref:chapter/2#p4)).
+4. Calcolare il periodo con {{formula:2.15}}.
+5. Imporre le condizioni iniziali $x_0$ e $v_0$ per ottenere ampiezza e fase, facendo attenzione al quadrante di $\varphi$.
+6. Per la forza di attrito, esprimerla in funzione di $x(t)$ e controllare che il suo valore massimo non superi $\mu_s N$.
+
+**Errori tipici.**
+
+- Usare per $\omega^2$ il rapporto $k/m$ anche quando il corpo rotola, trascurando l'energia cinetica di rotazione, cioè la massa efficace.
+- Prendere la fase $\varphi$ senza controllare il segno di $v_0$ e il quadrante.
+- Confondere la compressione iniziale della molla con l'ampiezza senza verificare il riferimento scelto per $x$.
+- Assumere l'attrito pari al valore massimo $\mu_s N$ invece di calcolarlo dalle equazioni e confrontarlo poi con il limite.
+
+**Esempi.**
+
+- Prova scritta, Tema Esame 1 del 2024, esercizio 2A: un disco collegato a una molla orizzontale e vincolato al rotolamento parte da molla compressa. Si risolve con le due equazioni del moto e la condizione di rotolamento, che portano a un'equazione armonica, da cui pulsazione, legge oraria e verifica dell'attrito.
+
+### Come prepararsi
+
+Poiché la cinematica compare quasi sempre dentro problemi che uniscono più argomenti, conviene esercitarsi a riconoscere in ogni testo la fase in cui il moto è circolare o armonico e a impostarla senza esitazioni. Le versioni dello stesso esercizio cambiano di solito dati e angoli, ma la sequenza (equilibrio, energia, urto, equazione radiale) resta identica. Per questo vale la pena studiare il metodo più che le singole soluzioni e ricavare sempre prima il risultato in forma letterale, sostituendo i numeri solo alla fine con le unità.

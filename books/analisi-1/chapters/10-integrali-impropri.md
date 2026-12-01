@@ -47,19 +47,25 @@ Si dice che l'integrale improprio $\int_a^{+\infty} f(x)\,dx$ è:
 
 Osserviamo subito un fatto che distingue gli integrali impropri dai limiti di successioni qualsiasi: se $f(x)\ge 0$ su $\lbrack a,+\infty\lbrack $ ed è localmente integrabile, l'integrale improprio non può essere indeterminato, ma solo convergente o divergente positivamente. Questo accade perché la funzione integrale $F(M) = \int_a^M f(x)\,dx$ è monotona crescente quando $f\ge 0$ (per l'additività e la positività dell'integrale definito), e una funzione monotona ha sempre limite, finito o infinito, per $M\to +\infty$ (risultato analogo al teorema sulle successioni monotone). Questo fatto sarà la base dei criteri del confronto, trattati nella sezione sui [Criteri di convergenza](ref:chapter/10#p4).
 
-**Esempio 10.1.** Studiamo $\int_1^{+\infty} \frac{1}{x}\,dx$.
+:::example{id="10.1"}
+Studiamo $\int_1^{+\infty} \frac{1}{x}\,dx$.
 
 $$\int_1^{+\infty} \frac{1}{x}\,dx = \lim_{M\to+\infty} \int_1^M \frac{1}{x}\,dx = \lim_{M\to+\infty} \big(\log M - \log 1\big) = +\infty.$$
 
 L'integrale **diverge**.
+:::
 
-**Esempio 10.2.** Studiamo $\int_0^{+\infty} \frac{1}{1+x^2}\,dx$. Una primitiva di $\frac{1}{1+x^2}$ è $\arctan x$, quindi:
+:::example{id="10.2"}
+Studiamo $\int_0^{+\infty} \frac{1}{1+x^2}\,dx$. Una primitiva di $\frac{1}{1+x^2}$ è $\arctan x$, quindi:
 
 $$\int_0^{+\infty} \frac{1}{1+x^2}\,dx = \lim_{M\to+\infty} \big[\arctan x\big]_0^M = \lim_{M\to+\infty} \arctan M - \arctan 0 = \frac{\pi}{2} - 0 = \frac{\pi}{2}.$$
 
 L'integrale **converge** al valore $\frac{\pi}{2}$.
+:::
 
-**Errore tipico 10.1.** Uno degli errori più frequenti consiste nello scrivere direttamente $\left[\log x\right]_1^{+\infty}$ o $\left[\arctan x\right]_0^{+\infty}$ sostituendo $+\infty$ come se fosse un numero nella primitiva, senza passare esplicitamente per il limite. Questo procedimento funziona solo come scorciatoia di calcolo quando si è già certi che il limite esista (finito o infinito); in sede di verifica va sempre scritto il limite $\lim_{M\to+\infty}$, perché solo il limite stabilisce rigorosamente se l'integrale converge, diverge o non esiste.
+:::mistake{id="10.1"}
+Uno degli errori più frequenti consiste nello scrivere direttamente $\left[\log x\right]_1^{+\infty}$ o $\left[\arctan x\right]_0^{+\infty}$ sostituendo $+\infty$ come se fosse un numero nella primitiva, senza passare esplicitamente per il limite. Questo procedimento funziona solo come scorciatoia di calcolo quando si è già certi che il limite esista (finito o infinito); in sede di verifica va sempre scritto il limite $\lim_{M\to+\infty}$, perché solo il limite stabilisce rigorosamente se l'integrale converge, diverge o non esiste.
+:::
 
 ### L'integrale campione $\int 1/x^\alpha$ all'infinito
 
@@ -82,7 +88,9 @@ Questo risultato, cruciale quanto il comportamento della serie armonica generali
 
 La stessa soglia vale per ogni $a>0$. Infatti, per $M>a$, la differenza tra gli integrali troncati con estremo inferiore $a$ e $1$ è l'integrale di $x^{-\alpha}$ sull'intervallo compreso tra $a$ e $1$, con il segno determinato dall'ordine degli estremi. Tale intervallo è compatto e contenuto in $\rbrack 0,+\infty\lbrack $, dove $x^{-\alpha}$ è continua; la differenza è dunque finita e non modifica la convergenza o la divergenza all'infinito. Pertanto, $\int_a^{+\infty} \frac{1}{x^\alpha}\,dx$ converge se $\alpha>1$ e diverge se $\alpha\le 1$.
 
-**Osservazione 10.1.** È istruttivo confrontare questo comportamento con quello, opposto, della stessa potenza vicino a un punto finito, trattato nella sezione sugli [Integrali impropri di seconda specie](ref:chapter/10#p3): mentre all'infinito la convergenza richiede $\alpha$ grande (la funzione deve decrescere rapidamente), vicino a un punto finito la convergenza richiede $\alpha$ piccolo (la funzione non deve crescere troppo rapidamente verso l'infinito). Confondere le due soglie è uno degli errori più comuni in sede di esame.
+:::remark{id="10.1"}
+È istruttivo confrontare questo comportamento con quello, opposto, della stessa potenza vicino a un punto finito, trattato nella sezione sugli [Integrali impropri di seconda specie](ref:chapter/10#p3): mentre all'infinito la convergenza richiede $\alpha$ grande (la funzione deve decrescere rapidamente), vicino a un punto finito la convergenza richiede $\alpha$ piccolo (la funzione non deve crescere troppo rapidamente verso l'infinito). Confondere le due soglie è uno degli errori più comuni in sede di esame.
+:::
 
 ### Esempio completo
 
@@ -116,7 +124,8 @@ Negli [integrali impropri di prima specie](ref:chapter/10#p2) l'intervallo di in
 
 ### Definizione di integrale improprio di seconda specie
 
-**Definizione 10.1.** Sia $f: \, \rbrack a,b\rbrack  \to \mathbb{R}$ una funzione illimitata in un intorno destro di $a$, localmente integrabile su $\rbrack a,b\rbrack $ (cioè integrabile su $\lbrack c,b\rbrack $ per ogni $c \in \, \rbrack a,b\lbrack $). Si definisce l'integrale improprio di $f$ su $\rbrack a,b\rbrack $ come
+:::definition{id="10.1"}
+Sia $f: \, \rbrack a,b\rbrack  \to \mathbb{R}$ una funzione illimitata in un intorno destro di $a$, localmente integrabile su $\rbrack a,b\rbrack $ (cioè integrabile su $\lbrack c,b\rbrack $ per ogni $c \in \, \rbrack a,b\lbrack $). Si definisce l'integrale improprio di $f$ su $\rbrack a,b\rbrack $ come
 
 :::formula{id="10.3" label="Integrale improprio di seconda specie (singolarità in a)"}
 $$\int_a^b f(x)\,dx = \lim_{c \to a^+} \int_c^b f(x)\,dx$$
@@ -131,10 +140,15 @@ $$\int_a^b f(x)\,dx = \lim_{c \to b^-} \int_a^c f(x)\,dx$$
 :::
 
 con la stessa classificazione convergente/divergente/indeterminato.
+:::
 
-**Osservazione 10.2.** La costruzione è del tutto parallela a quella degli integrali di prima specie: in entrambi i casi si parte da un integrale definito "sicuro" su un sottointervallo e si fa tendere l'estremo variabile verso il punto problematico (un estremo infinito nella prima specie, il punto di non limitatezza nella seconda). È bene tenere a mente questa simmetria, perché i criteri di convergenza della sezione successiva si enunciano nello stesso modo per entrambe le specie, cambiando solo il punto limite.
+:::remark{id="10.2"}
+La costruzione è del tutto parallela a quella degli integrali di prima specie: in entrambi i casi si parte da un integrale definito "sicuro" su un sottointervallo e si fa tendere l'estremo variabile verso il punto problematico (un estremo infinito nella prima specie, il punto di non limitatezza nella seconda). È bene tenere a mente questa simmetria, perché i criteri di convergenza della sezione successiva si enunciano nello stesso modo per entrambe le specie, cambiando solo il punto limite.
+:::
 
-**Errore tipico 10.2.** Molti studenti, davanti a $\displaystyle \int_0^1 \frac{1}{x}\,dx$, applicano direttamente Torricelli-Barrow scrivendo $\lbrack \log x\rbrack _0^1 = \log 1 - \log 0$, senza accorgersi che $\log 0$ non esiste e che l'integrale non è nemmeno definito come integrale di Riemann ordinario: il passaggio al limite in $c \to 0^+$ non è un dettaglio formale, è l'unico modo corretto di dare un significato all'espressione.
+:::mistake{id="10.2"}
+Molti studenti, davanti a $\displaystyle \int_0^1 \frac{1}{x}\,dx$, applicano direttamente Torricelli-Barrow scrivendo $\lbrack \log x\rbrack _0^1 = \log 1 - \log 0$, senza accorgersi che $\log 0$ non esiste e che l'integrale non è nemmeno definito come integrale di Riemann ordinario: il passaggio al limite in $c \to 0^+$ non è un dettaglio formale, è l'unico modo corretto di dare un significato all'espressione.
+:::
 
 ### Il campione $1/x^\alpha$ vicino a 0
 
@@ -374,7 +388,8 @@ Presso entrambe le singolarità finite l'esponente è $\frac{1}{2}<1$; all'infin
 
 Un'altra applicazione tipica dello spezzamento riguarda gli integrali impropri in cui compare un parametro reale (di solito indicato con $\alpha$ o $k$) e si chiede di determinare per quali valori del parametro l'integrale converge. La strategia è sempre la stessa: si spezza l'integrale nei punti critici, si studia la convergenza di ciascun pezzo in funzione del parametro usando i comportamenti campione $1/x^\alpha$ all'infinito e vicino a un punto finito, e infine si intersecano le condizioni trovate sui singoli pezzi, perché l'integrale complessivo converge se e solo se **tutti** i pezzi convergono.
 
-**Esempio 10.3.** Determiniamo per quali $\alpha \in \mathbb{R}$ converge
+:::example{id="10.3"}
+Determiniamo per quali $\alpha \in \mathbb{R}$ converge
 
 $$\int_0^{+\infty} \frac{1}{x^\alpha (1+x)}\,dx.$$
 
@@ -397,6 +412,7 @@ L'integrale completo converge se e solo se convergono entrambi i pezzi, cioè se
 $$0 < \alpha < 1.$$
 
 Fuori da questo intervallo almeno uno dei due pezzi diverge (la funzione è sempre positiva, quindi per il lemma sulla non indeterminatezza delle funzioni di segno costante ciascun pezzo converge o diverge, non può essere indeterminato), e dunque l'integrale completo diverge per ogni $\alpha \le 0$ oppure $\alpha \ge 1$.
+:::
 
 ### Errori tipici
 
@@ -410,82 +426,87 @@ Infine, quando l'integranda non ha segno costante, lo spezzamento nei punti crit
 
 ## p6 | Come viene chiesto all'esame
 
-Il capitolo sugli integrali impropri compare in 20 delle 83 sessioni d'esame passate. Il caso più frequente è l'ultimo punto di un esercizio di studio di funzione, che compare in 14 di queste 20 sessioni. Il secondo caso è un esercizio autonomo con definizione, teoria e studio di un integrale improprio.
+Questo capitolo è chiesto a volte all'esame. Compare soprattutto nello scritto, come ultimo sottopunto dell'esercizio 1 (9 punti), dedicato allo studio di una funzione, oppure come esercizio 2, più breve e più teorico. In quest'ultimo caso si parte quasi sempre da una definizione, si prosegue con lo studio di un integrale e talvolta con una piccola dimostrazione. Può comparire anche nel test a risposta multipla, con domande sulle soglie di $\alpha$ o sulla convergenza assoluta.
 
-Gli esempi qui sotto vengono tutti dalla prova scritta, di cui abbiamo i testi.
+### Definizioni e dimostrazioni sugli integrali impropri
 
-### Tipo 1: studio di funzione con integrale improprio
-
-**Cosa chiede l'esame.** È l'Esercizio 1 da 9 punti, con sottopunti su dominio, limiti e asintoti, continuità e derivabilità, monotonia ed estremi, grafico. Gli integrali impropri sono tra gli argomenti dell'esercizio. Nel testo dell'Esame del 31 gennaio 2024 - turno 1, l'ultimo sottopunto chiede di studiare la convergenza di $\int_{-2}^{0}\frac{1}{f(x)}\,dx$. Le funzioni però hanno una struttura ricorrente: radici con $|x^4-1|$ o $x^2(2-|x|)$ sotto radice, che producono un asintoto verticale o un punto singolare. Solo i punti in cui l'integranda è illimitata possono rendere l'integrale improprio di seconda specie; i punti in cui essa si annulla o non è derivabile non bastano. Le funzioni su $\mathbb{R}$ o su una semiretta si prestano invece alla prima specie.
+**Cosa chiede l'esame.** Il primo punto dell'esercizio 2 chiede spesso di scrivere la definizione di integrale improprio convergente, divergente o indeterminato su una semiretta, oppure di convergenza e convergenza assoluta. A volte segue una dimostrazione breve: per $f\geq 0$ l'integrale improprio non può essere indeterminato, oppure la funzione integrale di una funzione positiva ammette limite.
 
 **Metodo.**
 
-1. Riprendi dai punti (a) e (b) il comportamento dell'integranda vicino ai punti dove è illimitata e a $\pm\infty$. Questi limiti sono già calcolati e non vanno rifatti.
-2. Individua tutte le cause di impropria integrabilità: estremi infiniti e punti interni o di bordo dove l'integranda non è limitata. Se il testo integra una funzione costruita da $f$, per esempio $1/f$, studia quella: i suoi punti singolari possono essere gli zeri di $f$, non i punti dove $f$ è illimitata. Se sono più d'una, spezza l'intervallo come in [Integrali multi-impropri e con parametri](ref:chapter/10#p5), in modo che ogni pezzo abbia una sola causa.
-3. Scrivi l'integranda come costante per $\dfrac{1}{|x-x_0|^\alpha}$ vicino a un punto singolare finito $x_0$, e come costante per $\dfrac{1}{|x|^\alpha}$ a $\pm\infty$, usando gli sviluppi e i limiti notevoli ([Infiniti e infinitesimi](ref:chapter/6#p3)).
-4. Applica il confronto asintotico con il campione. Vicino a un punto finito $\alpha<1$ dà convergenza ([Integrali impropri di seconda specie](ref:chapter/10#p3)). All'infinito serve $\alpha>1$ ([Integrali impropri di prima specie](ref:chapter/10#p2)).
-5. Concludi con "converge se e solo se tutti i pezzi convergono". Se un pezzo diverge, l'integrale non converge.
+1. Scrivere l'integrale come limite, esattamente come nella definizione: $\lim_{M\to+\infty}\int_a^M f(x)\,dx$ per la prima specie, il limite per $c$ che tende alla singolarità per la seconda. Si veda [la prima specie](ref:chapter/10#p2) e [la seconda specie](ref:chapter/10#p3).
+2. Classificare: convergente se il limite esiste finito, divergente se vale $\pm\infty$, indeterminato se non esiste.
+3. Per la convergenza assoluta, richiedere la convergenza dell'integrale di $|f|$ e ricordare che essa implica la convergenza, non il contrario {{formula:10.11}}; si veda [i criteri di convergenza](ref:chapter/10#p4).
+4. Per la dimostrazione con $f\geq 0$, osservare che la funzione integrale $F(M)=\int_a^M f(x)\,dx$ è crescente, quindi per i limiti delle funzioni monotone ha limite, finito o $+\infty$ {{formula:10.7}}. L'indeterminazione è perciò esclusa.
 
 **Errori tipici.**
 
-- Applicare la soglia $\alpha>1$ a un punto finito, o $\alpha<1$ all'infinito.
-- Usare il confronto asintotico con una funzione di segno variabile: serve $f$ di segno costante vicino al punto, oppure bisogna passare per $|f|$ ([Criteri di convergenza](ref:chapter/10#p4)).
-- Dimenticare un punto singolare interno, che si vede dal dominio calcolato in (a).
+- Dimenticare che il limite va scritto prima di dire «converge» o «diverge».
+- Confondere «indeterminato» con «divergente»: $+\infty$ e $-\infty$ sono limiti, un limite inesistente no.
+- Citare la monotonia senza dire che il segno positivo dell'integrando la rende valida.
 
 **Esempi.**
 
-- Esame del 31 gennaio 2024 - turno 1, esercizio 1: il sottopunto chiede di studiare $\int_{-2}^{0}\frac{1}{f(x)}\,dx$, con $f(x)=\frac{x^3}{\sqrt{|x^4-1|}}$. Si cercano le singolarità dell’integranda $1/f$: presso $-1$ essa tende a zero, mentre presso $0$ è illimitata. Per $x\to0^-$, $1/f(x)$ è asintotica a $1/x^3$, quindi l’integrale diverge. Le quattro versioni della stessa sessione cambiano segni e costante (ad esempio $|x^4-16|$ al posto di $|x^4-1|$).
-- Esame del 22 gennaio 2025 - turno 2 - versione 1, esercizio 1: la funzione $\sqrt[4]{x^2(2-|x|)}$ è definita su $\lbrack -2,2\rbrack $ con un valore particolare in $0$. Vicino a $\pm2$ si studia l'ordine con cui la funzione si annulla.
+- Esame del 13 febbraio 2015 - IIo turno, esercizio 2.1: definizione di convergenza su $\lbrack 0,+\infty\lbrack $ e dimostrazione che per $f\geq0$ l'integrale non è indeterminato. Si risolve con la monotonia della funzione integrale.
+- Esame del 10 febbraio 2016 - Io turno, esercizio 2: definizioni di convergenza e di convergenza assoluta di $\int_1^{+\infty} f(x)\,dx$, entrambe come limiti.
 
-### Tipo 2: definizione, teoria e studio con i criteri
+### Studio della convergenza di un integrale
 
-**Cosa chiede l'esame.** Questo è il formato dell'Esercizio 2. Si parte quasi sempre dalla definizione di integrale improprio convergente, divergente o indeterminato, oppure di convergenza assoluta. Segue una dimostrazione breve, poi lo studio di un integrale concreto su $\lbrack a,+\infty\lbrack $ o su un intervallo con estremo singolare.
+**Cosa chiede l'esame.** È il tipo più comune: studiare il comportamento di un integrale improprio, di prima o di seconda specie, con integrando esplicito. Spesso l'integrando ha segno variabile, per la presenza di $\sin x$, oppure contiene un parametro come $k$ da discutere.
 
 **Metodo.**
 
-1. Per la definizione, scrivi prima il limite, ad esempio $\lim_{M\to+\infty}\int_a^M g(x)\,dx$, e poi le tre alternative: il limite esiste finito, esiste infinito, non esiste.
-2. Per la dimostrazione "se $f\ge0$ l'integrale non è indeterminato", usa la funzione integrale $F(M)=\int_a^M f(x)\,dx$. È crescente perché $f\ge 0$, e una funzione monotona ha limite {{formula:10.7}}. Lo stesso schema vale per la seconda specie.
-3. Per lo studio concreto, controlla il segno. Se la funzione è positiva usa il confronto o il confronto asintotico {{formula:10.9}}.
-4. Se la funzione cambia segno, studia $|f|$ con una maggiorazione e applica il criterio di convergenza assoluta {{formula:10.11}}. Se $|f|$ non è integrabile, ragiona sul comportamento di $f$ stessa.
-5. Se l'integranda è asintotica a una costante non nulla, l'integrale su una semiretta diverge.
+**Metodo.**
+
+1. Individuare dove l'integrale è improprio: estremi infiniti o punti in cui l'integrando non è limitato. Se le cause sono più d'una, spezzare l'integrale in modo che ogni pezzo ne abbia una sola ([integrali multi-impropri](ref:chapter/10#p5)).
+2. Studiare il comportamento dell'integrando nel punto critico, con limiti notevoli e ordini di infinito o infinitesimo ([infiniti e infinitesimi](ref:chapter/6#p3), [Taylor](ref:chapter/8#p2)). Vicino a una singolarità finita $a$, si cerca una parte principale del tipo $c/|x-a|^\alpha$, precisando il segno sui due lati; all'infinito si cerca una parte principale del tipo $c/|x|^\alpha$.
+3. Se l'integrando è positivo, usare il confronto o il confronto asintotico {{formula:10.9}} con l'integrale campione. All'infinito converge se e solo se $\alpha>1$ {{formula:10.2}}; vicino a un punto finito converge se e solo se $\alpha<1$ {{formula:10.5}}.
+4. Se il segno varia, studiare $|f|$ e maggiorarla con una funzione integrabile. La convergenza assoluta dà la convergenza. Quando l'integrando è definitivamente di segno costante, il confronto asintotico basta anche per la divergenza.
+5. Con un parametro, ricondurre l'integrando a una forma in cui compaiono i casi distinti (coefficiente del termine dominante nullo o no) e discutere ogni caso. Se ci sono più pezzi, intersecare le condizioni sul parametro.
 
 **Errori tipici.**
 
-- Dire "converge perché $f\to0$": non basta, serve la rapidità, cioè l'ordine.
-- Concludere dalla divergenza di $\int|f|$ che anche $\int f$ diverge: l'assoluta convergenza è solo sufficiente.
-- Scrivere il limite sbagliato nella definizione, oppure ometterlo.
+- Applicare la soglia sbagliata: $\alpha>1$ vale all'infinito, $\alpha<1$ vicino a un punto finito.
+- Usare il confronto asintotico con integrandi di segno non costante.
+- Dedurre dalla convergenza di $\int f$ quella di $\int|f|$.
+- Dimenticare il caso particolare del parametro in cui il termine dominante si annulla e l'ordine cambia.
+- Concludere che un integrale diverge perché l'integrando non tende a zero, senza guardare il segno e il comportamento effettivo; qui il criterio giusto è il confronto con una costante positiva.
 
 **Esempi.**
 
-- Esame del 10 febbraio 2016 - Io turno, esercizio 2: chiede le definizioni di convergenza e convergenza assoluta e poi lo studio di $\int_1^{+\infty}\frac{\sin x}{x^2}dx$. Si maggiora $\left|\frac{\sin x}{x^2}\right|\le\frac{1}{x^2}$ e si applica la convergenza assoluta.
-- Esame del 13 febbraio 2015 - IIo turno, esercizio 2.1: dopo la definizione e la dimostrazione sul caso positivo, studia $\int_0^{+\infty}\frac{x^2+\sin x}{x^2+1}dx$. L'integranda tende a $1$ all'infinito, quindi non è infinitesima e l'integrale diverge.
-- Esame del 13 febbraio 2015 - IIo turno, esercizio 2.2: la funzione $\frac{\sin(x-1)}{(x-1)^2}$ su $\lbrack 0,1\lbrack $ è asintotica a $\frac{1}{x-1}$ per $x\to1^-$, di segno negativo. Non è integrabile, e l'integrale diverge a $-\infty$.
-- Esame del 10 febbraio 2023, esercizio 2: dopo la definizione, chiede lo studio di $\int_2^{+\infty}e^{-4x^3}dx$. L'esponenziale decade più in fretta di ogni potenza, quindi si confronta con $\frac{1}{x^2}$ e l'integrale converge.
+- Esame del 10 febbraio 2023, esercizio 2: studio di $\int_2^{+\infty} e^{-4x^3}\,dx$. Si maggiora l'integrando con una potenza integrabile all'infinito e si conclude per confronto.
+- Esame del 25 gennaio 2022 - Io turno, esercizio 2: convergenza al variare di $k$ di $\int_2^{+\infty}\left(\frac{k}{x}-\frac{2}{x+1}\right)dx$. Si riduce a denominatore comune e si distingue il caso in cui il termine in $1/x$ sopravvive da quello in cui si cancella.
+- Esame del 10 febbraio 2016 - Io turno, esercizio 2: $\int_1^{+\infty}\frac{\sin x}{x^2}\,dx$. Il numeratore è limitato, quindi $|f|\le 1/x^2$ e l'integrale converge assolutamente.
+- Esame del 13 febbraio 2015 - IIo turno, esercizio 2.1: $\int_0^{+\infty}\frac{x^2+\sin x}{x^2+1}\,dx$. L'integrando è positivo e tende a $1$, dunque l'integrale diverge.
+- Esame del 13 febbraio 2015 - IIo turno, esercizio 2.2: $\int_0^1\frac{\sin(x-1)}{(x-1)^2}\,dx$. Vicino a $1$ si usa il limite notevole del seno e il confronto con $1/(1-x)$, di seconda specie e con $\alpha=1$.
+- Esame del 15 settembre 2020, esercizio 2: la parte principale di $e^{\sqrt{1+x}}-e$ calcolata in precedenza fornisce la funzione campione per il confronto asintotico nello studio dell'integrale.
 
-### Tipo 3: calcolo diretto e parametro
+### Integrale improprio dentro uno studio di funzione
 
-**Cosa chiede l'esame.** Questo tipo non richiede criteri, ma una primitiva. L'esame chiede il valore esatto dell'integrale, oppure per quali valori di un parametro l'integrale converge. Spesso il risultato serve poi a studiare una funzione integrale.
+**Cosa chiede l'esame.** L'esercizio 1, da 9 punti, propone una funzione con radici, valori assoluti o logaritmi: dominio, simmetrie, limiti e asintoti, continuità e derivabilità, monotonia, grafico. Un sottopunto finale riguarda poi il comportamento di un integrale improprio collegato alla funzione studiata. Le informazioni raccolte negli altri punti, in particolare gli ordini di infinito o di infinitesimo, servono proprio qui.
 
 **Metodo.**
 
-1. Trova una primitiva con le tecniche di [Integrali indefiniti e tecniche di integrazione](ref:chapter/9#p2): sostituzione, divisione di polinomi, fratti semplici.
-2. Scrivi l'integrale come limite, $\lim_{M\to+\infty}\int_a^M f(x)\,dx$, e applica la formula di Torricelli-Barrow [(9.15)](ref:formula/9.15) con estremo $M$.
-3. Calcola il limite della primitiva in $M$. Se il parametro compare nella primitiva, guarda quando il limite è finito: spesso i termini divergenti si elidono solo per un valore o per un intervallo di valori.
-4. Per una funzione integrale $F(x)=\int_0^x f(t)\,dt$ con $f>0$, il segno della derivata è il segno di $f$ (teorema fondamentale, [Teorema fondamentale del calcolo integrale](ref:chapter/9#p4)). Il suo estremo superiore è il valore dell'integrale improprio.
+1. Svolgere lo [studio di funzione](ref:chapter/8#p4) fino ai limiti agli estremi del dominio e agli asintoti: sono i dati che servono per l'integrale.
+2. Individuare i punti in cui l'integrale è improprio, cioè gli estremi del dominio dove la funzione non è limitata o l'intervallo è illimitato, ed eventuali punti interni.
+3. In ciascun punto ricavare il comportamento di $f$ nella forma $c/x^\alpha$ (o $c/(b-x)^\alpha$), riutilizzando i [limiti notevoli](ref:chapter/6#p2) e gli ordini già trovati.
+4. Applicare i criteri di confronto ([criteri di convergenza](ref:chapter/10#p4)) e concludere pezzo per pezzo, ricordando che l'integrale complessivo converge se e solo se convergono tutti i pezzi.
 
 **Errori tipici.**
 
-- Calcolare il limite dei singoli termini divergenti separatamente, ottenendo una forma indeterminata $\infty-\infty$ che nasconde la convergenza.
-- Calcolare la primitiva senza sostituire l'estremo $M$ e passare al limite.
-- Derivare $F(x^5)$ come se fosse $F(x)$: serve la regola della derivata composta.
+- Studiare l'integrale con un'espressione approssimata sbagliata, perché l'ordine di infinito non è stato ricavato con cura nei punti precedenti.
+- Trascurare un estremo del dominio in cui la funzione diverge, oppure il valore assoluto che cambia il segno dell'integrando.
+- Non spezzare l'integrale quando la funzione è singolare in un punto interno.
 
 **Esempi.**
 
-- Esame del 10 settembre 2019, esercizio 2: calcola $\int_0^{+\infty}\frac{3}{3e^3+e^{t+3}}dt$. Si raccoglie $e^3$ e una primitiva è $e^{-3}(t-\log(3+e^t))$. Il valore è $\dfrac{\log 4}{e^3}$. Si mostra poi che $F(x^5)$ è crescente, e il suo estremo superiore coincide con questo valore.
-- Esame del 25 gennaio 2022 - Io turno, esercizio 2: studia, al variare di $k\in\mathbb{R}$, $\int_2^{+\infty}\left(\frac{k}{x}-\frac{2}{x+1}\right)dx$. La primitiva è $k\log x-2\log(x+1)$, che si riscrive come $(k-2)\log x-2\log\left(1+\frac1x\right)$. Il limite per $M\to+\infty$ è finito solo se $k=2$. Il punto (c) della stessa sessione chiede di dimostrare che $G(x)=\int_2^x g(t)\,dt$ con $g$ continua e positiva ha limite, per la monotonia.
+- Esame del 31 gennaio 2024 - turno 1, esercizio 1: la funzione $\frac{x^3}{\sqrt{|x^4-1|}}$ è singolare nei punti dove $|x^4-1|$ si annulla e illimitata all'infinito. Il sottopunto sull'integrale richiede di valutare l'ordine in ciascuna di queste situazioni.
+- Esame del 22 gennaio 2025 - turno 2 - versione 1, esercizio 1: la funzione $\sqrt[4]{x^2(2-|x|)}$ ha dominio naturale $\lbrack -2,2\rbrack $; se si considera l'intervallo $\rbrack -2,2\lbrack $, si tratta della restrizione della funzione. Il comportamento agli estremi del dominio si ricava dalla radice quarta.
 
-### Altri casi
+### Altri tipi di richiesta
 
-In una sola sessione compaiono altri due casi. Nell'Esame del 15 settembre 2020, esercizio 2, il punto (c) riprende la funzione $f(x)=e^{\sqrt{1+x}}-e$ del punto (b), di cui si calcola la parte principale con campione $x$. L'Esame del 9 settembre 2021, esercizio 1, è uno studio di funzione completo che porta tra i suoi argomenti anche gli integrali impropri.
+Più raramente l'esercizio richiede di calcolare esplicitamente un integrale improprio con una primitiva ([integrali indefiniti](ref:chapter/9#p2)) e di usarlo nello studio di una funzione integrale: monotonia di $F(x^5)$ ed estremo superiore, come nell'Esame del 10 settembre 2019, esercizio 2. In questo caso il valore dell'integrale improprio coincide con $\lim_{x\to+\infty}F(x)$, e per la monotonia basta il segno dell'integrando insieme al [teorema fondamentale del calcolo](ref:chapter/9#p4).
 
-Per tutti i tipi vale una regola pratica: prima scrivi sempre il limite che definisce l'integrale, poi dichiara convergenza o divergenza.
+### Come prepararsi
+
+Le varianti dello stesso tema cambiano soprattutto segni e costanti, e a volte l'esponente: il metodo conta più della funzione particolare. Conviene allenarsi a scrivere subito il limite che definisce l'integrale, a riconoscere la parte principale nel punto critico e a ricordare le due soglie opposte su $\alpha$. Le definizioni e la dimostrazione sulla positività si chiedono quasi alla lettera: vanno sapute a memoria.

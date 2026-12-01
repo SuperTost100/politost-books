@@ -21,12 +21,17 @@ Il [primo principio](ref:chapter/7#p2) descrive la conservazione dell’energia,
 
 ### Entropia e microstati
 
-**Definizione 14.1** (microstato). Un microstato è una particolare configurazione microscopica del sistema, specificata dagli stati accessibili alle sue particelle. Per una molecola contribuiscono, fra gli altri, gli stati elettronici, traslazionali, rotazionali e vibrazionali. Il numero $W$ conta i microstati compatibili con le condizioni macroscopiche considerate.
+:::definition{id="14.1" title="microstato"}
+Un microstato è una particolare configurazione microscopica del sistema, specificata dagli stati accessibili alle sue particelle. Per una molecola contribuiscono, fra gli altri, gli stati elettronici, traslazionali, rotazionali e vibrazionali. Il numero $W$ conta i microstati compatibili con le condizioni macroscopiche considerate.
+:::
 
-**Definizione 14.2** (entropia). Quando i microstati considerati sono equiprobabili, la relazione di Boltzmann lega l’entropia $S$ al loro numero $W$; $k_{\mathrm B}$ è la costante di Boltzmann.
+:::definition{id="14.2" title="entropia"}
+Quando i microstati considerati sono equiprobabili, la relazione di Boltzmann lega l’entropia $S$ al loro numero $W$; $k_{\mathrm B}$ è la costante di Boltzmann.
 
 :::formula{id="14.1" label="Entropia e numero di microstati"}
 $$S=k_{\mathrm B}\ln W$$
+:::
+
 :::
 
 Se una trasformazione rende accessibili più microstati, l’entropia aumenta: l’energia può essere distribuita in più modi. L’entropia è una **funzione di stato**, quindi la sua variazione dipende dagli stati iniziale e finale, non dal percorso seguito. Come l’energia interna e l’entalpia, è una proprietà estensiva: raddoppiando la quantità di una stessa sostanza nelle medesime condizioni, raddoppia anche la sua entropia.
@@ -54,26 +59,35 @@ Le tabelle riportano di solito l’**entropia molare standard** $S^\circ$, in $\
 
 ### Entropia standard di reazione
 
-**Definizione 14.3** (entropia standard di reazione). Per un’equazione chimica bilanciata, con specie negli stati fisici indicati, $\Delta S_r^\circ$ è la somma delle entropie molari standard dei prodotti, ciascuna moltiplicata per il proprio coefficiente stechiometrico, meno la corrispondente somma per i reagenti. Il valore si riferisce alla reazione **come scritta**: invertendo l’equazione cambia segno; moltiplicando tutti i coefficienti per uno stesso fattore, si moltiplica $\Delta S_r^\circ$ per quel fattore.
+:::definition{id="14.3" title="entropia standard di reazione"}
+Per un’equazione chimica bilanciata, con specie negli stati fisici indicati, $\Delta S_r^\circ$ è la somma delle entropie molari standard dei prodotti, ciascuna moltiplicata per il proprio coefficiente stechiometrico, meno la corrispondente somma per i reagenti. Il valore si riferisce alla reazione **come scritta**: invertendo l’equazione cambia segno; moltiplicando tutti i coefficienti per uno stesso fattore, si moltiplica $\Delta S_r^\circ$ per quel fattore.
 
 :::formula{id="14.3" label="Entropia standard di reazione"}
 $$\Delta S_r^\circ=\sum_{i\in\mathrm{prodotti}}\nu_iS_i^\circ-\sum_{j\in\mathrm{reagenti}}\nu_jS_j^\circ$$
 :::
 
-**Esempio svolto 14.1.** Si calcoli $\Delta S_r^\circ$ per $\mathrm{N_2O_4}_{(g)}\rightleftharpoons 2\mathrm{NO_2}_{(g)}$ usando i dati assegnati $S^\circ(\mathrm{N_2O_4}_{(g)})=304{,}3\ \mathrm{J/(mol\cdot K)}$ e $S^\circ(\mathrm{NO_2}_{(g)})=240{,}1\ \mathrm{J/(mol\cdot K)}$.
+:::
+
+:::example{id="14.1"}
+Si calcoli $\Delta S_r^\circ$ per $\mathrm{N_2O_4}_{(g)}\rightleftharpoons 2\mathrm{NO_2}_{(g)}$ usando i dati assegnati $S^\circ(\mathrm{N_2O_4}_{(g)})=304{,}3\ \mathrm{J/(mol\cdot K)}$ e $S^\circ(\mathrm{NO_2}_{(g)})=240{,}1\ \mathrm{J/(mol\cdot K)}$.
 
 1. **Dati.** L’equazione è bilanciata; il coefficiente di $\mathrm{N_2O_4}_{(g)}$ è $1$, quello di $\mathrm{NO_2}_{(g)}$ è $2$. Entrambi i dati si riferiscono alla fase gassosa.
 2. **Strategia.** Si applica {{formula:14.3}} nella direzione di dissociazione scritta, sommando i prodotti e sottraendo i reagenti.
 3. **Calcolo.** $\Delta S_r^\circ=2(240{,}1)-1(304{,}3)=175{,}9\ \mathrm{J/(mol\cdot K)}$.
 4. **Verifica.** Il risultato è positivo, coerentemente con il passaggio da $1$ a $2$ moli di gas per ogni avanzamento della reazione come scritta. È l’entropia del **sistema**: da sola non prova che la dissociazione sia spontanea nelle condizioni effettive.
+:::
 
-**Errore tipico 14.1.** Dimenticare il coefficiente $2$ davanti a $S^\circ(\mathrm{NO_2}_{(g)})$ altera il risultato. Un altro errore è attribuire spontaneità a una reazione soltanto perché $\Delta S_r^\circ>0$: il secondo principio richiede di considerare anche l’ambiente. Nella sezione sull’[energia libera di Gibbs](ref:chapter/14#p3) questo controllo verrà espresso tramite grandezze del sistema.
+:::mistake{id="14.1"}
+Dimenticare il coefficiente $2$ davanti a $S^\circ(\mathrm{NO_2}_{(g)})$ altera il risultato. Un altro errore è attribuire spontaneità a una reazione soltanto perché $\Delta S_r^\circ>0$: il secondo principio richiede di considerare anche l’ambiente. Nella sezione sull’[energia libera di Gibbs](ref:chapter/14#p3) questo controllo verrà espresso tramite grandezze del sistema.
+:::
 
 ## p3 | Energia libera di Gibbs
 
 ### Il criterio di spontaneità
 
-**Definizione 14.4** (energia libera di Gibbs). Per un sistema in uno stato di equilibrio termodinamico, l’energia libera di Gibbs è la funzione di stato $G=H-TS$, dove $H$ è l’entalpia, $S$ l’entropia e $T$ la temperatura assoluta. In una trasformazione a temperatura costante, la sua variazione è $\Delta G=\Delta H-T\Delta S$.
+:::definition{id="14.4" title="energia libera di Gibbs"}
+Per un sistema in uno stato di equilibrio termodinamico, l’energia libera di Gibbs è la funzione di stato $G=H-TS$, dove $H$ è l’entalpia, $S$ l’entropia e $T$ la temperatura assoluta. In una trasformazione a temperatura costante, la sua variazione è $\Delta G=\Delta H-T\Delta S$.
+:::
 
 A temperatura e pressione costanti, se l’ambiente scambia calore con il sistema alla stessa temperatura, vale $\Delta S_{\mathrm{ambiente}}=-\Delta H_{\mathrm{sistema}}/T$. Il secondo principio dà allora $\Delta G_{\mathrm{sistema}}=-T\Delta S_{\mathrm{universo}}$. Poiché $T>0$, una variazione $\Delta G<0$ indica una trasformazione spontanea nel verso considerato; $\Delta G>0$ indica che quel verso non è spontaneo; $\Delta G=0$ corrisponde all’equilibrio. Il criterio riguarda la possibilità termodinamica della trasformazione, non la sua velocità.
 
@@ -97,12 +111,14 @@ $$\Delta G_r^\circ=\sum_{i\,\mathrm{prodotti}}\nu_i\Delta G_{f,i}^\circ-\sum_{j\
 
 Qui $\nu_i$ e $\nu_j$ sono i coefficienti **positivi** dell’equazione bilanciata. Occorre usare il valore di formazione della fase effettivamente scritta: una sostanza liquida e la stessa sostanza gassosa sono stati termodinamici diversi.
 
-**Esempio svolto 14.2** (dati ipotetici). Si consideri la reazione modello $\mathrm{A}_{(g)}+2\mathrm{B}_{(g)}\to\mathrm{C}_{(g)}$, con $\Delta G_f^\circ(\mathrm{A})=-10,0\ \mathrm{kJ/mol}$, $\Delta G_f^\circ(\mathrm{B})=+5,0\ \mathrm{kJ/mol}$ e $\Delta G_f^\circ(\mathrm{C})=-40,0\ \mathrm{kJ/mol}$, tutti alla stessa temperatura. I valori sono assegnati per esercitare il metodo, non descrivono sostanze reali.
+:::example{id="14.2" title="dati ipotetici"}
+Si consideri la reazione modello $\mathrm{A}_{(g)}+2\mathrm{B}_{(g)}\to\mathrm{C}_{(g)}$, con $\Delta G_f^\circ(\mathrm{A})=-10,0\ \mathrm{kJ/mol}$, $\Delta G_f^\circ(\mathrm{B})=+5,0\ \mathrm{kJ/mol}$ e $\Delta G_f^\circ(\mathrm{C})=-40,0\ \mathrm{kJ/mol}$, tutti alla stessa temperatura. I valori sono assegnati per esercitare il metodo, non descrivono sostanze reali.
 
 1. **Dati:** il coefficiente di $\mathrm{B}$ è $2$; quelli di $\mathrm{A}$ e $\mathrm{C}$ sono $1$.
 2. **Strategia:** si usa {{formula:14.5}} , sommando i contributi dei prodotti e sottraendo quelli dei reagenti.
 3. **Calcolo:** $\Delta G_r^\circ=\lbrack 1(-40{,}0)\rbrack -\lbrack 1(-10{,}0)+2(+5{,}0)\rbrack =-40{,}0\ \mathrm{kJ/mol}$. I due contributi dei reagenti si annullano.
 4. **Verifica:** il risultato è riferito a una mole di reazione come scritta ed è negativo. La reazione modello è quindi favorita nel verso diretto in condizioni standard.
+:::
 
 ### Temperatura e segno dell’energia libera
 
@@ -119,17 +135,21 @@ Quando $\Delta H_r^\circ$ e $\Delta S_r^\circ$ hanno lo stesso segno e $\Delta S
 $$T_{\mathrm{soglia}}=\frac{\Delta H_r^\circ}{\Delta S_r^\circ}$$
 :::
 
-**Esempio svolto 14.3** (ossidazione dell’anidride solforosa). Per $2\mathrm{SO_2}_{(g)}+\mathrm{O_2}_{(g)}\to2\mathrm{SO_3}_{(g)}$ sono dati $\Delta H_r^\circ=-198,4\ \mathrm{kJ/mol}$ e $\Delta S_r^\circ=-187,9\ \mathrm{J/(mol\cdot K)}$. Si stimi il segno di $\Delta G_r^\circ$ a $900\ ^\circ\mathrm{C}$, assumendo costanti i due dati termodinamici.
+:::example{id="14.3" title="ossidazione dell’anidride solforosa"}
+Per $2\mathrm{SO_2}_{(g)}+\mathrm{O_2}_{(g)}\to2\mathrm{SO_3}_{(g)}$ sono dati $\Delta H_r^\circ=-198,4\ \mathrm{kJ/mol}$ e $\Delta S_r^\circ=-187,9\ \mathrm{J/(mol\cdot K)}$. Si stimi il segno di $\Delta G_r^\circ$ a $900\ ^\circ\mathrm{C}$, assumendo costanti i due dati termodinamici.
 
 1. **Dati:** $T=900+273,15=1\,173,15\ \mathrm{K}$ e $\Delta S_r^\circ=-0,1879\ \mathrm{kJ/(mol\cdot K)}$.
 2. **Strategia:** poiché entalpia ed entropia sono entrambe negative, l’aumento di temperatura rende $\Delta G_r^\circ$ meno negativo e può cambiarne il segno.
 3. **Calcolo:** $\Delta G_r^\circ=-198{,}4-(1\,173{,}15)(-0{,}1879)=+22{,}0\ \mathrm{kJ/mol}$, arrotondato alla precisione dei dati. La soglia stimata è $T_{\mathrm{soglia}}=(-198{,}4)/(-0{,}1879)=1\,056\ \mathrm{K}$; $1\,173,15\ \mathrm{K}$ è sopra tale soglia.
 4. **Verifica:** il segno positivo indica che il verso diretto non è favorito **nelle condizioni standard** a questa temperatura. Per stabilire il verso in una miscela concreta servono anche le sue pressioni parziali.
+:::
 
 :::image{src="assets/5a685a00-gibbs-ossidazione-so2.svg" alt="Retta crescente della variazione di energia libera standard in funzione della temperatura, con attraversamento dello zero vicino a 1056 kelvin e valore positivo a 1173 kelvin" caption="Fig. 14.2 — Stima per l’ossidazione dell’anidride solforosa: con entalpia ed entropia considerate costanti, la variazione di energia libera standard cresce e cambia segno."}
 :::
 
-**Errore tipico 14.2.** Usare $900$ al posto di $1\,173,15\ \mathrm{K}$, oppure sottrarre direttamente un termine in joule a un’entalpia in kilojoule, altera il risultato. Anche con unità corrette, il segno di $\Delta G_r^\circ$ non basta a stabilire il verso di reazione per una composizione qualunque.
+:::mistake{id="14.2"}
+Usare $900$ al posto di $1\,173,15\ \mathrm{K}$, oppure sottrarre direttamente un termine in joule a un’entalpia in kilojoule, altera il risultato. Anche con unità corrette, il segno di $\Delta G_r^\circ$ non basta a stabilire il verso di reazione per una composizione qualunque.
+:::
 
 ## p4 | Energia libera ed equilibrio
 
@@ -137,7 +157,9 @@ $$T_{\mathrm{soglia}}=\frac{\Delta H_r^\circ}{\Delta S_r^\circ}$$
 
 La variazione di energia libera standard, $\Delta G_r^\circ$, descrive la reazione quando le specie si trovano nei rispettivi stati standard. Per stabilire in quale verso evolve una miscela **nelle condizioni effettive**, serve anche la sua composizione: una stessa reazione può procedere verso i prodotti in una miscela e verso i reagenti in un'altra, alla stessa temperatura. Il criterio del segno di $\Delta G_r$ vale a temperatura e pressione costanti.
 
-**Definizione 14.5** (quoziente di reazione). Per la reazione $a\mathrm{A}+b\mathrm{B}\rightleftharpoons c\mathrm{C}+d\mathrm{D}$, $Q$ ha la forma del rapporto tra i contributi dei prodotti e quelli dei reagenti, ciascuno elevato al proprio coefficiente stechiometrico. Si calcola con la composizione **attuale**; quando si usano le concentrazioni si parla di $Q_c$, quando si usano le pressioni parziali di $Q_p$. All'equilibrio, $Q=K$. Le espressioni operative di $Q$ e $K$ sono introdotte in [Quoziente di reazione e calcoli di equilibrio](ref:chapter/12#p3).
+:::definition{id="14.5" title="quoziente di reazione"}
+Per la reazione $a\mathrm{A}+b\mathrm{B}\rightleftharpoons c\mathrm{C}+d\mathrm{D}$, $Q$ ha la forma del rapporto tra i contributi dei prodotti e quelli dei reagenti, ciascuno elevato al proprio coefficiente stechiometrico. Si calcola con la composizione **attuale**; quando si usano le concentrazioni si parla di $Q_c$, quando si usano le pressioni parziali di $Q_p$. All'equilibrio, $Q=K$. Le espressioni operative di $Q$ e $K$ sono introdotte in [Quoziente di reazione e calcoli di equilibrio](ref:chapter/12#p3).
+:::
 
 Per usare il logaritmo, $Q$ deve essere adimensionale e positivo. In modo rigoroso si costruisce con le **attività**: per un gas ideale il contributo è $p_i/p^\circ$, con $p^\circ=1\ \mathrm{bar}$; per un soluto in soluzione diluita si usa l'approssimazione $c_i/c^\circ$, con $c^\circ=1\ \mathrm{mol/L}$. I solidi e i liquidi puri hanno attività unitaria. Se i dati di un esercizio adottano $1\ \mathrm{atm}$ come pressione standard, occorre dichiarare tale convenzione e mantenerla in tutti i rapporti.
 
@@ -166,11 +188,15 @@ Combinando le due relazioni si ricava $\Delta G_r=RT\ln(Q/K)$. Se $Q<K$, il loga
 
 Se si conoscono $\Delta H_r^\circ$ e $\Delta S_r^\circ$ alla temperatura d'interesse, si calcola prima $\Delta G_r^\circ=\Delta H_r^\circ-T\Delta S_r^\circ$, poi si applica {{formula:14.8}}. In alternativa, $\Delta G_r^\circ$ si può ottenere dalle energie libere standard di formazione, come visto in [Energia libera di Gibbs](ref:chapter/14#p3). Per temperature lontane da quella a cui sono tabulati i dati, mantenere costanti $\Delta H_r^\circ$ e $\Delta S_r^\circ$ è un'approssimazione da dichiarare.
 
-**Esempio svolto 14.4.** Per una reazione ipotetica, a $25{,}00\ ^\circ\mathrm{C}$ sono assegnati $\Delta H_r^\circ=-40{,}0\ \mathrm{kJ/mol}$ e $\Delta S_r^\circ=-100{,}0\ \mathrm{J/(mol\cdot K)}$. Calcolare $K$ e stabilire il verso di evoluzione di una miscela con $Q=10{,}0$.
+:::example{id="14.4"}
+Per una reazione ipotetica, a $25{,}00\ ^\circ\mathrm{C}$ sono assegnati $\Delta H_r^\circ=-40{,}0\ \mathrm{kJ/mol}$ e $\Delta S_r^\circ=-100{,}0\ \mathrm{J/(mol\cdot K)}$. Calcolare $K$ e stabilire il verso di evoluzione di una miscela con $Q=10{,}0$.
 
 1. **Dati.** La temperatura assoluta è $T=25{,}00+273{,}15=298{,}15\ \mathrm{K}$. Si usa $R=8{,}314\ \mathrm{J/(mol\cdot K)}$ e si converte $\Delta H_r^\circ=-40\,000\ \mathrm{J/mol}$.
 2. **Strategia.** Si ricavano nell'ordine $\Delta G_r^\circ$, $K$ e infine $\Delta G_r$ alla composizione assegnata.
 3. **Calcolo.** $\Delta G_r^\circ=-40\,000-(298{,}15)(-100{,}0)=-10\,185\ \mathrm{J/mol}$. Quindi $\ln K=-\Delta G_r^\circ/(RT)=10\,185/(8{,}314\cdot298{,}15)=4{,}109$ e $K=\exp(4{,}109)=60{,}9$. Per $Q=10{,}0$, $\Delta G_r=-10\,185+(8{,}314)(298{,}15)\ln(10{,}0)=-4{,}48\ \mathrm{kJ/mol}$.
 4. **Verifica.** Risulta $Q<K$ e $\Delta G_r<0$: entrambi i criteri indicano un avanzamento verso i prodotti. I risultati intermedi sono stati conservati con più cifre; quelli finali sono arrotondati alla precisione dei dati.
+:::
 
-**Errore tipico 14.3.** Inserire $-40{,}0$ in kilojoule insieme a $R=8{,}314$ in joule, oppure usare $25{,}00$ al posto di $298{,}15$ nella formula esponenziale, altera drasticamente $K$. Un altro errore è dedurre il verso di evoluzione dal solo segno di $\Delta G_r^\circ$: per la miscela concreta si deve calcolare $Q$ e confrontarlo con $K$, oppure calcolare $\Delta G_r$.
+:::mistake{id="14.3"}
+Inserire $-40{,}0$ in kilojoule insieme a $R=8{,}314$ in joule, oppure usare $25{,}00$ al posto di $298{,}15$ nella formula esponenziale, altera drasticamente $K$. Un altro errore è dedurre il verso di evoluzione dal solo segno di $\Delta G_r^\circ$: per la miscela concreta si deve calcolare $Q$ e confrontarlo con $K$, oppure calcolare $\Delta G_r$.
+:::

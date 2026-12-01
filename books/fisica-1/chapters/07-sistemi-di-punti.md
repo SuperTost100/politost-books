@@ -17,11 +17,13 @@ Quando si studia il moto di un singolo punto materiale, tutte le forze che agisc
 
 ### Classificazione delle forze: interne ed esterne
 
-**Definizione 7.1** (sistema di punti materiali). Si consideri un sistema di $n > 1$ punti materiali di massa $m_1, m_2, \dots, m_i, \dots, m_n$, interagenti tra di loro e con il resto dell'universo. La forza risultante $\vec{F}_i$ agente sull'$i$-esimo punto si scrive come somma di due contributi,
+:::definition{id="7.1" title="sistema di punti materiali"}
+Si consideri un sistema di $n > 1$ punti materiali di massa $m_1, m_2, \dots, m_i, \dots, m_n$, interagenti tra di loro e con il resto dell'universo. La forza risultante $\vec{F}_i$ agente sull'$i$-esimo punto si scrive come somma di due contributi,
 
 $$\vec{F}_i = \vec{F}_i^{(E)} + \vec{F}_i^{(I)},$$
 
 dove $\vec{F}_i^{(E)}$ è la risultante delle **forze esterne** agenti sul punto $P_i$ (dovute all'interazione tra il sistema e il resto dell'universo) e $\vec{F}_i^{(I)}$ è la risultante delle **forze interne** agenti su $P_i$, cioè delle forze esercitate dagli altri $n-1$ punti del sistema.
+:::
 
 Le forze interne possono avere natura qualsiasi: tensioni di fili, forze elastiche, forze elettriche, magnetiche, gravitazionali, forze di contatto o di attrito tra i punti del sistema; possono essere conservative o non conservative. Ciò che le accomuna non è la loro natura fisica, ma il fatto di essere scambiate esclusivamente tra punti appartenenti al sistema considerato.
 
@@ -33,17 +35,20 @@ $$\vec{F}_{i,j} = -\vec{F}_{j,i}.$$
 
 Le due forze di una coppia interna hanno dunque stesso modulo e versi opposti; possono essere attrattive o repulsive a seconda della natura dell'interazione. Nella sua formulazione completa, il terzo principio afferma inoltre che le due forze hanno la stessa retta d'azione, che è la retta congiungente i due punti $P_i$ e $P_j$: le forze interne si presentano quindi a coppie $\vec{F}_{i,j} = -\vec{F}_{j,i}$ con la stessa retta d'azione, e questa proprietà serve per dimostrare l'annullarsi del momento delle forze interne.
 
-**Errore tipico 7.1.** Il principio di azione e reazione si applica a qualunque interazione, quindi anche alle forze esterne: la reazione a una forza esterna è applicata al resto dell'universo e non ha alcun effetto sul sistema studiato. Non va quindi cercata, all'interno del sistema, una "reazione" a una forza esterna.
+:::mistake{id="7.1"}
+Il principio di azione e reazione si applica a qualunque interazione, quindi anche alle forze esterne: la reazione a una forza esterna è applicata al resto dell'universo e non ha alcun effetto sul sistema studiato. Non va quindi cercata, all'interno del sistema, una "reazione" a una forza esterna.
+:::
 
 ### Risultante delle forze interne
 
-**Teorema 7.1.** La risultante di tutte le forze interne a un sistema di punti materiali è nulla.
+:::theorem{id="7.1"}
+La risultante di tutte le forze interne a un sistema di punti materiali è nulla.
 
 *Ipotesi:* sistema di riferimento inerziale; per ogni coppia di punti vale il terzo principio della dinamica, $\vec{F}_{i,j} = -\vec{F}_{j,i}$, con le due forze aventi la stessa retta d'azione.
+:::
 
-**Dimostrazione richiesta all'esame.**
-
-*Dimostrazione.* Sommando su tutti i punti la risultante delle forze interne agenti su ciascuno,
+:::proof{title="richiesta all'esame"}
+Sommando su tutti i punti la risultante delle forze interne agenti su ciascuno,
 
 $$\vec{F}_i^{(I)} = \sum_{j} \vec{F}_{i,j},$$
 
@@ -56,6 +61,7 @@ La doppia somma è estesa a tutte le coppie ordinate $(i,j)$ con $i\neq j$. La s
 $$\sum_{i\neq j}\vec{F}_{i,j}=\sum_{i<j}\vec{F}_{i,j}+\sum_{i>j}\vec{F}_{i,j}=\sum_{i<j}\vec{F}_{i,j}+\sum_{i<j}\vec{F}_{j,i}=\sum_{i<j}\left(\vec{F}_{i,j}+\vec{F}_{j,i}\right).$$
 
 Per il terzo principio $\vec{F}_{j,i}=-\vec{F}_{i,j}$, quindi ogni addendo tra parentesi è nullo. Ne segue $\vec{R}^{(I)} = \vec{0}$.
+:::
 
 :::formula{id="7.1" label="Risultante delle forze interne"}
 $$\vec{R}^{(I)} = \sum_i \vec{F}_i^{(I)} = \sum_{i,j} \vec{F}_{i,j} = \vec{0}$$
@@ -73,15 +79,17 @@ Questo risultato è ciò che renderà possibile, nella sezione sulla [prima equa
 
 ### Momento delle forze interne
 
-**Teorema 7.2.** Il momento risultante, rispetto a un polo qualsiasi, di tutte le forze interne a un sistema di punti materiali è nullo.
+:::theorem{id="7.2"}
+Il momento risultante, rispetto a un polo qualsiasi, di tutte le forze interne a un sistema di punti materiali è nullo.
 
 *Ipotesi:* sistema di riferimento inerziale; per ogni coppia di punti vale il terzo principio della dinamica: le due forze sono uguali e opposte, $\vec{F}_{i,j} = -\vec{F}_{j,i}$, e hanno la stessa retta d'azione, cioè la retta congiungente $P_i$ e $P_j$. Il vettore posizione relativa $\vec{r}_{i,j} = \vec{r}_j - \vec{r}_i$ è quindi parallelo a $\vec{F}_{i,j}$. Questa condizione è verificata ad esempio da un'interazione gravitazionale o elettrostatica fra due punti materiali, oppure da una molla ideale che collega direttamente due punti del sistema.
+:::
 
-**Dimostrazione richiesta all'esame.**
-
-*Dimostrazione.* Si calcoli, rispetto a un polo $O$ arbitrario, la somma dei momenti della coppia di forze interne scambiate tra $P_i$ e $P_j$:
+:::proof{title="richiesta all'esame"}
+Si calcoli, rispetto a un polo $O$ arbitrario, la somma dei momenti della coppia di forze interne scambiate tra $P_i$ e $P_j$:
 
 $$\vec{M}_{i,j}^{(I)} = \vec{r}_i \times \vec{F}_{i,j} + \vec{r}_j \times \vec{F}_{j,i} = \vec{r}_i \times \vec{F}_{i,j} - \vec{r}_j \times \vec{F}_{i,j} = (\vec{r}_i - \vec{r}_j) \times \vec{F}_{i,j} = -\vec{r}_{i,j} \times \vec{F}_{i,j}.$$
+:::
 
 :::image{src="assets/406232d1-centralita-forze-interne.svg" alt="Diagramma vettoriale con un polo O e due punti P_i e P_j: i vettori posizione r_i e r_j partono da O, il vettore r_ij congiunge P_i a P_j ed è la retta d'azione delle forze interne centrali F_ij e F_ji." caption="Fig. 7.1 — Punti Pᵢ e Pⱼ rispetto a un polo O: i vettori posizione rᵢ e rⱼ individuano i due punti, mentre rᵢⱼ congiunge Pᵢ a Pⱼ. Se la forza interna Fᵢⱼ è centrale, cioè diretta lungo la stessa retta di rᵢⱼ, il prodotto vettoriale rᵢⱼ × Fᵢⱼ è nullo: per questo il momento della coppia interna si annulla."}
 :::
@@ -137,11 +145,13 @@ Un sistema di punti materiali, anche se ciascun punto obbedisce alla seconda leg
 
 ### Centro di massa di un sistema discreto
 
-**Definizione 7.2** (Centro di massa).
+:::definition{id="7.2" title="Centro di massa"}
 Dato un sistema di $N$ punti materiali di massa $m_i$ e posizione $\vec{r}_i$ ($i = 1, \dots, N$) in un riferimento $Oxyz$, si definisce centro di massa (CM) il punto geometrico individuato dal raggio vettore
 
 :::formula{id="7.4" label="Centro di massa di un sistema discreto"}
 $$\vec{r}_{CM} = \frac{\sum_i m_i \vec{r}_i}{\sum_i m_i} = \frac{m_1 \vec{r}_1 + m_2 \vec{r}_2 + \cdots + m_N \vec{r}_N}{m_1 + m_2 + \cdots + m_N}$$
+:::
+
 :::
 
 In componenti cartesiane si ha equivalentemente
@@ -300,11 +310,12 @@ Un caso tipico è quello di un sistema cannone più proiettile, inizialmente fer
 
 **Conservazione parziale.** Non sempre tutte le componenti della quantità di moto si conservano. Se la risultante delle forze esterne ha una componente nulla lungo una certa direzione $\hat{u}$ (anche se non è nulla globalmente), allora si conserva solo la componente $p_{tot,u} = \vec{p}_{tot}\cdot\hat{u}$ lungo quella direzione. È il caso, per esempio, di un'esplosione in volo di un proiettile: la forza peso ha componente orizzontale nulla, quindi la componente orizzontale della quantità di moto totale dei frammenti si conserva, mentre quella verticale no, perché la gravità (forza esterna) continua ad agire.
 
-**Dimostrazione richiesta all'esame.**
+:::theorem{id="7.3" title="del moto del centro di massa e conservazione della quantità di moto"}
+Si consideri un sistema di $N$ punti materiali di masse costanti $m_i$, con $M=\sum_i m_i$, osservato da un riferimento inerziale, in cui le forze interne soddisfano il terzo principio: la forza $\vec{f}_{ij}$ esercitata dal punto $j$ sul punto $i$ verifica $\vec{f}_{ij}=-\vec{f}_{ji}$. Allora $M\vec{a}_{CM}=\vec{R}^{(E)}$, cioè $\vec{R}^{(E)}=d\vec{p}_{tot}/dt$; se inoltre $\vec{R}^{(E)}=\vec{0}$, la quantità di moto totale $\vec{p}_{tot}$ è costante.
+:::
 
-**Teorema 7.3** (del moto del centro di massa e conservazione della quantità di moto). Si consideri un sistema di $N$ punti materiali di masse costanti $m_i$, con $M=\sum_i m_i$, osservato da un riferimento inerziale, in cui le forze interne soddisfano il terzo principio: la forza $\vec{f}_{ij}$ esercitata dal punto $j$ sul punto $i$ verifica $\vec{f}_{ij}=-\vec{f}_{ji}$. Allora $M\vec{a}_{CM}=\vec{R}^{(E)}$, cioè $\vec{R}^{(E)}=d\vec{p}_{tot}/dt$; se inoltre $\vec{R}^{(E)}=\vec{0}$, la quantità di moto totale $\vec{p}_{tot}$ è costante.
-
-*Dimostrazione.* Dalla definizione $M\vec{r}_{CM}=\sum_i m_i\vec{r}_i$, derivando rispetto al tempo (le masse sono costanti) si ottiene
+:::proof{title="richiesta all'esame"}
+Dalla definizione $M\vec{r}_{CM}=\sum_i m_i\vec{r}_i$, derivando rispetto al tempo (le masse sono costanti) si ottiene
 
 $$M\vec{v}_{CM}=\sum_{i=1}^N m_i\vec{v}_i=\vec{p}_{tot},\qquad M\vec{a}_{CM}=\sum_{i=1}^N m_i\vec{a}_i .$$
 
@@ -321,6 +332,7 @@ perché ogni coppia dà contributo nullo per il terzo principio. Rimane quindi $
 $$\vec{R}^{(E)}=M\vec{a}_{CM}=\frac{d}{dt}\big(M\vec{v}_{CM}\big)=\frac{d\vec{p}_{tot}}{dt}.$$
 
 Se $\vec{R}^{(E)}=\vec{0}$, allora $d\vec{p}_{tot}/dt=\vec{0}$: ogni componente cartesiana di $\vec{p}_{tot}$ ha derivata nulla in ogni istante, quindi è costante, e $\vec{p}_{tot}$ è costante. Ne segue $\vec{v}_{CM}=\vec{p}_{tot}/M$ costante: il centro di massa è in moto rettilineo uniforme o in quiete. Se è nulla solo la componente di $\vec{R}^{(E)}$ lungo una direzione fissa $\hat{u}$, lo stesso ragionamento, ottenuto moltiplicando scalarmente per $\hat{u}$, dà $d(\vec{p}_{tot}\cdot\hat{u})/dt=0$. $\square$
+:::
 
 ### Esempio svolto: rinculo di un cannone
 
@@ -365,13 +377,15 @@ Il [momento angolare del punto materiale](ref:chapter/5#p3) si estende in modo n
 
 ### Definizione e derivata temporale con polo mobile
 
-**Definizione 7.3** (momento angolare di un sistema di punti). Dato un sistema di $N$ punti materiali di massa $m_i$, posizione $\vec{r}_i$ e velocità $\vec{v}_i$, rispetto a un polo $O$ si definisce
+:::definition{id="7.3" title="momento angolare di un sistema di punti"}
+Dato un sistema di $N$ punti materiali di massa $m_i$, posizione $\vec{r}_i$ e velocità $\vec{v}_i$, rispetto a un polo $O$ si definisce
 
 :::formula{id="7.12" label="Momento angolare di un sistema di punti"}
 $$\vec{L}_O = \sum_i \vec{r}_i \times m_i \vec{v}_i = \sum_i \vec{L}_{O,i}$$
 :::
 
 dove $\vec{r}_i$ è il raggio vettore $OP_i$. Il polo $O$ non deve necessariamente coincidere con l'origine degli assi, e in generale può anche muoversi nel tempo; in tal caso entrambi gli estremi del vettore $\vec{r}_i$ sono in movimento.
+:::
 
 Derivando $\vec{L}_O$ rispetto al tempo, con un polo $O$ che si muove con velocità $\vec{v}_O$ rispetto al riferimento inerziale, si ottiene
 
@@ -403,11 +417,12 @@ Il termine $-\vec{v}_O\times m\vec{v}_{CM}$ è nullo in almeno quattro casi: il 
 $$\frac{d\vec{L}_O}{dt} = \vec{M}^{(E)}$$
 :::
 
-**Teorema 7.4** (del momento angolare per un sistema di punti). Supponendo, come stabilito sopra, che le forze interne siano dirette lungo la congiungente delle coppie di punti (così che il loro momento risultante $\vec{M}^{(I)}$ sia nullo), se il polo $O$ è fisso nel riferimento inerziale oppure coincide con il centro di massa del sistema, l'evoluzione nel tempo del momento angolare del sistema è determinata unicamente dal momento risultante delle forze esterne rispetto a $O$; le forze interne non danno alcun contributo. Se le forze interne non fossero centrali, il solo terzo principio non basterebbe a garantire $\vec{M}^{(I)}=\vec{0}$, e l'enunciato andrebbe formulato richiedendo direttamente questa condizione sul momento delle forze interne.
+:::theorem{id="7.4" title="del momento angolare per un sistema di punti"}
+Supponendo, come stabilito sopra, che le forze interne siano dirette lungo la congiungente delle coppie di punti (così che il loro momento risultante $\vec{M}^{(I)}$ sia nullo), se il polo $O$ è fisso nel riferimento inerziale oppure coincide con il centro di massa del sistema, l'evoluzione nel tempo del momento angolare del sistema è determinata unicamente dal momento risultante delle forze esterne rispetto a $O$; le forze interne non danno alcun contributo. Se le forze interne non fossero centrali, il solo terzo principio non basterebbe a garantire $\vec{M}^{(I)}=\vec{0}$, e l'enunciato andrebbe formulato richiedendo direttamente questa condizione sul momento delle forze interne.
+:::
 
-**Dimostrazione richiesta all'esame.**
-
-*Dimostrazione.* Poiché $\vec{r}_i=\overrightarrow{OP_i}$ e sia $P_i$ sia $O$ si muovono, la derivata del raggio vettore è $\dfrac{d\vec{r}_i}{dt}=\vec{v}_i-\vec{v}_O$. Derivando $\vec{L}_O=\sum_i \vec{r}_i\times m_i\vec{v}_i$ si ha
+:::proof{title="richiesta all'esame"}
+Poiché $\vec{r}_i=\overrightarrow{OP_i}$ e sia $P_i$ sia $O$ si muovono, la derivata del raggio vettore è $\dfrac{d\vec{r}_i}{dt}=\vec{v}_i-\vec{v}_O$. Derivando $\vec{L}_O=\sum_i \vec{r}_i\times m_i\vec{v}_i$ si ha
 
 $$\frac{d\vec{L}_O}{dt}=\sum_i(\vec{v}_i-\vec{v}_O)\times m_i\vec{v}_i+\sum_i\vec{r}_i\times m_i\vec{a}_i.$$
 
@@ -424,6 +439,7 @@ dato che $\vec{r}_{i,j}=\overrightarrow{P_iP_j}$ è parallelo a $\vec{F}_{i,j}$.
 $$\frac{d\vec{L}_O}{dt}=\vec{M}^{(E)}-\vec{v}_O\times m\vec{v}_{CM}.$$
 
 Se il polo è fisso, $\vec{v}_O=\vec{0}$; se coincide con il centro di massa, $\vec{v}_O=\vec{v}_{CM}$ e $\vec{v}_{CM}\times\vec{v}_{CM}=\vec{0}$. In entrambi i casi il secondo termine si annulla e $\dfrac{d\vec{L}_O}{dt}=\vec{M}^{(E)}$, cioè la seconda equazione cardinale. $\square$
+:::
 
 Nel caso del polo nel centro di massa vale un'osservazione ulteriore: anche se il sistema di riferimento del CM è in generale non inerziale (perché traslante con accelerazione $\vec{a}_{CM}$), il momento risultante rispetto al centro di massa è dato dal solo momento delle forze esterne reali, senza contributi delle forze apparenti di trascinamento. Di conseguenza il momento angolare calcolato rispetto al centro di massa assume lo stesso valore sia nel riferimento inerziale sia nel riferimento del centro di massa. Questo è il motivo per cui, nella pratica, il polo nel centro di massa è quasi sempre la scelta più comoda quando il corpo trasla e ruota insieme (un esempio tipico è il corpo rigido in rotolamento, ripreso in [Corpo rigido e suoi moti](ref:chapter/8#p2)).
 
@@ -431,10 +447,13 @@ Quando invece il polo è fisso ma non coincide con il centro di massa e il siste
 
 ### Conservazione del momento angolare di un sistema
 
-**Teorema 7.5** (conservazione del momento angolare). Se, con un polo scelto come sopra (fisso o nel CM), il momento delle forze esterne è nullo, allora il momento angolare del sistema resta costante nel tempo:
+:::theorem{id="7.5" title="conservazione del momento angolare"}
+Se, con un polo scelto come sopra (fisso o nel CM), il momento delle forze esterne è nullo, allora il momento angolare del sistema resta costante nel tempo:
 
 :::formula{id="7.15" label="Conservazione del momento angolare di un sistema"}
 $$\vec{M}^{(E)} = \vec{0} \ \Longrightarrow\ \vec{L}_O = \text{costante}$$
+:::
+
 :::
 
 Questa situazione si realizza in due casi distinti. Se il sistema è isolato (nessuna forza esterna), il momento angolare si conserva rispetto a qualsiasi polo per cui il termine $-\vec{v}_O\times m\vec{v}_{CM}$ si annulli; in questo caso, come visto nella [prima equazione cardinale](ref:chapter/7#p4), si conserva anche la quantità di moto totale. Se invece sono presenti forze esterne ma il loro momento risultante è nullo solo rispetto a un particolare polo (per esempio perché tutte passano per quel punto, come nel caso delle forze centrali), la conservazione di $\vec{L}$ vale soltanto per quel polo, non per un polo generico. Va sempre ricordato che, cambiando polo, cambia in generale il valore del momento angolare: la conservazione è quindi una proprietà legata alla scelta specifica del polo, non una proprietà intrinseca del sistema.
@@ -459,11 +478,13 @@ Il momento angolare del sistema, calcolato rispetto a un polo fisso nel riferime
 
 ### Esempio svolto
 
-**Esempio 7.1.** Due punti materiali di massa uguale $m = 0,50\ \text{kg}$ sono fissati agli estremi di un'asta rigida di massa trascurabile, lunga $2R = 0,40\ \text{m}$, e ruotano nel piano orizzontale con velocità angolare costante $\omega = 10\ \text{s}^{-1}$ attorno al centro dell'asta. Il sistema è montato su una piattaforma che trasla con velocità costante $v_0 = 0,80\ \text{m/s}$ lungo una retta fissa. Si vuole calcolare il momento angolare del sistema rispetto a un polo $O$ fisso, giacente sulla retta percorsa dal centro di massa, usando il primo teorema di König.
+:::example{id="7.1"}
+Due punti materiali di massa uguale $m = 0,50\ \text{kg}$ sono fissati agli estremi di un'asta rigida di massa trascurabile, lunga $2R = 0,40\ \text{m}$, e ruotano nel piano orizzontale con velocità angolare costante $\omega = 10\ \text{s}^{-1}$ attorno al centro dell'asta. Il sistema è montato su una piattaforma che trasla con velocità costante $v_0 = 0,80\ \text{m/s}$ lungo una retta fissa. Si vuole calcolare il momento angolare del sistema rispetto a un polo $O$ fisso, giacente sulla retta percorsa dal centro di massa, usando il primo teorema di König.
 
 *Dati*: $m=0,50\ \text{kg}$ per ciascun punto, $R=0,20\ \text{m}$, $\omega=10\ \text{s}^{-1}$, $v_0=0,80\ \text{m/s}$.
 
 *Schema e riferimento*: scegliamo l'asse $z$ perpendicolare al piano del moto e l'asse $x$ lungo la direzione di $v_0$, con il polo $O$ fisso su quella retta.
+:::
 
 :::image{src="assets/9ab5bcdb-schema-esempio-due-punti-rotanti.svg" alt="Due punti materiali su una circonferenza di raggio R centrata nel centro di massa CM, con il polo fisso O sulla stessa retta orizzontale percorsa dal centro di massa" caption="Fig. 7.5 — Schema dell'esempio nell'istante considerato: i due punti di massa m ruotano sulla circonferenza di raggio R attorno al centro di massa CM, che percorre la retta fissa passante per il polo O"}
 :::
@@ -487,11 +508,17 @@ $$\vec{L}_O(t) = \vec{0} + \vec{L}' = 0,40\ \text{kg}\cdot\text{m}^2/\text{s}\ \
 
 ### Errori tipici
 
-**Errore tipico 7.2** (scrittura del prodotto vettoriale). Scrivere $\vec{M} = \vec{f}R$ oppure $\vec{M} = R\times f$ è privo di significato: nel primo caso non esiste alcuna operazione di "prodotto con freccia più lunga"; nel secondo il simbolo $\times$ è un prodotto vettoriale, che si applica solo a due vettori, mentre $R$ e $f$ scritti senza freccia denotano grandezze scalari. In nessun caso $\vec{M}$ (e per lo stesso motivo $\vec{L}$) può avere la stessa direzione del vettore $\vec{f}$ o $\vec{v}$ da cui proviene, perché il prodotto vettoriale produce sempre un vettore ortogonale a entrambi i fattori.
+:::mistake{id="7.2" title="scrittura del prodotto vettoriale"}
+Scrivere $\vec{M} = \vec{f}R$ oppure $\vec{M} = R\times f$ è privo di significato: nel primo caso non esiste alcuna operazione di "prodotto con freccia più lunga"; nel secondo il simbolo $\times$ è un prodotto vettoriale, che si applica solo a due vettori, mentre $R$ e $f$ scritti senza freccia denotano grandezze scalari. In nessun caso $\vec{M}$ (e per lo stesso motivo $\vec{L}$) può avere la stessa direzione del vettore $\vec{f}$ o $\vec{v}$ da cui proviene, perché il prodotto vettoriale produce sempre un vettore ortogonale a entrambi i fattori.
+:::
 
-**Errore tipico 7.3** (uguaglianze dimensionalmente o tipologicamente errate). In ogni uguaglianza i due membri devono essere dello stesso tipo: un'espressione vettoriale non può mai essere eguagliata a una scalare, e una grandezza finita non può essere eguagliata a una infinitesima. Un controllo dimensionale e di tipo (vettore contro scalare) individua rapidamente errori di questo genere, che sono più gravi di un semplice errore numerico perché rendono la scrittura priva di significato fisico. Nel calcolo del momento angolare di un sistema questo errore si presenta tipicamente quando si somma impropriamente $\vec{L}'$ (vettore) con una grandezza scalare come $I\omega$ scritta senza specificarne la direzione, o quando si confonde $m\vec{v}_{CM}$ con $m v_{CM}\hat{u}_x$ se la velocità del centro di massa non è effettivamente lungo quell'asse.
+:::mistake{id="7.3" title="uguaglianze dimensionalmente o tipologicamente errate"}
+In ogni uguaglianza i due membri devono essere dello stesso tipo: un'espressione vettoriale non può mai essere eguagliata a una scalare, e una grandezza finita non può essere eguagliata a una infinitesima. Un controllo dimensionale e di tipo (vettore contro scalare) individua rapidamente errori di questo genere, che sono più gravi di un semplice errore numerico perché rendono la scrittura priva di significato fisico. Nel calcolo del momento angolare di un sistema questo errore si presenta tipicamente quando si somma impropriamente $\vec{L}'$ (vettore) con una grandezza scalare come $I\omega$ scritta senza specificarne la direzione, o quando si confonde $m\vec{v}_{CM}$ con $m v_{CM}\hat{u}_x$ se la velocità del centro di massa non è effettivamente lungo quell'asse.
+:::
 
-**Errore tipico 7.4** (dimenticare la dipendenza dal polo). Applicare la conservazione del momento angolare a un polo diverso da quello per cui il momento delle forze esterne è effettivamente nullo è un errore frequente: la conservazione, quando non deriva dall'isolamento completo del sistema, vale solo per il polo specifico individuato dalla condizione $\vec{M}^{(E)}=\vec{0}$, e non si estende automaticamente a un altro polo.
+:::mistake{id="7.4" title="dimenticare la dipendenza dal polo"}
+Applicare la conservazione del momento angolare a un polo diverso da quello per cui il momento delle forze esterne è effettivamente nullo è un errore frequente: la conservazione, quando non deriva dall'isolamento completo del sistema, vale solo per il polo specifico individuato dalla condizione $\vec{M}^{(E)}=\vec{0}$, e non si estende automaticamente a un altro polo.
+:::
 
 ## p6 | Energia cinetica di un sistema
 
@@ -521,10 +548,13 @@ $$W_i = W_i^{(E)} + W_i^{(I)} = \frac{1}{2}m_i v_{i,B}^2 - \frac{1}{2}m_i v_{i,A
 
 Sommando su tutti i punti del sistema si ottiene il risultato cercato.
 
-**Teorema 7.6** (dell'energia cinetica per un sistema di punti materiali). Per un sistema di $N$ punti materiali, il lavoro totale compiuto dalle forze esterne e interne tra due configurazioni $A$ e $B$ è pari alla variazione dell'energia cinetica totale del sistema
+:::theorem{id="7.6" title="dell'energia cinetica per un sistema di punti materiali"}
+Per un sistema di $N$ punti materiali, il lavoro totale compiuto dalle forze esterne e interne tra due configurazioni $A$ e $B$ è pari alla variazione dell'energia cinetica totale del sistema
 
 :::formula{id="7.18" label="Teorema dell'energia cinetica per un sistema"}
 $$W^{(E)} + W^{(I)} = \sum_{i=1}^N \frac{1}{2}m_i v_{i,B}^2 - \sum_{i=1}^N \frac{1}{2}m_i v_{i,A}^2 = E_{k,B} - E_{k,A} = \Delta E_k$$
+:::
+
 :::
 
 A differenza del teorema dell'energia cinetica del punto materiale, qui il contributo delle forze interne $W^{(I)}$ compare esplicitamente e in generale non si può trascurare: va calcolato o stimato caso per caso (per esempio tramite la deformazione elastica, l'attrito interno, o la dissipazione in un urto anelastico, come si vedrà nella sezione [Urti](ref:chapter/7#p7)).
@@ -533,7 +563,8 @@ A differenza del teorema dell'energia cinetica del punto materiale, qui il contr
 
 Il teorema dell'energia cinetica non distingue, nella sua forma precedente, quale parte dell'energia sia dovuta al moto d'insieme del sistema e quale al moto interno dei punti attorno al centro di massa. Questa distinzione è fornita dal teorema di König, l'analogo per l'energia cinetica di quello già visto per il momento angolare nella sezione [Momento angolare di un sistema](ref:chapter/7#p5).
 
-**Teorema 7.7** (di König per l'energia cinetica). Sia $O$ un riferimento inerziale e $O'$ il riferimento del centro di massa, con origine in $\vec{r}_{CM}$ e assi che mantengono orientazione fissa rispetto a $O$ (non rotante). Per ogni punto $P_i$ del sistema vale la scomposizione
+:::theorem{id="7.7" title="di König per l'energia cinetica"}
+Sia $O$ un riferimento inerziale e $O'$ il riferimento del centro di massa, con origine in $\vec{r}_{CM}$ e assi che mantengono orientazione fissa rispetto a $O$ (non rotante). Per ogni punto $P_i$ del sistema vale la scomposizione
 
 $$\vec{r}_i = \vec{r}_{CM} + \vec{r}_i', \qquad \vec{v}_i = \vec{v}_{CM} + \vec{v}_i'$$
 
@@ -543,7 +574,10 @@ dove $\vec{v}_i'$ è la velocità di $P_i$ misurata nel riferimento del centro d
 $$E_k = \frac{1}{2}M v_{CM}^2 + E_k' = E_{k,CM} + E_k'$$
 :::
 
-**Dimostrazione.** Sostituendo $\vec{v}_i = \vec{v}_{CM} + \vec{v}_i'$ nella definizione di $E_k$,
+:::
+
+:::proof
+Sostituendo $\vec{v}_i = \vec{v}_{CM} + \vec{v}_i'$ nella definizione di $E_k$,
 
 $$E_k = \sum_i \frac{1}{2}m_i v_i^2 = \sum_i \frac{1}{2}m_i\left(\vec{v}_{CM} + \vec{v}_i'\right)^2 = \sum_i \frac{1}{2}m_i v_{CM}^2 + \sum_i \frac{1}{2}m_i v_i'^2 + \sum_i m_i \vec{v}_{CM}\cdot \vec{v}_i'$$
 
@@ -552,6 +586,7 @@ Il primo termine, poiché $v_{CM}$ non dipende da $i$, è $\frac{1}{2}Mv_{CM}^2$
 $$\sum_i m_i \vec{v}_{CM}\cdot \vec{v}_i' = \vec{v}_{CM}\cdot \sum_i m_i \vec{v}_i' = 0$$
 
 dato che per definizione di centro di massa la quantità di moto totale nel riferimento del centro di massa è nulla, $\sum_i m_i \vec{v}_i' = \vec{0}$. Si ottiene così {{formula:7.19}}. $\blacksquare$
+:::
 
 Il teorema di König mostra dunque che l'energia cinetica totale di un sistema si decompone sempre in due parti: una dovuta al moto di trascinamento del centro di massa, $E_{k,CM} = \frac{1}{2}Mv_{CM}^2$, e una dovuta al moto relativo dei punti rispetto al centro di massa, $E_k'$. Si noti che un risultato analogo non si può ripetere per la quantità di moto totale, perché $\vec{P} = M\vec{v}_{CM}$ mentre $\vec{P}' = \vec{0}$ per costruzione: il teorema di König ha senso solo per energia cinetica e momento angolare, non per la quantità di moto.
 
@@ -581,18 +616,20 @@ Il controllo dimensionale è immediato ($\text{kg}\cdot(\text{m/s})^2 = \text{J}
 
 Il teorema di König per l'energia cinetica è particolarmente utile nello studio degli urti: come si vedrà nella sezione [Urti](ref:chapter/7#p7), l'energia cinetica totale di un sistema di due punti si può sempre scrivere come $E_k = \frac{1}{2}(m_1+m_2)v_{CM}^2 + E_k'$, dove il primo termine non varia se la quantità di moto totale si conserva, mentre il secondo, $E_k'$, rappresenta esattamente l'energia disponibile per essere dissipata o restituita durante l'urto.
 
-**Errore tipico 7.5**
-
+:::mistake{id="7.5"}
 - Scrivere $\Delta W$ al posto di $W$, come se il lavoro fosse una funzione di stato: il lavoro delle forze (esterne o interne) è una grandezza definita lungo un cammino, non associata a uno stato del sistema, quindi non va mai indicato con un simbolo di variazione $\Delta$.
 - Confondere la variazione di energia cinetica, fornita dal teorema dell'energia cinetica, con la variazione di energia meccanica: il teorema dell'energia cinetica coinvolge sempre il lavoro di *tutte* le forze agenti (comprese quelle conservative), mentre il teorema dell'energia meccanica isola il lavoro delle sole forze non conservative.
 - Omettere il segno negativo nel lavoro delle forze interne non conservative: nell'urto completamente anelastico, dove l'energia cinetica relativa finale è nulla, si ha $W^{(I)} = -E_k' < 0$; in un urto anelastico parziale, in cui resta un'energia cinetica relativa finale $E_{k,fin}'$ diversa da zero, il lavoro interno è invece $W^{(I)} = E_{k,fin}' - E_{k,in}'$. Dimenticare questo segno, o applicare sempre $W^{(I)} = -E_k'$ anche quando l'urto non è completamente anelastico, equivale a non riconoscere che l'energia meccanica del sistema diminuisce in presenza di dissipazione interna.
 - Calcolare l'energia cinetica trascurando una componente della velocità, per esempio scrivendo $E_k = \frac{1}{2}mv_x^2$ invece di $\frac{1}{2}m(v_x^2+v_y^2)$ nel moto nel piano: l'energia cinetica richiede sempre il modulo al quadrato della velocità completa.
+:::
 
 ## p7 | Urti
 
 ### Definizioni e grandezze conservate
 
-**Definizione 7.4** (Urto). Un urto è un evento isolato nel quale una forza relativamente intensa agisce per un tempo relativamente breve (trascurabile rispetto al tempo di osservazione) su due o più corpi in contatto tra loro. Se $L$ e $R$ sono i due corpi, $L$ esercita su $R$ una forza $\vec{F}(t)$ e, per il terzo principio della dinamica, $R$ esercita su $L$ la forza $-\vec{F}(t)$; $\vec{F}(t)$ è detta forza impulsiva.
+:::definition{id="7.4" title="Urto"}
+Un urto è un evento isolato nel quale una forza relativamente intensa agisce per un tempo relativamente breve (trascurabile rispetto al tempo di osservazione) su due o più corpi in contatto tra loro. Se $L$ e $R$ sono i due corpi, $L$ esercita su $R$ una forza $\vec{F}(t)$ e, per il terzo principio della dinamica, $R$ esercita su $L$ la forza $-\vec{F}(t)$; $\vec{F}(t)$ è detta forza impulsiva.
+:::
 
 Le forze impulsive che si manifestano durante l'urto sono forze interne al sistema costituito dai corpi che urtano, perché nascono dall'interazione reciproca e obbediscono al terzo principio. Se $\vec{F}_{est}(t)$ è la risultante delle forze esterne agenti durante l'urto, la prima equazione cardinale implica che la variazione della quantità di moto totale del sistema tra l'istante immediatamente precedente e quello immediatamente successivo all'urto è pari all'impulso esterno totale
 
@@ -616,7 +653,9 @@ Questa osservazione permette di classificare gli urti in base a cosa accade all'
 
 È un errore comune ritenere che, poiché il sistema è isolato durante l'urto, debba conservarsi anche l'energia cinetica: la conservazione della quantità di moto dipende solo dall'assenza di forze esterne impulsive, mentre la conservazione dell'energia dipende anche dalla natura (conservativa o no) delle forze interne che agiscono durante l'interazione.
 
-**Errore tipico 7.6.** In presenza di vincoli esterni (un perno, una guida), la quantità di moto del sistema che urta non si conserva in generale, perché la reazione vincolare è una forza esterna impulsiva; in questi casi conviene scegliere come polo il punto del vincolo stesso: se la forza vincolare è applicata proprio lì, il suo momento è nullo e si può invocare la conservazione del momento angolare rispetto a quel polo, anche quando la quantità di moto non si conserva.
+:::mistake{id="7.6"}
+In presenza di vincoli esterni (un perno, una guida), la quantità di moto del sistema che urta non si conserva in generale, perché la reazione vincolare è una forza esterna impulsiva; in questi casi conviene scegliere come polo il punto del vincolo stesso: se la forza vincolare è applicata proprio lì, il suo momento è nullo e si può invocare la conservazione del momento angolare rispetto a quel polo, anche quando la quantità di moto non si conserva.
+:::
 
 ### Urti completamente anelastici
 
@@ -636,7 +675,8 @@ $$\Delta E_k = E_{k,fin} - E_{k,in} = \frac{1}{2}(m_1+m_2)v_{CM}^2 - \frac{1}{2}
 
 Il lavoro compiuto, a spese dell'energia cinetica iniziale, per produrre la deformazione permanente dei due corpi non viene recuperato: le forze interne che si sviluppano in un urto completamente anelastico non sono conservative.
 
-**Esempio 7.2.** Un carrello di massa $m_1 = 2,0$ kg si muove con velocità $v_1 = 3,0$ m/s lungo una rotaia priva di attrito e urta in modo completamente anelastico un secondo carrello di massa $m_2 = 1,0$ kg, inizialmente fermo ($v_2 = 0$). Calcoliamo la velocità finale comune e l'energia dissipata.
+:::example{id="7.2"}
+Un carrello di massa $m_1 = 2,0$ kg si muove con velocità $v_1 = 3,0$ m/s lungo una rotaia priva di attrito e urta in modo completamente anelastico un secondo carrello di massa $m_2 = 1,0$ kg, inizialmente fermo ($v_2 = 0$). Calcoliamo la velocità finale comune e l'energia dissipata.
 
 Dati: $m_1 = 2,0$ kg, $v_1 = 3,0$ m/s, $m_2 = 1,0$ kg, $v_2 = 0$.
 
@@ -655,6 +695,7 @@ mentre quella finale è
 $$E_{k,fin} = \frac{1}{2}(3,0\text{ kg})(2,0\text{ m/s})^2 = 6,0\text{ J}$$
 
 Quindi la variazione di energia cinetica è $\Delta E_k = E_{k,fin}-E_{k,in} = -3,0$ J, e l'energia dissipata, pari all'opposto di questa variazione, è $E_{diss} = E_{k,in}-E_{k,fin} = 3,0$ J: un terzo dell'energia cinetica iniziale si è convertita in deformazione e calore. Il controllo dimensionale è immediato (joule) e l'ordine di grandezza è ragionevole, essendo la velocità finale compresa tra $0$ e $v_1$, come richiesto dalla media pesata delle masse.
+:::
 
 Lo stesso schema si applica, in buona approssimazione, quando prima dell'urto uno dei due corpi è collegato a una forza esterna conservativa (per esempio una molla): se l'urto avviene nella posizione in cui tale forza è nulla all'istante del contatto (ad esempio nella posizione di riposo della molla), ciò non garantisce da solo l'isolamento del sistema durante l'urto, perché la posizione del corpo può variare leggermente nel corso dell'interazione e la forza esterna, nulla all'istante iniziale, può diventare non nulla durante l'urto; in un intervallo di durata finita essa potrebbe quindi impartire un impulso esterno non trascurabile. Se però, come si assume nella definizione di urto, la durata dell'interazione è sufficientemente breve rispetto ai tempi caratteristici del moto nelle fasi precedente e successiva, lo spostamento del corpo durante l'urto resta trascurabile e con esso l'impulso trasmesso dalla forza esterna, che risulta allora trascurabile rispetto alla variazione di quantità di moto prodotta dalle forze impulsive interne. In questa approssimazione il sistema si può considerare istantaneamente isolato durante l'urto e si può applicare la conservazione della quantità di moto esattamente come sopra, esattamente come nell'esempio discusso in apertura del capitolo sulla [quantità di moto e impulso](ref:chapter/3#p4). Nelle fasi precedente e successiva all'urto, invece, il sistema non è isolato e vale la conservazione dell'energia meccanica, non quella della quantità di moto.
 
@@ -678,7 +719,8 @@ Sostituendo nella conservazione dell'energia cinetica scritta nel riferimento de
 $$v_{1,fin} = \frac{(m_1-m_2)v_{1,in} + 2m_2v_{2,in}}{m_1+m_2} \qquad v_{2,fin} = \frac{(m_2-m_1)v_{2,in} + 2m_1v_{1,in}}{m_1+m_2}$$
 :::
 
-**Esempio 7.3.** Due sfere si muovono lungo la stessa retta con $m_1 = 2,0$ kg, $v_{1,in} = 4,0$ m/s e $m_2 = 1,0$ kg, $v_{2,in} = -2,0$ m/s, e urtano elasticamente. Calcoliamo le velocità finali e verifichiamo la conservazione dell'energia.
+:::example{id="7.3"}
+Due sfere si muovono lungo la stessa retta con $m_1 = 2,0$ kg, $v_{1,in} = 4,0$ m/s e $m_2 = 1,0$ kg, $v_{2,in} = -2,0$ m/s, e urtano elasticamente. Calcoliamo le velocità finali e verifichiamo la conservazione dell'energia.
 
 Dati: $m_1=2,0$ kg, $v_{1,in}=4,0$ m/s, $m_2=1,0$ kg, $v_{2,in}=-2,0$ m/s.
 
@@ -689,6 +731,7 @@ $$v_{1,fin} = \frac{(2{,}0-1{,}0)\cdot 4{,}0 + 2\cdot 1{,}0\cdot(-2{,}0)}{3{,}0}
 $$v_{2,fin} = \frac{(1{,}0-2{,}0)\cdot(-2{,}0) + 2\cdot 2{,}0\cdot 4{,}0}{3{,}0} = \frac{2{,}0+16}{3{,}0} = 6{,}0\text{ m/s}$$
 
 Verifica della quantità di moto: $P_{in} = 2{,}0\cdot 4{,}0 + 1{,}0\cdot(-2{,}0) = 6{,}0$ kg·m/s; $P_{fin} = 2,0\cdot 0 + 1,0\cdot 6,0 = 6,0$ kg·m/s. Verifica dell'energia: $E_{k,in} = \frac{1}{2}(2{,}0)(4{,}0)^2 + \frac{1}{2}(1{,}0)(-2{,}0)^2 = 16+2{,}0 = 18$ J; $E_{k,fin} = \frac{1}{2}(2{,}0)(0)^2 + \frac{1}{2}(1{,}0)(6{,}0)^2 = 18$ J. Entrambe le grandezze sono conservate, come richiesto.
+:::
 
 In generale, nel caso particolare $m_1 = m_2$, le velocità iniziali e finali risultano scambiate ($v_{1,fin}=v_{2,in}$, $v_{2,fin}=v_{1,in}$); se invece $m_2 \gg m_1$ e $v_{2,in}=0$, si ritrova $v_{1,fin}\approx -v_{1,in}$ (rimbalzo contro una parete fissa) e $v_{2,fin}\approx 0$.
 
@@ -728,7 +771,8 @@ $$m_1v_{1y,in} + m_2v_{2y,in} = m_1v_{1y,fin} + m_2v_{2y,fin}$$
 
 Se l'urto è anche completamente anelastico, la velocità finale comune si ottiene direttamente proiettando la relazione {{formula:7.22}} sui due assi, senza bisogno dell'ipotesi di conservazione dell'energia (che in generale non vale). Se invece l'urto è elastico, alle due equazioni di conservazione della quantità di moto si aggiunge la conservazione dell'energia cinetica totale; tuttavia, a differenza del caso unidimensionale, in due dimensioni le incognite (le due componenti di ciascuna velocità finale, cioè quattro incognite scalari) sono più delle equazioni di conservazione disponibili (tre), e il problema resta indeterminato a meno di informazioni aggiuntive, tipicamente la direzione di uno dei due corpi dopo l'urto (nota, per esempio, dalla geometria dell'urto o dalla direzione di uno dei due angoli di diffusione).
 
-**Esempio 7.4.** Una sfera di massa $m_1 = 2,0$ kg si muove con velocità $v_0 = 6,0$ m/s lungo l'asse $x$ e urta elasticamente una seconda sfera identica, di massa $m_2 = 2,0$ kg, inizialmente ferma. Dopo l'urto la prima sfera prosegue formando un angolo $\theta_1 = 30°$ con la direzione iniziale. Calcoliamo le velocità finali delle due sfere e la direzione della seconda.
+:::example{id="7.4"}
+Una sfera di massa $m_1 = 2,0$ kg si muove con velocità $v_0 = 6,0$ m/s lungo l'asse $x$ e urta elasticamente una seconda sfera identica, di massa $m_2 = 2,0$ kg, inizialmente ferma. Dopo l'urto la prima sfera prosegue formando un angolo $\theta_1 = 30°$ con la direzione iniziale. Calcoliamo le velocità finali delle due sfere e la direzione della seconda.
 
 Dati: $m_1=m_2=m=2,0$ kg; $v_0=6,0$ m/s; $\theta_1=30°$.
 
@@ -747,11 +791,13 @@ Numericamente
 $$v_{1,fin} = 6,0\text{ m/s}\cdot\cos 30° \approx 5,2\text{ m/s} \qquad v_{2,fin} = 6,0\text{ m/s}\cdot\sin 30° = 3,0\text{ m/s} \qquad \theta_2 = 60°$$
 
 Verifica della quantità di moto lungo $x$: $v_{1,fin}\cos 30° + v_{2,fin}\cos 60° \approx 4,5+1,5 = 6,0$ m/s, pari a $v_0$. Verifica dell'energia: $v_{1,fin}^2+v_{2,fin}^2 \approx 27+9 = 36\text{ m}^2/\text{s}^2 = v_0^2$. In questo caso particolare di masse uguali, le due velocità finali risultano sempre perpendicolari tra loro ($\theta_1+\theta_2=90°$), una proprietà caratteristica dell'urto elastico tra masse identiche con una inizialmente ferma.
+:::
 
 :::image{src="assets/e55426ce-traiettorie-urto-obliquo-elastico.svg" alt="Due semirette dall'origine, una a 30 gradi sopra l'asse x e una a 60 gradi sotto, perpendicolari tra loro" caption="Fig. 7.9 — Direzioni delle due sfere identiche dopo l'urto elastico obliquo dell'esempio: la prima si muove a θ1 = 30° dall'asse x, la seconda a θ2 = 60° dalla parte opposta; le due traiettorie risultano perpendicolari tra loro."}
 :::
 
-**Esempio 7.5.** Due automobili identiche, ciascuna di massa $m = 1,0\cdot 10^3$ kg, si scontrano a un incrocio: la prima viaggia lungo $x$ con velocità $v_{1,in}=15$ m/s, la seconda lungo $y$ con velocità $v_{2,in}=10$ m/s; dopo l'urto, che è completamente anelastico, le due vetture restano incastrate e si muovono insieme. Calcoliamo il modulo e la direzione della velocità finale.
+:::example{id="7.5"}
+Due automobili identiche, ciascuna di massa $m = 1,0\cdot 10^3$ kg, si scontrano a un incrocio: la prima viaggia lungo $x$ con velocità $v_{1,in}=15$ m/s, la seconda lungo $y$ con velocità $v_{2,in}=10$ m/s; dopo l'urto, che è completamente anelastico, le due vetture restano incastrate e si muovono insieme. Calcoliamo il modulo e la direzione della velocità finale.
 
 Dati: $m_1=m_2=m=1,0\cdot 10^3$ kg; $\vec{v}_{1,in}=(15;\,0)$ m/s; $\vec{v}_{2,in}=(0;\,10)$ m/s.
 
@@ -759,98 +805,79 @@ Schema: assi $x$ (direzione della prima auto) e $y$ (direzione della seconda), o
 
 Proiettando la conservazione della quantità di moto sui due assi, con $M=2m$
 
-$$v_{x}' = \frac{m\cdot 15\text{ m/s} + m\cdot 0}{2m} = 7,5\text{ m/s} \qquad v_{y}' = \frac{m\cdot 0 + m\cdot 10\text{ m/s}}{2m} = 5,0\text{ m/s}$$
+$$v_{x,\mathrm{fin}} = \frac{m\cdot 15\text{ m/s} + m\cdot 0}{2m} = 7,5\text{ m/s} \qquad v_{y,\mathrm{fin}} = \frac{m\cdot 0 + m\cdot 10\text{ m/s}}{2m} = 5,0\text{ m/s}$$
 
 Il modulo della velocità finale è
 
-$$v' = \sqrt{v_x'^2+v_y'^2} = \sqrt{(7{,}5)^2+(5{,}0)^2}\text{ m/s} \approx 9{,}0\text{ m/s}$$
+$$v_{\mathrm{fin}} = \sqrt{v_{x,\mathrm{fin}}^2+v_{y,\mathrm{fin}}^2} = \sqrt{(7{,}5)^2+(5{,}0)^2}\text{ m/s} \approx 9{,}0\text{ m/s}$$
 
-e la direzione, misurata rispetto all'asse $x$, è $\varphi = \arctan(v_y'/v_x') = \arctan(5,0/7,5) \approx 34°$. Il controllo di coerenza: il modulo di $\vec{v}'$ è compreso tra $0$ e $\sqrt{15^2+10^2}\text{ m/s}\approx 18$ m/s, come deve essere per una media pesata vettoriale delle velocità iniziali.
+e la direzione, misurata rispetto all'asse $x$, è $\varphi = \arctan(v_{y,\mathrm{fin}}/v_{x,\mathrm{fin}}) = \arctan(5,0/7,5) \approx 34°$. Il controllo di coerenza: il modulo di $\vec{v}_{\mathrm{fin}}$ è compreso tra $0$ e $\sqrt{15^2+10^2}\text{ m/s}\approx 18$ m/s, come deve essere per una media pesata vettoriale delle velocità iniziali.
+:::
 
-**Errore tipico 7.7.** Nel risolvere un urto obliquo è scorretto sommare i moduli delle quantità di moto iniziali per ottenere il modulo della quantità di moto finale: la conservazione vale componente per componente (o, equivalentemente, come somma vettoriale), e solo dopo aver sommato le componenti si calcola il modulo del vettore risultante. È altrettanto scorretto, in un urto obliquo non completamente anelastico, imporre la sola conservazione dell'energia cinetica trascurando che le due componenti della quantità di moto forniscono due equazioni scalari distinte, necessarie entrambe per determinare il moto.
+:::mistake{id="7.7"}
+Nel risolvere un urto obliquo è scorretto sommare i moduli delle quantità di moto iniziali per ottenere il modulo della quantità di moto finale: la conservazione vale componente per componente (o, equivalentemente, come somma vettoriale), e solo dopo aver sommato le componenti si calcola il modulo del vettore risultante. È altrettanto scorretto, in un urto obliquo non completamente anelastico, imporre la sola conservazione dell'energia cinetica trascurando che le due componenti della quantità di moto forniscono due equazioni scalari distinte, necessarie entrambe per determinare il moto.
+:::
 
 ## p8 | Come viene chiesto all'esame
 
-Il capitolo sui sistemi di punti è comparso in 5 sessioni d'esame su 6. L'esercizio più frequente è l'**urto**: compare in tutte le tracce che hai a disposizione, quasi sempre inserito in una sequenza di fasi (discesa, urto, risalita o rotazione) e non come problema isolato.
+Questo capitolo è chiesto quasi sempre all'esame, e quasi mai come esercizio a sé: i sistemi di punti compaiono dentro i problemi strutturati della prova scritta, di solito come un urto collocato fra due tratti di dinamica o di energia. La domanda più frequente è l'urto, con la conservazione della quantità di moto e il calcolo dell'energia dissipata. Più raramente, ma spesso, l'urto avviene contro un corpo rigido vincolato e il protagonista diventa il momento angolare. Il capitolo può comparire anche nelle domande aperte di teoria, dove si chiedono le dimostrazioni svolte a lezione.
 
-Dalle tracce emergono tre tipi ricorrenti.
+### Urto fra punti materiali e moto prima e dopo
 
-### Tipo 1: catena «moto prima dell'urto, urto, moto dopo l'urto» con un punto materiale
-
-**Cosa chiede l'esame.** Un corpo puntiforme si muove sotto l'azione di forza peso, attrito o filo e poi urta un altro punto. Si chiede una velocità o un'altezza raggiunta, oppure l'energia dissipata. Il testo spezza il problema in domande a), b), c), una per fase.
+**Cosa chiede l'esame.** Il problema ha tre fasi. Un corpo parte da fermo o con una velocità data e raggiunge il punto d'urto su un piano inclinato, su una guida scabra o lungo una circonferenza. Poi c'è l'urto, spesso completamente anelastico oppure con un proiettile che esce con velocità ridotta. Infine il sistema prosegue il moto e si chiede una quota, uno spazio percorso, una tensione o l'energia dissipata. Rientrano qui anche le situazioni di «sparo», come il cannoncino su una slitta, in cui la quantità di moto totale è conservata e le parti si separano.
 
 **Metodo.**
 
-1. Dividi il problema in tre fasi: prima dell'urto, urto, dopo l'urto. Ogni fase ha il suo principio.
-2. Prima e dopo l'urto lavora con l'energia: lavoro dell'attrito dinamico e teorema dell'energia meccanica ([(4.11)](ref:formula/4.11), [(4.12)](ref:formula/4.12)), vedi [Energia cinetica e teorema lavoro-energia](ref:chapter/4#p3) e [Forze conservative ed energia potenziale](ref:chapter/4#p4). Se c'è attrito, l'energia meccanica non si conserva.
-3. Durante l'urto non usare l'energia meccanica, a meno che l'urto sia dichiarato elastico. Scrivi la conservazione della quantità di moto del sistema dei due corpi {{formula:7.20}}, proiettata sugli assi. Giustificala verificando che l'impulso esterno sia trascurabile nella direzione considerata. Se un filo si tende, controlla quali componenti della quantità di moto possono conservarsi. Vedi [Urti](ref:chapter/7#p7).
-4. Se i corpi restano attaccati, usa $v_{fin}=v_{CM}$ {{formula:7.22}}. Se il testo dà una velocità finale (per esempio un proiettile che esce con metà della velocità iniziale), questa è il dato che chiude l'equazione.
-5. Se il corpo è appeso a un filo, la fase successiva è un moto circolare: usa l'energia per la velocità e la seconda legge in direzione radiale per la tensione ([Dinamica del moto curvilineo](ref:chapter/3#p8)).
-6. Controlla i segni: nell'urto deve risultare $\Delta E_k\le 0$, cioè l'energia dissipata $E_{diss}=-\Delta E_k$ è positiva o nulla.
+1. Dividi il problema in fasi e scrivi per ciascuna che cosa vale. Prima e dopo l'urto si usano dinamica ed energia del singolo punto; durante l'urto si usa il sistema. Si parte dai [principi della dinamica](ref:chapter/3#p2) e dal [teorema lavoro-energia](ref:chapter/4#p3), tenendo conto del lavoro dell'attrito.
+2. Ricava la velocità subito prima dell'urto con il teorema dell'energia cinetica, includendo il lavoro dell'attrito dinamico, o con la [conservazione dell'energia](ref:chapter/4#p4) se non c'è attrito.
+3. Verifica che durante l'urto la risultante esterna impulsiva sia nulla lungo la direzione scelta, come spiegato in [Prima equazione cardinale e quantità di moto](ref:chapter/7#p4). Se un filo o un vincolo esercita una forza impulsiva, la quantità di moto si conserva solo lungo la direzione priva di forze esterne.
+4. Scrivi la conservazione della quantità di moto per componenti. Se l'urto è completamente anelastico usa $v_{\mathrm{fin}} = v_{CM}$; se è elastico aggiungi la conservazione dell'energia cinetica o il coefficiente di restituzione ([Urti](ref:chapter/7#p7)).
+5. Calcola l'energia dissipata come $E_{\mathrm{diss}} = E_{k,\mathrm{in}} - E_{k,\mathrm{fin}} \geq 0$, distinguendola dalla variazione $\Delta E_k = E_{k,\mathrm{fin}} - E_{k,\mathrm{in}}$. Nell'urto completamente anelastico, l'energia dissipata è uguale all'energia cinetica iniziale nel riferimento del centro di massa ([Energia cinetica di un sistema](ref:chapter/7#p6)).
+6. Usa la velocità dopo l'urto come condizione iniziale della fase successiva: energia, moto circolare ([Dinamica del moto curvilineo](ref:chapter/3#p8)) o forza elastica.
 
 **Errori tipici.**
 
-- Imporre la conservazione dell'energia meccanica attraverso l'urto, anche quando l'urto non è elastico.
-- Dimenticare la perdita per attrito nella fase di discesa o di risalita.
-- Applicare la conservazione della quantità di moto lungo una direzione in cui agisce una forza esterna non trascurabile, per esempio un filo che si tende.
-- Mescolare nello stesso passaggio velocità di prima e di dopo l'urto: dai a ogni grandezza un pedice chiaro.
+- Conservare l'energia meccanica attraverso un urto anelastico, o applicare la conservazione della quantità di moto quando agisce una forza esterna impulsiva.
+- Dimenticare che le velocità sono vettori: se il proiettile prosegue o rimbalza, il segno della velocità finale cambia il risultato.
+- Usare la velocità rispetto alla slitta o al sistema mobile al posto di quella nel riferimento del laboratorio, quando il testo precisa il riferimento.
+- Trascurare l'attrito nelle fasi che precedono l'urto, o applicarlo anche durante l'urto, che è istantaneo.
+- Confondere l'energia dissipata, $E_{\mathrm{diss}} = E_{k,\mathrm{in}} - E_{k,\mathrm{fin}} \geq 0$, con la variazione di energia cinetica, $\Delta E_k = E_{k,\mathrm{fin}} - E_{k,\mathrm{in}} \leq 0$.
 
 **Esempi.**
 
-- *Esame dell'11 luglio 2022, esercizio 1A*: un proiettile colpisce un corpo appeso a un filo e ne esce con velocità $v_0/2$. Si ricava la velocità del corpo dopo l'urto dalla quantità di moto e poi si passa alla fase circolare con l'energia.
-- *Esame del 23 giugno 2022, esercizio 1A*: due punti scendono con attrito diverso su un piano inclinato e si urtano restando attaccati. Si calcola la velocità di ciascuno al momento dell'urto con il lavoro dell'attrito. Poi si usa l'urto completamente anelastico per la velocità comune.
+- Esame dell'11 luglio 2022, esercizio 1A: un proiettile attraversa un corpo appeso a un filo e ne esce con velocità dimezzata. Si chiede la velocità del corpo subito dopo l'urto in funzione di $v_0$, poi il moto circolare che segue; la conservazione della quantità di moto orizzontale e quella dell'energia nel moto successivo risolvono il problema.
+- Esame del 23 giugno 2022, esercizio 1A: due punti con diverso attrito scendono lungo un piano inclinato, si urtano e restano attaccati, e il seguito coinvolge la forza elastica. Il metodo prevede velocità prima dell'urto con attrito, urto completamente anelastico, poi energia.
+- Prova scritta, tema d'esame 2 del 2024, esercizio 1A: un pendolo tenuto in equilibrio da una forza orizzontale viene lasciato libero e urta un secondo punto materiale quando passa per la verticale. Si calcola $F$ dall'equilibrio, la velocità con l'energia e poi l'urto centrale.
+- Prova scritta, tema d'esame 1 del 2024, esercizio 1A: una slitta su superficie scabra spara un proiettile con velocità data nel riferimento del laboratorio. Il rinculo si ricava con la quantità di moto, il moto successivo della slitta con la dinamica dell'attrito.
 
-Strutture analoghe compaiono nell'*Esame TEMA 2 - 2024, esercizio 1A* (pendolo semplice in equilibrio sotto una forza orizzontale, poi lasciato libero e urtante un secondo punto materiale quando raggiunge la verticale) e nell'*Esame dell'11 luglio 2022, esercizio 2A1* (punto su una guida scabra inclinata e poi orizzontale).
+### Urto contro un corpo rigido: momento angolare
 
-### Tipo 2: urto contro un corpo vincolato e momento angolare
-
-**Cosa chiede l'esame.** Un punto materiale colpisce un'asta o un disco che può ruotare, oppure il sistema è formato da un disco e da corpi puntiformi. Si chiede la velocità angolare subito dopo l'urto, la velocità del punto dopo l'urto, l'energia dissipata.
+**Cosa chiede l'esame.** Un punto materiale colpisce o si conficca in un'asta o in un disco che può ruotare attorno a un asse fisso, oppure che è libero su un piano liscio. Si chiedono la velocità angolare subito dopo l'urto, l'energia dissipata, l'impulso scambiato con il vincolo o la velocità del centro di massa. Spesso l'urto è preceduto da una fase di discesa su un piano inclinato scabro.
 
 **Metodo.**
 
-1. Scegli il polo. Se usi il momento angolare vettoriale, specifica il punto effettivo di applicazione della reazione del vincolo: il suo momento è nullo rispetto a quel punto solo se la reazione vi è applicata. Per un asse fisso, puoi invece considerare la componente del momento angolare lungo l'asse: essa si conserva durante l'urto se il momento impulsivo esterno lungo l'asse è nullo.
-2. Scrivi la conservazione del momento angolare rispetto al polo scelto oppure della sua componente assiale, verificando che il momento impulsivo esterno pertinente sia nullo ([Momento angolare di un sistema](ref:chapter/7#p5), [(9.11)](ref:formula/9.11)). La quantità di moto totale **non** si conserva: il vincolo esercita una forza impulsiva.
-3. Scrivi $L$ prima come $\vec{r}\times m\vec{v}$ per il punto, e dopo come somma del contributo del punto e di $I\omega$ per il corpo rigido. Il momento d'inerzia si ricava dalle formule note e dal teorema di Huygens-Steiner ([Momento d'inerzia](ref:chapter/8#p3), [Teoremi di Huygens-Steiner e di König](ref:chapter/8#p4)). Se il punto resta conficcato nell'asta, aggiungi $m d^2$ al momento d'inerzia totale.
-4. Per un urto con rimbalzo, il testo fornisce la velocità del punto dopo l'urto, con il suo segno: mantieni il segno nel prodotto vettoriale.
-5. Calcola l'energia cinetica prima e dopo l'urto e ricava l'energia dissipata. Nel caso di rimbalzo, includi nell'energia finale sia $\tfrac12 m v_{fin}^2$ sia $\tfrac12 I\omega^2$; nel caso di adesione usa $\tfrac12 I_{tot}\omega^2$. Vedi [Urti con corpi rigidi](ref:chapter/9#p5).
-6. Se dopo l'urto il corpo continua a ruotare, usa la dinamica rotazionale o l'energia per l'angolo raggiunto ([Rotazione attorno a un asse fisso](ref:chapter/9#p2)).
+1. Individua il polo: l'asse di rotazione fisso se il corpo è vincolato, il centro di massa se il corpo è libero ([Momento angolare di un sistema](ref:chapter/7#p5)). Dichiaralo sempre.
+2. Controlla quali grandezze si conservano. Con un vincolo fisso la reazione del perno è impulsiva, quindi la quantità di moto non si conserva, mentre il momento angolare rispetto al perno sì, perché la reazione ha momento nullo ([Urti con corpi rigidi](ref:chapter/9#p5)).
+3. Scrivi il momento angolare iniziale del punto, $\vec{L}_O = \vec{r}\times m\vec{v}$, e quello finale del sistema, con il momento d'inerzia totale. Se il punto rimbalza, includi il suo momento angolare finale con il segno corretto. Per l'asta e il disco usa le formule di [Momento d'inerzia](ref:chapter/8#p3) e, se serve, [Huygens-Steiner](ref:chapter/8#p4).
+4. Ricava $\omega$ dalla conservazione e calcola l'energia cinetica finale e quella iniziale; l'energia dissipata è $E_{\mathrm{diss}} = E_{k,\mathrm{in}} - E_{k,\mathrm{fin}} \geq 0$. Se il punto rimbalza, includi la sua energia cinetica finale ([Energia nel moto del corpo rigido](ref:chapter/9#p3)).
+5. Se il corpo è libero, aggiungi la conservazione della quantità di moto per il centro di massa e calcola l'energia cinetica totale con il teorema di König per l'energia cinetica: $E_k = \frac{1}{2}m_{\mathrm{tot}}v_{CM}^2 + E_k'$, dove, se il sistema finale è rigido, $E_k' = \frac{1}{2}I_{CM}\omega^2$.
+6. Se l'esercizio prosegue, tratta la rotazione successiva con la [rotazione attorno a un asse fisso](ref:chapter/9#p2).
 
 **Errori tipici.**
 
-- Conservare la quantità di moto con un perno o un vincolo impulsivo.
-- Usare per il momento d'inerzia dell'asta la formula rispetto al centro quando l'asse passa per un estremo, o viceversa.
-- Perdere il segno del momento angolare del punto: dipende dal verso della velocità rispetto al polo.
-- Trascurare il momento d'inerzia del punto conficcato nell'asta.
+- Conservare la quantità di moto in presenza di un perno, oppure scrivere il momento angolare rispetto a un polo diverso da quello su cui il vincolo non fa momento.
+- Calcolare $|\vec{r}\times m\vec{v}|$ senza il braccio corretto: conta la componente della velocità ortogonale al raggio, non il modulo di $\vec{v}$.
+- Dimenticare di sommare il contributo del punto che si conficca al momento d'inerzia dopo l'urto.
+- Sbagliare il momento d'inerzia dell'asta, usando quello rispetto al centro quando l'asse passa per l'estremo.
+- Nell'urto con rimbalzo, trascurare il segno della velocità finale del punto nel momento angolare.
 
 **Esempi.**
 
-- *Esame TEMA 2 - 2024, esercizio 2A*: un'asta vincolata nel centro, ferma in un piano orizzontale, è colpita a un estremo da un punto materiale che rimbalza. Il momento angolare rispetto al centro dell'asta dà la velocità angolare finale, e il confronto delle energie cinetiche dà l'energia dissipata.
-- *Esame TEMA 2025 - 1, esercizio 1*: un punto, dopo una discesa su un piano inclinato scabro e un tratto liscio, si conficca nell'estremo inferiore di un'asta. Combina il Tipo 1 per la velocità di arrivo con il momento angolare per il moto dell'asta dopo l'urto.
+- Esame dell'11 luglio 2022, esercizio 2A: un disco omogeneo fermo su un piano liscio viene colpito da due corpi puntiformi in moto. Si usano la conservazione della quantità di moto e quella del momento angolare rispetto al centro di massa, con $I_{CM} = \frac{1}{2}mR^2$.
+- Esame dell'11 luglio 2022, esercizio 2A1: una guida scabra con un tratto inclinato e uno orizzontale precede un urto, con momento angolare e momento d'inerzia. Si calcola prima la velocità con l'attrito, poi la conservazione del momento angolare.
+- Prova scritta, tema d'esame 2 del 2024, esercizio 2A: un'asta vincolata nel centro viene urtata a un estremo da un punto che rimbalza. Il momento angolare rispetto al centro dà $\omega$ e l'energia cinetica la perdita.
+- Prova scritta, tema d'esame 2025, esercizio 1: un punto scende su un piano inclinato scabro, percorre un tratto liscio e si conficca nell'estremo inferiore di un'asta. Il metodo combina energia con attrito, conservazione del momento angolare e dinamica rotazionale.
 
-Nell'*Esame dell'11 luglio 2022, esercizio 2A* compaiono invece un disco fermo su un piano orizzontale liscio e due corpi puntiformi in moto nello stesso piano. Qui il disco non ha asse fisso: bisogna scrivere la quantità di moto e il momento angolare del sistema e usare il momento d'inerzia $I_{CM}$ dato.
+Le domande di teoria sul capitolo riguardano soprattutto le dimostrazioni: la risultante e il momento nulli delle forze interne ({{formula:7.1}} e {{formula:7.3}}), il teorema del moto del centro di massa e i teoremi di König. Conviene saperle scrivere con le ipotesi esplicite, in particolare che le forze interne siano dirette lungo la congiungente.
 
-### Tipo 3: sistema con forze interne e quantità di moto
-
-**Cosa chiede l'esame.** Una parte del sistema è lanciata rispetto a un'altra, e si chiede il moto di ciascuna parte o del loro insieme, anche in presenza di attrito con il suolo.
-
-**Metodo.**
-
-1. Dichiara il sistema (per esempio slitta più proiettile): le forze di sparo sono interne.
-2. Individua le forze esterne e la direzione del moto. Se sul piano orizzontale l'unica forza esterna orizzontale è un attrito, nel breve istante dello sparo essa è trascurabile e la quantità di moto orizzontale si conserva ([Prima equazione cardinale e quantità di moto](ref:chapter/7#p4)).
-3. Presta attenzione al riferimento: se una velocità è data rispetto al laboratorio, non sommarla alla velocità del mezzo che rincula.
-4. Dopo lo sparo, ogni parte soggetta ad attrito dinamico si muove con decelerazione costante $\mu_d g$ ([Forze di attrito](ref:chapter/3#p6)). Distanza percorsa e tempi si ricavano da qui oppure dal teorema dell'energia cinetica.
-5. Verifica che le lunghezze rispettino i dati geometrici del testo (per esempio la lunghezza della slitta).
-
-**Errori tipici.**
-
-- Dimenticare che la velocità di rinculo ha verso opposto a quella del proiettile.
-- Usare come velocità del proiettile quella relativa alla slitta quando il testo la dà rispetto al laboratorio, o viceversa.
-- Applicare la conservazione della quantità di moto per un tempo lungo, durante il quale l'attrito agisce.
-
-**Esempio 7.6.** *Esame TEMA 1 - 2024, esercizio 1A*: una slitta ferma su una superficie scabra spara un proiettile orizzontale con velocità data rispetto al laboratorio. La conservazione della quantità di moto fissa la velocità iniziale della slitta, e poi l'attrito dinamico ne determina la corsa.
-
-### Che cosa portare con sé
-
-Il filo comune è la scelta del principio per ogni fase: energia dove lavorano attrito e peso, quantità di moto (o momento angolare) nell'istante dell'urto. Prima di scrivere equazioni, chiediti sempre quali forze esterne agiscono *durante l'urto* e se un vincolo esercita una forza o un momento impulsivo.
-
-All'orale, o nelle domande aperte di teoria dello scritto, possono essere richieste le dimostrazioni viste nel capitolo. Le più frequenti sono quelle da cui dipende tutto il resto: risultante e momento delle forze interne nulli ({{formula:7.1}}, {{formula:7.3}}, vedi [Forze interne ed esterne](ref:chapter/7#p2)) e il teorema di König per l'energia cinetica ({{formula:7.19}}, vedi [Energia cinetica di un sistema](ref:chapter/7#p6)).
+Per prepararsi, conviene allenarsi a riconoscere in ogni testo che cosa si conserva e rispetto a quale polo, prima di scrivere qualsiasi equazione. I problemi cambiano nei dati e nella geometria, ma la sequenza «fase prima dell'urto, urto, fase dopo l'urto» resta quasi sempre la stessa, quindi conta più il metodo del singolo risultato.

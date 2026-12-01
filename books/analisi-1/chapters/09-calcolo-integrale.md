@@ -62,33 +62,43 @@ Le primitive immediate si ottengono leggendo "al contrario" la tabella delle der
 
 Quando l'integrando non compare direttamente nella tabella delle primitive immediate, occorre ricondurlo a essa tramite una tecnica. Le due tecniche fondamentali sono la sostituzione e l'integrazione per parti; la scelta dipende dalla struttura dell'integrando.
 
-**Teorema 9.1 (integrazione per sostituzione).** Siano $I,J\subseteq\mathbb{R}$ intervalli, $\varphi:I\to\mathbb{R}$ derivabile con $\varphi(I)\subseteq J$, e sia $f:J\to\mathbb{R}$ dotata di primitiva $F$ su $J$. Allora $F\circ\varphi$ è una primitiva di $f(\varphi(x))\varphi'(x)$ su $I$ e
+:::theorem{id="9.1" title="integrazione per sostituzione"}
+Siano $I,J\subseteq\mathbb{R}$ intervalli, $\varphi:I\to\mathbb{R}$ derivabile con $\varphi(I)\subseteq J$, e sia $f:J\to\mathbb{R}$ dotata di primitiva $F$ su $J$. Allora $F\circ\varphi$ è una primitiva di $f(\varphi(x))\varphi'(x)$ su $I$ e
 
 :::formula{id="9.4" label="Integrazione per sostituzione"}
 $$\int f(\varphi(x))\, \varphi'(x)\, dx = F(\varphi(x)) + c = \left.\int f(y)\, dy\right|_{y = \varphi(x)}.$$
 :::
 
+:::
+
 Si applica quando si riconosce nell'integrando un "blocco" $\varphi(x)$ e, a fattore, (a meno di costanti) la sua derivata $\varphi'(x)$.
 
-**Esempio 9.1.** Calcoliamo $\displaystyle \int \frac{2x}{1+x^2}\,dx$. Poniamo $\varphi(x)=1+x^2$, da cui $\varphi'(x)=2x$: l'integrando è $\dfrac{\varphi'(x)}{\varphi(x)}$, cioè $f(y)=\dfrac{1}{y}$ composta con $y=\varphi(x)$. Poiché $\int \frac{1}{y}\,dy=\log|y|+c$, otteniamo
+:::example{id="9.1"}
+Calcoliamo $\displaystyle \int \frac{2x}{1+x^2}\,dx$. Poniamo $\varphi(x)=1+x^2$, da cui $\varphi'(x)=2x$: l'integrando è $\dfrac{\varphi'(x)}{\varphi(x)}$, cioè $f(y)=\dfrac{1}{y}$ composta con $y=\varphi(x)$. Poiché $\int \frac{1}{y}\,dy=\log|y|+c$, otteniamo
 
 $$\int \frac{2x}{1+x^2}\,dx=\log(1+x^2)+c.$$
 
 Il valore assoluto si può togliere perché $1+x^2>0$.
+:::
 
-**Teorema 9.2 (integrazione per parti).** Siano $f,g:I\to\mathbb{R}$ derivabili su un intervallo $I$. Se $f'g$ è dotata di primitiva su $I$, lo è anche $fg'$ e vale
+:::theorem{id="9.2" title="integrazione per parti"}
+Siano $f,g:I\to\mathbb{R}$ derivabili su un intervallo $I$. Se $f'g$ è dotata di primitiva su $I$, lo è anche $fg'$ e vale
 
 :::formula{id="9.5" label="Integrazione per parti"}
 $$\int f(x)\, g'(x)\, dx = f(x)\, g(x) - \int f'(x)\, g(x)\, dx.$$
 :::
 
+:::
+
 Conviene scegliere come $g'$ (il fattore da integrare) la parte più semplice da integrare, e come $f$ (il fattore da derivare) la parte che si semplifica derivando — tipicamente un polinomio.
 
-**Esempio 9.2.** Calcoliamo $\displaystyle \int x e^x\,dx$. Poniamo $f(x)=x$ (si deriva, dando $f'(x)=1$) e $g'(x)=e^x$ (si integra, dando $g(x)=e^x$). Allora
+:::example{id="9.2"}
+Calcoliamo $\displaystyle \int x e^x\,dx$. Poniamo $f(x)=x$ (si deriva, dando $f'(x)=1$) e $g'(x)=e^x$ (si integra, dando $g(x)=e^x$). Allora
 
 $$\int x e^x\,dx=x e^x-\int e^x\,dx=x e^x-e^x+c=(x-1)e^x+c.$$
 
 Se invece si scegliesse $f(x)=e^x$ e $g'(x)=x$, il nuovo integrale $\int \frac{x^2}{2}e^x\,dx$ sarebbe più complicato di quello iniziale. Conviene scegliere il fattore da derivare in modo che il nuovo integrale sia più semplice.
+:::
 
 Un secondo errore frequente è dimenticare il segno meno davanti al nuovo integrale nella formula, oppure applicare per parti a un prodotto in cui nessuno dei due fattori diventa più semplice derivando (segno che probabilmente serve una sostituzione, non l'integrazione per parti). Infine, nel calcolo di $\int e^{ax}\sin(bx)\, dx$ o $\int e^{ax}\cos(bx)\, dx$ occorre applicare per parti due volte e poi risolvere un'equazione nell'integrale incognito, perché il procedimento non termina da solo.
 
@@ -120,13 +130,15 @@ Per i termini quadratici, si pone $Q(x)=x^2+px+q$ e si scrive $B_jx+C_j=\frac{B_
 
 $$\int\frac{dt}{(t^2+d)^j}=\frac{t}{2d(j-1)(t^2+d)^{j-1}}+\frac{2j-3}{2d(j-1)}\int\frac{dt}{(t^2+d)^{j-1}}.$$
 
-**Esempio 9.3.** Calcoliamo $\displaystyle\int\frac{3x+5}{x^2-1}\,dx$. Il denominatore si fattorizza come $(x-1)(x+1)$, con due fattori lineari semplici. Cerchiamo quindi $A,B$ tali che
+:::example{id="9.3"}
+Calcoliamo $\displaystyle\int\frac{3x+5}{x^2-1}\,dx$. Il denominatore si fattorizza come $(x-1)(x+1)$, con due fattori lineari semplici. Cerchiamo quindi $A,B$ tali che
 
 $$\frac{3x+5}{(x-1)(x+1)}=\frac{A}{x-1}+\frac{B}{x+1}.$$
 
 Moltiplicando per $(x-1)(x+1)$ si ottiene $3x+5=A(x+1)+B(x-1)$. Sostituendo $x=1$ si ha $8=2A$, quindi $A=4$. Sostituendo $x=-1$ si ha $2=-2B$, quindi $B=-1$. Su ciascun intervallo che non contiene $-1$ o $1$ risulta
 
 $$\int\frac{3x+5}{x^2-1}\,dx=\int\frac{4}{x-1}\,dx-\int\frac{1}{x+1}\,dx=4\log|x-1|-\log|x+1|+c.$$
+:::
 
 L'errore più comune in questa tecnica è dimenticare di controllare che $\deg N < \deg D$ prima di decomporre (altrimenti la decomposizione non è valida), oppure sbagliare la fattorizzazione del denominatore confondendo radici reali distinte con radici multiple o con fattori irriducibili.
 
@@ -138,9 +150,11 @@ L'integrale definito nasce dal problema di misurare l'area della regione di pian
 
 ### Funzioni a scala e loro integrale
 
-**Definizione 9.1 (funzione a scala).** Sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$. Diciamo che $f$ è una **funzione a scala** se esiste una suddivisione $a = a_0 < a_1 < a_2 < \cdots < a_n = b$ e costanti $c_1, \dots, c_n \in \mathbb{R}$ tali che
+:::definition{id="9.1" title="funzione a scala"}
+Sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$. Diciamo che $f$ è una **funzione a scala** se esiste una suddivisione $a = a_0 < a_1 < a_2 < \cdots < a_n = b$ e costanti $c_1, \dots, c_n \in \mathbb{R}$ tali che
 
 $$f|_{\rbrack a_{k-1},a_k\lbrack } = c_k, \qquad k = 1, \dots, n.$$
+:::
 
 In altre parole, $f$ è costante a tratti su ciascuno degli intervalli della suddivisione (i valori nei punti $a_0, \dots, a_n$ sono irrilevanti per quanto segue).
 
@@ -150,9 +164,11 @@ $$f|_{\rbrack a_{k-1},a_k\lbrack } = c_k, \qquad k = 1,\dots,n, \qquad c_k \in \
 
 Per una funzione a scala l'area con segno sotto il grafico si calcola in modo immediato, come somma delle aree (con segno) dei singoli rettangoli.
 
-**Definizione 9.2 (integrale di una funzione a scala).** Sia $f$ una funzione a scala come sopra. Il suo **integrale definito** è
+:::definition{id="9.2" title="integrale di una funzione a scala"}
+Sia $f$ una funzione a scala come sopra. Il suo **integrale definito** è
 
 $$I = c_1(a_1 - a_0) + c_2(a_2-a_1) + \cdots + c_n(a_n - a_{n-1}).$$
+:::
 
 Si può dimostrare che, sebbene la suddivisione di $\lbrack a,b\rbrack $ che rende $f$ a scala non sia unica, il valore di $I$ non dipende dalla suddivisione scelta.
 
@@ -174,7 +190,8 @@ cioè l'insieme delle funzioni a scala che stanno sopra $f$ e quello delle funzi
 
 Poiché $f$ è limitata, l'insieme $A$ degli integrali $\int_a^b f_s^-$ al variare di $f_s^- \in \varphi_f^-$ è superiormente limitato (da un qualunque integrale di una funzione a scala superiore), quindi ammette estremo superiore; analogamente l'insieme $B$ degli integrali $\int_a^b f_s^+$ al variare di $f_s^+ \in \varphi_f^+$ è inferiormente limitato e ammette estremo inferiore. Vale sempre $\sup A \leq \inf B$.
 
-**Definizione 9.3 (funzione integrabile secondo Riemann).** Una funzione $f : \lbrack a,b\rbrack  \to \mathbb{R}$ limitata si dice **integrabile secondo Riemann** su $\lbrack a,b\rbrack $ se e solo se
+:::definition{id="9.3" title="funzione integrabile secondo Riemann"}
+Una funzione $f : \lbrack a,b\rbrack  \to \mathbb{R}$ limitata si dice **integrabile secondo Riemann** su $\lbrack a,b\rbrack $ se e solo se
 
 $$\sup A = \inf B,$$
 
@@ -184,11 +201,15 @@ dove $A$ e $B$ sono gli insiemi sopra definiti. In tal caso il valore comune si 
 $$f \in \mathcal{R}(\lbrack a,b\rbrack ) \iff \sup_{f_s^- \in \varphi_f^-} \int_a^b f_s^- = \inf_{f_s^+ \in \varphi_f^+} \int_a^b f_s^+ =: \int_a^b f(x)\,dx$$
 :::
 
+:::
+
 Una formulazione equivalente, spesso più maneggevole nelle dimostrazioni, è la seguente.
 
-**Proposizione 9.1 (criterio di integrabilità).** Sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$ limitata. Allora $f$ è integrabile su $\lbrack a,b\rbrack $ se e solo se
+:::theorem{id="9.3" kind="proposition" title="criterio di integrabilità"}
+Sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$ limitata. Allora $f$ è integrabile su $\lbrack a,b\rbrack $ se e solo se
 
 $$\forall \varepsilon > 0 \ \ \exists f_s^+ \in \varphi_f^+, \ f_s^- \in \varphi_f^- \ \text{tali che} \ \int_a^b f_s^+(x)\,dx - \int_a^b f_s^-(x)\,dx < \varepsilon.$$
+:::
 
 Intuitivamente, $f$ è integrabile quando è possibile stringere arbitrariamente la "morsa" tra una funzione a scala che la approssima dall'alto e una che la approssima dal basso.
 
@@ -205,16 +226,20 @@ Quando $f(x) \geq 0$ su $\lbrack a,b\rbrack $ ed è integrabile, il numero $\int
 
 Verificare direttamente la definizione per ogni funzione sarebbe impraticabile; fortunatamente la maggior parte delle funzioni che si incontrano nel calcolo sono integrabili.
 
-**Teorema 9.3.** Sono integrabili secondo Riemann su $\lbrack a,b\rbrack $:
+:::theorem{id="9.4"}
+Sono integrabili secondo Riemann su $\lbrack a,b\rbrack $:
 
 - le funzioni continue su $\lbrack a,b\rbrack $;
 - le funzioni continue a tratti su $\lbrack a,b\rbrack $, cioè le funzioni con un numero finito di punti di discontinuità di prima specie;
 - le funzioni monotone su $\lbrack a,b\rbrack $ (anche se non continue: si pensi alla funzione [parte intera](ref:chapter/3#p4));
 - le funzioni monotone a tratti su $\lbrack a,b\rbrack $.
+:::
 
 In particolare le funzioni che compaiono nello [studio di funzione](ref:chapter/8#p4), essendo tipicamente continue a tratti su intervalli chiusi e limitati, sono sempre integrabili.
 
-**Errore tipico 9.2.** Non ogni funzione limitata è integrabile: esistono funzioni (patologiche, non trattate in questo corso) per cui $\sup A < \inf B$. L'ipotesi di limitatezza è necessaria ma non sufficiente; ciò che garantisce l'integrabilità nella pratica è la continuità (a tratti) o la monotonia.
+:::mistake{id="9.2"}
+Non ogni funzione limitata è integrabile: esistono funzioni (patologiche, non trattate in questo corso) per cui $\sup A < \inf B$. L'ipotesi di limitatezza è necessaria ma non sufficiente; ciò che garantisce l'integrabilità nella pratica è la continuità (a tratti) o la monotonia.
+:::
 
 ### Proprietà dell'integrale definito
 
@@ -250,11 +275,14 @@ quando $f$ presenta un salto in $t=1$.
 
 Se $f$ è integrabile su $\lbrack a,b\rbrack $, ha senso definire il valore medio che $f$ assume su tale intervallo.
 
-**Definizione 9.4 (media integrale).** Siano $a,b \in \mathbb{R}$ con $a<b$ e sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$ integrabile. Si chiama **media integrale** di $f$ su $\lbrack a,b\rbrack $ il numero
+:::definition{id="9.4" title="media integrale"}
+Siano $a,b \in \mathbb{R}$ con $a<b$ e sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$ integrabile. Si chiama **media integrale** di $f$ su $\lbrack a,b\rbrack $ il numero
 
 $$m_f(a,b) = \frac{1}{b-a} \int_a^b f(x)\,dx.$$
+:::
 
-**Teorema 9.4 (della media integrale).** Siano $a,b \in \mathbb{R}$ con $a<b$ e sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$ limitata e integrabile. Posti $m = \inf_{\lbrack a,b\rbrack } f(x)$ e $M = \sup_{\lbrack a,b\rbrack } f(x)$, vale
+:::theorem{id="9.5" title="della media integrale"}
+Siano $a,b \in \mathbb{R}$ con $a<b$ e sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$ limitata e integrabile. Posti $m = \inf_{\lbrack a,b\rbrack } f(x)$ e $M = \sup_{\lbrack a,b\rbrack } f(x)$, vale
 
 $$m \leq \frac{1}{b-a}\int_a^b f(x)\,dx \leq M.$$
 
@@ -268,7 +296,10 @@ cioè la funzione assume, in qualche punto dell'intervallo, esattamente il propr
 $$m \leq \frac{1}{b-a}\int_a^b f(x)\,dx \leq M, \qquad \exists c \in \lbrack a,b\rbrack  : f(c) = \frac{1}{b-a} \int_a^b f(x)\,dx \ \text{(se $f$ continua)}$$
 :::
 
-**Dimostrazione.** Per ogni $x \in \lbrack a,b\rbrack $ vale $m \leq f(x) \leq M$ per definizione di estremo inferiore e superiore. Applicando la proprietà di monotonia dell'integrale (punto 3 sopra) alle funzioni costanti $m$ e $M$ e a $f$ si ottiene
+:::
+
+:::proof
+Per ogni $x \in \lbrack a,b\rbrack $ vale $m \leq f(x) \leq M$ per definizione di estremo inferiore e superiore. Applicando la proprietà di monotonia dell'integrale (punto 3 sopra) alle funzioni costanti $m$ e $M$ e a $f$ si ottiene
 
 $$\int_a^b m\,dx \leq \int_a^b f(x)\,dx \leq \int_a^b M\,dx,$$
 
@@ -283,8 +314,10 @@ Supponiamo ora $f$ continua su $\lbrack a,b\rbrack $. Per il [teorema di Weierst
 $$\mu := \frac{1}{b-a}\int_a^b f(x)\,dx$$
 
 soddisfa $m \leq \mu \leq M$ per quanto appena dimostrato, cioè $\mu$ è compreso tra i due valori $f(x_m)$ e $f(x_M)$ assunti da $f$. Per il [teorema dei valori intermedi](ref:chapter/5#p5), conseguenza del teorema di esistenza degli zeri applicato alla funzione continua $f(x) - \mu$, $f$ assume ogni valore compreso tra $f(x_m)$ e $f(x_M)$; esiste quindi $c \in \lbrack a,b\rbrack $ tale che $f(c) = \mu$. $\square$
+:::
 
-**Esempio 9.4.** Calcoliamo l'integrale $\int_0^2 t^2\,dt$ usando le tecniche di primitive già note (anticipando il risultato del teorema fondamentale del calcolo integrale, dimostrato nella sezione successiva):
+:::example{id="9.4"}
+Calcoliamo l'integrale $\int_0^2 t^2\,dt$ usando le tecniche di primitive già note (anticipando il risultato del teorema fondamentale del calcolo integrale, dimostrato nella sezione successiva):
 
 $$\int_0^2 t^2\,dt = \left[ \frac{t^3}{3} \right]_0^2 = \frac{2^3}{3} - \frac{0^3}{3} = \frac{8}{3}.$$
 
@@ -293,8 +326,11 @@ La media integrale di $f(t) = t^2$ su $\lbrack 0,2\rbrack $ è dunque
 $$m_f(0,2) = \frac{1}{2-0}\cdot \frac{8}{3} = \frac{4}{3}.$$
 
 Poiché $f$ è continua, deve esistere $c \in \lbrack 0,2\rbrack $ con $f(c) = 4/3$, cioè $c^2 = 4/3$, da cui $c = 2/\sqrt{3} \approx 1{,}15 \in \lbrack 0,2\rbrack $: il teorema della media integrale è verificato esplicitamente.
+:::
 
-**Errore tipico 9.3.** Molti studenti applicano il teorema della media integrale pensando che $c$ sia necessariamente il punto medio $\frac{a+b}{2}$ dell'intervallo: il teorema garantisce solo l'**esistenza** di un punto $c$, senza fornirne in generale il valore esatto né l'unicità. Un altro errore frequente è dimenticare l'ipotesi di continuità nel punto 3 del Teorema 9.4: per una funzione integrabile ma discontinua (ad esempio con un salto), la media integrale può non essere mai effettivamente raggiunta da $f$, pur restando compresa tra $m$ e $M$.
+:::mistake{id="9.3"}
+Molti studenti applicano il teorema della media integrale pensando che $c$ sia necessariamente il punto medio $\frac{a+b}{2}$ dell'intervallo: il teorema garantisce solo l'**esistenza** di un punto $c$, senza fornirne in generale il valore esatto né l'unicità. Un altro errore frequente è dimenticare l'ipotesi di continuità nel punto 3 del Teorema 9.5: per una funzione integrabile ma discontinua (ad esempio con un salto), la media integrale può non essere mai effettivamente raggiunta da $f$, pur restando compresa tra $m$ e $M$.
+:::
 
 La costruzione tramite funzioni a scala presentata in questa sezione, per quanto rigorosa, non è lo strumento con cui si calcolano in pratica gli integrali definiti: il collegamento tra integrale definito e primitive, che rende il calcolo effettivo, è l'oggetto della prossima sezione sul [teorema fondamentale del calcolo integrale](ref:chapter/9#p4).
 
@@ -312,13 +348,15 @@ $$F(x) = \int_{x_0}^{x} f(t)\,dt, \qquad x \in I$$
 
 dove la variabile $t$ è muta e non va confusa con l'estremo di integrazione $x$, che è la variabile da cui dipende $F$. Se $x < x_0$ l'integrale va inteso in senso orientato, cioè $\int_{x_0}^{x} f(t)\,dt = -\int_x^{x_0} f(t)\,dt$.
 
-**Proposizione 9.2.** Se $f : I \to \mathbb{R}$ è localmente integrabile su $I$, allora la funzione integrale $F(x) = \int_{x_0}^{x} f(t)\,dt$ è continua su $I$.
+:::theorem{id="9.6" kind="proposition"}
+Se $f : I \to \mathbb{R}$ è localmente integrabile su $I$, allora la funzione integrale $F(x) = \int_{x_0}^{x} f(t)\,dt$ è continua su $I$.
+:::
 
 Questo primo risultato è già significativo: la funzione integrale è sempre almeno continua, anche quando $f$ non lo è (ad esempio se $f$ ha un salto). L'ipotesi di continuità di $f$ entrerà invece in modo essenziale nel teorema seguente, per ottenere la derivabilità di $F$.
 
 ### Enunciato e dimostrazione del teorema fondamentale
 
-**Teorema 9.5 (Teorema fondamentale del calcolo integrale).** Sia $f$ una funzione continua su un intervallo $I$, sia $x_0 \in I$ fissato e sia $F$ la funzione integrale
+**Teorema 9.7 (Teorema fondamentale del calcolo integrale).** Sia $f$ una funzione continua su un intervallo $I$, sia $x_0 \in I$ fissato e sia $F$ la funzione integrale
 
 $$F(x) = \int_{x_0}^{x} f(t)\,dt, \qquad x \in I.$$
 
@@ -332,7 +370,8 @@ Se $I$ contiene uno dei suoi estremi, in quell'estremo vale la corrispondente de
 
 In altre parole, $F$ è una primitiva di $f$ su $I$.
 
-**Dimostrazione.** Fissiamo un punto interno $\bar{x} \in I$ e consideriamo, per $x \ne \bar{x}$, il rapporto incrementale di $F$ in $\bar{x}$:
+:::proof
+Fissiamo un punto interno $\bar{x} \in I$ e consideriamo, per $x \ne \bar{x}$, il rapporto incrementale di $F$ in $\bar{x}$:
 
 $$\frac{F(x) - F(\bar{x})}{x - \bar{x}} = \frac{\displaystyle\int_{x_0}^{x} f(t)\,dt - \int_{x_0}^{\bar{x}} f(t)\,dt}{x - \bar{x}} = \frac{1}{x - \bar{x}} \int_{\bar{x}}^{x} f(t)\,dt,$$
 
@@ -349,30 +388,42 @@ Quando $x \to \bar{x}$, il punto $c$ è schiacciato tra $\bar{x}$ e $x$ e quindi
 $$\lim_{x \to \bar{x}} \frac{F(x) - F(\bar{x})}{x - \bar{x}} = f(\bar{x}),$$
 
 che è esattamente la definizione di derivata di $F$ in $\bar{x}$. Dunque $F$ è derivabile in $\bar{x}$ e $F'(\bar{x}) = f(\bar{x})$. Agli eventuali estremi inclusi di $I$, lo stesso argomento con $x$ che tende all'estremo dall'interno fornisce la corrispondente derivata unilaterale. $\square$
+:::
 
-**Corollario 9.1.** Ogni funzione continua su un intervallo $I$ ammette una primitiva su $I$: la sua funzione integrale è derivabile nei punti interni di $I$ e ha derivata $f$; agli eventuali estremi inclusi valgono le corrispondenti derivate unilaterali.
+:::theorem{id="9.8" kind="corollary"}
+Ogni funzione continua su un intervallo $I$ ammette una primitiva su $I$: la sua funzione integrale è derivabile nei punti interni di $I$ e ha derivata $f$; agli eventuali estremi inclusi valgono le corrispondenti derivate unilaterali.
+:::
 
 Questo corollario risponde a una domanda lasciata aperta nella sezione sugli integrali indefiniti: non tutte le funzioni elementari hanno una primitiva esprimibile tramite funzioni elementari (si pensi a $e^{-x^2}$), ma il teorema fondamentale garantisce che la primitiva esiste comunque, sotto la sola ipotesi di continuità, pur non fornendone sempre un'espressione chiusa.
 
-**Osservazione 9.1.** Se $f$ è soltanto localmente integrabile ma non continua in un punto $\bar{x}$, la dimostrazione precedente non si applica in $\bar{x}$: in generale $F$ resta continua (per la Proposizione 9.2) ma può non essere derivabile proprio nei punti di discontinuità di $f$, tipicamente con un punto angoloso in corrispondenza di un salto.
+:::remark{id="9.1"}
+Se $f$ è soltanto localmente integrabile ma non continua in un punto $\bar{x}$, la dimostrazione precedente non si applica in $\bar{x}$: in generale $F$ resta continua (per la Proposizione 9.6) ma può non essere derivabile proprio nei punti di discontinuità di $f$, tipicamente con un punto angoloso in corrispondenza di un salto.
+:::
 
 ### Calcolo di integrali definiti: la formula di Torricelli-Barrow
 
 Il teorema fondamentale, unito al fatto che due primitive della stessa funzione su un intervallo differiscono per una costante (risultato già visto nella sezione sugli integrali indefiniti), permette di calcolare un integrale definito senza passare dalla definizione con le somme a scala, non appena si conosca una primitiva qualunque.
 
-**Teorema 9.6 (Torricelli-Barrow).** Sia $f : \lbrack a,b\rbrack  \to \mathbb{R}$ continua e sia $G$ una primitiva di $f$ su $\lbrack a,b\rbrack $, cioè continua su $\lbrack a,b\rbrack $, derivabile nell'intervallo aperto $\rbrack a,b\lbrack $ con $G' = f$ e dotata delle corrispondenti derivate unilaterali agli estremi. Allora
+:::theorem{id="9.9" title="Torricelli-Barrow"}
+Sia $f : \lbrack a,b\rbrack  \to \mathbb{R}$ continua e sia $G$ una primitiva di $f$ su $\lbrack a,b\rbrack $, cioè continua su $\lbrack a,b\rbrack $, derivabile nell'intervallo aperto $\rbrack a,b\lbrack $ con $G' = f$ e dotata delle corrispondenti derivate unilaterali agli estremi. Allora
 
 :::formula{id="9.15" label="Formula di Torricelli-Barrow"}
 $$\int_{a}^{b} f(t)\,dt = G(b) - G(a) =: \big[G(t)\big]_a^b$$
 :::
 
-**Dimostrazione (traccia).** Sia $F(x) = \int_a^x f(t)\,dt$ la funzione integrale con punto base $a$. Per il Teorema 9.5, $F$ è una primitiva di $f$ su $\lbrack a,b\rbrack $, con le derivate unilaterali agli estremi. Essendo $G$ anch'essa una primitiva di $f$, esiste una costante $c \in \mathbb{R}$ tale che $G(x) = F(x) + c$ per ogni $x \in \lbrack a,b\rbrack $. Valutando in $x = a$ si ha $G(a) = F(a) + c = 0 + c$, dunque $c = G(a)$. Valutando in $x = b$ si ottiene $G(b) = F(b) + G(a)$, cioè $F(b) = G(b) - G(a)$, che è la tesi perché $F(b) = \int_a^b f(t)\,dt$. $\square$
+:::
+
+:::proof{title="traccia"}
+Sia $F(x) = \int_a^x f(t)\,dt$ la funzione integrale con punto base $a$. Per il Teorema 9.7, $F$ è una primitiva di $f$ su $\lbrack a,b\rbrack $, con le derivate unilaterali agli estremi. Essendo $G$ anch'essa una primitiva di $f$, esiste una costante $c \in \mathbb{R}$ tale che $G(x) = F(x) + c$ per ogni $x \in \lbrack a,b\rbrack $. Valutando in $x = a$ si ha $G(a) = F(a) + c = 0 + c$, dunque $c = G(a)$. Valutando in $x = b$ si ottiene $G(b) = F(b) + G(a)$, cioè $F(b) = G(b) - G(a)$, che è la tesi perché $F(b) = \int_a^b f(t)\,dt$. $\square$
+:::
 
 Questa formula è lo strumento di calcolo effettivo: tutte le tecniche della sezione sugli integrali indefiniti (sostituzione, parti, fratti semplici) servono proprio a trovare la primitiva $G$ da valutare agli estremi.
 
-**Esempio 9.5.** Calcoliamo $\displaystyle \int_0^2 t^2\,dt$. Una primitiva di $t^2$ è $G(t) = \dfrac{t^3}{3}$. Per la formula di Torricelli-Barrow:
+:::example{id="9.5"}
+Calcoliamo $\displaystyle \int_0^2 t^2\,dt$. Una primitiva di $t^2$ è $G(t) = \dfrac{t^3}{3}$. Per la formula di Torricelli-Barrow:
 
 $$\int_0^2 t^2\,dt = \left[\frac{t^3}{3}\right]_0^2 = \frac{2^3}{3} - \frac{0^3}{3} = \frac{8}{3}.$$
+:::
 
 Se l'estremo di integrazione contiene una funzione composta, conviene applicare prima la sostituzione già studiata per gli integrali indefiniti e ricordarsi di cambiare anche gli estremi, oppure tornare alla variabile originale prima di valutare.
 
@@ -386,7 +437,9 @@ per esempio se $f$ presenta un salto in $x = 1$. Una funzione monotona è comunq
 
 Il teorema fondamentale non serve soltanto a calcolare integrali: permette anche di studiare funzioni definite come $F(x) = \int_{x_0}^{x} f(t)\,dt$ senza bisogno di trovarne un'espressione esplicita, lavorando direttamente con $F' = f$.
 
-**Esempio 9.6.** Studiamo monotonia e punti critici di $F(x) = \int_0^x e^{-t^2}\,dt$, con $x \in \mathbb{R}$. La funzione integranda $f(t) = e^{-t^2}$ è continua su tutto $\mathbb{R}$, quindi $F$ è ben definita, derivabile ovunque e per il teorema fondamentale $F'(x) = e^{-x^2} > 0$ per ogni $x$. Dunque $F$ è strettamente crescente su tutto $\mathbb{R}$, senza punti stazionari; non è necessario conoscere una formula chiusa per $F$ (che infatti non esiste in termini di funzioni elementari) per dedurne il comportamento qualitativo. Si noti inoltre che $F(0) = 0$ e, per simmetria di $f$ pari, $F(-x) = -F(x)$: $F$ è dispari.
+:::example{id="9.6"}
+Studiamo monotonia e punti critici di $F(x) = \int_0^x e^{-t^2}\,dt$, con $x \in \mathbb{R}$. La funzione integranda $f(t) = e^{-t^2}$ è continua su tutto $\mathbb{R}$, quindi $F$ è ben definita, derivabile ovunque e per il teorema fondamentale $F'(x) = e^{-x^2} > 0$ per ogni $x$. Dunque $F$ è strettamente crescente su tutto $\mathbb{R}$, senza punti stazionari; non è necessario conoscere una formula chiusa per $F$ (che infatti non esiste in termini di funzioni elementari) per dedurne il comportamento qualitativo. Si noti inoltre che $F(0) = 0$ e, per simmetria di $f$ pari, $F(-x) = -F(x)$: $F$ è dispari.
+:::
 
 Più in generale, sia $J$ un intervallo, sia $f$ continua su $J$, sia $x_0 \in J$ e sia $g$ derivabile sul proprio dominio $D_g$ con $g(D_g) \subseteq J$. Per la funzione
 
@@ -400,7 +453,9 @@ $$H'(x) = F'(g(x)) \cdot g'(x) = f(g(x)) \cdot g'(x).$$
 
 Se $g(x)$ è un estremo incluso di $J$, si usa invece la derivata unilaterale di $F$ da quel lato. Quando $g$ è derivabile in $x$, il quoziente incrementale di $F(g(x))$ ha lo stesso limite e la formula finale resta valida.
 
-**Errore tipico 9.4.** Uno sbaglio frequente è dimenticare il fattore $g'(x)$ quando l'estremo di integrazione non è semplicemente $x$ ma una funzione di $x$ (ad esempio $x^2$, $\sin x$, o $1/x$): la derivata della funzione integrale non è $f(g(x))$ ma $f(g(x)) \cdot g'(x)$, esattamente come nella derivata di una funzione composta.
+:::mistake{id="9.4"}
+Uno sbaglio frequente è dimenticare il fattore $g'(x)$ quando l'estremo di integrazione non è semplicemente $x$ ma una funzione di $x$ (ad esempio $x^2$, $\sin x$, o $1/x$): la derivata della funzione integrale non è $f(g(x))$ ma $f(g(x)) \cdot g'(x)$, esattamente come nella derivata di una funzione composta.
+:::
 
 ### Integrali definiti come aree
 
@@ -413,9 +468,11 @@ $$\text{Area} = \int_a^b |f(x)|\,dx.$$
 :::image{src="assets/ed02552b-area-con-segno-vs-modulo.svg" alt="Grafico di x^3 - x su [-1,1] con le regioni sopra e sotto l'asse evidenziate" caption="Fig. 9.3 — Quando f cambia segno, l'integrale di f e l'integrale di |f| danno risultati diversi: il primo è la somma algebrica delle aree, il secondo è l'area geometrica totale"}
 :::
 
-**Errore tipico 9.5.** Calcolare l'area compresa tra il grafico di una funzione che cambia segno e l'asse $x$ integrando direttamente $f$ invece di $|f|$: il risultato è la somma algebrica (positiva meno negativa) e non l'area richiesta. La formula generale è
+:::mistake{id="9.5"}
+Calcolare l'area compresa tra il grafico di una funzione che cambia segno e l'asse $x$ integrando direttamente $f$ invece di $|f|$: il risultato è la somma algebrica (positiva meno negativa) e non l'area richiesta. La formula generale è
 
 $$\text{Area} = \int_a^b |f(x)|\,dx.$$
+:::
 
 Se $f$ ha un numero finito di cambi di segno, si possono determinare gli zeri che li separano, suddividere l'intervallo in tratti di segno costante e sommare i valori assoluti degli integrali su ciascun tratto:
 
@@ -423,113 +480,101 @@ $$\text{Area} = \left|\int_a^{c_1} f(x)\,dx\right| + \left|\int_{c_1}^{c_2} f(x)
 
 dove $c_1, c_2, \dots$ sono gli zeri di $f$ in $\lbrack a,b\rbrack $ che separano i cambi di segno.
 
-**Esempio 9.7.** Calcoliamo l'area compresa tra il grafico di $f(x) = x^3 - x$, l'asse $x$ e le rette $x = -1$, $x = 1$. Gli zeri di $f$ in $\lbrack -1,1\rbrack $ sono $x = -1, 0, 1$; su $\lbrack -1,0\rbrack $ si ha $f \geq 0$, su $\lbrack 0,1\rbrack $ si ha $f \leq 0$. Una primitiva di $f$ è $G(x) = \dfrac{x^4}{4} - \dfrac{x^2}{2}$. Allora
+:::example{id="9.7"}
+Calcoliamo l'area compresa tra il grafico di $f(x) = x^3 - x$, l'asse $x$ e le rette $x = -1$, $x = 1$. Gli zeri di $f$ in $\lbrack -1,1\rbrack $ sono $x = -1, 0, 1$; su $\lbrack -1,0\rbrack $ si ha $f \geq 0$, su $\lbrack 0,1\rbrack $ si ha $f \leq 0$. Una primitiva di $f$ è $G(x) = \dfrac{x^4}{4} - \dfrac{x^2}{2}$. Allora
 
 $$\int_{-1}^{0} f(x)\,dx = G(0) - G(-1) = 0 - \left(\frac{1}{4} - \frac{1}{2}\right) = \frac{1}{4},$$
 
 $$\int_{0}^{1} f(x)\,dx = G(1) - G(0) = \left(\frac{1}{4} - \frac{1}{2}\right) - 0 = -\frac{1}{4}.$$
 
 L'area totale è dunque $\left|\frac{1}{4}\right| + \left|-\frac{1}{4}\right| = \frac{1}{2}$, mentre l'integrale definito (senza modulo) su $\lbrack -1,1\rbrack $ vale $\frac{1}{4} - \frac{1}{4} = 0$, coerentemente con la disparità di $f$.
+:::
 
 Questo esempio chiarisce bene la differenza tra integrale definito (valore algebrico, qui nullo per simmetria) e area geometrica (sempre non negativa, qui pari a $\frac{1}{2}$), distinzione fondamentale negli esercizi d'esame sul calcolo di aree.
 
 ## p5 | Come viene chiesto all'esame
 
-Questo capitolo è comparso in 20 delle 83 sessioni d'esame passate. Il tipo di richiesta più frequente è la **funzione integrale dentro un esercizio di studio di funzione o di limiti**, seguita dalle domande di teoria sul teorema fondamentale e sulla media integrale. I calcoli espliciti di integrali e aree sono meno frequenti, ma quando compaiono richiedono di spezzare l'integrale in punti precisi.
+Questo capitolo è chiesto a volte all'esame. Compare soprattutto nel secondo esercizio dello scritto, in forma di esercizio breve con una parte di teoria e una di calcolo. A volte è invece un sottopunto di un esercizio più lungo, per esempio dentro uno studio di funzione, e può entrare anche tra le domande a risposta multipla del test, che comprendono quesiti teorici. Le richieste più frequenti sono l'enunciato di un teorema o di una proprietà, il calcolo di un integrale definito o di un'area, e lo studio di una funzione integrale.
 
-Nel test a risposta multipla le stesse nozioni compaiono in forma teorica. Nello scritto compaiono come sottopunti di un esercizio. I tipi qui sotto descrivono solo ciò che i testi mostrano.
+### Domande di teoria: enunciati, definizioni, piccole dimostrazioni
 
-### Tipo 1: funzione integrale e sue proprietà qualitative
-
-**Cosa chiede l'esame.** Viene data $F(x)=\int_{x_0}^{x} f(t)\,dt$, spesso con $f$ che non ha primitiva elementare. Si chiede di dedurre proprietà di $F$ senza calcolarla: monotonia, limitatezza, asintoti orizzontali, estremo superiore. In altri casi si chiede di calcolare un integrale improprio e di usarlo come limite di $F$.
+**Cosa chiede l'esame.** Si chiede di enunciare o definire: il teorema della media integrale, il teorema fondamentale del calcolo integrale, la proprietà di additività, la definizione di primitiva o di integrale improprio convergente. Spesso la teoria è il punto (a) e serve a risolvere i punti successivi. Altre volte si chiede una breve dimostrazione che usa una proprietà, per esempio con una funzione pari o dispari.
 
 **Metodo.**
-1. Verificare che $f$ sia continua sull'intervallo considerato. Per il teorema fondamentale del calcolo integrale {{formula:9.14}} si ha allora $F'(x)=f(x)$. Se l'estremo è composto, come in $F(x^5)$, si applica $\frac{d}{dx}F(g(x))=f(g(x))\,g'(x)$ (si veda [Teorema fondamentale del calcolo integrale](ref:chapter/9#p4)).
-2. Studiare il segno di $F'$ per la monotonia: se $f\ge 0$, $F$ è crescente. Con l'estremo composto, il segno di $g'$ entra nel prodotto.
-3. Per gli asintoti orizzontali, controllare i limiti a entrambi gli infiniti che appartengono al dominio; usare il limite a $+\infty$ per l'estremo superiore quando $F$ è crescente su un dominio illimitato superiormente.
-4. Se serve il valore del limite, calcolare l'integrale improprio come limite, scrivendo prima $\lim_{b\to+\infty}\int_{x_0}^b f(t)\,dt$ e solo dopo dichiarando convergenza o divergenza (si veda [Integrali impropri di prima specie](ref:chapter/10#p2)). Per la convergenza senza calcolo si usano i criteri del confronto (si veda [Criteri di convergenza](ref:chapter/10#p4)).
-5. Per limitare un integrale con una costante, maggiorare l'integrando con una funzione di cui si conosce l'integrale e usare la monotonia dell'integrale {{formula:9.11}}.
+
+1. Individua l'enunciato richiesto e scrivilo con **tutte** le ipotesi. Per il teorema fondamentale si veda {{formula:9.14}} nella sezione [Teorema fondamentale del calcolo integrale](ref:chapter/9#p4), per la media integrale {{formula:9.12}} nella sezione [Integrale definito](ref:chapter/9#p3).
+2. Se la domanda successiva è un'applicazione, verifica le ipotesi sulla funzione data (continuità sull'intervallo, integrabilità) prima di usare l'enunciato. Le classi di funzioni integrabili e le proprietà di linearità, monotonia e additività sono nella sezione [Integrale definito](ref:chapter/9#p3).
+3. Per le dimostrazioni con simmetrie, spezza l'integrale nel punto di simmetria con l'additività, poi cambia variabile nella metà negativa e confronta con quella positiva. La sostituzione è nella sezione [Integrali indefiniti e tecniche di integrazione](ref:chapter/9#p2).
+4. Per l'esistenza di una primitiva, ricorda che ogni funzione continua su un intervallo ne ha una, per il corollario del teorema fondamentale. Quindi basta provare la continuità della funzione assegnata, per esempio con le regole sulle funzioni continue e sul quoziente.
 
 **Errori tipici.**
-- Derivare $F(g(x))$ dimenticando il fattore $g'(x)$.
-- Concludere che $F$ ha asintoto orizzontale perché $f\to 0$. Servono la convergenza dell'integrale e un limite finito di $F$.
-- Scambiare "$F$ crescente" con "$F$ limitata".
+
+- Dimenticare un'ipotesi, in particolare la continuità nel teorema fondamentale e nella media integrale.
+- Confondere la primitiva con la funzione integrale, o l'integrale definito (un numero) con l'integrale indefinito (una famiglia di funzioni).
+- Dire che una funzione «ha primitiva perché è integrabile»: l'integrabilità da sola non basta, serve la continuità o un'altra giustificazione.
+- Usare una proprietà di simmetria senza verificare la parità o la disparità dell'integranda: il prodotto di una pari e di una dispari è dispari.
 
 **Esempi.**
-- *Esame del 10 settembre 2019, esercizio 2*: si calcola un integrale improprio su $\lbrack 0,+\infty\lbrack $, poi si mostra che $F(x^5)$ è crescente e se ne trova l'estremo superiore. Il calcolo si fa con la sostituzione $u=e^t$ e una decomposizione in fratti semplici (si veda [Integrali indefiniti](ref:chapter/9#p2)). La crescita segue da $F'(x^5)\cdot 5x^4\ge 0$. L'estremo superiore coincide con il limite a $+\infty$, cioè con il valore del punto (a).
-- *Esame del 31 gennaio 2018 - IIo turno, esercizio 2A e 2B*: si chiede di maggiorare $\int_0^a e^{-x^2}\,dx$ con una costante e di mostrare che la funzione integrale ha asintoti orizzontali. Nella versione B l'integrando è $e^{x^2}$ e si deve mostrare che gli asintoti non ci sono. Nella versione A si maggiora $e^{-x^2}$ con una funzione integrabile su tutta la semiretta. Nella B si osserva che $e^{x^2}\ge 1$, quindi $F$ diverge.
 
-### Tipo 2: studio di funzione con un punto sul teorema fondamentale
+- Esame del 30 gennaio 2019 - IIo turno, esercizio 2A: si chiede la proprietà di additività e poi di mostrare che $\int_{-3}^{3} f(x)\sin x\,dx=0$ per $f$ continua e pari. Si spezza in $0$, si osserva che $f(x)\sin x$ è dispari e il cambio di variabile $x\mapsto -x$ fa annullare la somma.
+- Esame del 28 giugno 2019, esercizio 2: dopo la definizione di primitiva, si chiede se $\frac{f}{1+f^2}$ abbia una primitiva quando $f$ è continua. Basta osservare che è continua, quindi ammette primitiva.
 
-**Cosa chiede l'esame.** È l'Esercizio 1 dello scritto: dominio, simmetrie, limiti, asintoti, continuità e derivabilità, monotonia ed estremi, grafico qualitativo. Nelle sessioni elencate compare anche l'etichetta del teorema fondamentale del calcolo integrale, oppure quella degli integrali impropri o definiti. Questo accade nelle quattro versioni del 13 giugno 2025, nelle quattro del 22 gennaio 2025, nel 25 gennaio 2023, nel 25 gennaio 2022 (IIo turno), nel 29 gennaio 2020 e nel 18 settembre 2018. I testi disponibili ne mostrano soprattutto i primi punti, quelli di studio di funzione. Il metodo dello studio completo è nella sezione [Studio di funzione completo](ref:chapter/8#p4). Qui interessa il raccordo con il calcolo integrale.
+### Calcolo di integrali definiti, aree e media integrale
+
+**Cosa chiede l'esame.** Si assegna una funzione definita a tratti e si chiede un integrale definito, l'area della regione compresa tra grafico e asse $x$, oppure la media integrale. Spesso segue una domanda concettuale: esiste un punto in cui la funzione assume proprio il valore della media? Il valore è assunto da una funzione continua, mentre in presenza di discontinuità la risposta va verificata a mano.
 
 **Metodo.**
-1. Svolgere i punti (a)–(d) con lo schema consueto. Le simmetrie dimezzano il lavoro (si veda [Simmetrie, periodicità e funzioni particolari](ref:chapter/3#p4)).
-2. Leggere con attenzione l'ultimo punto, che può chiedere una funzione integrale o un integrale improprio costruito sulla $f$ appena studiata.
-3. Riusare i risultati già ottenuti: segno di $f$, continuità, comportamento agli estremi del dominio. Il segno di $f$ dà la monotonia di $F$. Il comportamento di $f$ agli estremi dice se l'integrale è improprio e con quale integrando campione si confronta (si veda [Integrali impropri di seconda specie](ref:chapter/10#p3)).
-4. Se $f$ ha un punto di discontinuità eliminabile o un valore anomalo in un punto, ricordare che cambiarne il valore in un punto non cambia l'integrale. La discontinuità di $f$ impedisce di applicare direttamente il teorema fondamentale in quel punto, ma da sola non implica che $F$ non sia derivabile.
+
+1. Studia la funzione a tratti: dove cambia espressione, controlla se è continua, confrontando i limiti con il valore nel punto di raccordo. Per la continuità si veda la sezione [Funzioni continue](ref:chapter/5#p2).
+2. Spezza l'integrale nei punti di raccordo e trova una primitiva su ogni tratto, con sostituzione, parti o fratti semplici, secondo la sezione [Integrali indefiniti e tecniche di integrazione](ref:chapter/9#p2). Per $\frac{x-3}{x+1}$ conviene riscrivere il numeratore come $(x+1)-4$.
+3. Applica la formula di Torricelli-Barrow {{formula:9.15}} su ciascun tratto e somma, come spiegato nella sezione [Teorema fondamentale del calcolo integrale](ref:chapter/9#p4).
+4. Per un'**area**, studia prima il segno della funzione: dove è negativa l'area è l'integrale di $-f$, quindi integra $|f|$ tratto per tratto. L'integrale con segno e l'area coincidono solo dove $f \ge 0$.
+5. Per la **media integrale**, dividi l'integrale per la lunghezza dell'intervallo. Poi chiediti se l'ipotesi di continuità è soddisfatta: se lo è, il teorema {{formula:9.12}} garantisce un punto $c$ con $f(c)$ uguale alla media. Altrimenti confronta la media con l'immagine della funzione.
 
 **Errori tipici.**
-- Applicare il teorema fondamentale in un punto dove $f$ non è continua.
-- Trattare come improprio un integrale di funzione continua su un intervallo chiuso e limitato.
-- Non riusare lo studio fatto nei punti precedenti e rifare i calcoli da zero.
+
+- Calcolare l'area come integrale con segno, ottenendo compensazioni tra parti positive e negative.
+- Dimenticare di spezzare nel punto in cui la funzione cambia espressione, oppure usare una sola primitiva su tutto l'intervallo.
+- Trascurare la lunghezza dell'intervallo nel calcolo della media.
+- Applicare il teorema della media a una funzione discontinua e concludere che il valore medio è sempre assunto.
+- Errori di segno o di costante nella primitiva di una funzione razionale.
 
 **Esempi.**
-- *Esame del 22 gennaio 2025 - turno 2 - versione 1, esercizio 1*: la funzione vale $\sqrt[4]{x^2(2-|x|)}$ fuori da $0$ e $1$ in $0$. Si studiano simmetria, discontinuità in $0$ e non derivabilità, e il testo prevede anche integrali impropri. Il valore anomalo in $0$ non influisce sull'integrale.
-- *Esame del 13 giugno 2025 - turno U - versione 1, esercizio 1*: la funzione è $x\sqrt[3]{(\log|x|)^2}$. Si procede con simmetria, limiti e derivabilità, mentre l'etichetta indica un punto sul teorema fondamentale.
 
-### Tipo 3: enunciati e dimostrazioni di teoria
+- Esame del 21 settembre 2016, esercizio 2: si chiede l'area della regione delimitata dall'asse $x$, dalle rette $x=1$, $x=4$ e dal grafico di una funzione a tratti. La funzione è negativa su $\lbrack 1,3\lbrack $ e positiva su $\rbrack 3,4\rbrack $, quindi si integra $|h|$ separatamente sui due tratti. Poi si verifica se vale il teorema fondamentale sull'intervallo.
+- Esame del 13 febbraio 2015 - Io turno, esercizio 2: si calcola $\int_0^6 g(x)\,dx$ spezzando in $x=3$, e si discute l'esistenza di $c\in[0,6]$ con $g(c)$ uguale alla media integrale. Si verifica la continuità in $3$ e si applica il teorema della media.
+- Esame del 3 luglio 2017, esercizio 2: dopo l'enunciato del teorema della media, si calcola la media di una funzione con un salto in $0$ su due intervalli diversi. In un caso il valore medio è assunto dalla funzione, nell'altro no: la discontinuità fa cadere la garanzia del teorema.
 
-**Cosa chiede l'esame.** Spesso come primo sottopunto di un esercizio di due o tre domande, e anche nel test a risposta multipla, si chiede di enunciare o dimostrare un risultato del capitolo. Nelle sessioni elencate sono richiesti:
-- il teorema della media integrale (31 gennaio 2018 e 3 luglio 2017);
-- il teorema fondamentale del calcolo integrale (31 gennaio 2018, versione B, e 21 settembre 2016);
-- la definizione di primitiva (28 giugno 2019, versione A);
-- l'additività rispetto al dominio di integrazione (30 gennaio 2019);
-- la definizione di integrale improprio convergente su $\lbrack 2,+\infty\lbrack $ (25 gennaio 2022, Io turno).
+### Funzione integrale: monotonia, limiti, stime e asintoti
+
+**Cosa chiede l'esame.** Data $F(x)=\int_0^x f(t)\,dt$, o una sua composizione come $F(x^5)$, si chiede di studiarne il comportamento senza calcolare l'integrale in forma chiusa: monotonia, stime superiori, esistenza di asintoti orizzontali, estremo superiore. Altre volte si calcola direttamente l'integrale improprio per ottenere il limite di $F$.
 
 **Metodo.**
-1. Scrivere **tutte** le ipotesi. Per il teorema della media integrale: $f$ continua su $\lbrack a,b\rbrack $ (si veda {{formula:9.12}}). Per il teorema fondamentale: $f$ continua su un intervallo e $F$ funzione integrale {{formula:9.14}}.
-2. Scrivere la tesi con le stesse notazioni, ad esempio $F'(x)=f(x)$ per ogni punto interno dell'intervallo; agli estremi inclusi, la derivata è quella unilatera corrispondente.
-3. Per le definizioni, usare la forma "se e solo se" ed esplicitare il limite, ad esempio $\lim_{b\to+\infty}\int_2^b f(x)\,dx$ esistente e finito.
-4. Se il punto successivo chiede di applicare l'enunciato, controllare esplicitamente che le ipotesi siano soddisfatte nel caso dato. Questo è il vero scopo della domanda.
-5. Per le piccole dimostrazioni, partire dalla proprietà citata. Per $\int_{-3}^{3}f(x)\sin x\,dx=0$ con $f$ pari, spezzare in $\lbrack -3,0\rbrack $ e $\lbrack 0,3\rbrack $ con l'additività, poi cambiare variabile $x\to-x$ in una delle due parti.
-
-**Errori tipici.**
-- Dimenticare la continuità nell'enunciato della media integrale.
-- Citare il teorema fondamentale come "derivata e integrale sono inverse" senza dire dove vale.
-- Dimostrare con la parità senza specificare che $f(x)\sin x$ è dispari.
-
-**Esempi.**
-- *Esame del 30 gennaio 2019 - IIo turno, esercizio 2A*: enunciare l'additività e usarla per mostrare che l'integrale di $f(x)\sin x$ su $\lbrack -3,3\rbrack $ con $f$ pari è nullo. Si spezza l'intervallo in $0$ e si usa la disparità dell'integrando.
-- *Esame del 25 gennaio 2022 - Io turno, esercizio 2*: la definizione di integrale improprio convergente, poi lo studio di $\int_2^{+\infty}\left(\frac{k}{x}-\frac{2}{x+1}\right)dx$ al variare di $k$. Una primitiva è $k\log x-2\log(x+1)$, e il limite a $+\infty$ è finito solo se $k=2$. Infine si mostra che $G(x)=\int_2^x g(t)\,dt$ con $g$ continua e positiva ammette limite, perché $G$ è crescente (monotonia dell'integrale).
-
-### Tipo 4: integrali e aree di funzioni definite a tratti
-
-**Cosa chiede l'esame.** Una funzione è data con due espressioni su due intervalli. Si chiede un integrale definito, un'area oppure una media integrale. Spesso un sottopunto domanda se il teorema fondamentale o quello della media siano applicabili.
 
 **Metodo.**
-1. Controllare la continuità nel punto di raccordo, verificando che i due limiti unilateri coincidano con il valore della funzione nel punto. Nell'esame del 13 febbraio 2015, esercizio 2, entrambi i rami e la funzione valgono $0$ in $x=3$.
-2. Spezzare l'integrale nel punto di raccordo con l'additività {{formula:9.11}} e calcolare ciascun pezzo con una primitiva, con la formula {{formula:9.15}}. Se un ramo ha un prodotto di funzioni diverse, come $x\log 3-x\log x$, serve l'integrazione per parti (si veda [Integrali indefiniti](ref:chapter/9#p2)).
-3. Per un'**area**, studiare il segno di $f$ e integrare $|f|$, cioè cambiare segno ai pezzi negativi. L'integrale con segno e l'area coincidono solo dove $f\ge 0$ (si veda [Teorema fondamentale](ref:chapter/9#p4)).
-4. Per la media integrale $\frac{1}{b-a}\int_a^b f(x)\,dx$, dividere per la lunghezza dell'intervallo. Per chiedersi se è un valore assunto da $f$ si usa il teorema della media (se $f$ è continua) oppure, se non lo è, si controlla direttamente l'immagine di $f$. La continuità si controlla con la sezione [Funzioni continue](ref:chapter/5#p2).
+
+1. Scrivi $F'(x)=f(x)$ con il teorema fondamentale, se $f$ è continua. Se l'estremo è composto, usa $\left(F(g(x))\right)'=f(g(x))\,g'(x)$. Si veda la sezione [Teorema fondamentale del calcolo integrale](ref:chapter/9#p4).
+2. Studia il segno di $F'$ per ottenere crescenza o decrescenza. Se $f>0$ allora $F$ è crescente, e per $F(x^5)$ il fattore $5x^4$ è non negativo. Per monotonia e punti di massimo si veda la sezione [Funzioni limitate e monotone, massimi e minimi](ref:chapter/3#p5).
+3. Per una **stima** $\int_0^a f\le M$, maggiora l'integranda con una funzione più semplice da integrare e usa la monotonia dell'integrale (sezione [Integrale definito](ref:chapter/9#p3)).
+4. Per gli **asintoti orizzontali** di $F$ studia $\lim_{x\to\pm\infty}F(x)$, cioè un integrale improprio. Se $f$ è positiva, $F$ è monotona: quando è definita sulla semiretta destra, il limite per $x\to+\infty$ esiste ed è finito oppure $+\infty$; quando è definita sulla semiretta sinistra, il limite per $x\to-\infty$ è finito oppure $-\infty$. Il confronto con una funzione integrabile o non integrabile decide se il limite è finito. Si veda la sezione [Integrali impropri di prima specie](ref:chapter/10#p2) e [Criteri di convergenza](ref:chapter/10#p4).
+5. Per l'**estremo superiore** di una funzione crescente, calcola il limite all'estremo destro e confronta con i valori assunti. Se il limite non è raggiunto, l'estremo superiore non è un massimo.
 
 **Errori tipici.**
-- Calcolare l'area come $\int h$ quando $h$ cambia segno.
-- Scrivere una sola primitiva su tutto l'intervallo, ignorando che le due espressioni sono diverse.
-- Affermare che la media integrale è un valore assunto "per il teorema della media" quando $f$ non è continua.
+
+- Derivare $F(g(x))$ senza moltiplicare per $g'(x)$.
+- Studiare la monotonia di $F$ guardando $F$ invece di $F'=f$.
+- Concludere che $F$ ha un asintoto solo perché $f$ tende a $0$: serve l'integrabilità di $f$ all'infinito.
+- Scrivere come massimo un estremo superiore che non viene mai raggiunto.
+- Maggiorare con una funzione che a sua volta ha integrale divergente, ottenendo una stima inutile.
 
 **Esempi.**
-- *Esame del 21 settembre 2016, esercizio 2*: area della regione tra l'asse $x$, le rette $x=1$, $x=4$ e il grafico di $h$. Si studia il segno di $h$ (negativa su $\lbrack 1,3\lbrack $, positiva su $\rbrack 3,4\rbrack $), quindi l'area è $-\int_1^3 h+\int_3^4 h$. Poi si verifica se $h$ soddisfa le ipotesi del teorema fondamentale su $\lbrack 1,4\rbrack $.
-- *Esame del 3 luglio 2017, esercizio 2*: la funzione è $1$ per $x<0$ e $x$ per $x\ge 0$. La media su $\lbrack -1,1\rbrack $ è $\tfrac34$, valore assunto da $f$ in $x=\tfrac34$. La media su $\lbrack -1,\tfrac12\rbrack $ è anch'essa $\tfrac34$, ma non è assunta da $f$ su quell'intervallo, la cui immagine è $\lbrack 0,\tfrac12\rbrack \cup\{1\}$.
 
-### Tipi che compaiono in una sola sessione
+- Esame del 10 settembre 2019, esercizio 2: si calcola $\int_0^{+\infty}\frac{3}{3e^3+e^{t+3}}\,dt$, si mostra che $F(x^5)$ è crescente e se ne determina l'estremo superiore. La crescita segue da $F'>0$ e dalla derivata della composta, e l'estremo superiore è il valore dell'integrale improprio del punto (a).
+- Esame del 31 gennaio 2018 - IIo turno, esercizio 2A: dopo l'enunciato della media integrale, si stima $\int_0^a e^{-x^2}\,dx$ con una costante $M$ e si mostra che la funzione integrale ha asintoti orizzontali, per la convergenza dell'integrale improprio. Nella versione B, con $e^{x^2}$, l'integrale diverge e gli asintoti non esistono.
+- Esame del 25 gennaio 2022 - Io turno, esercizio 2: si chiede la definizione di integrale improprio convergente su $\lbrack 2,+\infty\lbrack $, la convergenza di $\int_2^{+\infty}\left(\frac{k}{x}-\frac{2}{x+1}\right)dx$ al variare di $k$, e si dimostra che $G(x)=\int_2^x g(t)\,dt$ ha limite se $g$ è continua e positiva. Si calcola una primitiva con i logaritmi per il punto (b) e si usa la monotonia di $G$ per il punto (c).
 
-Il 28 giugno 2019, esercizio 2, chiede se $\frac{f(x)}{1+(f(x))^2}$ ammette primitiva su $I$ quando $f$ è continua su $I$. Il metodo è mostrare che l'espressione è continua e applicare il corollario di esistenza della primitiva per le funzioni continue.
+### Altre richieste
 
-Nel 2020 e nel 2023 il capitolo compare solo come etichetta in esercizi di studio di funzione, senza richieste specifiche di calcolo integrale nei testi disponibili.
+Più raramente il capitolo compare dentro un esercizio di studio di funzione: oltre al dominio, ai limiti e alla monotonia, un sottopunto finale chiede la derivata o il comportamento di una funzione integrale legata a quella studiata. In questi casi il metodo è quello della funzione integrale descritto sopra, applicato alla $f$ appena studiata, e il segno di $f$ ottenuto nei punti precedenti serve a decidere la monotonia di $F$.
 
-### Come prepararsi
-
-- Prima dello scritto, esercitarsi sul tipo 1 e sul tipo 2 su funzioni diverse, perché sono i più frequenti.
-- Imparare a memoria gli enunciati del tipo 3, con tutte le ipotesi, perché sono richiesti in modo quasi letterale.
-- Nel calcolo del tipo 4 controllare sempre prima la continuità nel punto di raccordo e il segno della funzione, prima di scrivere qualunque primitiva.
+Le versioni dello stesso esercizio differiscono spesso solo per segni, esponenti e costanti, quindi conta il metodo più della singola funzione. Allenati ripetendo ogni esercizio con piccole variazioni: cambia il segno dell'esponente in $e^{\pm x^2}$ e osserva come cambia la convergenza, oppure sposta il punto di raccordo di una funzione a tratti. Impara a memoria gli enunciati con tutte le ipotesi, perché la domanda di teoria è il modo più rapido di prendere punti.

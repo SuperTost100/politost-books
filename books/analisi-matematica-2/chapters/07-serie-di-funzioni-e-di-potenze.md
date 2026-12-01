@@ -17,11 +17,15 @@ Una successione numerica $\{a_n\}$ ha come limite un numero. Una successione di 
 
 ### Successioni di funzioni e convergenza puntuale
 
-**Definizione 7.1** (successione di funzioni). Sia $X\subseteq\mathbb{R}$ e sia $n_0\ge 0$ un intero. Se per ogni $n\ge n_0$ è data una funzione $f_n : X\to\mathbb{R}$, la famiglia $\{f_n\}_{n\ge n_0}$ si dice successione di funzioni.
+:::definition{id="7.1" title="successione di funzioni"}
+Sia $X\subseteq\mathbb{R}$ e sia $n_0\ge 0$ un intero. Se per ogni $n\ge n_0$ è data una funzione $f_n : X\to\mathbb{R}$, la famiglia $\{f_n\}_{n\ge n_0}$ si dice successione di funzioni.
+:::
 
 Esempi sono $f_n(x)=\sin\left(x+\frac1n\right)$ con $n\ge 1$ e $f_n(x)=x^n$ con $n\ge 0$, entrambe su $X=\mathbb{R}$. Il primo passo dello studio consiste nel fissare un punto $x\in X$ e guardare la successione numerica $\{f_n(x)\}$.
 
-**Definizione 7.2** (convergenza puntuale). La successione $\{f_n\}$ converge puntualmente a $f$ in $A\subseteq X$ se, per ogni $x\in A$, $\lim_{n\to\infty}f_n(x)=f(x)$.
+:::definition{id="7.2" title="convergenza puntuale"}
+La successione $\{f_n\}$ converge puntualmente a $f$ in $A\subseteq X$ se, per ogni $x\in A$, $\lim_{n\to\infty}f_n(x)=f(x)$.
+:::
 
 Nella convergenza puntuale ogni punto $x$ ha la sua "velocità" di convergenza, e la velocità può peggiorare quanto si vuole al variare di $x$. Per questo la convergenza puntuale conserva poche proprietà, come vedremo.
 
@@ -29,11 +33,13 @@ Nella convergenza puntuale ogni punto $x$ ha la sua "velocità" di convergenza, 
 
 Per misurare la distanza tra due funzioni si usa una norma.
 
-**Definizione 7.3** (norma di funzione). Sia $\mathcal F$ uno spazio vettoriale di funzioni reali definite su $\Omega\subseteq\mathbb{R}^n$. Una norma è un'applicazione $f\mapsto\|f\|$ da $\mathcal F$ in $\mathbb{R}$ tale che, per ogni $f,g\in\mathcal F$ e $\alpha\in\mathbb{R}$:
+:::definition{id="7.3" title="norma di funzione"}
+Sia $\mathcal F$ uno spazio vettoriale di funzioni reali definite su $\Omega\subseteq\mathbb{R}^n$. Una norma è un'applicazione $f\mapsto\|f\|$ da $\mathcal F$ in $\mathbb{R}$ tale che, per ogni $f,g\in\mathcal F$ e $\alpha\in\mathbb{R}$:
 
 1. $\|f\|\ge 0$, e $\|f\|=0$ se e solo se $f$ è la funzione nulla (positività);
 2. $\|\alpha f\|=|\alpha|\,\|f\|$ (omogeneità);
 3. $\|f+g\|\le\|f\|+\|g\|$ (disuguaglianza triangolare).
+:::
 
 Sullo spazio delle funzioni limitate su $\Omega$ si definisce la norma del sup (o norma infinito).
 
@@ -43,17 +49,22 @@ $$\|g\|_{\infty,A}=\sup_{x\in A}|g(x)|$$
 
 Se $A$ è compatto e $g$ è continua, per il teorema di Weierstrass il sup è un massimo e si parla di norma del massimo $\|g\|_{C^0(A)}$.
 
-**Definizione 7.4** (convergenza uniforme). La successione $\{f_n\}$ converge uniformemente a $f$ in $A$, e si scrive $f_n\rightrightarrows f$, se $f_n-f$ è limitata su $A$ definitivamente e
+:::definition{id="7.4" title="convergenza uniforme"}
+La successione $\{f_n\}$ converge uniformemente a $f$ in $A$, e si scrive $f_n\rightrightarrows f$, se $f_n-f$ è limitata su $A$ definitivamente e
 
 :::formula{id="7.2" label="Convergenza uniforme"}
 $$\lim_{n\to\infty}\|f_n-f\|_{\infty,A}=\lim_{n\to\infty}\sup_{x\in A}|f_n(x)-f(x)|=0$$
+:::
+
 :::
 
 In altre parole, per ogni $\varepsilon>0$ esiste $N$ tale che $|f_n(x)-f(x)|<\varepsilon$ per ogni $n\ge N$ e **per ogni** $x\in A$ simultaneamente.
 
 Alcuni testi chiamano questa nozione convergenza totale. In questo libro quel nome indica invece una nozione più forte, definita per le serie in [Serie di funzioni](ref:chapter/7#p3), che implica la convergenza uniforme ma non equivale a essa.
 
-**Proposizione 7.1.** Se $f_n\rightrightarrows f$ in $A$, allora $f_n\to f$ puntualmente in $A$. Il viceversa è falso.
+:::theorem{id="7.1" kind="proposition"}
+Se $f_n\rightrightarrows f$ in $A$, allora $f_n\to f$ puntualmente in $A$. Il viceversa è falso.
+:::
 
 La proposizione segue da $|f_n(x)-f(x)|\le\|f_n-f\|_{\infty,A}$. Un controesempio del viceversa è $f_n(x)=x^n$ su $\lbrack 0,1\rbrack $, trattato nel seguito.
 
@@ -75,14 +86,18 @@ e il secondo membro è infinitesimo.
 
 Se invece le $f_n$ sono continue e il limite puntuale $f$ non lo è, la convergenza non può essere uniforme (si veda il teorema sulla continuità più sotto).
 
-**Esempio 7.1** ($x^n$ su $\lbrack 0,1\rbrack $). Sia $f_n(x)=x^n$. Il limite puntuale è $f(x)=0$ per $x\in\lbrack 0,1)$ e $f(1)=1$. La funzione limite è discontinua in $1$, quindi la convergenza non è uniforme su $\lbrack 0,1\rbrack $. Lo si verifica anche con il sup: su $\lbrack 0,1)$ si ha $\sup|x^n-0|=1$ per ogni $n$, che non tende a $0$.
+:::example{id="7.1" title="$x^n$ su $[0,1]$"}
+Sia $f_n(x)=x^n$. Il limite puntuale è $f(x)=0$ per $x\in\lbrack 0,1)$ e $f(1)=1$. La funzione limite è discontinua in $1$, quindi la convergenza non è uniforme su $\lbrack 0,1\rbrack $. Lo si verifica anche con il sup: su $\lbrack 0,1)$ si ha $\sup|x^n-0|=1$ per ogni $n$, che non tende a $0$.
 
 Su $\lbrack 0,a\rbrack $ con $a<1$ si ha invece $\sup_{\lbrack 0,a\rbrack }|x^n|=a^n\to0$: la convergenza è uniforme. Il difetto di uniformità si concentra vicino a $x=1$.
+:::
 
 :::image{src="assets/b9fdfceb-potenze-x-alla-n.svg" alt="Grafici di x^n per n = 1, 2, 5, 20 su [0,1]" caption="Fig. 7.1 — Le funzioni xⁿ su [0,1] si schiacciano verso 0 ma restano vicine a 1 in un intorno sinistro di x = 1: il limite puntuale è discontinuo e il sup di |xⁿ| su [0,1) vale sempre 1."}
 :::
 
-**Errore tipico 7.1.** Dimenticare il passo 1 e confrontare $f_n$ con un limite non verificato punto per punto. Per $x^n$ su $\lbrack 0,1\rbrack $ il limite non è $0$ ovunque, perché $f(1)=1$: bisogna calcolare $f$ in ogni punto, estremi compresi. Un altro scambio frequente è $\lim_n\sup_x|f_n|$ con $\sup_x\lim_n|f_n|$: in generale sono diversi, e proprio la loro differenza segnala la mancanza di uniformità.
+:::mistake{id="7.1"}
+Dimenticare il passo 1 e confrontare $f_n$ con un limite non verificato punto per punto. Per $x^n$ su $\lbrack 0,1\rbrack $ il limite non è $0$ ovunque, perché $f(1)=1$: bisogna calcolare $f$ in ogni punto, estremi compresi. Un altro scambio frequente è $\lim_n\sup_x|f_n|$ con $\sup_x\lim_n|f_n|$: in generale sono diversi, e proprio la loro differenza segnala la mancanza di uniformità.
+:::
 
 ### Esempio svolto: calcolo esplicito del sup
 
@@ -118,33 +133,43 @@ Lo scambio tra limite e integrale fallisce.
 
 Sotto convergenza uniforme le proprietà delle $f_n$ si trasferiscono a $f$.
 
-**Teorema 7.1** (continuità del limite). Siano $f_n$ continue su $A$ e $f_n\rightrightarrows f$ in $A$. Allora $f$ è continua su $A$.
+:::theorem{id="7.2" title="continuità del limite"}
+Siano $f_n$ continue su $A$ e $f_n\rightrightarrows f$ in $A$. Allora $f$ è continua su $A$.
+:::
 
 Per questo il limite puntuale discontinuo di $x^n$ esclude la convergenza uniforme su $\lbrack 0,1\rbrack $.
 
-**Teorema 7.2** (integrazione). Sia $I=\lbrack a,b\rbrack $ limitato e chiuso, siano le $f_n$ integrabili su $I$ e $f_n\rightrightarrows f$ in $I$. Allora $f$ è integrabile su $I$ e
+:::theorem{id="7.3" title="integrazione"}
+Sia $I=\lbrack a,b\rbrack $ limitato e chiuso, siano le $f_n$ integrabili su $I$ e $f_n\rightrightarrows f$ in $I$. Allora $f$ è integrabile su $I$ e
 
 $$
 \int_a^b f_n(x)\,dx\longrightarrow\int_a^b f(x)\,dx.
 $$
+:::
 
-**Teorema 7.3** (derivazione). Siano $f_n$ di classe $C^1$ su $I=\lbrack a,b\rbrack $ e supponiamo che
+:::theorem{id="7.4" title="derivazione"}
+Siano $f_n$ di classe $C^1$ su $I=\lbrack a,b\rbrack $ e supponiamo che
 1. $f_n\to f$ puntualmente in $I$;
 2. $f_n'\rightrightarrows g$ in $I$.
 
 Allora $f\in C^1(I)$, $f'=g$, e inoltre $f_n\rightrightarrows f$ in $I$.
+:::
 
 In formule, $\lim_n f_n'(x)=\left(\lim_n f_n(x)\right)'$ per ogni $x\in I$: le operazioni di limite e derivazione si scambiano.
 
-**Esempio 7.2** (il teorema di integrazione è solo sufficiente, e serve l'uniformità). Sia $f_n(x)=xn^2e^{-nx}$ su $\lbrack 0,1\rbrack $. Il limite puntuale è $0$, e $\int_0^1 0\,dx=0$. Con $t=nx$ si ha invece
+:::example{id="7.2" title="il teorema di integrazione è solo sufficiente, e serve l'uniformità"}
+Sia $f_n(x)=xn^2e^{-nx}$ su $\lbrack 0,1\rbrack $. Il limite puntuale è $0$, e $\int_0^1 0\,dx=0$. Con $t=nx$ si ha invece
 
 $$
 \int_0^1 f_n(x)\,dx=\int_0^n te^{-t}\,dt=1-(n+1)e^{-n}\longrightarrow1.
 $$
 
 Gli integrali non convergono all'integrale del limite, quindi la convergenza non può essere uniforme su $\lbrack 0,1\rbrack $.
+:::
 
-**Errore tipico 7.2.** Credere che la sola convergenza puntuale basti per scambiare limite e integrale, o che nel teorema di derivazione basti la convergenza puntuale delle derivate. Un controesempio per la derivata è $f_n(x)=\frac{x^n}{n}$ su $\lbrack 0,1\rbrack $. Si ha $|f_n(x)|\le\frac1n$, quindi $f_n\rightrightarrows0$. Ma $f_n'(x)=x^{n-1}$ converge solo puntualmente a $g$, con $g=0$ su $\lbrack 0,1)$ e $g(1)=1$. Questa $g$ è discontinua, quindi la convergenza di $f_n'$ non è uniforme, e $g$ non coincide con $f'=0$.
+:::mistake{id="7.2"}
+Credere che la sola convergenza puntuale basti per scambiare limite e integrale, o che nel teorema di derivazione basti la convergenza puntuale delle derivate. Un controesempio per la derivata è $f_n(x)=\frac{x^n}{n}$ su $\lbrack 0,1\rbrack $. Si ha $|f_n(x)|\le\frac1n$, quindi $f_n\rightrightarrows0$. Ma $f_n'(x)=x^{n-1}$ converge solo puntualmente a $g$, con $g=0$ su $\lbrack 0,1)$ e $g(1)=1$. Questa $g$ è discontinua, quindi la convergenza di $f_n'$ non è uniforme, e $g$ non coincide con $f'=0$.
+:::
 
 Per riassumere, l'ipotesi giusta per derivare termine a termine riguarda la successione delle **derivate**: serve $f_n'\rightrightarrows g$, non basta $f_n\rightrightarrows f$.
 
@@ -162,19 +187,23 @@ $$
 
 La serie converge in $x$ se converge la serie numerica $\sum_{k=0}^{\infty} f_k(x)$, cioè se esiste finito $\lim_{n\to\infty} s_n(x)$.
 
-**Definizione 7.5** (convergenza puntuale, assoluta, uniforme, totale). Sia $A \subseteq \mathbb{R}$.
+:::definition{id="7.5" title="convergenza puntuale, assoluta, uniforme, totale"}
+Sia $A \subseteq \mathbb{R}$.
 
 1. La serie **converge puntualmente** in $A$ a $s : A \to \mathbb{R}$ se $s_n(x) \to s(x)$ per ogni $x \in A$.
 2. La serie **converge assolutamente** in $A$ se per ogni $x \in A$ converge la serie numerica $\sum_{k=0}^{\infty} |f_k(x)|$.
 3. La serie **converge uniformemente** in $A$ a $s$ se $s_n \rightrightarrows s$ in $A$, cioè $\|s_n - s\|_{\infty,A} = \sup_{x\in A}|s_n(x) - s(x)| \to 0$.
 4. La serie **converge totalmente** in $A$ se le funzioni $f_k$ sono limitate in $A$ e converge la serie numerica
 $\displaystyle \sum_{k=0}^{\infty} \|f_k\|_{\infty,A} = \sum_{k=0}^{\infty} \sup_{x\in A} |f_k(x)|.$
+:::
 
 L'insieme di convergenza puntuale si trova con i criteri per le serie numeriche, trattando $x$ come parametro. Per le serie di segno qualunque si usano i criteri visti in [Serie di segno qualunque](ref:chapter/6#p5). Per quella uniforme occorre invece stimare $\sup_x |s(x)-s_n(x)|$, cioè il resto, in tutto l'insieme $A$ considerato.
 
 ### Relazioni tra i tipi di convergenza
 
-**Teorema 7.4.** Se la serie converge totalmente in $A$, allora converge assolutamente e uniformemente in $A$ (e quindi anche puntualmente).
+:::theorem{id="7.5"}
+Se la serie converge totalmente in $A$, allora converge assolutamente e uniformemente in $A$ (e quindi anche puntualmente).
+:::
 
 In generale valgono le implicazioni
 
@@ -188,13 +217,15 @@ e nessuna delle frecce si inverte. Assoluta e uniforme, in particolare, non sono
 
 La convergenza totale è la più comoda da verificare, perché riduce il problema a una serie numerica.
 
-**Teorema 7.5** (criterio di Weierstrass). Siano $f_k : A \to \mathbb{R}$ e sia $\{M_k\}$ una successione di numeri reali tali che
+:::theorem{id="7.6" title="criterio di Weierstrass"}
+Siano $f_k : A \to \mathbb{R}$ e sia $\{M_k\}$ una successione di numeri reali tali che
 
 $$
 |f_k(x)| \le M_k \quad \text{per ogni } x \in A \text{ e per ogni } k, \qquad \sum_{k} M_k < \infty.
 $$
 
 Allora $\sum_k f_k$ converge totalmente (quindi assolutamente e uniformemente) in $A$.
+:::
 
 Infatti $\|f_k\|_{\infty,A} \le M_k$, e si applica il confronto per le serie a termini positivi. Il criterio è solo sufficiente. Il metodo operativo è:
 
@@ -202,7 +233,8 @@ Infatti $\|f_k\|_{\infty,A} \le M_k$, e si applica il confronto per le serie a t
 2. si studia la serie numerica $\sum M_k$ con i criteri delle serie a termini positivi;
 3. se $\sum M_k$ converge, la convergenza è totale su $A$.
 
-**Esempio 7.3.** Si studi $\sum_{k=1}^{\infty} \dfrac{\sin(kx)}{k^2}$ su $\mathbb{R}$.
+:::example{id="7.3"}
+Si studi $\sum_{k=1}^{\infty} \dfrac{\sin(kx)}{k^2}$ su $\mathbb{R}$.
 
 Per ogni $x \in \mathbb{R}$ e ogni $k \ge 1$ vale $|\sin(kx)| \le 1$, quindi
 
@@ -211,12 +243,16 @@ $$
 $$
 
 La serie $\sum 1/k^2$ è l'armonica generalizzata con $\alpha = 2 > 1$ e converge. Per il criterio di Weierstrass la serie converge totalmente, e dunque uniformemente, su tutto $\mathbb{R}$.
+:::
 
-**Errore tipico 7.3.** Nel criterio di Weierstrass la maggiorazione $M_k$ non deve dipendere da $x$. Scrivere $\left|\frac{x^k}{k^2}\right| \le \frac{|x|^k}{k^2}$ e studiare la convergenza di questa serie numerica per ogni $x$ fissato dà solo la convergenza assoluta puntuale, non quella totale. Su un insieme non limitato come $\mathbb{R}$ questa stima non porta a nulla, perché $\sup_{x\in\mathbb{R}} |x|^k = +\infty$.
+:::mistake{id="7.3"}
+Nel criterio di Weierstrass la maggiorazione $M_k$ non deve dipendere da $x$. Scrivere $\left|\frac{x^k}{k^2}\right| \le \frac{|x|^k}{k^2}$ e studiare la convergenza di questa serie numerica per ogni $x$ fissato dà solo la convergenza assoluta puntuale, non quella totale. Su un insieme non limitato come $\mathbb{R}$ questa stima non porta a nulla, perché $\sup_{x\in\mathbb{R}} |x|^k = +\infty$.
+:::
 
 ### Un esempio completo: la serie geometrica
 
-**Esempio 7.4.** Si studi la serie $\sum_{k=0}^{\infty} x^k$.
+:::example{id="7.4"}
+Si studi la serie $\sum_{k=0}^{\infty} x^k$.
 
 *Convergenza puntuale e assoluta.* Per la serie geometrica converge se e solo se $|x| < 1$. Per $|x|<1$ converge anche $\sum |x|^k$, quindi la convergenza è assoluta. Si ha
 
@@ -233,11 +269,14 @@ $$
 Per $x \to 1^-$ questa quantità tende a $+\infty$, quindi $\sup_{x\in(-1,1)} |s - s_n| = +\infty$ per ogni $n$ e la convergenza non è uniforme in $(-1,1)$. Non è neppure totale, perché $\sup_{(-1,1)} |x^k| = 1$ e $\sum 1 = +\infty$.
 
 *Convergenza totale in $\lbrack -a,a\rbrack $, con $0<a<1$.* Qui $\sup_{\lbrack -a,a\rbrack } |x^k| = a^k$ e $\sum a^k < \infty$. Per Weierstrass la convergenza è totale, quindi uniforme.
+:::
 
 :::image{src="assets/9fabee4e-serie-geometrica-ridotte.svg" alt="Grafici di 1/(1-x) e delle ridotte s3 e s6 della serie geometrica su (-1,1)" caption="Fig. 7.2 — Somma s(x) = 1/(1-x) e ridotte s3, s6 della serie geometrica: vicino a x = 0 le ridotte aderiscono alla somma, ma al tendere di x a 1 lo scarto cresce senza limite, e per questo la convergenza non è uniforme su (-1,1)."}
 :::
 
-**Errore tipico 7.4.** Dedurre la convergenza uniforme su $(-1,1)$ dal fatto che per ogni $x$ fissato $s_n(x) \to s(x)$. La convergenza puntuale non controlla il comportamento vicino agli estremi: serve il $\sup$ su tutto l'insieme, che qui è infinito. La convergenza è uniforme su ogni sottoinsieme di $\lbrack -a,a\rbrack $, con $0<a<1$.
+:::mistake{id="7.4"}
+Dedurre la convergenza uniforme su $(-1,1)$ dal fatto che per ogni $x$ fissato $s_n(x) \to s(x)$. La convergenza puntuale non controlla il comportamento vicino agli estremi: serve il $\sup$ su tutto l'insieme, che qui è infinito. La convergenza è uniforme su ogni sottoinsieme di $\lbrack -a,a\rbrack $, con $0<a<1$.
+:::
 
 ### Il caso uniforme ma non totale
 
@@ -247,23 +286,31 @@ Il criterio di Weierstrass non è necessario. Le funzioni costanti $f_k(x) = \df
 
 Questi risultati seguono dai teoremi analoghi per le successioni $s_n$.
 
-**Teorema 7.6** (continuità). Se le $f_k$ sono continue in un intervallo $I$ e $\sum f_k$ converge uniformemente in $I$ a $s$, allora $s$ è continua in $I$.
+:::theorem{id="7.7" title="continuità"}
+Se le $f_k$ sono continue in un intervallo $I$ e $\sum f_k$ converge uniformemente in $I$ a $s$, allora $s$ è continua in $I$.
+:::
 
-**Teorema 7.7** (integrazione termine a termine). Se le $f_k$ sono continue in $\lbrack a,b\rbrack $ e $\sum f_k$ converge uniformemente in $\lbrack a,b\rbrack $ a $s$, allora
+:::theorem{id="7.8" title="integrazione termine a termine"}
+Se le $f_k$ sono continue in $\lbrack a,b\rbrack $ e $\sum f_k$ converge uniformemente in $\lbrack a,b\rbrack $ a $s$, allora
 
 $$
 \int_a^b s(x)\,dx = \sum_{k=0}^{\infty} \int_a^b f_k(x)\,dx.
 $$
+:::
 
-**Teorema 7.8** (derivazione termine a termine). Sia $I$ un intervallo limitato e siano $f_k \in C^1(I)$. Se $\sum f_k$ converge in almeno un punto di $I$ e la serie delle derivate $\sum f_k'$ converge uniformemente in $I$, allora $\sum f_k$ converge uniformemente in $I$ a una funzione $s \in C^1(I)$ e
+:::theorem{id="7.9" title="derivazione termine a termine"}
+Sia $I$ un intervallo limitato e siano $f_k \in C^1(I)$. Se $\sum f_k$ converge in almeno un punto di $I$ e la serie delle derivate $\sum f_k'$ converge uniformemente in $I$, allora $\sum f_k$ converge uniformemente in $I$ a una funzione $s \in C^1(I)$ e
 
 $$
 s'(x) = \sum_{k=0}^{\infty} f_k'(x).
 $$
+:::
 
-**Errore tipico 7.5.** Nel teorema di derivazione l'ipotesi riguarda la serie delle *derivate*. Verificare la convergenza uniforme di $\sum f_k$ non basta: le derivate possono comportarsi male, e senza le ipotesi la formula $s' = \sum f_k'$ può essere falsa o priva di senso.
+:::mistake{id="7.5"}
+Nel teorema di derivazione l'ipotesi riguarda la serie delle *derivate*. Verificare la convergenza uniforme di $\sum f_k$ non basta: le derivate possono comportarsi male, e senza le ipotesi la formula $s' = \sum f_k'$ può essere falsa o priva di senso.
 
 Per esempio la serie $\sum \sin(kx)/k^2$ converge totalmente, ma la serie delle derivate $\sum \cos(kx)/k$ non converge totalmente su $\mathbb{R}$ e in $x=0$ diverge. Il teorema di derivazione non si applica e non si può scrivere $s'(0)=\sum \cos(0)/k$.
+:::
 
 Per le serie di potenze, dove la convergenza totale sui compatti dell'intervallo di convergenza rende queste operazioni sempre lecite, si veda [Serie di potenze](ref:chapter/7#p4).
 
@@ -273,13 +320,15 @@ Una serie di potenze è una serie di funzioni i cui termini sono monomi in $x-x_
 
 ### Definizione e insieme di convergenza
 
-**Definizione 7.6** (serie di potenze). Siano $x_0\in\mathbb{R}$ e $\{a_k\}_{k\ge 0}$ una successione numerica. Si chiama serie di potenze una serie della forma
+:::definition{id="7.6" title="serie di potenze"}
+Siano $x_0\in\mathbb{R}$ e $\{a_k\}_{k\ge 0}$ una successione numerica. Si chiama serie di potenze una serie della forma
 
 $$
 \sum_{k=0}^{\infty} a_k (x-x_0)^k = a_0 + a_1(x-x_0) + a_2(x-x_0)^2+\dots
 $$
 
 Il punto $x_0$ è il **centro** e i numeri $a_k$ sono i **coefficienti**. Nel centro la serie converge qualunque siano i coefficienti, perché si riduce ad $a_0$.
+:::
 
 La sostituzione $y=x-x_0$ riconduce sempre al caso del centro nell'origine, che si studia d'ora in poi.
 
@@ -333,7 +382,8 @@ Un esempio è la serie binomiale $\sum_{k}\binom{\alpha}{k}x^k$ con $\alpha\in\m
 
 Se la serie converge assolutamente in $x=R$ (centro nell'origine), la convergenza è totale su ogni intervallo $\lbrack -a,R\rbrack $ con $0<a<R$. Vale un risultato analogo se converge assolutamente in $x=-R$.
 
-**Esempio 7.5** (raggio e insieme di convergenza). Studiamo
+:::example{id="7.5" title="raggio e insieme di convergenza"}
+Studiamo
 
 $$
 \sum_{k=2}^{\infty}\frac{2k+1}{(k-1)(k+2)}(x-2)^{2k}.
@@ -344,22 +394,30 @@ $$
 3. Per $y=1$ la serie è $\sum c_k$ con $c_k\sim 2/k$. Per confronto asintotico con la serie armonica diverge.
 4. Per $y=-1$ la serie è a segni alterni e converge per il criterio di Leibniz. Quindi in $y$ l'insieme di convergenza è $-1\le y<1$.
 5. Si torna a $x$. La condizione $-1\le (x-2)^2$ è sempre vera, mentre $(x-2)^2<1$ equivale a $-1<x-2<1$. La serie ha $R=1$ e converge esattamente in $(1,3)$.
+:::
 
-**Errore tipico 7.6.** Dopo la sostituzione $y=(x-x_0)^m$ ci si ferma al risultato in $y$ e si scrive "converge per $-1\le y<1$". Bisogna sempre tradurre la condizione in $x$ e controllare che i punti ottenuti esistano. Qui $y=-1$ è un punto in cui la serie in $y$ converge, ma nessun $x$ reale gli corrisponde: $(x-2)^2=-1$ è impossibile. Gli estremi $x=1$ e $x=3$ corrispondono a $y=1$, dove la serie diverge, e per questo l'intervallo è aperto.
+:::mistake{id="7.6"}
+Dopo la sostituzione $y=(x-x_0)^m$ ci si ferma al risultato in $y$ e si scrive "converge per $-1\le y<1$". Bisogna sempre tradurre la condizione in $x$ e controllare che i punti ottenuti esistano. Qui $y=-1$ è un punto in cui la serie in $y$ converge, ma nessun $x$ reale gli corrisponde: $(x-2)^2=-1$ è impossibile. Gli estremi $x=1$ e $x=3$ corrispondono a $y=1$, dove la serie diverge, e per questo l'intervallo è aperto.
+:::
 
-**Errore tipico 7.7.** Concludere che negli estremi "la serie converge perché il limite del rapporto vale $1$" (oppure "diverge"). Quando $\ell|x|=1$ il criterio è inconcludente: negli estremi si rifà lo studio con le serie numeriche.
+:::mistake{id="7.7"}
+Concludere che negli estremi "la serie converge perché il limite del rapporto vale $1$" (oppure "diverge"). Quando $\ell|x|=1$ il criterio è inconcludente: negli estremi si rifà lo studio con le serie numeriche.
+:::
 
 ### Operazioni sulle serie di potenze
 
 Date $\sum a_kx^k$ e $\sum b_kx^k$ con raggi $R_1$ e $R_2$, la serie somma $\sum (a_k+b_k)x^k$ ha raggio $R\ge\min(R_1,R_2)$. Se $R_1\ne R_2$ vale l'uguaglianza.
 
-**Errore tipico 7.8.** Scrivere $R=\min(R_1,R_2)$ anche quando $R_1=R_2$. Per cancellazione di termini il raggio della somma può essere strettamente maggiore: esistono due serie con $R_1=R_2=2$ la cui somma è $\sum_{k\ge1}\frac{4}{4^k-1}x^k$, che ha raggio $R=4$.
+:::mistake{id="7.8"}
+Scrivere $R=\min(R_1,R_2)$ anche quando $R_1=R_2$. Per cancellazione di termini il raggio della somma può essere strettamente maggiore: esistono due serie con $R_1=R_2=2$ la cui somma è $\sum_{k\ge1}\frac{4}{4^k-1}x^k$, che ha raggio $R=4$.
+:::
 
 ### Derivazione e integrazione termine a termine
 
 Le serie $\sum a_kx^k$ e $\sum k\,a_kx^k$ hanno lo stesso raggio di convergenza. Perciò derivando o integrando una serie di potenze il raggio non cambia. Si applicano i teoremi di derivazione e integrazione per serie di funzioni, che richiedono la convergenza uniforme, garantita qui da quella totale. Questa si ha su ogni intervallo chiuso e limitato contenuto in $(x_0-R,x_0+R)$.
 
-**Teorema 7.9** (derivazione e integrazione per serie di potenze). Sia $s(x)=\sum_{k=0}^\infty a_k(x-x_0)^k$ con raggio $R>0$. Allora, per ogni $x$ con $|x-x_0|<R$:
+:::theorem{id="7.10" title="derivazione e integrazione per serie di potenze"}
+Sia $s(x)=\sum_{k=0}^\infty a_k(x-x_0)^k$ con raggio $R>0$. Allora, per ogni $x$ con $|x-x_0|<R$:
 
 - $s$ è derivabile e $s'(x)=\sum_{k=1}^\infty k\,a_k(x-x_0)^{k-1}$;
 - $\displaystyle\int_{x_0}^{x}s(t)\,dt=\sum_{k=0}^\infty \frac{a_k}{k+1}(x-x_0)^{k+1}$.
@@ -369,6 +427,7 @@ Le serie ottenute hanno lo stesso raggio $R$. In particolare $s\in C^\infty$ e i
 $$
 a_k=\frac{s^{(k)}(x_0)}{k!}.
 $$
+:::
 
 La formula dei coefficienti si ottiene derivando $k$ volte e valutando in $x_0$.
 
@@ -383,7 +442,8 @@ Le serie hanno raggio $1$ in entrambi i casi, e fuori da $\lbrack -1,1\rbrack $ 
 :::image{src="assets/25e86c54-arctan-ridotte-taylor.svg" alt="Grafico di arctan x e di due polinomi ridotti della sua serie" caption="Fig. 7.3 — arctan x e le ridotte di grado 5 e 9 della serie: in (-1,1) i polinomi aderiscono alla funzione, fuori divergono rapidamente"}
 :::
 
-**Esempio 7.6** (calcolo di una somma). Calcoliamo $S(x)=\sum_{k=1}^\infty k^2x^k$ per $|x|<1$.
+:::example{id="7.6" title="calcolo di una somma"}
+Calcoliamo $S(x)=\sum_{k=1}^\infty k^2x^k$ per $|x|<1$.
 
 1. Per $x=0$ la somma vale $0$. Sia $x\ne 0$ con $|x|<1$.
 2. Si parte da $\sum_{k=0}^\infty x^k=\frac1{1-x}$ e si deriva termine a termine due volte:
@@ -394,12 +454,19 @@ $\displaystyle \frac{2}{(1-x)^3}=\sum_{j=1}^\infty j(j+1)x^{j-1}=\sum_{j=1}^\inf
 $\displaystyle S(x)=\frac{2x}{(1-x)^3}-\frac{x}{(1-x)^2}=\frac{2x-x(1-x)}{(1-x)^3}=\frac{x^2+x}{(1-x)^3}.$
 
 Come controllo, in $x=\tfrac12$ si ottiene $\sum k^2/2^k=\frac{1/4+1/2}{1/8}=6$.
+:::
 
-**Errore tipico 7.9.** Derivando $\sum_{k\ge0}x^k$ si dimentica che il termine $k=0$ sparisce: la serie derivata parte da $k=1$ (la derivata seconda da $k=2$) e ha esponente $k-1$ (rispettivamente $k-2$). Si sbaglia poi il cambio di indice, trattando $\sum_{k\ge 2}k(k-1)x^{k-2}$ come se avesse potenza $x^{k}$: il cambio di indice va fatto per intero e il fattore $x$ o $1/x$ che ne deriva va tenuto. Conviene verificare sempre la formula con un valore numerico, come sopra.
+:::mistake{id="7.9"}
+Derivando $\sum_{k\ge0}x^k$ si dimentica che il termine $k=0$ sparisce: la serie derivata parte da $k=1$ (la derivata seconda da $k=2$) e ha esponente $k-1$ (rispettivamente $k-2$). Si sbaglia poi il cambio di indice, trattando $\sum_{k\ge 2}k(k-1)x^{k-2}$ come se avesse potenza $x^{k}$: il cambio di indice va fatto per intero e il fattore $x$ o $1/x$ che ne deriva va tenuto. Conviene verificare sempre la formula con un valore numerico, come sopra.
+:::
 
-**Errore tipico 7.10.** Integrare termine a termine dimenticando il punto base: l'integrale va preso da $x_0$ a $x$ (qui da $0$ a $x$). Una costante lasciata indeterminata falsa la somma.
+:::mistake{id="7.10"}
+Integrare termine a termine dimenticando il punto base: l'integrale va preso da $x_0$ a $x$ (qui da $0$ a $x$). Una costante lasciata indeterminata falsa la somma.
+:::
 
-**Errore tipico 7.11.** Pensare che derivare o integrare non modifichi nulla. Il raggio resta lo stesso, ma il comportamento agli estremi può cambiare. La serie $\sum x^k/k$ converge in $x=-1$, mentre la sua derivata $\sum x^{k-1}$ no. Dopo ogni operazione gli estremi vanno riesaminati.
+:::mistake{id="7.11"}
+Pensare che derivare o integrare non modifichi nulla. Il raggio resta lo stesso, ma il comportamento agli estremi può cambiare. La serie $\sum x^k/k$ converge in $x=-1$, mentre la sua derivata $\sum x^{k-1}$ no. Dopo ogni operazione gli estremi vanno riesaminati.
+:::
 
 ## p5 | Serie di Taylor e funzioni analitiche
 
@@ -413,7 +480,9 @@ Supponiamo che in un intervallo $(x_0-\delta,x_0+\delta)$ si abbia $f(x)=\sum_{k
 $$\sum_{k=0}^{\infty}\frac{f^{(k)}(x_0)}{k!}(x-x_0)^k$$
 :::
 
-**Definizione 7.7** (serie di Taylor, funzione analitica). La serie in {{formula:7.5}} si dice serie di Taylor di $f$ centrata in $x_0$. Se ha raggio di convergenza positivo e la sua somma coincide con $f$ in un intorno di $x_0$, la funzione $f$ si dice sviluppabile in serie di Taylor, o **analitica**, in $x_0$. Per $x_0=0$ si parla di serie di Maclaurin.
+:::definition{id="7.7" title="serie di Taylor, funzione analitica"}
+La serie in {{formula:7.5}} si dice serie di Taylor di $f$ centrata in $x_0$. Se ha raggio di convergenza positivo e la sua somma coincide con $f$ in un intorno di $x_0$, la funzione $f$ si dice sviluppabile in serie di Taylor, o **analitica**, in $x_0$. Per $x_0=0$ si parla di serie di Maclaurin.
+:::
 
 Le ridotte della serie sono i polinomi di Taylor $s_n(x)=T_{n,x_0}f(x)$ (si veda [Formula di Taylor](ref:chapter/2#p5)). Dunque $f$ è analitica in $x_0$ se e solo se $T_{n,x_0}f(x)\to f(x)$ in un intorno di $x_0$, cioè se il resto $r_n(x)=f(x)-s_n(x)$ tende a $0$.
 
@@ -426,13 +495,15 @@ Scrivere la serie di Taylor richiede soltanto che $f$ abbia derivate di ogni ord
 
 ### Un criterio di analiticità
 
-**Teorema 7.10** (condizione sufficiente). Sia $f\in C^\infty(x_0-\delta,x_0+\delta)$ con $\delta>0$. Se esistono $k_0\ge0$ e $M>0$ tali che per ogni $k\ge k_0$
+:::theorem{id="7.11" title="condizione sufficiente"}
+Sia $f\in C^\infty(x_0-\delta,x_0+\delta)$ con $\delta>0$. Se esistono $k_0\ge0$ e $M>0$ tali che per ogni $k\ge k_0$
 
 $$
 |f^{(k)}(x)|\le M\,\frac{k!}{\delta^k}\qquad\forall x\in(x_0-\delta,x_0+\delta),
 $$
 
 allora $f$ è sviluppabile in serie di Taylor in $x_0$ e il raggio di convergenza è almeno $\delta$.
+:::
 
 L'idea della dimostrazione: con il resto di Lagrange $r_n(x)=\frac{f^{(n+1)}(x_n)}{(n+1)!}(x-x_0)^{n+1}$ l'ipotesi dà $|r_n(x)|\le M\left(\frac{|x-x_0|}{\delta}\right)^{n+1}$, che tende a $0$ per $|x-x_0|<\delta$.
 
@@ -466,28 +537,38 @@ $$
 \operatorname{erf}x=\frac{2}{\sqrt{\pi}}\int_0^xe^{-t^2}dt=\frac{2}{\sqrt{\pi}}\sum_{k=0}^{\infty}\frac{(-1)^kx^{2k+1}}{k!\,(2k+1)}.
 $$
 
-**Esempio 7.7** (derivate in $0$ da uno sviluppo). Calcolare $f^{(7)}(0)$ per $f(x)=x\,e^{-x^2}$.
+:::example{id="7.7" title="derivate in $0$ da uno sviluppo"}
+Calcolare $f^{(7)}(0)$ per $f(x)=x\,e^{-x^2}$.
 
 1. Dallo sviluppo di $e^{-x^2}$, moltiplicando per $x$: $f(x)=\sum_{k=0}^{\infty}(-1)^k\frac{x^{2k+1}}{k!}$.
 2. Il coefficiente di $x^7$ si ottiene per $2k+1=7$, cioè $k=3$: $a_7=\frac{(-1)^3}{3!}=-\frac16$.
 3. Poiché $a_k=f^{(k)}(0)/k!$, si ha $f^{(7)}(0)=7!\cdot a_7=5040\cdot\left(-\frac16\right)=-840$.
+:::
 
-**Errore tipico 7.12.** Si scambia il coefficiente con la derivata e si scrive $f^{(7)}(0)=a_7=-\frac16$. Il coefficiente è $f^{(k)}(0)/k!$: la derivata si ottiene moltiplicando per $k!$. Un secondo errore è prendere $k=7$ invece di $2k+1=7$ negli sviluppi con soli esponenti dispari. In questa funzione dispari non compaiono termini di grado pari, i cui coefficienti sono quindi nulli.
+:::mistake{id="7.12"}
+Si scambia il coefficiente con la derivata e si scrive $f^{(7)}(0)=a_7=-\frac16$. Il coefficiente è $f^{(k)}(0)/k!$: la derivata si ottiene moltiplicando per $k!$. Un secondo errore è prendere $k=7$ invece di $2k+1=7$ negli sviluppi con soli esponenti dispari. In questa funzione dispari non compaiono termini di grado pari, i cui coefficienti sono quindi nulli.
+:::
 
-**Esempio 7.8** (cambio di centro). Sviluppare $f(x)=\frac{1}{x+2}$ in $x_0=0$ e in $x_0=1$.
+:::example{id="7.8" title="cambio di centro"}
+Sviluppare $f(x)=\frac{1}{x+2}$ in $x_0=0$ e in $x_0=1$.
 
 1. In $x_0=0$: $\frac{1}{2+x}=\frac12\cdot\frac{1}{1+x/2}=\sum_{k=0}^{\infty}\frac{(-1)^k}{2^{k+1}}x^k$, valida per $\left|\frac x2\right|<1$, quindi $R=2$.
 2. In $x_0=1$ si scrive $x+2=3+(x-1)$ e si ottiene $\frac13\cdot\frac{1}{1+\frac{x-1}{3}}=\sum_{k=0}^{\infty}\frac{(-1)^k}{3^{k+1}}(x-1)^k$, con $R=3$.
 
 Il raggio coincide con la distanza dal centro alla singolarità $x=-2$.
+:::
 
-**Errore tipico 7.13.** Si sviluppa $\frac{1}{x+2}$ in potenze di $x-1$ riutilizzando la serie centrata in $0$, o si pone il fattore $\frac12$ fuori dalla somma senza elevarlo a $k$. Per sfruttare la serie geometrica occorre portare il denominatore alla forma $1+t$ con $t$ proporzionale a $(x-x_0)$. Il termine di ordine $k$ contiene allora $\frac{1}{a^{k+1}}$, dove $a$ è il numero che sta al posto di $2$ (o di $3$).
+:::mistake{id="7.13"}
+Si sviluppa $\frac{1}{x+2}$ in potenze di $x-1$ riutilizzando la serie centrata in $0$, o si pone il fattore $\frac12$ fuori dalla somma senza elevarlo a $k$. Per sfruttare la serie geometrica occorre portare il denominatore alla forma $1+t$ con $t$ proporzionale a $(x-x_0)$. Il termine di ordine $k$ contiene allora $\frac{1}{a^{k+1}}$, dove $a$ è il numero che sta al posto di $2$ (o di $3$).
+:::
 
 ### Riconoscere le funzioni analitiche
 
 Le funzioni razionali sono analitiche in ogni punto interno al loro dominio. Più in generale, le funzioni elementari sono analitiche nei punti in cui le operazioni che le compongono sono analitiche; per radici e potenze non intere occorre particolare attenzione agli zeri dell'argomento. Per $\frac{1}{1+x}$ il raggio della serie in $x_0\neq-1$ è $|1+x_0|$, la distanza dalla singolarità.
 
-**Errore tipico 7.14.** Si conclude che una funzione analitica ovunque abbia serie di Taylor con raggio $+\infty$. La funzione $\frac{1}{1+x^2}$ è analitica in ogni $x_0\in\mathbb{R}$, ma in $x_0=0$ si ha $\sum_{k=0}^{\infty}(-1)^kx^{2k}$ con $R=1$; in generale $R=\sqrt{1+x_0^2}$. Il raggio resta finito per effetto delle singolarità $\pm i$ nel piano complesso, che si vedono nella sezione [Serie di potenze in $\mathbb{C}$](ref:chapter/7#p6).
+:::mistake{id="7.14"}
+Si conclude che una funzione analitica ovunque abbia serie di Taylor con raggio $+\infty$. La funzione $\frac{1}{1+x^2}$ è analitica in ogni $x_0\in\mathbb{R}$, ma in $x_0=0$ si ha $\sum_{k=0}^{\infty}(-1)^kx^{2k}$ con $R=1$; in generale $R=\sqrt{1+x_0^2}$. Il raggio resta finito per effetto delle singolarità $\pm i$ nel piano complesso, che si vedono nella sezione [Serie di potenze in $\mathbb{C}$](ref:chapter/7#p6).
+:::
 
 Riassumendo, per riconoscere l'analiticità di $f$ in $x_0$:
 
@@ -501,13 +582,15 @@ Le serie di potenze studiate in [Serie di potenze](ref:chapter/7#p4) e [Serie di
 
 ### Serie di potenze in $\mathbb{C}$
 
-**Definizione 7.8** (serie di potenze complessa). Una serie di potenze in $\mathbb{C}$ è un'espressione
+:::definition{id="7.8" title="serie di potenze complessa"}
+Una serie di potenze in $\mathbb{C}$ è un'espressione
 
 $$
 \sum_{k=0}^{\infty} a_k (z-z_0)^k,
 $$
 
 dove $\{a_k\}_{k\ge 0}$ è una successione di numeri complessi, $z_0\in\mathbb{C}$ è il centro e $z$ è la variabile complessa.
+:::
 
 I concetti di convergenza puntuale, assoluta e totale si estendono sostituendo al valore assoluto il modulo $|\cdot|$ di $\mathbb{C}$.
 
@@ -545,14 +628,52 @@ per ogni $z$ fissato, e il criterio del rapporto dà convergenza assoluta. Per s
 
 Una funzione razionale $f(z)=P(z)/Q(z)$, con $P$ e $Q$ polinomi a coefficienti complessi primi tra loro, è analitica in $\mathbb{C}$ privato degli zeri di $Q$. Fissato $z_0\in\operatorname{dom} f$, la serie di Taylor centrata in $z_0$ ha raggio di convergenza uguale alla **distanza di $z_0$ dallo zero di $Q$ più vicino**, cioè dalla più vicina singolarità.
 
-**Esempio 7.9.** Sia $f(z)=\dfrac{1}{1+z^2}$. Gli zeri del denominatore sono $z=\pm i$.
+:::example{id="7.9"}
+Sia $f(z)=\dfrac{1}{1+z^2}$. Gli zeri del denominatore sono $z=\pm i$.
 
 1. Con centro $z_0=0$: $|0-i|=|0+i|=1$, quindi $R=1$. Si ritrova $f(x)=\sum_{k=0}^\infty(-1)^k x^{2k}$ con raggio $1$.
 2. Con centro $z_0=1$: le distanze sono $|1-i|=\sqrt2$ e $|1+i|=\sqrt2$, quindi $R=\sqrt2$.
 3. In generale, per $z_0=x_0\in\mathbb{R}$ si ha $R=\min(|x_0-i|,|x_0+i|)=\sqrt{1+x_0^2}$.
 4. Con centro $z_0=i/2$ (che non è uno zero del denominatore): $|i/2-i|=\tfrac12$ e $|i/2+i|=\tfrac32$, quindi $R=\tfrac12$.
+:::
 
 :::image{src="assets/d63cf840-disco-convergenza-razionale.svg" alt="Disco di convergenza di 1/(1+z^2) centrato in z0 = 1" caption="Fig. 7.5 — Il disco di centro z0 = 1 e raggio radice di 2 arriva fino alle singolarità i e -i, che stanno sulla sua circonferenza."}
 :::
 
-**Errore tipico 7.15.** Dedurre dal fatto che $\dfrac{1}{1+x^2}$ è $C^\infty$ su tutto $\mathbb{R}$ che la sua serie di Taylor converga su tutto $\mathbb{R}$. La funzione è analitica in ogni punto reale, ma il raggio di convergenza della serie centrata in $x_0$ è finito, e vale $\sqrt{1+x_0^2}$. Il motivo è che nel piano complesso esistono le singolarità $\pm i$, anche se sull'asse reale non si vedono.
+:::mistake{id="7.15"}
+Dedurre dal fatto che $\dfrac{1}{1+x^2}$ è $C^\infty$ su tutto $\mathbb{R}$ che la sua serie di Taylor converga su tutto $\mathbb{R}$. La funzione è analitica in ogni punto reale, ma il raggio di convergenza della serie centrata in $x_0$ è finito, e vale $\sqrt{1+x_0^2}$. Il motivo è che nel piano complesso esistono le singolarità $\pm i$, anche se sull'asse reale non si vedono.
+:::
+
+## p7 | Come viene chiesto all'esame
+
+Questo capitolo è chiesto spesso all'esame. Il tipo di esercizio più comune è il calcolo del raggio di convergenza di una serie di potenze, di solito come quesito a risposta chiusa da 3 punti. Lo stesso calcolo compare anche come primo passo nell'esercizio a risposta aperta da 9 punti, dove si chiedono l'insieme di convergenza e la somma della serie. Le definizioni e i teoremi sulla convergenza uniforme, totale e sulla derivazione termine a termine sono invece materia di domanda all'orale.
+
+### Raggio e insieme di convergenza di una serie di potenze
+
+**Cosa chiede l'esame.** Data una serie $\sum a_k (x-x_0)^{p k}$, con coefficienti che mescolano potenze, esponenziali e segni alterni, si chiede il raggio di convergenza scegliendo tra quattro valori. Nell'esercizio aperto si chiede anche l'insieme di convergenza, con lo studio degli estremi, oppure la somma della serie. Poiché una risposta sbagliata costa $-1$, conviene ricontrollare il valore trovato prima di segnarlo.
+
+**Metodo.**
+
+1. Individua il centro $x_0$ e riconosci se la serie è lacunare o contiene una potenza $(x-x_0)^{m k}$ con $m>1$. In questo caso poni $y=(x-x_0)^m$ e studia la serie in $y$ ([Serie di potenze](ref:chapter/7#p4)).
+2. Scrivi il coefficiente $a_k$ nella variabile $y$, senza segni alterni né potenze di $y$. Calcola $\lim |a_{k+1}/a_k|$ con il criterio del rapporto oppure $\lim \sqrt[k]{|a_k|}$ con quello della radice, secondo la formula {{formula:7.3}} ([Serie a termini positivi](ref:chapter/6#p4)). Il raggio in $y$ è l'inverso del limite.
+3. Torna alla variabile $x$. Da $|y|<\rho$ segue $|x-x_0|^m<\rho$, cioè $R=\rho^{1/m}$ ([Serie di potenze](ref:chapter/7#p4)).
+4. Se è richiesto l'insieme di convergenza, sostituisci i due estremi $x_0\pm R$ e studia le serie numeriche ottenute, con confronto, Leibniz o convergenza assoluta ([Serie di segno qualunque](ref:chapter/6#p5)).
+5. Se è richiesta la somma, riconduci la serie a una nota (geometrica, logaritmo, arcotangente) derivando o integrando termine a termine, che non cambia il raggio ([Serie di potenze](ref:chapter/7#p4)).
+
+**Errori tipici.**
+
+**Errori tipici.**
+
+- Applicare il rapporto direttamente ai coefficienti di una serie lacunare, dimenticando che mancano i termini intermedi, oppure ignorare l'esponente $m$ e fermarsi a $\rho$ invece di $\rho^{1/m}$.
+- Invertire il limite, cioè dare come raggio $\lim|a_{k+1}/a_k|$ invece del suo inverso.
+- Includere il fattore $(-1)^k$ o il modulo sbagliato nel rapporto: il segno non influisce sul raggio, ma sul comportamento agli estremi.
+- Dichiarare la convergenza agli estremi senza studiarli: il criterio del rapporto e quello della radice non dicono nulla quando $|x-x_0|=R$.
+- Attribuire raggio $1/2$ alla serie $\sum y^k/2^k$: il limite del rapporto dei coefficienti è $1/2$ e va invertito, quindi il raggio è $2$.
+
+**Esempi.**
+
+- Esame, Appello 2, esercizio 3: si chiede il raggio di $\sum (-1)^n \frac{n^4}{2^n}(x-1)^{4n}$. Con $y=(x-1)^4$ i coefficienti sono $a_n=(-1)^n n^4/2^n$ e $|a_{n+1}/a_n|=\frac12\left(\frac{n+1}{n}\right)^4\to\frac12$, quindi $\rho=2$. Da $|x-1|^4<2$ segue $R=2^{1/4}$, la risposta A. Le altre scelte corrispondono agli errori tipici: $2$ dimentica la radice quarta, $2^4$ la applica al contrario, $\frac12$ inverte il limite.
+
+Una domanda di tipo diverso, sulla somma di una serie di Fourier data tramite i suoi coefficienti, chiede di calcolare la norma $\|f\|_2$. Si ottiene dall'identità di Parseval, $\|f\|_2^2=\pi\sum b_n^2$ per una serie di soli seni. Nell'Appello 1, esercizio 2, si ha $b_n^2=a^2/(n(n+1))$ e la somma telescopica vale $1$, quindi $\|f\|_2=|a|\sqrt{\pi}$. Per i dettagli si veda [Come viene chiesto all'esame](ref:chapter/8#p7) nel capitolo sulle serie di Fourier.
+
+Per prepararsi conviene esercitarsi sul metodo e non su una serie particolare: i testi si assomigliano molto e cambiano soprattutto costanti, esponenti e segni. Basta allenarsi a scrivere subito la sostituzione $y=(x-x_0)^m$, a calcolare il limite senza errori di inversione e a controllare a mente che il risultato abbia il giusto ordine di grandezza. Senza calcolatrice, esercitarsi con potenze di $2$ e radici semplici fa risparmiare tempo prezioso.

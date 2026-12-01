@@ -17,7 +17,9 @@ Un composto ionico come il cloruro di sodio non contiene molecole discrete di Na
 
 ### Formazione del legame ionico e simboli di Lewis
 
-**Definizione 9.1** (legame ionico). Il legame ionico è il legame che tiene uniti ioni di carica opposta mediante forze elettrostatiche; si forma tra atomi (o gruppi di atomi) diversi, uno con forte propensione a cedere elettroni e l'altro a acquistarli. Il modello alla base è il trasferimento di uno o più elettroni da un metallo a un non metallo, in modo che il numero totale di elettroni ceduti dagli atomi metallici sia uguale al numero totale di elettroni acquistati dagli atomi non metallici.
+:::definition{id="9.1" title="legame ionico"}
+Il legame ionico è il legame che tiene uniti ioni di carica opposta mediante forze elettrostatiche; si forma tra atomi (o gruppi di atomi) diversi, uno con forte propensione a cedere elettroni e l'altro a acquistarli. Il modello alla base è il trasferimento di uno o più elettroni da un metallo a un non metallo, in modo che il numero totale di elettroni ceduti dagli atomi metallici sia uguale al numero totale di elettroni acquistati dagli atomi non metallici.
+:::
 
 Dalla posizione nella tavola periodica si deduce quale specie cede e quale acquista: i metalli (a sinistra) tendono a cedere elettroni diventando cationi, i non metalli (a destra) tendono ad acquistarli diventando anioni. Una regola pratica, approfondita nella sezione su [elettronegatività e polarità dei legami](ref:chapter/9#p4), è che quando la differenza di elettronegatività tra i due elementi supera circa 2 il legame viene generalmente classificato come ionico: l'elemento più elettronegativo si considera formalmente l'anione, l'altro il catione, e i due ioni si attraggono per legge di Coulomb formando il legame ionico.
 
@@ -35,13 +37,17 @@ Una volta formatosi, lo ione negativo ha la configurazione del gas nobile succes
 
 È importante non confondere la rappresentazione di Lewis di un legame ionico con quella di un legame covalente: in un composto ionico non si traccia alcun segmento tra gli atomi, perché non esiste un legame direzionale localizzato, ma si disegnano semplicemente catione e anione uno accanto all'altro, ciascuno con il proprio corredo di puntini. Quando lo ione è poliatomico, o quando si vuole indicare esplicitamente la carica di uno ione monoatomico, la formula di Lewis si scrive racchiudendo l'intera struttura tra parentesi quadre con la carica come esponente, una convenzione ripresa in modo sistematico nella sezione sulle [strutture di Lewis](ref:chapter/9#p3).
 
-**Errore tipico 9.1.** Disegnare un trattino di legame tra un catione e un anione, come se il legame ionico fosse un legame covalente localizzato tra due atomi: il legame ionico è non direzionale e si estende in tutte le direzioni del reticolo, per cui tra gli ioni va lasciato uno spazio, non un segmento.
+:::mistake{id="9.1"}
+Disegnare un trattino di legame tra un catione e un anione, come se il legame ionico fosse un legame covalente localizzato tra due atomi: il legame ionico è non direzionale e si estende in tutte le direzioni del reticolo, per cui tra gli ioni va lasciato uno spazio, non un segmento.
+:::
 
 ### Energia reticolare
 
 Il solo trasferimento di elettroni da un metallo a un non metallo è, di per sé, un processo che assorbe energia; i composti ionici si formano comunque perché l'unione degli ioni gassosi in un solido rilascia una quantità di energia molto maggiore. Questo contributo si chiama **energia reticolare**.
 
-**Definizione 9.2** (energia reticolare). L'energia reticolare, $\Delta H_{\text{reticolare}}$, è la variazione di entalpia che accompagna l'unione di ioni gassosi per formare un solido ionico, cioè l'energia che si libera quando ioni positivi e negativi si uniscono a formare un reticolo cristallino. Essa è una misura della stabilità del reticolo e influenza direttamente la temperatura di fusione, la durezza e la solubilità dei solidi ionici.
+:::definition{id="9.2" title="energia reticolare"}
+L'energia reticolare, $\Delta H_{\text{reticolare}}$, è la variazione di entalpia che accompagna l'unione di ioni gassosi per formare un solido ionico, cioè l'energia che si libera quando ioni positivi e negativi si uniscono a formare un reticolo cristallino. Essa è una misura della stabilità del reticolo e influenza direttamente la temperatura di fusione, la durezza e la solubilità dei solidi ionici.
+:::
 
 Applicando la legge di Coulomb, e osservando che la distanza minima tra catione e anione è la somma dei loro raggi ionici, si trova che l'energia elettrostatica (e quindi l'energia reticolare) è proporzionale al prodotto delle cariche degli ioni e inversamente proporzionale alla somma dei loro raggi:
 
@@ -70,9 +76,13 @@ Conviene infine ricordare che, pur parlando di ioni "positivi" e "negativi" come
 
 L'energia reticolare non si può misurare direttamente, perché non esiste un processo sperimentale che unisca direttamente ioni gassosi isolati in un cristallo; si ricava invece applicando la [legge di Hess](ref:formula/7.9) a un ciclo ipotetico noto come **ciclo di Born-Haber**.
 
-**Definizione 9.3** (ciclo di Born-Haber). Il ciclo di Born-Haber è l'insieme delle tappe che portano dagli elementi nel loro stato standard al composto ionico solido, tappe per le quali sono note tutte le entalpie eccetto l'energia reticolare, che risulta quindi l'unica incognita. Le tappe scelte sono ipotetiche: non sono le tappe effettive della reazione reale, ma vengono scelte perché corrispondono a processi la cui variazione di entalpia è misurabile indipendentemente.
+:::definition{id="9.3" title="ciclo di Born-Haber"}
+Il ciclo di Born-Haber è l'insieme delle tappe che portano dagli elementi nel loro stato standard al composto ionico solido, tappe per le quali sono note tutte le entalpie eccetto l'energia reticolare, che risulta quindi l'unica incognita. Le tappe scelte sono ipotetiche: non sono le tappe effettive della reazione reale, ma vengono scelte perché corrispondono a processi la cui variazione di entalpia è misurabile indipendentemente.
+:::
 
-**Errore tipico 9.2.** Interpretare il ciclo di Born-Haber come la descrizione del meccanismo fisico reale della reazione. È invece un costrutto mentale: rappresenta due cammini ideali equivalenti (uno diretto, dagli elementi al composto, e uno a stadi) che portano allo stesso stato finale; la reazione reale può procedere attraverso intermedi del tutto diversi.
+:::mistake{id="9.2"}
+Interpretare il ciclo di Born-Haber come la descrizione del meccanismo fisico reale della reazione. È invece un costrutto mentale: rappresenta due cammini ideali equivalenti (uno diretto, dagli elementi al composto, e uno a stadi) che portano allo stesso stato finale; la reazione reale può procedere attraverso intermedi del tutto diversi.
+:::
 
 Il principio su cui si basa il ciclo è la conservazione dell'energia (cioè la legge di Hess): la variazione di entalpia della reazione diretta deve essere uguale alla somma delle variazioni di entalpia di tutte le tappe del cammino alternativo:
 
@@ -80,7 +90,8 @@ Il principio su cui si basa il ciclo è la conservazione dell'energia (cioè la 
 $$\Delta H_f^{0} = \Delta H_1 + \Delta H_2 + \Delta H_3 + \Delta H_4 + \Delta H_{\text{reticolare}}$$
 :::
 
-**Esempio svolto 9.1.** Determinare l'energia reticolare di $\text{LiF}(s)$ a partire dalla sua entalpia standard di formazione.
+:::example{id="9.1"}
+Determinare l'energia reticolare di $\text{LiF}(s)$ a partire dalla sua entalpia standard di formazione.
 
 1. Dati. Si considera la reazione $\text{Li}(s) + \tfrac{1}{2}\text{F}_2(g) \to \text{LiF}(s)$, con $\Delta H_f^{0}(\text{LiF}) = -617\ \text{kJ/mol}$. Le tappe intermedie note sono:
  - $\text{Li}(s) \to \text{Li}(g)$, $\Delta H = 161\ \text{kJ}$ (sublimazione del metallo);
@@ -95,10 +106,13 @@ $$-617\ \text{kJ} = 161 + 79{,}5 + 520 - 328 + \Delta H_{\text{reticolare}}$$
 $$\Delta H_{\text{reticolare}} = -617 - (161 + 79{,}5 + 520 - 328)\ \text{kJ} = -617 - 432{,}5\ \text{kJ} = -1049{,}5\ \text{kJ} \approx -1050\ \text{kJ/mol}$$
 
 4. Verifica. Il valore ottenuto coincide con quello riportato per LiF nella discussione dell'effetto della carica ionica, e il suo valore assoluto (circa 1050 kJ/mol) è molto maggiore di ciascuna delle quattro tappe intermedie: è l'energia reticolare, e non le singole tappe di ionizzazione, a dominare il bilancio energetico complessivo e a rendere esotermica la formazione del solido ionico in queste condizioni. Per valutare la spontaneità del processo occorre considerare anche il contributo entropico, nell'energia libera di Gibbs.
+:::
 
 Lo stesso schema si applica a qualunque composto ionico binario: per la formazione di $\text{NaCl}(s)$ a partire da $\text{Na}(s)$ e $\tfrac{1}{2}\text{Cl}_2(g)$ il ciclo prevede cinque tappe (sublimazione del sodio, dissociazione del cloro molecolare, ionizzazione del sodio, affinità elettronica del cloro ed energia reticolare), la cui somma restituisce $\Delta E = 109 + 122 + 494 - 349 - 787 = -411\ \text{kJ/mol}$, in buon accordo con l'entalpia di formazione sperimentale di NaCl.
 
-**Errore tipico 9.3.** Dimenticare che l'energia di ionizzazione e, in generale, il trasferimento elettronico isolato sono processi endotermici, e concludere erroneamente che la sola formazione degli ioni liberi già energia: l'energia liberata è quasi interamente quella reticolare, cioè quella associata all'organizzazione degli ioni nel reticolo cristallino, non quella del trasferimento elettronico in sé.
+:::mistake{id="9.3"}
+Dimenticare che l'energia di ionizzazione e, in generale, il trasferimento elettronico isolato sono processi endotermici, e concludere erroneamente che la sola formazione degli ioni liberi già energia: l'energia liberata è quasi interamente quella reticolare, cioè quella associata all'organizzazione degli ioni nel reticolo cristallino, non quella del trasferimento elettronico in sé.
+:::
 
 Le proprietà macroscopiche dei composti ionici discendono direttamente da questo bilancio: poiché il legame ionico non forma molecole discrete, ma un reticolo tridimensionale in cui le forze elettrostatiche si estendono in tutte le direzioni, i solidi ionici sono duri ma fragili, hanno punti di fusione ed ebollizione elevati, sono isolanti allo stato solido ma buoni conduttori allo stato fuso o in soluzione. Si può parlare di molecole ioniche isolate solo nella fase vapore, l'unico caso in cui coppie catione-anione esistono come entità discrete.
 
@@ -114,7 +128,9 @@ Nella formula di Lewis di una molecola si distinguono due tipi di coppie: la cop
 
 ### Come si disegna una struttura di Lewis
 
-**Definizione 9.4** (struttura di Lewis). Una struttura di Lewis (o formula di Lewis) è una formula di struttura bidimensionale costituita da simboli di Lewis che rappresentano ciascun atomo e gli atomi a esso legati, le coppie di legame che li tengono uniti e le coppie solitarie che completano il guscio esterno di ciascun atomo.
+:::definition{id="9.4" title="struttura di Lewis"}
+Una struttura di Lewis (o formula di Lewis) è una formula di struttura bidimensionale costituita da simboli di Lewis che rappresentano ciascun atomo e gli atomi a esso legati, le coppie di legame che li tengono uniti e le coppie solitarie che completano il guscio esterno di ciascun atomo.
+:::
 
 La procedura standard, valida nella maggior parte dei casi, comprende i seguenti passi.
 
@@ -127,15 +143,19 @@ La procedura standard, valida nella maggior parte dei casi, comprende i seguenti
 
 Alcune regole posizionali semplificano il passo 2: l'idrogeno forma sempre un solo legame singolo e si trova quindi in posizione terminale (come gli alogeni); per l'ossigeno neutro, due legami sono la configurazione tipica, mentre un numero diverso di legami comporta una diversa carica formale; il carbonio forma quasi sempre quattro legami. Negli ossiacidi, che hanno formula generale $H_hX_nO_o$ con X non metallo o metallo di transizione ad alto numero di ossidazione, il non metallo occupa la posizione centrale ed è circondato dagli atomi di ossigeno, ai quali sono eventualmente legati gli idrogeni. Per gli ioni, la formula di Lewis si scrive racchiusa tra parentesi quadre, con la carica dello ione riportata come esponente a destra della parentesi.
 
-**Esempio svolto 9.2.** Strutture di Lewis dell'acido solforico $H_2SO_4$ e dello ione idrogenosolfato $HSO_4^-$. Per $H_2SO_4$ si contano $2 + 6 + 4\cdot 6 = 32$ elettroni di valenza; per $HSO_4^-$, $1 + 6 + 4\cdot 6 + 1 = 32$. In entrambi i casi lo zolfo è centrale e gli ossigeni sono disposti attorno a esso; gli idrogeni sono legati a due ossigeni nell'acido e a uno nell'anione. Una struttura limite con due legami $S=O$ e legami semplici con gli ossigeni dei gruppi $S-O-H$ assegna carica formale $0$ allo zolfo, agli ossigeni con doppio legame e agli ossigeni legati a H. Nell'anione, il terzo ossigeno legato solo a S ha carica formale $-1$, mentre gli altri atomi hanno carica formale $0$. Per $HSO_4^-$ si ottengono strutture di risonanza spostando i doppi legami $S=O$ tra i tre ossigeni non legati a H, senza cambiare la posizione degli atomi; la carica negativa si delocalizza su questi ossigeni. In $H_2SO_4$, invece, i due ossigeni non legati a H sono già entrambi impegnati nei due doppi legami, quindi questo spostamento non genera altre strutture limite equivalenti.
+:::example{id="9.2"}
+Strutture di Lewis dell'acido solforico $H_2SO_4$ e dello ione idrogenosolfato $HSO_4^-$. Per $H_2SO_4$ si contano $2 + 6 + 4\cdot 6 = 32$ elettroni di valenza; per $HSO_4^-$, $1 + 6 + 4\cdot 6 + 1 = 32$. In entrambi i casi lo zolfo è centrale e gli ossigeni sono disposti attorno a esso; gli idrogeni sono legati a due ossigeni nell'acido e a uno nell'anione. Una struttura limite con due legami $S=O$ e legami semplici con gli ossigeni dei gruppi $S-O-H$ assegna carica formale $0$ allo zolfo, agli ossigeni con doppio legame e agli ossigeni legati a H. Nell'anione, il terzo ossigeno legato solo a S ha carica formale $-1$, mentre gli altri atomi hanno carica formale $0$. Per $HSO_4^-$ si ottengono strutture di risonanza spostando i doppi legami $S=O$ tra i tre ossigeni non legati a H, senza cambiare la posizione degli atomi; la carica negativa si delocalizza su questi ossigeni. In $H_2SO_4$, invece, i due ossigeni non legati a H sono già entrambi impegnati nei due doppi legami, quindi questo spostamento non genera altre strutture limite equivalenti.
+:::
 
-**Esempio svolto 9.3.** Struttura di Lewis del trifluoruro di azoto $NF_3$.
+:::example{id="9.3"}
+Struttura di Lewis del trifluoruro di azoto $NF_3$.
 
 1. Dati: N ha 5 elettroni di valenza ($N = \lbrack \mathrm{He}\rbrack \,2s^2 2p^3$), F ne ha 7 ciascuno ($F=\lbrack \mathrm{He}\rbrack \,2s^2 2p^5$); non ci sono cariche ioniche.
 2. Elettroni totali: $5 + 7\cdot 3 + 0 = 26$.
 3. Strategia: N forma al massimo legami multipli raramente in questo contesto, F è sempre terminale; si pone N al centro e i tre F attorno.
 4. Calcolo: si tracciano i tre legami singoli N–F (6 elettroni impegnati), poi si completano gli ottetti di N e dei tre F con le coppie solitarie rimanenti.
 5. Verifica: la struttura ottenuta presenta 20 elettroni di non legame e 6 elettroni di legame, per un totale di 26 elettroni, in accordo con il calcolo iniziale.
+:::
 
 :::image{src="assets/385525d7-nf3-lewis.svg" alt="Struttura di Lewis di NF3 con azoto centrale legato a tre atomi di fluoro" caption="Fig. 9.3 — Struttura di Lewis del trifluoruro di azoto NF3: tre legami singoli N–F, una coppia solitaria sull'azoto e tre coppie solitarie su ciascun fluoro, per un totale di 26 elettroni."}
 :::
@@ -160,7 +180,9 @@ Quando più strutture di Lewis sono possibili, si preferisce quella (o quelle) c
 - sono più stabili le strutture con il maggior numero di legami, cioè con più atomi che completano l'ottetto;
 - a parità di cariche, è più stabile la struttura con la minore separazione spaziale tra le cariche.
 
-**Esempio svolto 9.4.** Ione solfato $SO_4^{2-}$: la struttura con quattro legami singoli S–O assegna allo zolfo una carica formale $+2$ e a ciascun ossigeno $-1$; la struttura con due doppi legami S=O e due singoli S–O assegna invece zolfo $0$, due ossigeni $0$ e due ossigeni $-1$. La seconda struttura è preferibile perché ha cariche formali più piccole, pur mantenendo la carica negativa residua sull'atomo più elettronegativo (l'ossigeno).
+:::example{id="9.4"}
+Ione solfato $SO_4^{2-}$: la struttura con quattro legami singoli S–O assegna allo zolfo una carica formale $+2$ e a ciascun ossigeno $-1$; la struttura con due doppi legami S=O e due singoli S–O assegna invece zolfo $0$, due ossigeni $0$ e due ossigeni $-1$. La seconda struttura è preferibile perché ha cariche formali più piccole, pur mantenendo la carica negativa residua sull'atomo più elettronegativo (l'ossigeno).
+:::
 
 ### Risonanza
 
@@ -172,7 +194,9 @@ Alcune regole vincolano le strutture limite ammissibili:
 - ogni struttura limite deve essere una struttura di Lewis valida, quindi l'idrogeno non può condividere più di 2 elettroni e gli elementi del secondo periodo non più di 8 (salvo le eccezioni descritte più avanti);
 - tutte le strutture limite devono avere lo stesso numero totale di elettroni e la stessa carica netta.
 
-**Esempio svolto 9.5.** Lo ione cianato $NCO^-$ ammette tre strutture limite con diversa distribuzione delle cariche formali. Una struttura va scartata perché presenta cariche formali più grandi e una carica positiva sull'ossigeno, l'atomo più elettronegativo del gruppo; delle due rimanenti, con cariche formali uguali in modulo, è da preferire quella che pone la carica $-1$ sull'ossigeno piuttosto che sull'azoto, in accordo con il criterio dell'elettronegatività.
+:::example{id="9.5"}
+Lo ione cianato $NCO^-$ ammette tre strutture limite con diversa distribuzione delle cariche formali. Una struttura va scartata perché presenta cariche formali più grandi e una carica positiva sull'ossigeno, l'atomo più elettronegativo del gruppo; delle due rimanenti, con cariche formali uguali in modulo, è da preferire quella che pone la carica $-1$ sull'ossigeno piuttosto che sull'azoto, in accordo con il criterio dell'elettronegatività.
+:::
 
 :::image{src="assets/385525d7-nco-lewis.svg" alt="Struttura di Lewis dello ione cianato con carica negativa sull'ossigeno (NCO^-)" caption="Fig. 9.4 — Una delle strutture limite dello ione cianato NCO⁻: il triplo legame N≡C e il legame singolo C–O collocano la carica negativa sull'ossigeno, l'atomo più elettronegativo, come richiesto dal criterio di preferenza."}
 :::
@@ -188,7 +212,9 @@ La regola dell'ottetto descrive correttamente la maggior parte delle molecole de
 :::image{src="assets/385525d7-sf6-lewis.svg" alt="Struttura di Lewis di SF6 con zolfo centrale legato a sei atomi di fluoro" caption="Fig. 9.5 — Struttura di Lewis dell'esafluoruro di zolfo SF6: lo zolfo centrale è circondato da 12 elettroni, sei legami singoli con altrettanti atomi di fluoro, un caso tipico di ottetto espanso."}
 :::
 
-**Errore tipico 9.4.** Applicare l'ottetto espanso a un elemento del secondo periodo (ad esempio pretendere più di 8 elettroni attorno a C, N o O): le strutture di Lewis di questi atomi non ammettono più di 8 elettroni attorno a essi.
+:::mistake{id="9.4"}
+Applicare l'ottetto espanso a un elemento del secondo periodo (ad esempio pretendere più di 8 elettroni attorno a C, N o O): le strutture di Lewis di questi atomi non ammettono più di 8 elettroni attorno a essi.
+:::
 
 ### Legame covalente dativo
 
@@ -201,7 +227,9 @@ Per l'ammonio, gli elettroni di valenza totali sono $5 + 4 - 1 = 8$: la coppia s
 
 Questo schema è generalizzato dalla teoria acido-base di Lewis, secondo cui un acido di Lewis è una specie che accetta una coppia di elettroni e una base di Lewis è una specie che la dona; il prodotto della loro reazione, che contiene il nuovo legame dativo, si chiama addotto, $A + :B \rightleftharpoons A!-!B$. Questa teoria, più generale di quella di Arrhenius già vista in [teorie acido-base e forza degli acidi](ref:chapter/13#p2), sarà ripresa quando si parlerà di complessi e di equilibri di coordinazione.
 
-**Errore tipico 9.5.** Pensare che il legame dativo sia "più debole" o "diverso" dagli altri legami covalenti della stessa molecola: la freccia nella struttura di Lewis indica solo l'origine storica della coppia di elettroni al momento della formazione del legame, non una differenza di forza o di lunghezza una volta che il legame si è formato.
+:::mistake{id="9.5"}
+Pensare che il legame dativo sia "più debole" o "diverso" dagli altri legami covalenti della stessa molecola: la freccia nella struttura di Lewis indica solo l'origine storica della coppia di elettroni al momento della formazione del legame, non una differenza di forza o di lunghezza una volta che il legame si è formato.
+:::
 
 ## p4 | Elettronegatività e polarità dei legami
 
@@ -209,7 +237,9 @@ Questo schema è generalizzato dalla teoria acido-base di Lewis, secondo cui un 
 
 Nella sezione precedente si è visto come il legame covalente nasca dalla condivisione di una o più coppie di elettroni tra due atomi. Tuttavia, quando i due atomi sono diversi, nulla garantisce che la coppia condivisa sia distribuita in modo equo tra di essi. Per quantificare questa asimmetria si introduce l'**elettronegatività**.
 
-**Definizione 9.5** (elettronegatività). L'elettronegatività $\chi$ di un atomo è la capacità relativa di un atomo *legato* ad un altro di attrarre a sé gli elettroni condivisi nel legame. È importante sottolineare che l'elettronegatività non è una proprietà dell'atomo isolato, come lo sono invece le proprietà periodiche viste in [Proprietà periodiche e reattività](ref:chapter/8#p6): essa è sempre definita in riferimento a un atomo legato a un altro atomo specifico.
+:::definition{id="9.5" title="elettronegatività"}
+L'elettronegatività $\chi$ di un atomo è la capacità relativa di un atomo *legato* ad un altro di attrarre a sé gli elettroni condivisi nel legame. È importante sottolineare che l'elettronegatività non è una proprietà dell'atomo isolato, come lo sono invece le proprietà periodiche viste in [Proprietà periodiche e reattività](ref:chapter/8#p6): essa è sempre definita in riferimento a un atomo legato a un altro atomo specifico.
+:::
 
 Linus Pauling costruì nel 1932 la scala di elettronegatività più usata a partire da dati sperimentali sulle energie di legame di molecole biatomiche: confrontò l'energia di legame sperimentale di HF con quella prevista per un legame puramente covalente a partire dalle energie di legame di $\mathrm{H_2}$ (432 kJ/mol) e di $\mathrm{F_2}$, ricavando valori relativi, sempre positivi, per ciascun elemento. Nella scala di Pauling i valori vanno da $\chi(\mathrm{Fr}) = 0{,}7$ a $\chi(\mathrm{F}) = 4{,}0$, con l'idrogeno a $\chi(\mathrm{H}) = 2{,}1$.
 
@@ -247,7 +277,8 @@ Un'altra convenzione diffusa suddivide $\Delta\chi$ in quattro fasce: legame cov
 :::image{src="assets/6640f72b-carattere-ionico-vs-delta-chi.svg" alt="Grafico del carattere ionico percentuale in funzione della differenza di elettronegatività" caption="Fig. 9.7 — Carattere ionico percentuale I% in funzione di Δχ; la curva è continua e nessun legame raggiunge il 100%"}
 :::
 
-**Esempio svolto 9.6.** *I cloruri del terzo periodo.*
+:::example{id="9.6"}
+*I cloruri del terzo periodo.*
 
 I cloruri degli elementi del terzo periodo illustrano bene l'assenza di un confine netto tra legame ionico e covalente.
 
@@ -256,16 +287,21 @@ I cloruri degli elementi del terzo periodo illustrano bene l'assenza di un confi
 3. **AlCl3**, con $\Delta\chi = 1{,}5$, ha legame covalente fortemente polare: non esiste un reticolo di cationi e anioni separati, ma strati estesi di atomi di Al e Cl legati tra loro da forti interazioni polari, mentre forze deboli tra gli strati spiegano la temperatura di fusione molto più bassa; la scarsa conducibilità elettrica allo stato fuso è coerente con la scarsità di ioni liberi.
 
 Si osservi come, al diminuire di $\Delta\chi$ lungo la serie NaCl $\to$ MgCl2 $\to$ AlCl3, le proprietà fisiche (temperatura di fusione, conducibilità) cambino con gradualità, senza un salto brusco nel punto in cui si passa, per convenzione, dalla classificazione "ionico" a quella "covalente polare".
+:::
 
-**Esempio svolto 9.7.** *Ordinamento di legami per polarità crescente.*
+:::example{id="9.7"}
+*Ordinamento di legami per polarità crescente.*
 
 Si ordinino secondo polarità crescente i legami Si–Cl, P–Cl, S–Cl, Si–Si, usando solo la posizione degli elementi nella tavola periodica.
 
 - **Dati.** Si, P, S sono nello stesso periodo, a destra crescente in elettronegatività (Si $<$ P $<$ S); Cl è a destra di tutti e quindi più elettronegativo di ciascuno.
 - **Strategia.** La polarità del legame cresce con $\Delta\chi$ tra i due atomi legati; il legame Si–Si ha $\Delta\chi = 0$ ed è il meno polare, mentre tra i legami con il cloro la polarità cresce al diminuire dell'elettronegatività dell'altro elemento, cioè andando da S a P a Si.
 - **Risultato.** L'ordine di polarità crescente è: Si–Si $<$ S–Cl $<$ P–Cl $<$ Si–Cl.
+:::
 
-**Errore tipico 9.6.** Confondere elettronegatività e affinità elettronica: la prima è una proprietà periodica riferita a un atomo *legato* ad un altro, la seconda riguarda un atomo isolato in fase gassosa che acquista un elettrone. Un secondo errore frequente è trattare le soglie di $\Delta\chi$ come confini fisici netti: la formula del carattere ionico mostra invece una transizione continua, e persino i legami classificati come "ionici" mantengono sempre una frazione di condivisione elettronica.
+:::mistake{id="9.6"}
+Confondere elettronegatività e affinità elettronica: la prima è una proprietà periodica riferita a un atomo *legato* ad un altro, la seconda riguarda un atomo isolato in fase gassosa che acquista un elettrone. Un secondo errore frequente è trattare le soglie di $\Delta\chi$ come confini fisici netti: la formula del carattere ionico mostra invece una transizione continua, e persino i legami classificati come "ionici" mantengono sempre una frazione di condivisione elettronica.
+:::
 
 L'elettronegatività interviene anche nell'assegnazione del numero di ossidazione, già introdotta in [Numero di ossidazione](ref:chapter/3#p3): assegnando convenzionalmente all'atomo più elettronegativo tutti gli elettroni condivisi e a ciascun atomo i propri elettroni non condivisi, il numero di ossidazione risulta dagli elettroni di valenza meno la somma degli elettroni così attribuiti. Per esempio, in HCl il cloro, più elettronegativo, riceve tutti gli 8 elettroni del suo intorno (i 2 di legame più i 6 non condivisi), da cui $7 - 2 - 6 = -1$; l'idrogeno, al contrario, non riceve alcun elettrone condiviso, da cui $1 - 0 - 0 = +1$. Questo criterio basato sull'elettronegatività va tenuto distinto dalla carica formale usata nella teoria della risonanza (vedi [Legame covalente e strutture di Lewis](ref:chapter/9#p3)): il numero di ossidazione non cambia tra formule di risonanza diverse di una stessa specie, perché dipende sempre dall'assegnazione totale degli elettroni di legame all'atomo più elettronegativo, che resta costante.
 
@@ -281,10 +317,13 @@ La disposizione tridimensionale dei nuclei attorno all'atomo centrale, determina
 
 ### Numero sterico e previsione della geometria
 
-**Definizione 9.6** (numero sterico). Il numero sterico $\mathrm{NS}$ dell'atomo centrale è la somma del numero di gruppi di legame (legami semplici, doppi o tripli) e del numero di coppie solitarie presenti su di esso.
+:::definition{id="9.6" title="numero sterico"}
+Il numero sterico $\mathrm{NS}$ dell'atomo centrale è la somma del numero di gruppi di legame (legami semplici, doppi o tripli) e del numero di coppie solitarie presenti su di esso.
 
 :::formula{id="9.7" label="Numero sterico"}
 $$\mathrm{NS} = n_{\text{legami}} + n_{\text{coppie solitarie}}$$
+:::
+
 :::
 
 La geometria molecolare dipende unicamente dal valore di $\mathrm{NS}$ e dalla ripartizione tra gruppi di legame ($m$, cioè $\mathrm{AX}_m$) e coppie solitarie ($n$, cioè $\mathrm{E}_n$). La procedura operativa è la seguente: si disegna la struttura di Lewis, si conta il numero $m$ di atomi $X$ legati all'atomo centrale $A$ (questo fissa $\mathrm{AX}_m$), si conta il numero $n$ di coppie solitarie rimaste su $A$ (questo fissa $\mathrm{E}_n$) e infine si individua, dalla tabella seguente, nome e angolo di legame della geometria $\mathrm{AX_mE_n}$ corrispondente.
@@ -315,12 +354,14 @@ che spiega perché l'angolo in $\mathrm{NH_3}$ ($107{,}3°$) sia già minore di 
 
 Quando una molecola ha più di un atomo centrale, come nell'etano $\mathrm{C_2H_6}$ o nell'etanolo $\mathrm{CH_3CH_2OH}$, la geometria complessiva si ottiene applicando la procedura separatamente a ciascun atomo centrale e combinando i risultati: in $\mathrm{C_2H_6}$ si ottengono due tetraedri parzialmente sovrapposti centrati sui due atomi di carbonio, mentre in $\mathrm{CH_3CH_2OH}$ i due atomi di carbonio hanno geometria tetraedrica e l'atomo di ossigeno, con due legami e due coppie solitarie, ha geometria angolare $\mathrm{AX_2E_2}$.
 
-**Esempio svolto 9.8.** Determinare geometria e angolo di legame del difluoruro di zolfo $\mathrm{SF_2}$.
+:::example{id="9.8"}
+Determinare geometria e angolo di legame del difluoruro di zolfo $\mathrm{SF_2}$.
 
 1. *Dati*: $\mathrm{S}$ ha configurazione $\lbrack \mathrm{Ne}\rbrack \,3s^2 3p^4$, quindi $6$ elettroni di valenza; ogni $\mathrm{F}$ ha configurazione $\lbrack \mathrm{He}\rbrack \,2s^2 2p^5$, quindi $7$ elettroni di valenza; la molecola è neutra.
 2. *Strategia*: si conta il totale degli elettroni di valenza, si costruisce la struttura di Lewis e da essa si legge $m$ e $n$.
 3. *Calcolo*: il totale è $6 + 7 \times 2 = 20$ elettroni. La struttura di Lewis risultante presenta $4$ elettroni di legame (due legami singoli $\mathrm{S\!-\!F}$) e $16$ elettroni di non legame, per un totale coerente di $20$ elettroni; su $\mathrm{S}$ restano quindi due coppie solitarie.
 4. *Verifica*: $m=2$ (due atomi $\mathrm{F}$ legati a $\mathrm{S}$) e $n=2$ (due coppie solitarie su $\mathrm{S}$), quindi $\mathrm{NS}=4$ e la designazione è $\mathrm{AX_2E_2}$. La geometria è **angolare**, con angolo di legame inferiore a $109{,}5°$, analogamente a $\mathrm{H_2O}$.
+:::
 
 :::image{src="assets/76556b7d-struttura-sf2-vsepr.svg" alt="Struttura di Lewis di SF2 con due legami S-F e due coppie solitarie su S" caption="Fig. 9.10 — Difluoruro di zolfo (SF2): struttura di Lewis con le due coppie solitarie sull'atomo di zolfo che determinano la geometria angolare AX2E2."}
 :::
@@ -331,10 +372,13 @@ La conoscenza della geometria è il passo necessario per decidere se una molecol
 
 In una molecola biatomica, come $\mathrm{HF}$, è sufficiente una differenza di elettronegatività tra i due atomi (vedi [Elettronegatività e polarità dei legami](ref:chapter/9#p4)) perché il legame sia covalente polare e la molecola stessa sia polare. In una molecola con più di due atomi, invece, occorre considerare sia la polarità di ciascun legame sia la geometria, cioè la disposizione spaziale dei legami: la polarità molecolare è il risultato vettoriale di tutti i momenti di legame.
 
-**Definizione 9.7** (momento di dipolo). Si definisce momento di dipolo $\mu$ il prodotto della carica parziale $q$ separata in un dipolo per la distanza $d$ tra le due cariche.
+:::definition{id="9.7" title="momento di dipolo"}
+Si definisce momento di dipolo $\mu$ il prodotto della carica parziale $q$ separata in un dipolo per la distanza $d$ tra le due cariche.
 
 :::formula{id="9.8" label="Momento di dipolo"}
 $$\mu = q \cdot d$$
+:::
+
 :::
 
 L'unità di misura è il debye (D), pari a $3{,}34 \times 10^{-30}\ \mathrm{C \cdot m}$; sperimentalmente, le molecole polari poste in un campo elettrico si orientano rivolgendo le cariche parziali verso l'elettrodo di segno opposto.
@@ -345,7 +389,9 @@ Il punto cruciale, spesso trascurato dagli studenti, è che la presenza di legam
 - In $\mathrm{H_2O}$ i due legami $\mathrm{O\!-\!H}$ sono anch'essi identici tra loro, ma la geometria è angolare $\mathrm{AX_2E_2}$: i due momenti di legame non si controbilanciano, si sommano, e la molecola ha un momento di dipolo elevato.
 - Molecole con la stessa geometria possono avere polarità molto diverse: $\mathrm{CCl_4}$ e $\mathrm{CHCl_3}$ sono entrambe tetraedriche, ma in $\mathrm{CCl_4}$ i quattro legami $\mathrm{C\!-\!Cl}$ identici ai quattro vertici del tetraedro si annullano a vicenda ($\mu=0$), mentre in $\mathrm{CHCl_3}$ la sostituzione di un $\mathrm{Cl}$ con $\mathrm{H}$ rompe la simmetria e il momento di dipolo diventa rilevante.
 
-**Errore tipico 9.7.** Concludere che una molecola è polare per il solo fatto che contiene legami covalenti polari, senza verificare se la geometria permetta ai momenti di legame di annullarsi; un secondo errore frequente è contare un legame doppio o triplo come due o tre gruppi distinti nel calcolo di $\mathrm{NS}$, invece di trattarlo come un unico gruppo direzionale.
+:::mistake{id="9.7"}
+Concludere che una molecola è polare per il solo fatto che contiene legami covalenti polari, senza verificare se la geometria permetta ai momenti di legame di annullarsi; un secondo errore frequente è contare un legame doppio o triplo come due o tre gruppi distinti nel calcolo di $\mathrm{NS}$, invece di trattarlo come un unico gruppo direzionale.
+:::
 
 ## p6 | Legame di valenza e ibridazione
 
@@ -355,13 +401,15 @@ La teoria di Lewis descrive bene la connettività delle molecole, ma non spiega 
 
 La teoria VB interpreta il legame covalente come una sovrapposizione di orbitali atomici di valenza: un legame si forma quando due orbitali, ciascuno occupato da un elettrone spaiato, si sovrappongono nello spazio in modo che gli elettroni abbiano alta probabilità di trovarsi nella regione fra i due nuclei.
 
-**Definizione 9.8** (ipotesi della teoria del legame di valenza). La teoria VB si basa sulle seguenti ipotesi:
+:::definition{id="9.8" title="ipotesi della teoria del legame di valenza"}
+La teoria VB si basa sulle seguenti ipotesi:
 
 - si considerano solo gli orbitali di valenza (i più esterni) degli atomi coinvolti;
 - ogni legame nasce dalla sovrapposizione di due orbitali di valenza, uno per ciascun atomo, che condividono una coppia di elettroni (nel legame dativo entrambi gli elettroni provengono dallo stesso atomo, come visto in [legame covalente e strutture di Lewis](ref:chapter/9#p3));
 - la regione di sovrapposizione può ospitare al massimo due elettroni, che devono avere spin opposto (principio di esclusione di Pauli);
 - a seconda della geometria della sovrapposizione si formano legami di tipo $\sigma$ o di tipo $\pi$;
 - le coppie di elettroni di legame sono localizzate fra i due atomi interessati; quando serve descrivere una delocalizzazione su più di due atomi si ricorre al concetto di risonanza.
+:::
 
 Questo modello a elettroni localizzati è complementare a quello VSEPR già visto in [geometria molecolare e teoria VSEPR](ref:chapter/9#p5): mentre la VSEPR prevede la geometria dalla repulsione delle coppie, la teoria VB costruisce la geometria osservata a partire dagli orbitali atomici reali, introducendo a tale scopo il concetto di ibridazione, trattato più avanti in questa sezione.
 
@@ -369,9 +417,13 @@ Questo modello a elettroni localizzati è complementare a quello VSEPR già vist
 
 La sovrapposizione di due orbitali può avvenire in due modi geometricamente distinti, che danno origine a due tipi di legame con proprietà molto diverse.
 
-**Definizione 9.9** (legame $\sigma$). Il legame $\sigma$ (sigma) si forma per sovrapposizione frontale, ossia lungo l'asse maggiore degli orbitali (sovrapposizione "di testa"): la densità elettronica si concentra sull'asse internucleare e la nuvola elettronica ha simmetria cilindrica, invariante per rotazione attorno a tale asse. È il legame covalente più intenso, perché la sovrapposizione frontale è la più estesa possibile.
+:::definition{id="9.9" title="legame $\sigma$"}
+Il legame $\sigma$ (sigma) si forma per sovrapposizione frontale, ossia lungo l'asse maggiore degli orbitali (sovrapposizione "di testa"): la densità elettronica si concentra sull'asse internucleare e la nuvola elettronica ha simmetria cilindrica, invariante per rotazione attorno a tale asse. È il legame covalente più intenso, perché la sovrapposizione frontale è la più estesa possibile.
+:::
 
-**Definizione 9.10** (legame $\pi$). Il legame $\pi$ (pi greco) si forma per sovrapposizione laterale, lungo l'asse minore, di orbitali p non impegnati nel legame $\sigma$: la densità elettronica si concentra in due lobi, uno sopra e uno sotto l'asse internucleare, e la funzione d'onda cambia segno per rotazione attorno a tale asse, quindi non c'è simmetria cilindrica. Essendo la sovrapposizione laterale meno estesa di quella frontale, il legame $\pi$ è più debole del legame $\sigma$.
+:::definition{id="9.10" title="legame $\pi$"}
+Il legame $\pi$ (pi greco) si forma per sovrapposizione laterale, lungo l'asse minore, di orbitali p non impegnati nel legame $\sigma$: la densità elettronica si concentra in due lobi, uno sopra e uno sotto l'asse internucleare, e la funzione d'onda cambia segno per rotazione attorno a tale asse, quindi non c'è simmetria cilindrica. Essendo la sovrapposizione laterale meno estesa di quella frontale, il legame $\pi$ è più debole del legame $\sigma$.
+:::
 
 Una conseguenza pratica, molto sfruttata in chimica organica, riguarda la rotazione: il legame $\sigma$ permette la libera rotazione delle due parti della molecola attorno all'asse di legame, perché la sovrapposizione frontale non viene alterata dalla rotazione. Il legame $\pi$, invece, richiede che i due orbitali p restino paralleli per mantenere la sovrapposizione laterale, e quindi impedisce la libera rotazione: un doppio o un triplo legame è una struttura rigida.
 
@@ -394,7 +446,9 @@ La teoria VB, nella sua forma più semplice, prevede che gli atomi usino diretta
 
 Pauling risolse il problema introducendo il concetto di **ibridazione**.
 
-**Definizione 9.11** (orbitale ibrido). L'ibridazione è la combinazione matematica delle funzioni d'onda di un certo numero di orbitali atomici di valenza (s, p, eventualmente d) di uno stesso atomo, che dà origine a un numero uguale di nuovi orbitali, detti orbitali ibridi, tutti equivalenti per forma ed energia.
+:::definition{id="9.11" title="orbitale ibrido"}
+L'ibridazione è la combinazione matematica delle funzioni d'onda di un certo numero di orbitali atomici di valenza (s, p, eventualmente d) di uno stesso atomo, che dà origine a un numero uguale di nuovi orbitali, detti orbitali ibridi, tutti equivalenti per forma ed energia.
+:::
 
 Gli orbitali ibridi hanno due proprietà fondamentali:
 
@@ -428,7 +482,8 @@ Per assegnare l'ibridazione di un atomo centrale si segue una procedura in tre p
 2. Si contano, sull’atomo centrale, il numero di legami $\sigma$ formati (un legame singolo, doppio o triplo conta sempre come un solo legame $\sigma$, più eventuali legami $\pi$) e il numero di coppie solitarie.
 3. Si sommano i legami $\sigma$ e le coppie solitarie per ottenere il numero sterico $NS$, quindi si associa l’etichetta corrispondente secondo la convenzione del modello elementare: tre legami (senza coppie solitarie) corrispondono a $sp^2$, cinque legami più una coppia solitaria (totale sei) a $sp^3d^2$, e così via.
 
-**Esempio svolto 9.9.** Si assegni l'ibridazione del carbonio in etene H2C=CH2 e in etino HC$\equiv$CH, e si discutano i legami $\sigma$ e $\pi$ presenti.
+:::example{id="9.9"}
+Si assegni l'ibridazione del carbonio in etene H2C=CH2 e in etino HC$\equiv$CH, e si discutano i legami $\sigma$ e $\pi$ presenti.
 
 *Dati.* Le molecole H2C=CH2 (etene) e HC$\equiv$CH (etino), con geometrie VSEPR note: trigonale planare per ogni carbonio dell'etene, lineare per ogni carbonio dell'etino.
 
@@ -439,8 +494,11 @@ Per assegnare l'ibridazione di un atomo centrale si segue una procedura in tre p
 Nell'etino, ciascun atomo di C è legato a un solo atomo di H e a un atomo di C con un legame triplo: i legami $\sigma$ sono due (uno C–H e uno C–C), le coppie solitarie sono zero, quindi $NS=2$ e l'ibridazione è $sp$. Ciascun atomo di C usa un orbitale $sp$ per il legame $\sigma$ C–H e l'altro orbitale $sp$ per il legame $\sigma$ C–C; restano due orbitali 2p non ibridati su ciascun atomo, perpendicolari fra loro e alla retta di ibridazione, che si sovrappongono lateralmente a due a due con quelli dell'altro carbonio, formando i due legami $\pi$ che, insieme al legame $\sigma$ C–C, costituiscono il triplo legame C$\equiv$C.
 
 *Verifica.* Il numero totale di legami contati corrisponde esattamente all'ordine di legame C–C letto dalla struttura di Lewis (due per l'etene, tre per l'etino), e la geometria dedotta dall'ibridazione ($sp^2$ trigonale planare per l'etene, $sp$ lineare per l'etino) coincide con quella prevista dalla VSEPR per ciascun carbonio.
+:::
 
-**Errore tipico 9.8.** Un errore frequente è contare un legame doppio o triplo come due o tre legami $\sigma$ nel calcolo del numero sterico: in realtà un legame multiplo contribuisce sempre con un solo legame $\sigma$ (quello lungo la congiungente i nuclei), mentre i legami $\pi$ aggiuntivi non vanno contati nel numero sterico, perché non modificano la geometria delle direzioni di legame attorno all'atomo centrale, ma solo la rigidità e la forza del legame. Un secondo errore comune è assegnare l’etichetta $sp^3d$ a un atomo del secondo periodo, per esempio ipotizzandola per l’azoto: gli elementi del secondo periodo non hanno orbitali d di valenza energeticamente accessibili, quindi non possono espandere l’ottetto né partecipare a un’ibridazione con orbitali d, coerentemente con quanto visto per le eccezioni all’ottetto in [legame covalente e strutture di Lewis](ref:chapter/9#p3).
+:::mistake{id="9.8"}
+Un errore frequente è contare un legame doppio o triplo come due o tre legami $\sigma$ nel calcolo del numero sterico: in realtà un legame multiplo contribuisce sempre con un solo legame $\sigma$ (quello lungo la congiungente i nuclei), mentre i legami $\pi$ aggiuntivi non vanno contati nel numero sterico, perché non modificano la geometria delle direzioni di legame attorno all'atomo centrale, ma solo la rigidità e la forza del legame. Un secondo errore comune è assegnare l’etichetta $sp^3d$ a un atomo del secondo periodo, per esempio ipotizzandola per l’azoto: gli elementi del secondo periodo non hanno orbitali d di valenza energeticamente accessibili, quindi non possono espandere l’ottetto né partecipare a un’ibridazione con orbitali d, coerentemente con quanto visto per le eccezioni all’ottetto in [legame covalente e strutture di Lewis](ref:chapter/9#p3).
+:::
 
 La teoria del legame di valenza, pur fornendo un quadro intuitivo ed efficace per prevedere geometrie e distinguere legami $\sigma$ e $\pi$, non fornisce le energie di legame e ha difficoltà a spiegare le proprietà magnetiche di molecole semplici, come il paramagnetismo sperimentale di O2: questi limiti motivano l'introduzione della teoria degli orbitali molecolari nella sezione successiva.
 
@@ -450,7 +508,9 @@ La teoria del legame di valenza, pur fornendo un quadro intuitivo ed efficace pe
 
 Le strutture di Lewis e la teoria del legame di valenza, presentate nelle sezioni su [legame covalente](ref:chapter/9#p3) e su [legame di valenza e ibridazione](ref:chapter/9#p6), descrivono il legame come sovrapposizione localizzata tra orbitali atomici di valenza di due atomi. Questo modello è intuitivo e funziona bene per prevedere geometrie e formule, ma non spiega adeguatamente le proprietà magnetiche o spettrali delle molecole e sottovaluta l'importanza della delocalizzazione elettronica.
 
-**Definizione 9.12** (teoria degli orbitali molecolari). La teoria degli orbitali molecolari (teoria MO, *Molecular Orbitals*) è una teoria quantomeccanica del legame covalente che considera la molecola come un'unica entità, un insieme di nuclei ed elettroni che interagiscono reciprocamente, piuttosto che come una somma di atomi legati a coppie. Secondo questa teoria al legame non concorrono solo gli elettroni di valenza, ma in generale tutti gli elettroni degli atomi costituenti la molecola: questi non appartengono più ai singoli atomi, ma vengono ridistribuiti sull'intera struttura in nuovi livelli energetici, chiamati orbitali molecolari.
+:::definition{id="9.12" title="teoria degli orbitali molecolari"}
+La teoria degli orbitali molecolari (teoria MO, *Molecular Orbitals*) è una teoria quantomeccanica del legame covalente che considera la molecola come un'unica entità, un insieme di nuclei ed elettroni che interagiscono reciprocamente, piuttosto che come una somma di atomi legati a coppie. Secondo questa teoria al legame non concorrono solo gli elettroni di valenza, ma in generale tutti gli elettroni degli atomi costituenti la molecola: questi non appartengono più ai singoli atomi, ma vengono ridistribuiti sull'intera struttura in nuovi livelli energetici, chiamati orbitali molecolari.
+:::
 
 La differenza chiave rispetto agli orbitali atomici (AO) è la seguente: gli orbitali atomici sono monocentrici, cioè la funzione d'onda dell'elettrone è riferita a un singolo nucleo, mentre gli orbitali molecolari (MO) sono policentrici, con superfici limite che si estendono su tutti i nuclei della molecola. Ogni elettrone, quindi, risente dell'attrazione di tutti i nuclei e contribuisce a tenere unita l'intera molecola. Il vantaggio pratico di questo approccio è che permette di prevedere correttamente il paramagnetismo dell'ossigeno O$_2$, un fenomeno che la teoria di Lewis e la teoria VB non spiegano perché descrivono l'O$_2$ con tutti gli elettroni appaiati.
 
@@ -475,20 +535,25 @@ Il riempimento degli orbitali molecolari segue le stesse regole viste per gli at
 
 ### Ordine di legame e previsione della stabilità
 
-**Definizione 9.13** (ordine di legame nella teoria MO). L'ordine di legame $OL$ è la metà della differenza tra il numero di elettroni negli orbitali molecolari di legame ($n_e$) e il numero di elettroni negli orbitali molecolari di antilegame ($n_e^{*}$); gli elettroni negli eventuali orbitali di non legame non contribuiscono.
+:::definition{id="9.13" title="ordine di legame nella teoria MO"}
+L'ordine di legame $OL$ è la metà della differenza tra il numero di elettroni negli orbitali molecolari di legame ($n_e$) e il numero di elettroni negli orbitali molecolari di antilegame ($n_e^{*}$); gli elettroni negli eventuali orbitali di non legame non contribuiscono.
 
 :::formula{id="9.10" label="Ordine di legame nella teoria MO"}
 $$OL = \frac{1}{2}\left(n_e - n_e^{*}\right)$$
 :::
 
+:::
+
 Valori di $OL$ positivi indicano che la molecola è più stabile degli atomi separati; in generale, più alto è $OL$, più forte è il legame, maggiore è l'energia di legame e minore la distanza internucleare. Anche un ordine di legame frazionario, purché positivo, può corrispondere a una specie effettivamente osservata, come nel caso dello ione He$_2^+$ discusso di seguito; se invece $OL = 0$, l'effetto stabilizzante degli elettroni di legame è esattamente annullato da quello degli elettroni di antilegame e il modello non prevede alcun legame covalente.
 
-**Esempio svolto 9.10** (He$_2$ e He$_2^+$). Si vuole stabilire se può esistere la molecola He$_2$.
+:::example{id="9.10" title="He$_2$ e He$_2^+$"}
+Si vuole stabilire se può esistere la molecola He$_2$.
 
 1. Dati: ogni atomo di He ha 2 elettroni in $1s$, quindi la molecola ipotetica ha 4 elettroni molecolari da distribuire negli orbitali ottenuti dalla combinazione dei due $1s$, cioè $\sigma_{1s}$ e $\sigma_{1s}^{*}$.
 2. Strategia: riempire gli orbitali in ordine di energia crescente seguendo Aufbau e Pauli, poi calcolare $OL$ con {{formula:9.10}}.
 3. Calcolo: 2 elettroni occupano $\sigma_{1s}$ (legame) e gli altri 2 occupano $\sigma_{1s}^{*}$ (antilegame), quindi $OL = \frac{1}{2}(2-2) = 0$.
 4. Verifica e conclusione: $OL = 0$ significa che tra i due atomi di He non si forma un legame covalente, in accordo con l'osservazione sperimentale che He$_2$ non esiste come molecola in condizioni ordinarie. Lo ione He$_2^+$, invece, ha un elettrone in meno nell'orbitale di antilegame, quindi $OL = \frac{1}{2}(2-1) = 0,5$: essendo $OL>0$, lo ione è effettivamente osservato sperimentalmente, a conferma della capacità predittiva della teoria MO.
+:::
 
 ### Diagrammi MO per le molecole biatomiche omonucleari del secondo periodo
 
@@ -511,7 +576,8 @@ Questa distinzione non è un dettaglio accessorio: applicando i due ordinamenti 
 
 L'occupazione degli orbitali molecolari è correlata direttamente con le proprietà magnetiche della molecola: i concetti di paramagnetismo e diamagnetismo, già incontrati per gli atomi isolati nella sezione sulla [configurazione elettronica](ref:chapter/8#p5), valgono anche per le molecole, in base alla presenza di elettroni spaiati o appaiati negli orbitali molecolari. Una specie con uno o più elettroni spaiati è **paramagnetica** ed è debolmente attratta da un campo magnetico esterno; una specie con tutti gli elettroni appaiati è **diamagnetica** e non è attratta da un campo magnetico.
 
-**Esempio svolto 9.11** (ordine di legame e magnetismo di O$_2$). Si vuole determinare la configurazione MO, l'ordine di legame e il comportamento magnetico della molecola di ossigeno.
+:::example{id="9.11" title="ordine di legame e magnetismo di O$_2$"}
+Si vuole determinare la configurazione MO, l'ordine di legame e il comportamento magnetico della molecola di ossigeno.
 
 1. Dati: O ha 6 elettroni di valenza ($2s^2 2p^4$); la molecola O$_2$ ha quindi 12 elettroni di valenza da distribuire. Trattandosi di un elemento pesante del secondo periodo, si usa l'ordinamento senza mescolamento: $\sigma_{2s} < \sigma_{2s}^{*} < \sigma_{2p} < \pi_{2p} < \pi_{2p}^{*} < \sigma_{2p}^{*}$.
 2. Strategia: riempire gli orbitali in ordine di energia crescente (Aufbau), applicando Pauli (massimo 2 elettroni per orbitale, spin opposti) e Hund (massima molteplicità nei $\pi_{2p}^{*}$ degeneri).
@@ -521,11 +587,14 @@ $$OL = \frac{1}{2}\big[(2+2+4) - (2+2)\big] = \frac{8-4}{2} = 2$$
 
 Il risultato è coerente con il doppio legame O=O previsto anche dalla struttura di Lewis.
 4. Verifica e conclusione: i 2 elettroni spaiati nei $\pi_{2p}^{*}$ rendono O$_2$ paramagnetico, in accordo con l'osservazione sperimentale e in contrasto con la previsione (errata) di diamagnetismo data dalla struttura di Lewis, che mostra tutti gli elettroni appaiati in due doppietti di legame.
+:::
 
 :::image{src="assets/ed866874-mo-diagramma-o2.svg" alt="Diagramma a colonna singola con i livelli σ2s, σ2s*, σ2p, π2p, π2p*, σ2p* in ordine di energia crescente; tutti pieni tranne σ2p* vuoto, con π2p* che mostra un elettrone spaiato in ciascuna delle due caselle degeneri" caption="Fig. 9.14 — Diagramma MO di O2 con l'ordinamento tipico degli elementi pesanti del secondo periodo: σ2s < σ2s* < σ2p < π2p < π2p* < σ2p*. I due elettroni spaiati in π2p* (regola di Hund) rendono O2 paramagnetico, con ordine di legame OL = 2."}
 :::
 
-**Errore tipico 9.9.** Molti studenti usano sempre l'ordinamento $\sigma_{2p} < \pi_{2p}$ anche per B$_2$, C$_2$ e N$_2$, dimenticando l'inversione dovuta al mescolamento $2s$-$2p$; questo porta a configurazioni e previsioni di magnetismo sbagliate per queste tre molecole. Conviene ricordare la regola pratica: l'inversione si applica agli elementi più leggeri del secondo periodo (B, C, N), non a quelli più pesanti (O, F, Ne).
+:::mistake{id="9.9"}
+Molti studenti usano sempre l'ordinamento $\sigma_{2p} < \pi_{2p}$ anche per B$_2$, C$_2$ e N$_2$, dimenticando l'inversione dovuta al mescolamento $2s$-$2p$; questo porta a configurazioni e previsioni di magnetismo sbagliate per queste tre molecole. Conviene ricordare la regola pratica: l'inversione si applica agli elementi più leggeri del secondo periodo (B, C, N), non a quelli più pesanti (O, F, Ne).
+:::
 
 ### Molecole biatomiche eteronucleari
 
@@ -541,7 +610,9 @@ Nel legame covalente una coppia di elettroni è condivisa tra due atomi definiti
 
 Gli atomi metallici hanno raggio relativamente grande, pochi elettroni di valenza efficacemente schermati dai livelli interni pieni, bassa energia di ionizzazione e affinità elettronica piccola o positiva. Queste caratteristiche fanno sì che, in un campione macroscopico di metallo, tutti gli atomi mettano in comune i propri elettroni di valenza in un unico «mare di elettroni» uniformemente distribuito, che fluisce tra e attorno agli ioni positivi e li attrae, tenendoli uniti.
 
-**Definizione 9.14** (legame metallico, modello del mare di elettroni). Gli ioni metallici (nuclei più elettroni interni) occupano posizioni reticolari ordinate, immersi in una nube di elettroni di valenza delocalizzati su tutto il campione; il legame nasce dall'attrazione reciproca tra i cationi reticolari e questa nube, detta anche gas di Fermi. A differenza del solido ionico, dove ogni ione è trattenuto rigidamente nella sua posizione dalla carica puntuale dei vicini, qui gli ioni non sono vincolati con la stessa rigidità; a differenza del legame covalente, nessuna coppia particolare di atomi condivide una coppia di elettroni localizzata, perché gli elettroni di valenza sono condivisi simultaneamente da tutti gli atomi del campione. A parità di struttura reticolare, un numero maggiore di elettroni delocalizzati per atomo produce un legame più forte.
+:::definition{id="9.14" title="legame metallico, modello del mare di elettroni"}
+Gli ioni metallici (nuclei più elettroni interni) occupano posizioni reticolari ordinate, immersi in una nube di elettroni di valenza delocalizzati su tutto il campione; il legame nasce dall'attrazione reciproca tra i cationi reticolari e questa nube, detta anche gas di Fermi. A differenza del solido ionico, dove ogni ione è trattenuto rigidamente nella sua posizione dalla carica puntuale dei vicini, qui gli ioni non sono vincolati con la stessa rigidità; a differenza del legame covalente, nessuna coppia particolare di atomi condivide una coppia di elettroni localizzata, perché gli elettroni di valenza sono condivisi simultaneamente da tutti gli atomi del campione. A parità di struttura reticolare, un numero maggiore di elettroni delocalizzati per atomo produce un legame più forte.
+:::
 
 Questo modello, benché qualitativo, è già sufficiente a motivare le principali proprietà macroscopiche dei metalli, mentre la teoria delle bande (trattata più avanti) ne fornisce una descrizione quantomeccanica più precisa.
 
@@ -561,7 +632,9 @@ Il modello del mare di elettroni spiega ciascuna di queste osservazioni.
 :::image{src="assets/45f5f4d6-gruppo1-gruppo2-fusione.svg" alt="Tavola periodica con il gruppo 1 e il gruppo 2 evidenziati con colori diversi" caption="Fig. 9.16 — I metalli del gruppo 2 (due elettroni di valenza delocalizzati) formano legami metallici più forti di quelli del gruppo 1 (un solo elettrone di valenza) e hanno quindi temperature di fusione più alte."}
 :::
 
-**Errore tipico 9.10.** Confondere il mare di elettroni con un semplice gas di elettroni liberi come nel vuoto: gli elettroni delocalizzati restano comunque trattenuti dall'attrazione elettrostatica dei cationi reticolari, ed è proprio questa attrazione, non la sola libertà di movimento, a costituire il legame.
+:::mistake{id="9.10"}
+Confondere il mare di elettroni con un semplice gas di elettroni liberi come nel vuoto: gli elettroni delocalizzati restano comunque trattenuti dall'attrazione elettrostatica dei cationi reticolari, ed è proprio questa attrazione, non la sola libertà di movimento, a costituire il legame.
+:::
 
 ### La teoria delle bande
 
@@ -569,7 +642,9 @@ Il modello del mare di elettroni è intuitivo ma qualitativo. La meccanica quant
 
 L'idea è un'estensione della teoria degli orbitali molecolari, trattata per molecole biatomiche nella sezione su [Orbitali molecolari](ref:chapter/9#p7). Quando due atomi si legano, i loro orbitali atomici di valenza si combinano in due orbitali molecolari, uno di legame e uno di antilegame. Quando invece si combinano $N$ atomi identici, con $N$ grandissimo come il numero di Avogadro in una mole di metallo, si formano $N$ orbitali molecolari delocalizzati su tutto il campione, con livelli energetici sempre più vicini tra loro. Applicando l'equazione di Schrödinger a un numero molto grande di atomi (approssimazione del legame forte) si ottiene quindi, per ogni tipo di orbitale atomico di partenza, una successione di livelli così numerosa e ravvicinata da costituire un continuo di energie, detto banda di energia.
 
-**Definizione 9.15** (banda di valenza e banda di conduzione). Nella struttura a bande di un solido, gli orbitali molecolari di energia più bassa, occupati dagli elettroni di valenza, formano la banda di valenza; gli orbitali molecolari vuoti a energia maggiore formano la banda di conduzione.
+:::definition{id="9.15" title="banda di valenza e banda di conduzione"}
+Nella struttura a bande di un solido, gli orbitali molecolari di energia più bassa, occupati dagli elettroni di valenza, formano la banda di valenza; gli orbitali molecolari vuoti a energia maggiore formano la banda di conduzione.
+:::
 
 Gli elettroni nel solido si distribuiscono seguendo la statistica di Fermi-Dirac: allo stato fondamentale, a $T = 0\ \text{K}$, essi occupano, a partire da un'energia di riferimento convenzionale, i livelli energetici più bassi disponibili. Nei metalli, l'energia di Fermi, $E_F$, coincide con l'energia limite degli stati occupati a $0\ \text{K}$; nei materiali con un gap, invece, il livello di Fermi, inteso come limite del potenziale chimico, può trovarsi nell'intervallo proibito, sopra il più alto stato occupato della banda di valenza. La posizione rispetto alle bande contribuisce a determinare le proprietà conduttive del materiale.
 
@@ -593,39 +668,6 @@ In sintesi, lo stesso criterio, l'ampiezza del band gap tra banda di valenza e b
 - Semiconduttori: gap relativamente piccolo rispetto a quello degli isolanti, conducibilità che aumenta con la temperatura e che può essere modulata tramite drogaggio.
 - Isolanti: gap ampio, alcuni eV, conducibilità trascurabile a qualunque temperatura ragionevole.
 
-**Errore tipico 9.11.** Ritenere che nei metalli la conducibilità aumenti con la temperatura, per analogia con i semiconduttori: nei metalli vale il contrario, perché l'aumento delle vibrazioni reticolari ostacola il moto degli elettroni già liberi di muoversi, mentre nei semiconduttori la temperatura serve proprio a fornire agli elettroni l'energia necessaria per superare il band gap.
-
-## p9 | Come viene chiesto all'esame
-
-Nelle sessioni d'esame analizzate, questo capitolo compare in **1 sessione su 4**. L'unico esercizio che lo riguarda chiede di assegnare l'ibridazione agli atomi di una molecola organica, dopo aver scritto la sua formula di struttura.
-
-Con un solo caso a disposizione non si può parlare di tipi ricorrenti, quindi qui non ci sono sottosezioni per tipo di esercizio. Descrivo soltanto ciò che quella domanda mostra.
-
-### Che cosa è stato chiesto
-
-La domanda è il punto D2 dell'esercizio 2 del Tema d'esame 3. L'esercizio ha due parti:
-
-- La prima è un calcolo di proprietà colligative: la quantità di glicerolo che, sciolta in una data massa d'acqua, produce un certo innalzamento ebullioscopico. Appartiene a un altro capitolo, quello su [Proprietà colligative](ref:chapter/11#p4).
-- La seconda, D2, riguarda questo capitolo. Chiede di scrivere la formula di semistruttura del glicerolo (1,2,3-propantriolo), di indicare l'ibridazione degli atomi di C e di dire a quale classe di composti organici appartiene.
-
-La domanda sul legame è quindi breve, qualitativa e senza calcoli. Chi la affronta deve saper collegare la formula del composto alla sua geometria e ai gruppi funzionali. Per questo si presenta come completamento di un esercizio numerico di un altro argomento.
-
-### Metodo per assegnare l'ibridazione
-
-1. Ricava dal nome la catena di atomi di carbonio e la posizione dei sostituenti. In "1,2,3-propantriolo" la radice *propan-* indica tre atomi di C in catena e il suffisso *-triolo* tre gruppi $-\text{OH}$, uno per carbonio. Scrivi la semistruttura: $\text{HOCH}_2\text{–CH(OH)–CH}_2\text{OH}$.
-2. Per ogni atomo di C conta i legami $\sigma$ e le coppie solitarie, cioè il numero sterico, come spiegato in [Geometria molecolare e teoria VSEPR](ref:chapter/9#p5). Qui ogni C ha quattro legami $\sigma$ (con C, H e O) e nessuna coppia solitaria, quindi il numero sterico è 4.
-3. Applica la corrispondenza fra numero sterico e ibridazione, descritta in [Legame di valenza e ibridazione](ref:chapter/9#p6). Il numero sterico 4 corrisponde a $sp^3$, con geometria tetraedrica. Tutti e tre gli atomi di C del glicerolo sono $sp^3$, perché non ci sono legami multipli.
-4. Riconosci il gruppo funzionale per classificare il composto, seguendo [Gruppi funzionali](ref:chapter/17#p5). Il gruppo $-\text{OH}$ legato a un carbonio saturo è tipico degli alcoli. Con tre gruppi $-\text{OH}$, il glicerolo è un poliolo (un trialcol).
-
-### Errori da evitare
-
-- Contare i legami $\pi$ nel numero sterico. Nel glicerolo non ce ne sono, ma lo stesso errore su un doppio o triplo legame porta a una ibridazione sbagliata.
-- Scrivere la semistruttura dimenticando che il carbonio centrale porta un solo $-\text{H}$: i carboni terminali sono $\text{CH}_2$, quello centrale è $\text{CH}$.
-- Fermarsi alla geometria senza rispondere alla parte sulla classe di composti: la domanda ha tre richieste (formula, ibridazione, classe), e ognuna conta.
-- Non scrivere nulla sull'ossigeno solo perché non richiesto. In una verifica personale conviene controllare che anche O sia coerente: due legami $\sigma$ e due coppie solitarie danno numero sterico 4, quindi ibridazione $sp^3$ e geometria angolare, come nell'acqua.
-
-### Dove si colloca nell'esame
-
-L'esame scritto dura 70 minuti e comprende esercizi e domande teoriche, con un massimo di 22 punti. Una domanda come D2 è del secondo tipo: breve, ma si risolve solo con i concetti di questo capitolo, senza materiale didattico. Per prepararsi conviene saper passare con sicurezza dalla formula alla struttura di Lewis ([Legame covalente e strutture di Lewis](ref:chapter/9#p3)), poi al numero sterico e all'ibridazione.
-
-Poiché i dati coprono una sola sessione, non possiamo dire quali altri argomenti del capitolo siano richiesti in altre sessioni. Una buona preparazione resta l'intero capitolo.
+:::mistake{id="9.11"}
+Ritenere che nei metalli la conducibilità aumenti con la temperatura, per analogia con i semiconduttori: nei metalli vale il contrario, perché l'aumento delle vibrazioni reticolari ostacola il moto degli elettroni già liberi di muoversi, mentre nei semiconduttori la temperatura serve proprio a fornire agli elettroni l'energia necessaria per superare il band gap.
+:::

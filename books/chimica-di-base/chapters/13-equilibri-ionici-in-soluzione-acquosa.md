@@ -17,7 +17,9 @@ Le reazioni di neutralizzazione sono già state introdotte, dal punto di vista s
 
 ### La teoria di Arrhenius
 
-**Definizione 13.1** (acido e base di Arrhenius). Un **acido** è una sostanza che contiene H nella sua formula e si dissocia in acqua producendo ioni $H_3O^+_{(aq)}$; una **base** è una sostanza che contiene OH nella sua formula e si dissocia in acqua producendo ioni $OH^-_{(aq)}$.
+:::definition{id="13.1" title="acido e base di Arrhenius"}
+Un **acido** è una sostanza che contiene H nella sua formula e si dissocia in acqua producendo ioni $H_3O^+_{(aq)}$; una **base** è una sostanza che contiene OH nella sua formula e si dissocia in acqua producendo ioni $OH^-_{(aq)}$.
+:::
 
 Si noti un'asimmetria importante: le basi di Arrhenius sono composti ionici che semplicemente si dissociano quando entrano in acqua, mentre gli acidi di Arrhenius sono composti covalenti che devono reagire con l'acqua per liberare il protone sotto forma di ione idronio; per questo, a rigore, si dovrebbe parlare di "dissociazione" per le basi e di "ionizzazione" per gli acidi, anche se nell'uso corrente il termine "dissociazione" viene impiegato per entrambi. Quando un acido e una base di Arrhenius reagiscono, lo ione $H_3O^+$ proveniente dall'acido e lo ione $OH^-$ proveniente dalla base si combinano per dare acqua: è questa la reazione di neutralizzazione.
 
@@ -25,7 +27,9 @@ La teoria di Arrhenius, storicamente la prima, ha però un limite evidente: non 
 
 ### La teoria di Brønsted-Lowry
 
-**Definizione 13.2** (acido e base di Brønsted-Lowry). Un **acido** è qualsiasi specie in grado di donare un protone $H^+$; una **base** è qualsiasi specie in grado di accettare un protone $H^+$ ceduto da un acido. Spesso la base dispone di una coppia solitaria di elettroni con cui formare il nuovo legame con il protone, ma questo non è un requisito assoluto: alcune basi possono accettare il protone anche utilizzando gli elettroni di un legame $\pi$.
+:::definition{id="13.2" title="acido e base di Brønsted-Lowry"}
+Un **acido** è qualsiasi specie in grado di donare un protone $H^+$; una **base** è qualsiasi specie in grado di accettare un protone $H^+$ ceduto da un acido. Spesso la base dispone di una coppia solitaria di elettroni con cui formare il nuovo legame con il protone, ma questo non è un requisito assoluto: alcune basi possono accettare il protone anche utilizzando gli elettroni di un legame $\pi$.
+:::
 
 Questa definizione svincola il comportamento acido-base dalla presenza obbligatoria di H o di OH nella formula: ogni acido di Arrhenius è anche un acido di Brønsted-Lowry, ma esistono basi di Brønsted-Lowry (come NH$_3$, $CO_3^{2-}$, $F^-$) che non sono basi di Arrhenius, pur essendo OH$^-$ sempre una base di Brønsted-Lowry oltre che di Arrhenius. Una reazione acido-base, in questa teoria, richiede sempre la copresenza di una specie che doni il protone e di una che lo accetti, e questo può avvenire in fase gassosa, in soluzione acquosa, in solventi non acquosi o in miscele eterogenee, non solo in acqua.
 
@@ -45,7 +49,9 @@ $$
 
 dove Acido$_1$ e Base$_1$ costituiscono una **coppia coniugata**: ogni acido ha una base coniugata e ogni base ha un acido coniugato. Le regole di struttura sono fisse: la base coniugata di un acido ha un H in meno e una carica negativa in più rispetto all'acido (per esempio Cl$^-$ è la base coniugata di HCl), mentre l'acido coniugato di una base ha un H in più e una carica negativa in meno rispetto alla base (per esempio $NH_4^+$ è l'acido coniugato di $NH_3$). Acidi e basi, in questa visione, possono essere specie neutre, cationi o anioni, e la stessa specie può comportarsi da acido o da base secondo il partner di reazione.
 
-**Errore tipico 13.1.** Confondere coppia coniugata con coppia di reagenti opposti: in Acido$_1$ + Base$_2 \rightleftharpoons$ Base$_1$ + Acido$_2$, Acido$_1$ e Base$_1$ sono coniugati tra loro (stessa "ossatura" molecolare, differiscono per un protone), non Acido$_1$ e Base$_2$ che sono invece le due specie di partenza.
+:::mistake{id="13.1"}
+Confondere coppia coniugata con coppia di reagenti opposti: in Acido$_1$ + Base$_2 \rightleftharpoons$ Base$_1$ + Acido$_2$, Acido$_1$ e Base$_1$ sono coniugati tra loro (stessa "ossatura" molecolare, differiscono per un protone), non Acido$_1$ e Base$_2$ che sono invece le due specie di partenza.
+:::
 
 **Direzione della reazione e forza relativa.** La direzione netta di una reazione acido-base dipende dalle forze relative degli acidi e delle basi coinvolti: la reazione procede prevalentemente nel verso in cui un acido più forte e una base più forte formano un acido più debole e una base più debole. Vale inoltre la regola generale che un acido più debole ha una base coniugata più forte, e viceversa. Per esempio, nella reazione
 
@@ -63,7 +69,9 @@ HNO$_3$ è un acido più forte di $H_3O^+$ e $H_2O$ una base più forte di $NO_3
 
 ### La teoria di Lewis
 
-**Definizione 13.3** (acido e base di Lewis). Un **acido di Lewis** è una specie che accetta una coppia di elettroni; una **base di Lewis** è una specie che dona una coppia di elettroni.
+:::definition{id="13.3" title="acido e base di Lewis"}
+Un **acido di Lewis** è una specie che accetta una coppia di elettroni; una **base di Lewis** è una specie che dona una coppia di elettroni.
+:::
 
 Questa è la definizione più generale delle tre: non richiede né la presenza di H nella formula né il trasferimento di un protone, ma solo la formazione di un nuovo legame covalente dativo tra chi dona e chi accetta la coppia elettronica. Il prodotto di una reazione acido-base di Lewis si chiama **addotto**: una singola specie che contiene il nuovo legame,
 
@@ -108,12 +116,14 @@ Una regola pratica utile per riconoscere a vista un ossiacido forte è che il nu
 
 **Stabilità della base coniugata.** Un criterio equivalente, applicabile a entrambe le famiglie, è valutare la stabilità della base coniugata che si forma: più la base coniugata è stabile, più l'acido di partenza è forte. Per esempio, HI è un acido forte perché I$^-$ è un anione molto stabile, in quanto delocalizza la carica negativa su un volume molto grande; al contrario HF è un acido debole perché F$^-$ è un anione piccolo e poco stabile, con forte repulsione tra le coppie di elettroni liberi concentrate in un volume ridotto, oltre all'effetto dei legami a idrogeno che trattengono il protone. Per gli ossiacidi, la stabilità della base coniugata è anche collegata alla risonanza: HClO$_4$ è più forte di HClO perché l'anione $ClO_4^-$, con la carica negativa delocalizzata su quattro atomi di ossigeno equivalenti per risonanza, è più stabile dell'anione $ClO^-$.
 
-**Esempio svolto 13.1.** Si confronti la forza relativa di HBr e H$_2$Se.
+:::example{id="13.1"}
+Si confronti la forza relativa di HBr e H$_2$Se.
 
 1. *Dati*: entrambi sono idracidi; Br appartiene al gruppo 17, Se al gruppo 16, entrambi nel quarto periodo della tavola periodica.
 2. *Strategia*: trattandosi di due idracidi di elementi diversi dello stesso periodo, si applica il criterio dell'elettronegatività lungo un periodo.
 3. *Calcolo*: Br è più elettronegativo di Se (l'elettronegatività cresce lungo il periodo, come visto nella sezione su [elettronegatività e polarità dei legami](ref:chapter/9#p4)); quindi nel legame H–Br la densità elettronica è attratta più efficacemente verso Br che nel legame H–Se verso Se, il legame H–Br è più polare e il protone viene ceduto più facilmente.
 4. *Verifica*: la conclusione HBr più forte di H$_2$Se è coerente con la tendenza periodica generale della forza degli idracidi lungo un periodo.
+:::
 
 Gli studenti tendono a confondere i due criteri periodici: lungo un periodo conta l'elettronegatività (legame più polare), lungo un gruppo conta la lunghezza/debolezza del legame (dimensione dell'atomo). Applicare il criterio sbagliato porta a previsioni invertite, per esempio concludendo erroneamente che HF sia più forte di HI.
 
@@ -155,8 +165,7 @@ In base al pH si classificano le soluzioni come acide se $\mathrm{pH} < 7$, basi
 $$\mathrm{pK_w} = \mathrm{pH} + \mathrm{pOH} = 14,00 \quad \text{(a 25 °C)}$$
 :::
 
-**Esempio svolto 13.2** (dal pH al pOH e alla concentrazione di ioni idronio).
-
+:::example{id="13.2" title="dal pH al pOH e alla concentrazione di ioni idronio"}
 Una soluzione di idrossido di sodio ha pH = 9,52. Calcolare il pOH e la molarità degli ioni idronio.
 
 Dati: $\mathrm{pH} = 9,52$.
@@ -170,8 +179,11 @@ $$\mathrm{pOH} = 14,00 - \mathrm{pH} = 14,00 - 9,52 = 4,48$$
 $$\lbrack H_3O^+\rbrack  = 10^{-9,52} = 3,0 \times 10^{-10}\ \text{M}$$
 
 Verifica: la soluzione è basica (pH > 7) e $\lbrack H_3O^+\rbrack  \cdot \lbrack OH^-\rbrack  \approx 1,0 \times 10^{-14}$, coerente con $K_w$.
+:::
 
-**Errore tipico 13.2**. Scrivere $\mathrm{pH} = -\log[H_3O^+]$ usando direttamente la molarità anche in soluzioni molto concentrate o con forza ionica elevata porta a risultati errati, perché a rigore la definizione andrebbe scritta in termini di attività ioniche e non di concentrazioni: in soluzioni molto cariche di ioni, parte di essi resta schermata dal solvente e non partecipa pienamente all'equilibrio. Nel corso si continua comunque a usare le molarità, come approssimazione valida per soluzioni diluite. Un secondo errore riguarda le soluzioni estremamente diluite di acido o base forte, a concentrazione $\le 10^{-7}$ M: qui il contributo dell'autoionizzazione dell'acqua non è più trascurabile rispetto a quello dell'acido/base, e occorre impostare uno schema ICE per la reazione di autoprotolisi, usando come concentrazione iniziale di $H_3O^+$ (o $OH^-$) quella liberata dall'acido (o base) forte e risolvendo con $K_w$ come costante di equilibrio.
+:::mistake{id="13.2"}
+Scrivere $\mathrm{pH} = -\log[H_3O^+]$ usando direttamente la molarità anche in soluzioni molto concentrate o con forza ionica elevata porta a risultati errati, perché a rigore la definizione andrebbe scritta in termini di attività ioniche e non di concentrazioni: in soluzioni molto cariche di ioni, parte di essi resta schermata dal solvente e non partecipa pienamente all'equilibrio. Nel corso si continua comunque a usare le molarità, come approssimazione valida per soluzioni diluite. Un secondo errore riguarda le soluzioni estremamente diluite di acido o base forte, a concentrazione $\le 10^{-7}$ M: qui il contributo dell'autoionizzazione dell'acqua non è più trascurabile rispetto a quello dell'acido/base, e occorre impostare uno schema ICE per la reazione di autoprotolisi, usando come concentrazione iniziale di $H_3O^+$ (o $OH^-$) quella liberata dall'acido (o base) forte e risolvendo con $K_w$ come costante di equilibrio.
+:::
 
 ### Acidi e basi forti
 
@@ -183,8 +195,7 @@ $$HA(aq) + H_2O(l) \to H_3O^+(aq) + A^-(aq),$$
 
 e quindi $\lbrack H_3O^+\rbrack $ coincide (a meno del contributo trascurabile dell'autoionizzazione dell'acqua) con la concentrazione iniziale dell'acido. Lo stesso vale per una base forte monoprotica, dove $\lbrack OH^-\rbrack $ coincide con la concentrazione iniziale della base.
 
-**Esempio svolto 13.3** (pH di un acido forte da una massa nota).
-
+:::example{id="13.3" title="pH di un acido forte da una massa nota"}
 Determinare il pH di 250 mL di una soluzione acquosa contenente 15 g di acido nitrico HNO3.
 
 Dati: $m_{HNO_3} = 15\ \text{g}$, $M_{HNO_3} = 63,01\ \text{g/mol}$, $V = 250\ \text{mL} = 0,250\ \text{L}$.
@@ -202,8 +213,11 @@ Poiché HNO3 è un acido forte, si consuma l'intera quantità iniziale e si form
 $$\lbrack H_3O^+\rbrack  = 0,952\ \text{M} \qquad \mathrm{pH} = -\log(0,952) = 0,02$$
 
 Verifica: il pH ottenuto è nettamente inferiore a 7, coerente con una soluzione concentrata di acido forte.
+:::
 
-**Errore tipico 13.3**. Per le basi forti con più ioni idrossido, come Ba(OH)2, occorre ricordare che ogni mole di soluto libera più moli di $OH^-$ (per H2SO4 invece la prima dissociazione, l'unica completa, libera una sola mole di $H_3O^+$ e la seconda va trattata come equilibrio a parte): trascurare il coefficiente stechiometrico porta a sottostimare la concentrazione degli ioni e quindi a un pH errato.
+:::mistake{id="13.3"}
+Per le basi forti con più ioni idrossido, come Ba(OH)2, occorre ricordare che ogni mole di soluto libera più moli di $OH^-$ (per H2SO4 invece la prima dissociazione, l'unica completa, libera una sola mole di $H_3O^+$ e la seconda va trattata come equilibrio a parte): trascurare il coefficiente stechiometrico porta a sottostimare la concentrazione degli ioni e quindi a un pH errato.
+:::
 
 ### Acidi e basi deboli, K_a e K_b
 
@@ -223,8 +237,7 @@ $$K_b = \frac{\lbrack BH^+\rbrack \lbrack OH^-\rbrack }{\lbrack B\rbrack }$$
 
 La procedura di calcolo riprende lo schema ICE già visto in [Quoziente di reazione e calcoli di equilibrio](ref:chapter/12#p3): si parte dalla concentrazione iniziale del soluto debole e da zero per i prodotti, si introduce la variazione $x$ secondo i coefficienti stechiometrici (1:1:1 in questo caso) e si risolve l'equazione che ne risulta per $K_a$ o $K_b$, spesso con l'approssimazione $C_0 - x \approx C_0$ quando $K_a$ (o $K_b$) è molto più piccola di $C_0$.
 
-**Esempio svolto 13.4** (pH di un acido debole da $K_a$ nota).
-
+:::example{id="13.4" title="pH di un acido debole da $K_a$ nota"}
 Un acido debole $HA$ viene introdotto in acqua in concentrazione pari a 0,10 M. Se la sua $K_a$ vale $1,3 \times 10^{-5}$, calcolare il pH della soluzione risultante.
 
 Dati: $C_0 = 0,10\ \text{M}$, $K_a = 1,3 \times 10^{-5}$.
@@ -244,8 +257,11 @@ Allora $\lbrack H_3O^+\rbrack  = 1,14 \times 10^{-3}\ \text{M}$ e
 $$\mathrm{pH} = -\log(1,14 \times 10^{-3}) = 2,94.$$
 
 Verifica: il grado di dissociazione $\alpha = x/C_0 \approx 1{,}1\%$, molto inferiore al 5% spesso usato come soglia di validità dell'approssimazione: il calcolo semplificato è dunque giustificato (si veda [(5.5)](ref:formula/5.5)).
+:::
 
-**Errore tipico 13.4**. Un errore frequente è dimenticare di verificare l'approssimazione $C_0 - x \approx C_0$: se $K_a$ (o $K_b$) non è trascurabile rispetto a $C_0$, l'equazione quadratica va risolta per intero, scartando la radice priva di significato fisico (concentrazione negativa o maggiore della concentrazione iniziale), come già discusso in [Quoziente di reazione e calcoli di equilibrio](ref:chapter/12#p3).
+:::mistake{id="13.4"}
+Un errore frequente è dimenticare di verificare l'approssimazione $C_0 - x \approx C_0$: se $K_a$ (o $K_b$) non è trascurabile rispetto a $C_0$, l'equazione quadratica va risolta per intero, scartando la radice priva di significato fisico (concentrazione negativa o maggiore della concentrazione iniziale), come già discusso in [Quoziente di reazione e calcoli di equilibrio](ref:chapter/12#p3).
+:::
 
 ### Sali e acidi poliprotici
 
@@ -270,8 +286,7 @@ la cui somma restituisce la reazione di autoionizzazione dell'acqua, $2H_2O \rig
 $$K_i = \frac{K_w}{K_a} \ \text{(idrolisi basica)}, \qquad K_i = \frac{K_w}{K_b} \ \text{(idrolisi acida)}$$
 :::
 
-**Esempio svolto 13.5** (idrolisi basica di un sale).
-
+:::example{id="13.5" title="idrolisi basica di un sale"}
 L'ipoclorito di sodio NaClO viene introdotto in acqua in concentrazione pari a 0,20 M. Se $K_a$ dell'acido ipocloroso HClO è $2,9 \times 10^{-8}$, calcolare il pH della soluzione risultante.
 
 Strategia: il sale si dissocia completamente, $NaClO \to Na^+ + ClO^-$. Lo ione $Na^+$ non reagisce (deriva da base forte); lo ione $ClO^-$, base coniugata di un acido debole, idrolizza secondo $ClO^- + H_2O \rightleftharpoons HClO + OH^-$.
@@ -287,6 +302,7 @@ $$x = \lbrack OH^-\rbrack  = \sqrt{3,4 \times 10^{-7} \cdot 0,20} = 2,6 \times 1
 $$\mathrm{pOH} = -\log(2,6 \times 10^{-4}) = 3,58, \qquad \mathrm{pH} = 14,00 - 3,58 = 10,42.$$
 
 Verifica: il pH è basico, come previsto per un sale di acido debole e base forte.
+:::
 
 **Acidi poliprotici.** Gli acidi con più di un protone ionizzabile sono detti poliprotici (diprotici se ne cedono due, triprotici se ne cedono tre); in soluzione dissociano un protone alla volta, e ciascuno stadio ha una propria costante di dissociazione. Per esempio l'acido fosforico H3PO4 presenta tre dissociazioni acide successive. Le costanti successive diminuiscono drasticamente,
 
@@ -297,13 +313,17 @@ $$K_{a1} \gg K_{a2} \gg K_{a3},$$
 
 perché è progressivamente più difficile rimuovere uno ione $H^+$ da una specie già carica negativamente. Quando due costanti successive differiscono di tre o quattro ordini di grandezza, il contributo delle dissociazioni successive alla prima può essere trascurato nel calcolo del pH: si usa quindi solo $K_{a1}$ e si tratta l'acido poliprotico come se fosse monoprotico per il calcolo di $\lbrack H_3O^+\rbrack $.
 
-**Errore tipico 13.5**. Confondere l'acido debole diprotico H2SO3 (dove la seconda dissociazione è trascurabile) con l'acido forte H2SO4, che è forte solo nella prima dissociazione (completa) ed è debole nella seconda. Questa seconda dissociazione è debole in quanto proprietà intrinseca dello ione HSO4^- alla data temperatura; il suo avanzamento è inoltre ulteriormente ridotto dallo ione comune H3O+ generato dalla prima dissociazione, ma non è questo l'effetto a renderla debole. Il pH complessivo dipende comunque dal contributo di entrambi gli equilibri.
+:::mistake{id="13.5"}
+Confondere l'acido debole diprotico H2SO3 (dove la seconda dissociazione è trascurabile) con l'acido forte H2SO4, che è forte solo nella prima dissociazione (completa) ed è debole nella seconda. Questa seconda dissociazione è debole in quanto proprietà intrinseca dello ione HSO4^- alla data temperatura; il suo avanzamento è inoltre ulteriormente ridotto dallo ione comune H3O+ generato dalla prima dissociazione, ma non è questo l'effetto a renderla debole. Il pH complessivo dipende comunque dal contributo di entrambi gli equilibri.
+:::
 
 ## p4 | Tamponi, indicatori e titolazioni
 
 ### Soluzioni tampone
 
-**Definizione 13.4.** Una soluzione tampone limita la variazione di $pH$ quando si aggiungono piccole quantità di acido o base. Un esempio è la miscela di un acido debole $HA$ e della sua base coniugata $A^-$, entrambi presenti in quantità apprezzabili; si può preparare sciogliendo $HA$ e un suo sale solubile. Una miscela di base debole e acido coniugato funziona nello stesso modo.
+:::definition{id="13.4"}
+Una soluzione tampone limita la variazione di $pH$ quando si aggiungono piccole quantità di acido o base. Un esempio è la miscela di un acido debole $HA$ e della sua base coniugata $A^-$, entrambi presenti in quantità apprezzabili; si può preparare sciogliendo $HA$ e un suo sale solubile. Una miscela di base debole e acido coniugato funziona nello stesso modo.
+:::
 
 L'equilibrio è $HA_{(aq)}+H_2O_{(l)}\rightleftharpoons A^-_{(aq)}+H_3O^+_{(aq)}$. Se si aggiunge acido forte, $A^-$ consuma parte di $H_3O^+$ e diventa $HA$; se si aggiunge base forte, $HA$ consuma $OH^-$ e diventa $A^-$. Il tampone può quindi assorbire solo aggiunte limitate: una volta consumata una delle due componenti, perde la sua efficacia.
 
@@ -319,7 +339,9 @@ Il tamponamento è più efficace quando $\lbrack A^-\rbrack $ e $\lbrack HA\rbra
 
 ### Curve di titolazione
 
-**Definizione 13.5.** In una titolazione si aggiunge una soluzione di concentrazione nota a una soluzione da analizzare. La curva di titolazione riporta il $pH$ in funzione del volume di titolante aggiunto. Al **punto di equivalenza** le quantità di acido e base hanno reagito secondo i coefficienti stechiometrici; il **punto finale** è il viraggio osservato dell'indicatore. I due punti devono essere vicini, ma non sono la stessa cosa. Per acido e base monoprotici vale la condizione [(5.6)](ref:formula/5.6).
+:::definition{id="13.5"}
+In una titolazione si aggiunge una soluzione di concentrazione nota a una soluzione da analizzare. La curva di titolazione riporta il $pH$ in funzione del volume di titolante aggiunto. Al **punto di equivalenza** le quantità di acido e base hanno reagito secondo i coefficienti stechiometrici; il **punto finale** è il viraggio osservato dell'indicatore. I due punti devono essere vicini, ma non sono la stessa cosa. Per acido e base monoprotici vale la condizione [(5.6)](ref:formula/5.6).
+:::
 
 Per costruire la curva, a ogni volume aggiunto si confrontano le moli iniziali di acido con quelle di base introdotte e si calcola il volume totale. Prima dell'equivalenza di un acido forte con una base forte, il $pH$ dipende dall'acido forte residuo; dopo, dalla base forte in eccesso. All'equivalenza resta una soluzione di sale senza idrolisi apprezzabile: a $25\, ^\circ\mathrm{C}$ il $pH$ è $7{,}00$. La variazione è molto rapida vicino a quel volume.
 
@@ -344,8 +366,12 @@ All'equivalenza il volume totale è $50{,}0\,\mathrm{mL}$ e $\lbrack A^-\rbrack 
 
 ### Indicatori e scelta del viraggio
 
-**Definizione 13.6.** Un indicatore acido–base è una sostanza presente in piccolissima quantità le cui forme protonata e deprotonata hanno colori diversi. Per un indicatore acido $HIn$, l'equilibrio $HIn_{(aq)}+H_2O_{(l)}\rightleftharpoons In^-_{(aq)}+H_3O^+_{(aq)}$ determina il colore osservato. Quando $\lbrack HIn\rbrack =\lbrack In^-\rbrack $, $pH=pK_{a,\mathrm{In}}$; il viraggio visibile si estende approssimativamente da $pK_{a,\mathrm{In}}-1$ a $pK_{a,\mathrm{In}}+1$.
+:::definition{id="13.6"}
+Un indicatore acido–base è una sostanza presente in piccolissima quantità le cui forme protonata e deprotonata hanno colori diversi. Per un indicatore acido $HIn$, l'equilibrio $HIn_{(aq)}+H_2O_{(l)}\rightleftharpoons In^-_{(aq)}+H_3O^+_{(aq)}$ determina il colore osservato. Quando $\lbrack HIn\rbrack =\lbrack In^-\rbrack $, $pH=pK_{a,\mathrm{In}}$; il viraggio visibile si estende approssimativamente da $pK_{a,\mathrm{In}}-1$ a $pK_{a,\mathrm{In}}+1$.
+:::
 
 **Criterio di scelta.** Si stima dapprima il $pH$ all'equivalenza e si sceglie un indicatore il cui intervallo di viraggio cada nel tratto ripido della curva, così che il punto finale sia vicino all'equivalenza. Per esempio, la fenolftaleina vira circa tra $pH=8{,}2$ e $pH=10{,}0$ ed è adatta alla titolazione dell'acido acetico: il suo intervallo comprende $pH=8{,}72$ e cade nel tratto ripido attorno all'equivalenza. Il blu di bromotimolo (circa $pH=6{,}0$–$7{,}6$) e il rosso metile (circa $pH=4{,}4$–$6{,}2$) virano fuori da questo tratto. Per acido forte e base forte il salto è più ampio e la scelta è meno vincolata.
 
-**Errore tipico 13.6.** Imporre $pH=7$ a ogni punto equivalente confonde equivalenza stechiometrica e neutralità della soluzione. Un altro errore è usare Henderson–Hasselbalch dopo l'equivalenza, quando una componente del tampone è esaurita.
+:::mistake{id="13.6"}
+Imporre $pH=7$ a ogni punto equivalente confonde equivalenza stechiometrica e neutralità della soluzione. Un altro errore è usare Henderson–Hasselbalch dopo l'equivalenza, quando una componente del tampone è esaurita.
+:::

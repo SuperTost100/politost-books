@@ -15,9 +15,13 @@ Al termine saprai definire e calcolare velocità medie, istantanee e iniziali, r
 
 La **cinetica chimica** studia come cambiano nel tempo le concentrazioni di reagenti e prodotti. Una reazione può essere favorita dal punto di vista termodinamico e procedere comunque lentamente: per descrivere quanto rapidamente avviene occorre misurarne la velocità. In questa sezione $\lbrack A\rbrack (t)$ indica la concentrazione molare della specie $A$ all’istante $t$.
 
-**Definizione 15.1** (velocità media). Per $A\rightarrow B$, in un intervallo $\Delta t=t_2-t_1>0$, la velocità media è $v_{\mathrm{media}}=-\Delta[A]/\Delta t=\Delta[B]/\Delta t$, dove $\Delta[A]=\lbrack A\rbrack (t_2)-\lbrack A\rbrack (t_1)$ e analogamente per $B$. Il segno meno rende positiva la velocità quando $A$ si consuma. Se la concentrazione è espressa in $\mathrm{mol/L}$ e il tempo in $\mathrm{s}$, l’unità della velocità è $\mathrm{mol/(L\cdot s)}$. Sul grafico di $\lbrack A\rbrack $ rispetto al tempo, $\Delta[A]/\Delta t$ è la pendenza della secante; la velocità di consumo ne è l’opposto.
+:::definition{id="15.1" title="velocità media"}
+Per $A\rightarrow B$, in un intervallo $\Delta t=t_2-t_1>0$, la velocità media è $v_{\mathrm{media}}=-\Delta[A]/\Delta t=\Delta[B]/\Delta t$, dove $\Delta[A]=\lbrack A\rbrack (t_2)-\lbrack A\rbrack (t_1)$ e analogamente per $B$. Il segno meno rende positiva la velocità quando $A$ si consuma. Se la concentrazione è espressa in $\mathrm{mol/L}$ e il tempo in $\mathrm{s}$, l’unità della velocità è $\mathrm{mol/(L\cdot s)}$. Sul grafico di $\lbrack A\rbrack $ rispetto al tempo, $\Delta[A]/\Delta t$ è la pendenza della secante; la velocità di consumo ne è l’opposto.
+:::
 
-**Definizione 15.2** (velocità istantanea e iniziale). Riducendo l’intervallo di misura attorno a un istante si ottiene $v(t)=-\mathrm{d}\lbrack A\rbrack /\mathrm{d}t$: sul grafico è l’opposto della pendenza della tangente. La **velocità iniziale**, $v_0$, è quella all’istante $t=0$. Nelle prove condotte partendo dai reagenti, la concentrazione iniziale dei prodotti è trascurabile; ciò permette di studiare la reazione diretta limitando il contributo di quella inversa.
+:::definition{id="15.2" title="velocità istantanea e iniziale"}
+Riducendo l’intervallo di misura attorno a un istante si ottiene $v(t)=-\mathrm{d}\lbrack A\rbrack /\mathrm{d}t$: sul grafico è l’opposto della pendenza della tangente. La **velocità iniziale**, $v_0$, è quella all’istante $t=0$. Nelle prove condotte partendo dai reagenti, la concentrazione iniziale dei prodotti è trascurabile; ciò permette di studiare la reazione diretta limitando il contributo di quella inversa.
+:::
 
 :::image{src="assets/4775da99-concentrazione-secante-tangente.svg" alt="Concentrazione decrescente nel tempo, con una secante tra due misure e una tangente all'istante iniziale" caption="Fig. 15.1 — La secante rappresenta una variazione media di concentrazione; la tangente all'origine permette di ricavare la velocità iniziale. Le velocità di consumo hanno segno opposto alle rispettive pendenze."}
 :::
@@ -32,13 +36,15 @@ Per esempio, in $\mathrm{H_2+I_2\rightarrow 2HI}$ la formazione di $\mathrm{HI}$
 
 ### Legge cinetica e ordine di reazione
 
-**Definizione 15.3** (legge cinetica). Nelle condizioni in cui si studia la reazione diretta e i prodotti non compaiono nella dipendenza osservata, per due reagenti si può trovare una legge della forma seguente. Le concentrazioni sono quelle all’istante a cui si riferisce la velocità; $k$ è la **costante di velocità**, caratteristica della reazione nelle condizioni fissate e, in particolare, della temperatura.
+:::definition{id="15.3" title="legge cinetica"}
+Nelle condizioni in cui si studia la reazione diretta e i prodotti non compaiono nella dipendenza osservata, per due reagenti si può trovare una legge della forma seguente. Le concentrazioni sono quelle all’istante a cui si riferisce la velocità; $k$ è la **costante di velocità**, caratteristica della reazione nelle condizioni fissate e, in particolare, della temperatura.
 
 :::formula{id="15.2" label="Legge cinetica per due reagenti"}
 $$v=k\lbrack A\rbrack ^x\lbrack B\rbrack ^y$$
 :::
 
 Gli esponenti $x$ e $y$ sono gli **ordini parziali** rispetto ad $A$ e $B$; $x+y$ è l’**ordine complessivo**. Si determinano sperimentalmente e non si ricavano, in generale, dai coefficienti dell’equazione bilanciata. Possono anche essere frazionari o negativi. Se l’ordine rispetto ad $A$ è zero, variarne la concentrazione non modifica la velocità nelle condizioni della legge; se è uno, raddoppiare $\lbrack A\rbrack $ raddoppia $v$ mantenendo invariati gli altri fattori; se è due, la quadruplica.
+:::
 
 L’unità di $k$ si ricava imponendo che la legge restituisca una velocità in $\mathrm{mol/(L\cdot s)}$: per ordine complessivo zero è $\mathrm{mol/(L\cdot s)}$, per il primo è $\mathrm{s^{-1}}$, per il secondo è $\mathrm{L/(mol\cdot s)}$. Specificare l’unità è parte del risultato sperimentale. Le leggi che esprimono direttamente $v$ in funzione delle concentrazioni sono dette **differenziali**; quelle che descrivono la concentrazione in funzione del tempo saranno trattate nelle [leggi cinetiche integrate](ref:chapter/15#p3).
 
@@ -46,16 +52,22 @@ L’unità di $k$ si ricava imponendo che la legge restituisca una velocità in 
 
 Il **metodo delle velocità iniziali** confronta esperimenti alla stessa temperatura e nelle stesse condizioni, variando la concentrazione iniziale di un solo reagente per volta. Per ogni prova si misura la pendenza iniziale della curva concentrazione-tempo. Nel rapporto tra due velocità iniziali, $k$ e le concentrazioni mantenute uguali si semplificano: resta l’effetto del reagente variato. Ottenuti gli ordini, si sostituiscono i dati di una prova nella legge per ricavare $k$.
 
-**Esempio svolto 15.1** (dati ipotetici). Per $\mathrm{2NO+2H_2\rightarrow N_2+2H_2O}$ si supponga di misurare, alla stessa temperatura, le seguenti velocità iniziali. La legge $v=k\lbrack \mathrm{NO}\rbrack ^2\lbrack \mathrm{H_2}\rbrack $ è quella osservata sperimentalmente per questa reazione; qui i numeri sono scelti per mostrare come ricavarla.
+:::example{id="15.1" title="dati ipotetici"}
+Per $\mathrm{2NO+2H_2\rightarrow N_2+2H_2O}$ si supponga di misurare, alla stessa temperatura, le seguenti velocità iniziali. La legge $v=k\lbrack \mathrm{NO}\rbrack ^2\lbrack \mathrm{H_2}\rbrack $ è quella osservata sperimentalmente per questa reazione; qui i numeri sono scelti per mostrare come ricavarla.
 
 1. **Dati.** Nella prova $1$, $\lbrack \mathrm{NO}\rbrack _0=0{,}100\ \mathrm{mol/L}$, $\lbrack \mathrm{H_2}\rbrack _0=0{,}100\ \mathrm{mol/L}$ e $v_{0,1}=2{,}00\times10^{-4}\ \mathrm{mol/(L\cdot s)}$. Nella prova $2$, solo $\lbrack \mathrm{NO}\rbrack _0$ raddoppia a $0{,}200\ \mathrm{mol/L}$ e $v_{0,2}=8{,}00\times10^{-4}\ \mathrm{mol/(L\cdot s)}$. Nella prova $3$, rispetto alla prova $1$ raddoppia solo $\lbrack \mathrm{H_2}\rbrack _0$ a $0{,}200\ \mathrm{mol/L}$ e $v_{0,3}=4{,}00\times10^{-4}\ \mathrm{mol/(L\cdot s)}$.
 2. **Strategia.** Si confrontano prima le prove $1$ e $2$ per isolare l’ordine in $\mathrm{NO}$, poi le prove $1$ e $3$ per isolare quello in $\mathrm{H_2}$.
 3. **Calcolo.** Dalle prime due prove, $v_{0,2}/v_{0,1}=4{,}00=(0{,}200/0{,}100)^x=2^x$, dunque $x=2$. Dalle prove $1$ e $3$, $v_{0,3}/v_{0,1}=2{,}00=(0{,}200/0{,}100)^y=2^y$, dunque $y=1$. L’ordine complessivo è $2+1=3$. Usando la prova $1$, $k=v_{0,1}/(\lbrack \mathrm{NO}\rbrack _0^2\lbrack \mathrm{H_2}\rbrack _0)=2{,}00\times10^{-4}/(0{,}100^2\cdot0{,}100)=0{,}200\ \mathrm{L^2/(mol^2\cdot s)}$.
 4. **Verifica.** Con i dati della prova $2$, $v_0=0{,}200\cdot0{,}200^2\cdot0{,}100=8{,}00\times10^{-4}\ \mathrm{mol/(L\cdot s)}$. Il valore coincide con la misura e l’unità di $k$, moltiplicata per tre fattori di concentrazione, restituisce quella di una velocità.
+:::
 
-**Errore tipico 15.1.** Nella reazione dell’esempio, l’esponente di $\mathrm{H_2}$ è $1$, benché il suo coefficiente stechiometrico sia $2$: copiare i coefficienti nella legge cinetica avrebbe dato una dipendenza sbagliata. I coefficienti servono invece a normalizzare le variazioni di concentrazione nella definizione della velocità.
+:::mistake{id="15.1"}
+Nella reazione dell’esempio, l’esponente di $\mathrm{H_2}$ è $1$, benché il suo coefficiente stechiometrico sia $2$: copiare i coefficienti nella legge cinetica avrebbe dato una dipendenza sbagliata. I coefficienti servono invece a normalizzare le variazioni di concentrazione nella definizione della velocità.
+:::
 
-**Errore tipico 15.2.** La velocità di consumo di un reagente richiede il segno meno; inoltre, per determinare un ordine mediante un rapporto tra prove, gli altri reagenti devono avere la stessa concentrazione iniziale. La velocità della reazione diretta si prende positiva quando essa procede; per una reazione reversibile, la **velocità netta** può invece essere nulla all’equilibrio, perché le velocità diretta e inversa si compensano.
+:::mistake{id="15.2"}
+La velocità di consumo di un reagente richiede il segno meno; inoltre, per determinare un ordine mediante un rapporto tra prove, gli altri reagenti devono avere la stessa concentrazione iniziale. La velocità della reazione diretta si prende positiva quando essa procede; per una reazione reversibile, la **velocità netta** può invece essere nulla all’equilibrio, perché le velocità diretta e inversa si compensano.
+:::
 
 ## p3 | Leggi cinetiche integrate
 
@@ -98,7 +110,9 @@ Riordinando {{formula:15.5}} si ottiene $1/\lbrack A\rbrack _t=kt+1/\lbrack A\rb
 
 ### Tempo di dimezzamento
 
-**Definizione 15.4.** Il **tempo di dimezzamento** $t_{1/2}$ è il tempo necessario affinché la concentrazione di $A$ passi dal valore iniziale $\lbrack A\rbrack _0$ a $\lbrack A\rbrack _0/2$. Per ricavarlo si pone $\lbrack A\rbrack _t=\lbrack A\rbrack _0/2$ nella legge integrata pertinente.
+:::definition{id="15.4"}
+Il **tempo di dimezzamento** $t_{1/2}$ è il tempo necessario affinché la concentrazione di $A$ passi dal valore iniziale $\lbrack A\rbrack _0$ a $\lbrack A\rbrack _0/2$. Per ricavarlo si pone $\lbrack A\rbrack _t=\lbrack A\rbrack _0/2$ nella legge integrata pertinente.
+:::
 
 - **Ordine zero:** da $\lbrack A\rbrack _0/2=\lbrack A\rbrack _0-kt_{1/2}$ segue $t_{1/2}=\lbrack A\rbrack _0/(2k)$. Il tempo di dimezzamento è proporzionale alla concentrazione da cui parte l'intervallo.
 - **Primo ordine:** da $\ln\left(\lbrack A\rbrack _0/(\lbrack A\rbrack _0/2)\right)=kt_{1/2}$ segue $t_{1/2}=\ln 2/k$. La concentrazione iniziale si semplifica: ogni dimezzamento richiede lo stesso tempo, purché $k$ rimanga costante.
@@ -106,7 +120,8 @@ Riordinando {{formula:15.5}} si ottiene $1/\lbrack A\rbrack _t=kt+1/\lbrack A\rb
 
 ### Esempio svolto ed errori frequenti
 
-**Esempio svolto 15.2.** A $25\ ^\circ\mathrm{C}$, lo ioduro di idrogeno si decompone con legge sperimentale $-\mathrm{d}\lbrack \mathrm{HI}\rbrack /\mathrm{d}t=k\lbrack \mathrm{HI}\rbrack ^2$ e $k=2,4\times10^{-21}\ \mathrm{L/(mol\cdot s)}$. Si introducono $0,0100\ \mathrm{mol}$ di $\mathrm{HI}$ in un recipiente di volume costante pari a $1,0\ \mathrm{L}$. Quanto tempo occorre perché reagisca il $10\%$ dello ioduro di idrogeno?
+:::example{id="15.2"}
+A $25\ ^\circ\mathrm{C}$, lo ioduro di idrogeno si decompone con legge sperimentale $-\mathrm{d}\lbrack \mathrm{HI}\rbrack /\mathrm{d}t=k\lbrack \mathrm{HI}\rbrack ^2$ e $k=2,4\times10^{-21}\ \mathrm{L/(mol\cdot s)}$. Si introducono $0,0100\ \mathrm{mol}$ di $\mathrm{HI}$ in un recipiente di volume costante pari a $1,0\ \mathrm{L}$. Quanto tempo occorre perché reagisca il $10\%$ dello ioduro di idrogeno?
 
 1. **Dati.** La concentrazione iniziale è $\lbrack \mathrm{HI}\rbrack _0=n/V=0,0100/1,0=0,010\ \mathrm{mol/L}$. Se reagisce il $10\%$, resta il $90\%$: $\lbrack \mathrm{HI}\rbrack _t=0,90\lbrack \mathrm{HI}\rbrack _0=0,0090\ \mathrm{mol/L}$.
 2. **Strategia.** La legge data è di secondo ordine rispetto a $\mathrm{HI}$; si isola $t$ in {{formula:15.5}}.
@@ -115,8 +130,11 @@ Riordinando {{formula:15.5}} si ottiene $1/\lbrack A\rbrack _t=kt+1/\lbrack A\rb
 $$t=\frac{1}{k}\left(\frac{1}{\lbrack \mathrm{HI}\rbrack _t}-\frac{1}{\lbrack \mathrm{HI}\rbrack _0}\right)=\frac{1}{2,4\times10^{-21}}\left(\frac{1}{0,0090}-\frac{1}{0,010}\right)\ \mathrm{s}=4,6\times10^{21}\ \mathrm{s}.$$
 
 4. **Verifica.** $kt$ ha unità $\mathrm{L/mol}$, come la differenza fra i reciproci delle concentrazioni; inoltre $\lbrack \mathrm{HI}\rbrack _t<\lbrack \mathrm{HI}\rbrack _0$ rende il tempo positivo.
+:::
 
-**Errore tipico 15.3.** Usare $t_{1/2}=\ln 2/k$ per qualsiasi reazione produce risultati errati: la formula vale soltanto per il primo ordine. Anche scegliere l'ordine dal coefficiente stechiometrico, oppure cercare una retta di $\lbrack A\rbrack $ contro $t$ per una cinetica del primo o del secondo ordine, porta a una diagnosi sbagliata. Prima del calcolo, controllare la legge sperimentale e le unità di $k$.
+:::mistake{id="15.3"}
+Usare $t_{1/2}=\ln 2/k$ per qualsiasi reazione produce risultati errati: la formula vale soltanto per il primo ordine. Anche scegliere l'ordine dal coefficiente stechiometrico, oppure cercare una retta di $\lbrack A\rbrack $ contro $t$ per una cinetica del primo o del secondo ordine, porta a una diagnosi sbagliata. Prima del calcolo, controllare la legge sperimentale e le unità di $k$.
+:::
 
 ## p4 | Temperatura ed energia di attivazione
 
@@ -135,7 +153,9 @@ In questa equazione compaiono due grandezze caratteristiche della reazione:
 - il **fattore di frequenza pre-esponenziale** $A$, legato alla frequenza degli urti tra le molecole e alla loro orientazione reciproca;
 - l'**energia di attivazione** $E_a$.
 
-**Definizione 15.5** (energia di attivazione). $E_a$ è la barriera energetica minima che un urto tra molecole reagenti deve superare per poter dare luogo alla trasformazione chimica: tanto più alto è il suo valore, tanto minore è la velocità di reazione, a parità di temperatura.
+:::definition{id="15.5" title="energia di attivazione"}
+$E_a$ è la barriera energetica minima che un urto tra molecole reagenti deve superare per poter dare luogo alla trasformazione chimica: tanto più alto è il suo valore, tanto minore è la velocità di reazione, a parità di temperatura.
+:::
 
 Dall'equazione di Arrhenius segue che, per una reazione con energia di attivazione $E_a$ positiva (il caso tipico qui trattato), poiché $T$ compare al denominatore dell'esponente negativo, un aumento di temperatura aumenta sempre $k$.
 
@@ -160,7 +180,8 @@ Questa formula, risolta per $E_a$, permette di calcolare l'energia di attivazion
 :::image{src="assets/bc0be663-grafico-arrhenius.svg" alt="Grafico del logaritmo naturale della costante di velocità in funzione dell'inverso della temperatura assoluta, con retta decrescente" caption="Fig. 15.3 — Diagramma di Arrhenius: ln k in funzione di 1/T. La pendenza della retta è -Eₐ/R."}
 :::
 
-**Esempio svolto 15.3.** Per una reazione si misura $k_1 = 3{,}0 \times 10^{-4}\ \text{s}^{-1}$ a $T_1 = 300\ \text{K}$ e $k_2 = 2{,}4 \times 10^{-3}\ \text{s}^{-1}$ a $T_2 = 320\ \text{K}$. Si vuole calcolare l'energia di attivazione.
+:::example{id="15.3"}
+Per una reazione si misura $k_1 = 3{,}0 \times 10^{-4}\ \text{s}^{-1}$ a $T_1 = 300\ \text{K}$ e $k_2 = 2{,}4 \times 10^{-3}\ \text{s}^{-1}$ a $T_2 = 320\ \text{K}$. Si vuole calcolare l'energia di attivazione.
 
 1. Dati: $k_1$, $T_1$, $k_2$, $T_2$ come sopra; $R = 8{,}314\ \text{J/(mol·K)}$.
 2. Strategia: si usa la forma a due punti dell'equazione di Arrhenius, risolta per $E_a$ {{formula:15.8}}.
@@ -173,8 +194,11 @@ E_a &= -R\cdot\frac{\ln(k_2/k_1)}{\frac{1}{T_2}-\frac{1}{T_1}} = -8{,}314\cdot\f
 \end{aligned}$$
 
 4. Verifica: il risultato ha segno positivo, come deve essere per $E_a$; l'ordine di grandezza (decine-centinaia di kJ/mol) è tipico delle reazioni in fase gassosa o in soluzione.
+:::
 
-**Errore tipico 15.4.** Uno sbaglio frequente è invertire l'ordine delle temperature o delle costanti nei due membri dell'equazione, cambiando il segno di $E_a$; un secondo errore è dimenticare di convertire la temperatura in kelvin, come già segnalato per le leggi dei gas nella sezione su [pressione e leggi dei gas ideali](ref:chapter/6#p2).
+:::mistake{id="15.4"}
+Uno sbaglio frequente è invertire l'ordine delle temperature o delle costanti nei due membri dell'equazione, cambiando il segno di $E_a$; un secondo errore è dimenticare di convertire la temperatura in kelvin, come già segnalato per le leggi dei gas nella sezione su [pressione e leggi dei gas ideali](ref:chapter/6#p2).
+:::
 
 ### Teoria delle collisioni
 
@@ -202,7 +226,9 @@ La teoria dello stato di transizione descrive in modo più dettagliato cosa acca
 
 Quando due molecole con orientazione efficace si urtano alla velocità necessaria, la loro energia cinetica le spinge l'una verso l'altra con forza sufficiente a vincere la repulsione delle nuvole elettroniche. In questo processo i nuclei di un atomo iniziano ad attrarre gli elettroni dell'altro, gli orbitali atomici si sovrappongono e la densità elettronica si ridistribuisce: alcuni legami dei reagenti si allungano e si indeboliscono, mentre altri cominciano a formarsi. In un istante intermedio della trasformazione il sistema non è più descrivibile né come reagente né come prodotto, ma come una specie con legami parziali, detta **stato di transizione** o **complesso attivato**.
 
-**Definizione 15.6** (complesso attivato). Il complesso attivato è una specie ad altissima energia potenziale, instabile, che esiste solo nell'istante in cui il sistema in reazione possiede energia massima; si forma soltanto quando, oltre all'orientazione efficace, l'energia dell'urto è almeno pari a $E_a$.
+:::definition{id="15.6" title="complesso attivato"}
+Il complesso attivato è una specie ad altissima energia potenziale, instabile, che esiste solo nell'istante in cui il sistema in reazione possiede energia massima; si forma soltanto quando, oltre all'orientazione efficace, l'energia dell'urto è almeno pari a $E_a$.
+:::
 
 Un esempio chiarisce la natura del complesso attivato: nella reazione
 
@@ -224,14 +250,18 @@ La **molecolarità** di uno stadio elementare è il numero di particelle reagent
 
 Se uno stadio è molto più lento degli altri, è detto **stadio determinante la velocità**: limita il flusso attraverso il meccanismo. Quando i suoi reagenti sono specie presenti nella miscela iniziale e gli stadi successivi sono rapidi, la legge cinetica globale segue, in prima approssimazione, quella dello stadio lento. Se nello stadio lento compare un intermedio formato prima, occorre esprimerne la concentrazione mediante le specie misurabili. Per esempio, nel meccanismo $\mathrm{A} + \mathrm{B} \rightleftharpoons \mathrm{I}$ (equilibrio rapido), seguito da $\mathrm{I} + \mathrm{C} \to \mathrm{P}$ (stadio lento), la velocità è $v \simeq k_2\lbrack \mathrm{I}\rbrack \lbrack \mathrm{C}\rbrack $. Se il primo stadio è all’equilibrio, la sua costante è $K_1 = \lbrack \mathrm{I}\rbrack /(\lbrack \mathrm{A}\rbrack \lbrack \mathrm{B}\rbrack )$, quindi $\lbrack \mathrm{I}\rbrack  = K_1\lbrack \mathrm{A}\rbrack \lbrack \mathrm{B}\rbrack $ e $v \simeq k_2K_1\lbrack \mathrm{A}\rbrack \lbrack \mathrm{B}\rbrack \lbrack \mathrm{C}\rbrack $. La legge così ottenuta va confrontata con quella misurata sperimentalmente. Un meccanismo proposto deve inoltre dare, sommando gli stadi, la reazione globale, contenere stadi molecolarmente plausibili ed essere compatibile con la legge cinetica misurata.
 
-**Esempio svolto 15.4** (legge cinetica da uno stadio lento). Si consideri il meccanismo proposto per l’ossidazione del monossido di azoto, con il primo stadio molto più lento del secondo. Per un esercizio numerico si assumano $\lbrack \mathrm{NO}\rbrack =0{,}0200\ \mathrm{mol/L}$, $\lbrack \mathrm{O_2}\rbrack =0{,}0300\ \mathrm{mol/L}$ e $k_1=0{,}500\ \mathrm{L/(mol\cdot s)}$.
+:::example{id="15.4" title="legge cinetica da uno stadio lento"}
+Si consideri il meccanismo proposto per l’ossidazione del monossido di azoto, con il primo stadio molto più lento del secondo. Per un esercizio numerico si assumano $\lbrack \mathrm{NO}\rbrack =0{,}0200\ \mathrm{mol/L}$, $\lbrack \mathrm{O_2}\rbrack =0{,}0300\ \mathrm{mol/L}$ e $k_1=0{,}500\ \mathrm{L/(mol\cdot s)}$.
 
 1. **Dati.** Gli stadi sono $\mathrm{NO}_{(g)}+\mathrm{O_2}_{(g)}\to\mathrm{NO_3}_{(g)}$ (lento) e $\mathrm{NO_3}_{(g)}+\mathrm{NO}_{(g)}\to 2\mathrm{NO_2}_{(g)}$ (rapido). $\mathrm{NO_3}$ è l’intermedio, perché nasce nel primo stadio e scompare nel secondo.
 2. **Strategia.** Si sommano gli stadi e si elimina $\mathrm{NO_3}$ dai due membri: $2\mathrm{NO}_{(g)}+\mathrm{O_2}_{(g)}\to 2\mathrm{NO_2}_{(g)}$. Poiché il primo stadio è elementare e lento, la legge prevista è $v\simeq k_1\lbrack \mathrm{NO}\rbrack \lbrack \mathrm{O_2}\rbrack $.
 3. **Calcolo.** $v\simeq(0{,}500\ \mathrm{L/(mol\cdot s)})(0{,}0200\ \mathrm{mol/L})(0{,}0300\ \mathrm{mol/L})=3{,}00\times10^{-4}\ \mathrm{mol/(L\cdot s)}$.
 4. **Verifica.** Le unità danno una concentrazione divisa per un tempo. La legge è del primo ordine rispetto a $\mathrm{NO}$ e a $\mathrm{O_2}$, quindi del secondo ordine complessivo. Il coefficiente $2$ davanti a $\mathrm{NO}$ nella reazione globale non impone un esponente $2$: la previsione deve essere confrontata con velocità misurate sperimentalmente.
+:::
 
-**Errore tipico 15.5.** Scrivere $v=k\lbrack \mathrm{NO}\rbrack ^2\lbrack \mathrm{O_2}\rbrack $ leggendo gli esponenti dalla reazione globale, oppure inserire $\lbrack \mathrm{NO_3}\rbrack $ nella legge ottenuta dal primo stadio. Il primo procedimento confonde stechiometria e ordine cinetico; il secondo attribuisce allo stadio lento un reagente che vi compare soltanto come prodotto.
+:::mistake{id="15.5"}
+Scrivere $v=k\lbrack \mathrm{NO}\rbrack ^2\lbrack \mathrm{O_2}\rbrack $ leggendo gli esponenti dalla reazione globale, oppure inserire $\lbrack \mathrm{NO_3}\rbrack $ nella legge ottenuta dal primo stadio. Il primo procedimento confonde stechiometria e ordine cinetico; il secondo attribuisce allo stadio lento un reagente che vi compare soltanto come prodotto.
+:::
 
 ### Come agisce un catalizzatore
 
@@ -242,7 +272,9 @@ Un **catalizzatore** aumenta la velocità di reazione attraverso un percorso alt
 
 Il catalizzatore accelera sia la reazione diretta sia quella inversa. A temperatura fissata non cambia quindi la costante né la composizione di equilibrio: consente di raggiungerla più rapidamente. La parola **resa** richiede attenzione: a parità di condizioni e una volta raggiunto l’equilibrio, il catalizzatore non aumenta la quantità di prodotto prevista dall’equilibrio. Può invece aumentare la quantità ottenuta entro un tempo di esercizio limitato. Si confronti questa distinzione con [Equilibrio dinamico e costante di equilibrio](ref:chapter/12#p2).
 
-**Errore tipico 15.6.** Dire che il catalizzatore «non prende parte alla reazione» può far pensare che non interagisca con i reagenti. La formulazione precisa è che partecipa al meccanismo ed è **rigenerato**, perciò non è consumato nella reazione complessiva.
+:::mistake{id="15.6"}
+Dire che il catalizzatore «non prende parte alla reazione» può far pensare che non interagisca con i reagenti. La formulazione precisa è che partecipa al meccanismo ed è **rigenerato**, perciò non è consumato nella reazione complessiva.
+:::
 
 ### Catalisi omogenea, eterogenea ed enzimatica
 

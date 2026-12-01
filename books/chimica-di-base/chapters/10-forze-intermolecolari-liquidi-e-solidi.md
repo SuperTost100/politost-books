@@ -15,7 +15,9 @@ Al termine saprai distinguere le forze intermolecolari e usarle per confrontare 
 
 Le sostanze covalenti molecolari, a differenza dei composti ionici, sono costituite da molecole discrete tenute insieme all'interno da legami covalenti. Per capire perché una sostanza molecolare sia gassosa, liquida o solida a temperatura ambiente, e perché abbia un certo punto di fusione o di ebollizione, non basta guardare i legami interni alla molecola: occorre distinguere tra due tipi di interazione.
 
-**Definizione 10.1** (forze intramolecolari e intermolecolari). Le forze intramolecolari sono le forze di legame che si esercitano all'interno di ciascuna molecola (o ione poliatomico) e che influenzano le proprietà chimiche della sostanza; le forze intermolecolari si esercitano invece tra le molecole (o gli ioni poliatomici) e influenzano le proprietà fisiche della sostanza, come punto di fusione, punto di ebollizione, tensione di vapore e viscosità.
+:::definition{id="10.1" title="forze intramolecolari e intermolecolari"}
+Le forze intramolecolari sono le forze di legame che si esercitano all'interno di ciascuna molecola (o ione poliatomico) e che influenzano le proprietà chimiche della sostanza; le forze intermolecolari si esercitano invece tra le molecole (o gli ioni poliatomici) e influenzano le proprietà fisiche della sostanza, come punto di fusione, punto di ebollizione, tensione di vapore e viscosità.
+:::
 
 Tutte le molecole esercitano tra loro interazioni reciproche di tipo attrattivo, la cui intensità determina lo stato di aggregazione della sostanza: forte nei solidi, media o debole nei liquidi, debole o trascurabile nei gas. Nel complesso le forze intermolecolari sono molto più deboli dei legami ionici o covalenti, la cui energia supera i 100 kJ/mol; tra le forze intermolecolari, però, l'intensità varia molto secondo il tipo di interazione e le particelle considerate. Per questo una sostanza covalente può esistere allo stato liquido o solido pur mantenendo intatte le proprie molecole: sono le forze intermolecolari, non i legami interni, a dover essere vinte durante una fusione o un'ebollizione.
 
@@ -52,25 +54,33 @@ Da questa definizione segue il criterio generale per confrontare i punti di ebol
 :::image{src="assets/c719d34b-pentano-isomeri-punto-ebollizione.svg" alt="Grafico a punti del punto di ebollizione di n-pentano, 2-metilbutano e 2,2-dimetilpropano in funzione del grado di ramificazione crescente, con andamento decrescente" caption="Fig. 10.2 — Punto di ebollizione dei tre isomeri del pentano C5H12: la catena lineare (n-pentano) bolle più in alto, la molecola quasi sferica (neopentano) più in basso, perché la ramificazione crescente riduce i punti di contatto possibili tra molecole e quindi le forze di dispersione."}
 :::
 
-**Esempio svolto 10.1.** Si vogliano ordinare in senso crescente di punto di ebollizione le sostanze $\mathrm{PCl_3}$, $\mathrm{CH_3OH}$, $\mathrm{N_2}$ e una soluzione acquosa 1 m di NaCl, identificando prima il tipo di forza intermolecolare dominante in ciascun caso.
+:::example{id="10.1"}
+Si vogliano ordinare in senso crescente di punto di ebollizione le sostanze $\mathrm{PCl_3}$, $\mathrm{CH_3OH}$, $\mathrm{N_2}$ e una soluzione acquosa 1 m di NaCl, identificando prima il tipo di forza intermolecolare dominante in ciascun caso.
 
 - Dati: quattro sistemi di natura chimica diversa (una molecola polare covalente, un alcol, una molecola apolare, un composto ionico in soluzione).
 - Strategia: per ciascuna sostanza si individua il tipo di legame e la polarità, quindi si assegna la forza intermolecolare corrispondente, infine si ordinano le forze per intensità crescente, verificando il risultato con i dati sperimentali di punto di ebollizione.
 - Analisi: $\mathrm{N_2}$ è una molecola apolare, formata da due atomi identici: l'unica forza possibile è quella di dispersione. $\mathrm{PCl_3}$ ha geometria piramidale trigonale con momento di dipolo netto non nullo: prevalgono le forze dipolo-dipolo. $\mathrm{CH_3OH}$ possiede un gruppo O-H, con l'ossigeno piccolo ed elettronegativo dotato di coppie solitarie: si forma legame a idrogeno. $\mathrm{NaCl}$ in acqua si dissocia in ioni $\mathrm{Na^+}$ e $\mathrm{Cl^-}$, che si idratano interagendo con i dipoli delle molecole di acqua: la forza dominante è ione-dipolo.
 - Ordinamento: le forze di dispersione pure di $\mathrm{N_2}$ sono le più deboli, quindi questa sostanza ha il punto di ebollizione più basso. Tra $\mathrm{PCl_3}$ e $\mathrm{CH_3OH}$, nonostante $\mathrm{CH_3OH}$ formi legame a idrogeno e $\mathrm{PCl_3}$ solo interazioni dipolo-dipolo, il dato sperimentale mostra che $\mathrm{PCl_3}$ bolle a circa $76\ \mathrm{^\circ C}$, una temperatura più alta di quella di $\mathrm{CH_3OH}$ (circa $65\ \mathrm{^\circ C}$): la massa molare e la polarizzabilità molto maggiori di $\mathrm{PCl_3}$ producono forze di dispersione e dipolo-dipolo complessivamente più intense di quanto il solo confronto tra tipi di interazione lasci prevedere, a dimostrazione che i criteri elencati sopra vanno applicati in ordine di priorità ma non garantiscono sempre il risultato quando le masse in gioco sono molto diverse. Per la soluzione di $\mathrm{NaCl}$ il punto di ebollizione va riferito al solvente, l'acqua, e alla concentrazione del soluto: i due ioni per unità di formula innalzano l'ebollizione di circa $\Delta T_{eb} \approx 2 \cdot 0{,}51 \cdot 1 \approx 1\ \mathrm{^\circ C}$, cioè la soluzione bolle a circa $101\ \mathrm{^\circ C}$ a 1 atm, più in alto delle tre sostanze pure. L'ordine crescente di punto di ebollizione atteso è dunque $\mathrm{N_2} < \mathrm{CH_3OH} < \mathrm{PCl_3} <$ soluzione 1 m di $\mathrm{NaCl}$.
 - Verifica: il ragionamento segue i criteri 1-3 elencati sopra nell'ordine di priorità indicato, ma il confronto tra $\mathrm{PCl_3}$ e $\mathrm{CH_3OH}$ ricorda che tale ordine di priorità è una guida generale, non una regola assoluta: quando la differenza di massa e di polarizzabilità tra due sostanze è rilevante, essa può prevalere sul solo confronto tra legame a idrogeno e interazione dipolo-dipolo, ed è quindi sempre opportuno controllare, quando disponibile, il dato sperimentale.
+:::
 
-**Errore tipico 10.1.** Confrontare due sostanze guardando solo la massa molare, senza controllare prima se una delle due può formare legami a idrogeno o se è ionica: la massa molare decide da sola l'ordine soltanto tra sostanze che condividono lo stesso tipo dominante di forza intermolecolare, e deve essere il criterio di ultima istanza, non il primo. Un secondo errore comune è trascurare la geometria molecolare quando si confrontano isomeri di formula identica, oppure dimenticare di disegnare correttamente le coppie solitarie nella struttura di Lewis prima di decidere se una molecola può donare o accettare un legame a idrogeno, passaggio già segnalato come fonte di errore nella costruzione delle formule di Lewis in [testo](ref:chapter/9#p3).
+:::mistake{id="10.1"}
+Confrontare due sostanze guardando solo la massa molare, senza controllare prima se una delle due può formare legami a idrogeno o se è ionica: la massa molare decide da sola l'ordine soltanto tra sostanze che condividono lo stesso tipo dominante di forza intermolecolare, e deve essere il criterio di ultima istanza, non il primo. Un secondo errore comune è trascurare la geometria molecolare quando si confrontano isomeri di formula identica, oppure dimenticare di disegnare correttamente le coppie solitarie nella struttura di Lewis prima di decidere se una molecola può donare o accettare un legame a idrogeno, passaggio già segnalato come fonte di errore nella costruzione delle formule di Lewis in [testo](ref:chapter/9#p3).
+:::
 
 ## p3 | Liquidi, tensione di vapore e diagrammi di fase
 
 ### Tensione di vapore e punto di ebollizione
 
-**Definizione 10.2** (tensione di vapore). La tensione (o pressione) di vapore $P_{vap}$ è la pressione esercitata dal vapore in equilibrio dinamico con il proprio liquido a una data temperatura; misura la tendenza delle molecole del liquido a passare in fase gassosa. A parità di temperatura, più alta è $P_{vap}$, più volatile è la sostanza.
+:::definition{id="10.2" title="tensione di vapore"}
+La tensione (o pressione) di vapore $P_{vap}$ è la pressione esercitata dal vapore in equilibrio dinamico con il proprio liquido a una data temperatura; misura la tendenza delle molecole del liquido a passare in fase gassosa. A parità di temperatura, più alta è $P_{vap}$, più volatile è la sostanza.
+:::
 
 In un recipiente chiuso, inizialmente sotto vuoto, l'evaporazione fa crescere la concentrazione del vapore, aumentando di conseguenza la velocità di condensazione; quando quest'ultima eguaglia la velocità di evaporazione (costante a parità di temperatura) si raggiunge un equilibrio dinamico in cui il numero di molecole che evaporano è uguale al numero di quelle che condensano. In questa condizione il vapore è detto vapore saturo e la pressione che esso esercita è la tensione di vapore saturo.
 
-**Definizione 10.3** (punto di ebollizione). Il punto di ebollizione di un liquido è la temperatura alla quale la tensione di vapore uguaglia la pressione esterna; a quella temperatura si formano bolle di vapore all'interno del liquido, che quindi bolle. Se la pressione esterna è 1 atm, questa temperatura è il punto normale di ebollizione.
+:::definition{id="10.3" title="punto di ebollizione"}
+Il punto di ebollizione di un liquido è la temperatura alla quale la tensione di vapore uguaglia la pressione esterna; a quella temperatura si formano bolle di vapore all'interno del liquido, che quindi bolle. Se la pressione esterna è 1 atm, questa temperatura è il punto normale di ebollizione.
+:::
 
 Poiché la pressione esterna tipica (quella atmosferica) diminuisce con l'altitudine, il punto di ebollizione si abbassa in quota: è il motivo per cui in montagna l'acqua bolle a meno di 100 °C.
 
@@ -93,7 +103,8 @@ $$\ln\frac{P_2}{P_1} = -\frac{\Delta H_{vap}}{R}\left(\frac{1}{T_2}-\frac{1}{T_1
 :::image{src="assets/71c3886c-clausius-clapeyron-linea.svg" alt="Grafico di ln P in funzione di 1/T, una retta con pendenza negativa" caption="Fig. 10.3 — Linearizzazione di Clausius-Clapeyron: ln P in funzione di 1/T è una retta di pendenza -ΔHᵥₐₚ/R."}
 :::
 
-**Esempio svolto 10.2.** La pressione di vapore dell'etanolo è 115 mmHg a 34,9 °C e la sua entalpia di vaporizzazione è 38,6 kJ/mol. Calcolare la temperatura alla quale la pressione di vapore raggiunge 760 mmHg.
+:::example{id="10.2"}
+La pressione di vapore dell'etanolo è 115 mmHg a 34,9 °C e la sua entalpia di vaporizzazione è 38,6 kJ/mol. Calcolare la temperatura alla quale la pressione di vapore raggiunge 760 mmHg.
 
 1. Dati: $P_1 = 115 \text{ mmHg}$, $T_1 = 34,9 + 273,15 = 308,05 \text{ K}$, $\Delta H_{vap} = 38\,600 \text{ J/mol}$, $P_2 = 760 \text{ mmHg}$, $R = 8,314 \text{ J/(mol·K)}$.
 2. Strategia: si usa la forma a due punti di {{formula:10.2}} per ricavare $T_2$.
@@ -107,12 +118,17 @@ T_2 &= 352,2 \text{ K} = 79,0\ °\text{C}
 \end{aligned}$$
 
 4. Verifica: il punto normale di ebollizione misurato dell'etanolo è $78,4\ °\text{C}$; il risultato si discosta di circa $0,6\ °\text{C}$, uno scarto compatibile con l'ipotesi di $\Delta H_{vap}$ costante nell'intervallo di temperatura.
+:::
 
-**Errore tipico 10.2.** Dimenticare di convertire le temperature in kelvin, o usare per $R$ un valore in L·atm/(mol·K) mentre $\Delta H_{vap}$ è espresso in J/mol: le unità di $R$ e di $\Delta H_{vap}$ devono essere coerenti.
+:::mistake{id="10.2"}
+Dimenticare di convertire le temperature in kelvin, o usare per $R$ un valore in L·atm/(mol·K) mentre $\Delta H_{vap}$ è espresso in J/mol: le unità di $R$ e di $\Delta H_{vap}$ devono essere coerenti.
+:::
 
 ### Diagrammi di stato di H2O e CO2
 
-**Definizione 10.4** (diagramma di fase). Il diagramma di fase (o diagramma di stato) di una sostanza pura è il grafico pressione-temperatura che individua, per ogni coppia $(P,T)$, quale fase (o quali fasi in equilibrio) è stabile; combina le curve di equilibrio liquido/gas, solido/liquido e solido/gas.
+:::definition{id="10.4" title="diagramma di fase"}
+Il diagramma di fase (o diagramma di stato) di una sostanza pura è il grafico pressione-temperatura che individua, per ogni coppia $(P,T)$, quale fase (o quali fasi in equilibrio) è stabile; combina le curve di equilibrio liquido/gas, solido/liquido e solido/gas.
+:::
 
 Ogni regione del diagramma corrisponde a una fase: in generale il solido è stabile a bassa temperatura e alta pressione, il gas ad alta temperatura e bassa pressione, il liquido nelle condizioni intermedie. Ogni punto lungo una curva di confine rappresenta una condizione di coesistenza tra due fasi in equilibrio. Due punti del diagramma hanno significato particolare:
 
@@ -148,7 +164,8 @@ Il calore totale lungo una curva di riscaldamento che attraversa più tratti si 
 :::image{src="assets/71c3886c-curva-riscaldamento-acqua.svg" alt="Curva di riscaldamento dell'acqua: temperatura in funzione del calore fornito, con due tratti orizzontali a 0 °C e 100 °C" caption="Fig. 10.6 — Curva di riscaldamento dell'acqua a 1 atm: i tratti inclinati corrispondono al riscaldamento di una singola fase, i tratti orizzontali alla fusione (0 °C) e all'ebollizione (100 °C)."}
 :::
 
-**Esempio svolto 10.3.** Calcolare il calore necessario per portare 1,00 mol di ghiaccio da $-20,0\ °\text{C}$ a vapore a $120,0\ °\text{C}$ a 1 atm, usando $c_{ghiaccio} = 2,09 \text{ J/(g·K)}$, $c_{acqua} = 4,18 \text{ J/(g·K)}$, $c_{vapore} = 2,03 \text{ J/(g·K)}$, $\Delta H_{fus} = 6,01 \text{ kJ/mol}$, $\Delta H_{vap} = 40,7 \text{ kJ/mol}$, $M_{H_2O} = 18,02 \text{ g/mol}$.
+:::example{id="10.3"}
+Calcolare il calore necessario per portare 1,00 mol di ghiaccio da $-20,0\ °\text{C}$ a vapore a $120,0\ °\text{C}$ a 1 atm, usando $c_{ghiaccio} = 2,09 \text{ J/(g·K)}$, $c_{acqua} = 4,18 \text{ J/(g·K)}$, $c_{vapore} = 2,03 \text{ J/(g·K)}$, $\Delta H_{fus} = 6,01 \text{ kJ/mol}$, $\Delta H_{vap} = 40,7 \text{ kJ/mol}$, $M_{H_2O} = 18,02 \text{ g/mol}$.
 
 1. Dati: $m = 18,02 \text{ g}$; cinque tratti successivi lungo il percorso a $P$ costante.
 2. Strategia: si somma il calore di ciascun tratto, scaldamento del ghiaccio, fusione, scaldamento dell'acqua, vaporizzazione, scaldamento del vapore.
@@ -164,8 +181,11 @@ q_{tot} &= q_1+q_2+q_3+q_4+q_5 \approx 55\,700 \text{ J} = 55,7 \text{ kJ}
 \end{aligned}$$
 
 4. Verifica: il contributo dominante è la vaporizzazione ($q_4$), coerente con il fatto che $\Delta H_{vap} \gg \Delta H_{fus}$ per l'acqua a causa dei numerosi legami a idrogeno da rompere; il risultato ha senso di grandezza per 1 mole di acqua.
+:::
 
-**Errore tipico 10.3.** Applicare la formula del calore specifico $q = mc\Delta T$ anche durante un cambiamento di fase, dove la temperatura resta costante e $\Delta T = 0$: in quel tratto l'unico calore scambiato è quello di transizione $q = n\Delta H_{transizione}$, e va aggiunto, non sostituito, ai contributi degli altri tratti.
+:::mistake{id="10.3"}
+Applicare la formula del calore specifico $q = mc\Delta T$ anche durante un cambiamento di fase, dove la temperatura resta costante e $\Delta T = 0$: in quel tratto l'unico calore scambiato è quello di transizione $q = n\Delta H_{transizione}$, e va aggiunto, non sostituito, ai contributi degli altri tratti.
+:::
 
 ## p4 | Solidi cristallini, amorfi e materiali
 
@@ -175,9 +195,13 @@ Nei solidi le particelle costituenti — atomi, ioni o molecole — occupano pos
 
 I solidi si classificano in base a due criteri indipendenti: il grado di ordine della struttura e il tipo di legame che unisce le particelle elementari.
 
-**Definizione 10.5** (solido cristallino). Un solido cristallino è un solido in cui le particelle sono disposte in un ordine preciso e ripetitivo, detto reticolo cristallino; questo ordine si ripete nello spazio e determina la struttura interna del cristallo, riflettendosi anche nelle facce piane e negli angoli regolari osservabili a livello macroscopico. Esempio: il quarzo, SiO2.
+:::definition{id="10.5" title="solido cristallino"}
+Un solido cristallino è un solido in cui le particelle sono disposte in un ordine preciso e ripetitivo, detto reticolo cristallino; questo ordine si ripete nello spazio e determina la struttura interna del cristallo, riflettendosi anche nelle facce piane e negli angoli regolari osservabili a livello macroscopico. Esempio: il quarzo, SiO2.
+:::
 
-**Definizione 10.6** (solido amorfo). Un solido amorfo non è cristallino: presenta regioni prive di ordine reticolare, con una disposizione disordinata delle particelle simile a quella di un liquido ma congelata in uno stato solido. Esempio: il vetro, che si ottiene fondendo il quarzo e raffreddando rapidamente il liquido, impedendo alle catene di Si e O di riorganizzarsi in un reticolo ordinato; per questo motivo molti solidi amorfi sono descritti come liquidi sottoraffreddati.
+:::definition{id="10.6" title="solido amorfo"}
+Un solido amorfo non è cristallino: presenta regioni prive di ordine reticolare, con una disposizione disordinata delle particelle simile a quella di un liquido ma congelata in uno stato solido. Esempio: il vetro, che si ottiene fondendo il quarzo e raffreddando rapidamente il liquido, impedendo alle catene di Si e O di riorganizzarsi in un reticolo ordinato; per questo motivo molti solidi amorfi sono descritti come liquidi sottoraffreddati.
+:::
 
 :::image{src="assets/b2a18549-cristallo-di-quarzo.jpg" alt="Cristallo di quarzo con facce piane" caption="Fig. 10.7 — Le facce piane e gli angoli regolari di un cristallo macroscopico sono la manifestazione visibile dell'ordine microscopico del reticolo cristallino. Foto: stux / Pixabay"}
 :::
@@ -195,9 +219,13 @@ In base al tipo di legame che unisce le particelle nel reticolo si distinguono q
 
 ### Reticolo cristallino e cella elementare
 
-**Definizione 10.7** (reticolo). Un reticolo è un insieme infinito di punti nello spazio tali che ogni punto presenta lo stesso intorno, cioè la stessa disposizione di particelle circostanti; un reticolo tridimensionale si genera traslando un'unità strutturale di base (atomo, ione, molecola o un loro gruppo) lungo tre direzioni definite dai parametri reticolari $a$, $b$, $c$ e dagli angoli $\alpha$ (tra $b$ e $c$), $\beta$ (tra $a$ e $c$) e $\gamma$ (tra $a$ e $b$). Un reticolo con queste caratteristiche di ripetizione geometrica si chiama reticolo di Bravais.
+:::definition{id="10.7" title="reticolo"}
+Un reticolo è un insieme infinito di punti nello spazio tali che ogni punto presenta lo stesso intorno, cioè la stessa disposizione di particelle circostanti; un reticolo tridimensionale si genera traslando un'unità strutturale di base (atomo, ione, molecola o un loro gruppo) lungo tre direzioni definite dai parametri reticolari $a$, $b$, $c$ e dagli angoli $\alpha$ (tra $b$ e $c$), $\beta$ (tra $a$ e $c$) e $\gamma$ (tra $a$ e $b$). Un reticolo con queste caratteristiche di ripetizione geometrica si chiama reticolo di Bravais.
+:::
 
-**Definizione 10.8** (cella elementare). La cella elementare è l'unità del reticolo che, ripetuta per traslazione nelle tre direzioni, genera l'intero cristallo. La cella primitiva contiene un solo punto reticolare e ha volume minimo; la cella convenzionale è scelta per rendere evidenti le simmetrie del reticolo. La scelta della cella non è unica: si preferisce una cella primitiva per il volume minimo oppure una cella convenzionale, con parametri angolari coerenti con il sistema cristallino (per esempio 120° nel sistema esagonale). La cella parallelepipeda è quella definita dai tre vettori di traslazione del reticolo.
+:::definition{id="10.8" title="cella elementare"}
+La cella elementare è l'unità del reticolo che, ripetuta per traslazione nelle tre direzioni, genera l'intero cristallo. La cella primitiva contiene un solo punto reticolare e ha volume minimo; la cella convenzionale è scelta per rendere evidenti le simmetrie del reticolo. La scelta della cella non è unica: si preferisce una cella primitiva per il volume minimo oppure una cella convenzionale, con parametri angolari coerenti con il sistema cristallino (per esempio 120° nel sistema esagonale). La cella parallelepipeda è quella definita dai tre vettori di traslazione del reticolo.
+:::
 
 Nel 1848 Auguste Bravais dimostrò che, combinando i sette sistemi cristallografici (cubico, tetragonale, trigonale, esagonale, rombico, monoclino, triclino) con i modi in cui i punti reticolari possono essere disposti all'interno della cella — primitivo (P, solo ai vertici), a facce centrate (F, un punto al centro di ogni faccia), a corpo centrato (I, un punto al centro del parallelepipedo), a base centrata (A, B o C, un punto al centro di una sola coppia di facce opposte) — esistono solo 14 reticoli di Bravais possibili, anche se non ogni tipo di centratura è compatibile con ogni sistema cristallografico. La maggior parte dei metalli e dei composti ionici e covalenti cristallizza però nel sistema cubico.
 
@@ -230,7 +258,8 @@ $$f = \frac{V_{\text{particelle nella cella}}}{V_{\text{cella}}} \times 100\%$$
 
 Il simbolo $f$ è usato qui per l'efficienza di impaccamento per evitare confusione con $\eta$, già riservato alla viscosità.
 
-**Esempio svolto 10.4.** Il ferro a temperatura ambiente cristallizza in una cella cubica a corpo centrato, con efficienza di impaccamento del 68%. Il volume molare apparente del ferro solido, calcolato dalla densità sperimentale, è $7,09\ \text{cm}^3/\text{mol}$; tuttavia questo volume include anche gli spazi vuoti tra gli atomi, perché gli atomi non riempiono tutta la cella. Si vuole il volume occupato dalle sfere atomiche nel modello a sfere rigide, per unità di mole.
+:::example{id="10.4"}
+Il ferro a temperatura ambiente cristallizza in una cella cubica a corpo centrato, con efficienza di impaccamento del 68%. Il volume molare apparente del ferro solido, calcolato dalla densità sperimentale, è $7,09\ \text{cm}^3/\text{mol}$; tuttavia questo volume include anche gli spazi vuoti tra gli atomi, perché gli atomi non riempiono tutta la cella. Si vuole il volume occupato dalle sfere atomiche nel modello a sfere rigide, per unità di mole.
 
 1. *Dati*: $V_{\text{molare}} = 7,09\ \text{cm}^3/\text{mol}$; $f = 68\%$ (impaccamento BCC).
 
@@ -241,6 +270,7 @@ Il simbolo $f$ è usato qui per l'efficienza di impaccamento per evitare confusi
 $$V_{\text{corr}} = f \cdot V_{\text{molare}} = 0,68 \times 7,09\ \text{cm}^3/\text{mol} = 4,82\ \text{cm}^3/\text{mol}$$
 
 4. *Verifica*: $V_{\text{corr}} < V_{\text{molare}}$, come deve essere perché una parte del volume molare apparente è vuoto; il valore di $V_{\text{corr}}$, diviso per il volume di un singolo atomo di Fe (noto da misure di raggio atomico), permette poi di risalire al numero di Avogadro.
+:::
 
 **Errore tipico 10.5**: applicare l'efficienza di impaccamento al volume di una singola particella invece che al volume molare o al volume della cella. Nel modello di sfere rigide, l'efficienza di impaccamento è il rapporto tra il volume delle sfere atomiche e il volume totale della cella (o del volume molare); è una grandezza geometrica del modello di sfere a contatto, non una misura diretta del volume realmente occupato dalla materia elettronica degli atomi.
 

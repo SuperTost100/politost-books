@@ -15,7 +15,9 @@ La termochimica studia il flusso di energia che accompagna le trasformazioni fis
 
 ### Sistemi, ambiente e loro classificazione
 
-**Definizione 7.1** (sistema e ambiente). Si definisce **sistema** una porzione di spazio separata dal resto dell'universo mediante un confine reale o immaginario, rigido o deformabile; tale confine può coincidere con pareti materiali oppure con un cambiamento di fase. Si definisce **ambiente** tutto ciò che è esterno al sistema e può interagire con esso; sistema più ambiente costituiscono l'universo (termodinamico).
+:::definition{id="7.1" title="sistema e ambiente"}
+Si definisce **sistema** una porzione di spazio separata dal resto dell'universo mediante un confine reale o immaginario, rigido o deformabile; tale confine può coincidere con pareti materiali oppure con un cambiamento di fase. Si definisce **ambiente** tutto ciò che è esterno al sistema e può interagire con esso; sistema più ambiente costituiscono l'universo (termodinamico).
+:::
 
 In base agli scambi di materia e di energia che un sistema può avere con l'ambiente, si distinguono tre casi.
 
@@ -23,7 +25,9 @@ In base agli scambi di materia e di energia che un sistema può avere con l'ambi
 - **Sistema chiuso**: scambia energia (sotto forma di calore e/o lavoro) ma non materia con l'ambiente. È il sistema di interesse tipico nello studio della chimica in laboratorio o in un impianto industriale, ed è quello a cui si applicano quasi tutte le relazioni di questo capitolo.
 - **Sistema aperto**: scambia sia energia che materia con l'ambiente. Gli organismi viventi sono un esempio tipico di sistema aperto; a differenza dei primi due, un sistema aperto in generale non raggiunge un vero equilibrio termodinamico, ma può mantenersi in uno stato stazionario.
 
-**Errore tipico 7.1.** Confondere "sistema isolato" con "sistema chiuso": il sistema isolato non scambia energia con l'esterno (quindi, come si vedrà, $\Delta U = 0$), mentre il sistema chiuso può scambiare calore e lavoro, pur non scambiando materia.
+:::mistake{id="7.1"}
+Confondere "sistema isolato" con "sistema chiuso": il sistema isolato non scambia energia con l'esterno (quindi, come si vedrà, $\Delta U = 0$), mentre il sistema chiuso può scambiare calore e lavoro, pur non scambiando materia.
+:::
 
 ### Energia interna e primo principio della termodinamica
 
@@ -63,7 +67,8 @@ $$w = -P\,\Delta V$$
 
 dove $P$ è la pressione esterna costante e $\Delta V = V_{\text{finale}} - V_{\text{iniziale}}$. Il segno meno riflette proprio la convenzione appena introdotta: se il sistema si espande ($\Delta V > 0$) esso spinge l'ambiente circostante, cioè compie lavoro verso l'esterno, e quindi $w < 0$; se il sistema viene compresso ($\Delta V < 0$) l'ambiente compie lavoro su di esso e $w > 0$.
 
-**Esempio svolto 7.1.** Lo zinco reagisce con acido cloridrico in un recipiente chiuso da un pistone mobile, a pressione atmosferica costante $P = 1{,}00\ \text{atm}$:
+:::example{id="7.1"}
+Lo zinco reagisce con acido cloridrico in un recipiente chiuso da un pistone mobile, a pressione atmosferica costante $P = 1{,}00\ \text{atm}$:
 
 $$
 \text{Zn(s)} + 2\,\text{HCl(aq)} \;\to\; \text{ZnCl}_2\text{(aq)} + \text{H}_2\text{(g)}.
@@ -76,19 +81,26 @@ La produzione di idrogeno gassoso fa aumentare il volume del sistema, spingendo 
 3. *Calcolo.*
 $\displaystyle \Delta U = q + w = (-150\ \text{J}) + (-50\ \text{J}) = -200\ \text{J}.$
 4. *Verifica.* Il segno negativo di $\Delta U$ è coerente con una reazione esotermica che compie anche lavoro di espansione sull'ambiente: il sistema perde energia su entrambi i canali, quindi l'energia interna complessiva diminuisce, in accordo con il primo principio.
+:::
 
 :::image{src="assets/b80c15b8-esempio-zn-hcl-livelli.svg" alt="Diagramma a due livelli con reagenti più in alto e prodotti più in basso, collegati da una freccia che indica la diminuzione di energia interna di 200 joule" caption="Fig. 7.1 — Variazione di energia interna nella reazione tra zinco e acido cloridrico: il sistema cede calore (q = -150 J) e compie lavoro di espansione sull'ambiente (w = -50 J), per cui l'energia interna diminuisce di 200 J."}
 :::
 
-**Errore tipico 7.2.** Molti studenti attribuiscono il segno di $w = -P\Delta V$ al segno di $P$, che è sempre positiva: il segno dipende invece dal segno di $\Delta V$ (espansione o compressione), non dal valore della pressione. Un altro errore frequente è dimenticare che la convenzione dei segni è sempre dal punto di vista del sistema, scambiando per errore "calore ceduto dall'ambiente" con "calore ceduto dal sistema".
+:::mistake{id="7.2"}
+Molti studenti attribuiscono il segno di $w = -P\Delta V$ al segno di $P$, che è sempre positiva: il segno dipende invece dal segno di $\Delta V$ (espansione o compressione), non dal valore della pressione. Un altro errore frequente è dimenticare che la convenzione dei segni è sempre dal punto di vista del sistema, scambiando per errore "calore ceduto dall'ambiente" con "calore ceduto dal sistema".
+:::
 
 ### Funzioni di stato
 
-**Definizione 7.2** (funzione di stato). Una **funzione di stato** è una grandezza che dipende unicamente dallo stato attuale del sistema (per esempio composizione, volume, pressione e temperatura) e non dal cammino, cioè dalla particolare sequenza di trasformazioni, seguito per raggiungere quello stato.
+:::definition{id="7.2" title="funzione di stato"}
+Una **funzione di stato** è una grandezza che dipende unicamente dallo stato attuale del sistema (per esempio composizione, volume, pressione e temperatura) e non dal cammino, cioè dalla particolare sequenza di trasformazioni, seguito per raggiungere quello stato.
+:::
 
 L'energia interna $U$ è una funzione di stato: la sua variazione $\Delta U$ tra uno stato iniziale e uno stato finale ha sempre lo stesso valore, indipendentemente da come il sistema è passato dall'uno all'altro, cioè indipendentemente da quanto calore e quanto lavoro sono stati scambiati separatamente lungo il percorso. Calore $q$ e lavoro $w$, al contrario, non sono funzioni di stato: i loro valori individuali dipendono dal particolare processo seguito, pur dando sempre la stessa somma $\Delta U$.
 
-**Esempio 7.2.** La combustione dell'ottano con ossigeno, a produrre $\text{CO}_2$ e $\text{H}_2\text{O}$, dà la stessa variazione di energia interna sia che il combustibile venga bruciato all'aria aperta (cedendo quasi tutta l'energia come calore) sia che venga bruciato nel motore di un'automobile (cedendo buona parte dell'energia come lavoro meccanico e il resto come calore): $q$ e $w$ assumono valori diversi nei due casi, ma la loro somma $\Delta U$ è identica, perché dipende solo dallo stato iniziale (ottano e ossigeno) e dallo stato finale ($\text{CO}_2$ e $\text{H}_2\text{O}$).
+:::example{id="7.2"}
+La combustione dell'ottano con ossigeno, a produrre $\text{CO}_2$ e $\text{H}_2\text{O}$, dà la stessa variazione di energia interna sia che il combustibile venga bruciato all'aria aperta (cedendo quasi tutta l'energia come calore) sia che venga bruciato nel motore di un'automobile (cedendo buona parte dell'energia come lavoro meccanico e il resto come calore): $q$ e $w$ assumono valori diversi nei due casi, ma la loro somma $\Delta U$ è identica, perché dipende solo dallo stato iniziale (ottano e ossigeno) e dallo stato finale ($\text{CO}_2$ e $\text{H}_2\text{O}$).
+:::
 
 Oltre a $U$, sono funzioni di stato anche l'entalpia $H$, l'entropia $S$ e l'energia libera $G$, che verranno definite nei capitoli successivi. Il primo principio, da solo, garantisce la conservazione dell'energia ma non indica in quale direzione una trasformazione avvenga spontaneamente; questo aspetto, legato all'entropia, sarà affrontato più avanti nel corso.
 
@@ -100,11 +112,13 @@ Nella sezione precedente si è definita l'energia interna $U$ e il primo princip
 
 ### Entalpia e variazione di entalpia a pressione costante
 
-**Definizione 7.3** (entalpia). Per un sistema a pressione $p$ e volume $V$, con energia interna $U$, si definisce la funzione di stato entalpia come:
+:::definition{id="7.3" title="entalpia"}
+Per un sistema a pressione $p$ e volume $V$, con energia interna $U$, si definisce la funzione di stato entalpia come:
 
 $$
 H = U + p\cdot V .
 $$
+:::
 
 Di conseguenza, per una trasformazione a pressione costante, la variazione di entalpia è
 
@@ -157,11 +171,15 @@ Per un sistema gassoso a temperatura $T$ e pressione $p$ costanti, il termine $p
 $$\Delta H = \Delta U + \Delta n_{\text{gas}} \cdot R \cdot T \qquad (T, p \text{ costanti})$$
 :::
 
-**Errore tipico 7.3.** Confondere $\Delta U$ e $\Delta H$ anche quando nella reazione le moli di gas variano in modo significativo: la stima $\Delta U \approx \Delta H$ vale solo se $\Delta n_{\text{gas}} = 0$ oppure se non sono coinvolte sostanze gassose; altrimenti va usata la relazione completa con $\Delta n_{\text{gas}} \cdot R \cdot T$.
+:::mistake{id="7.3"}
+Confondere $\Delta U$ e $\Delta H$ anche quando nella reazione le moli di gas variano in modo significativo: la stima $\Delta U \approx \Delta H$ vale solo se $\Delta n_{\text{gas}} = 0$ oppure se non sono coinvolte sostanze gassose; altrimenti va usata la relazione completa con $\Delta n_{\text{gas}} \cdot R \cdot T$.
+:::
 
 ### Equazioni termochimiche e calcoli stechiometrici
 
-**Definizione 7.4** (equazione termochimica). Un'equazione termochimica è un'equazione chimica bilanciata (si veda [Equazioni chimiche e bilanciamento](ref:chapter/4#p3)) in cui sotto ogni specie si indica lo stato fisico, e a cui si affianca il calore di reazione $\Delta H_r$ per la trasformazione come scritta.
+:::definition{id="7.4" title="equazione termochimica"}
+Un'equazione termochimica è un'equazione chimica bilanciata (si veda [Equazioni chimiche e bilanciamento](ref:chapter/4#p3)) in cui sotto ogni specie si indica lo stato fisico, e a cui si affianca il calore di reazione $\Delta H_r$ per la trasformazione come scritta.
+:::
 
 Il valore di $\Delta H_r$ riportato in un'equazione termochimica si riferisce sempre alle quantità in moli indicate dai coefficienti stechiometrici e agli stati di aggregazione specificati in quella particolare scrittura: cambiare lo stato di una specie (per esempio acqua liquida invece che gassosa) o i coefficienti cambia il valore numerico di $\Delta H_r$.
 
@@ -178,7 +196,8 @@ $$
 
 e non a $2\,H_{2(g)} + O_{2(g)} \to 2\,H_2O_{(l)}$, perché la convenzione assegna coefficiente 1 alla sostanza di riferimento, in questo caso $H_2O$.
 
-**Esempio svolto 7.3.** La decomposizione termica dell'ossido di alluminio produce alluminio e ossigeno, con entalpia di reazione pari a $1676\ \text{kJ/mol}$ (riferita a 1 mol di $Al_2O_3$). Calcolare la massa di alluminio che si forma quando vengono trasferiti $1,00 \times 10^3\ \text{kJ}$.
+:::example{id="7.3"}
+La decomposizione termica dell'ossido di alluminio produce alluminio e ossigeno, con entalpia di reazione pari a $1676\ \text{kJ/mol}$ (riferita a 1 mol di $Al_2O_3$). Calcolare la massa di alluminio che si forma quando vengono trasferiti $1,00 \times 10^3\ \text{kJ}$.
 
 Dati: $\Delta H_r = 1676\ \text{kJ/mol}$ (per mole di $Al_2O_3$ decomposto); calore trasferito $q = 1,00 \times 10^3\ \text{kJ}$; $M(Al) = 26,98\ \text{g/mol}$.
 
@@ -212,18 +231,23 @@ La massa di alluminio è quindi
 $$m_{Al} = 1,19\ \text{mol} \cdot 26,98\ \text{g/mol} = 32,2\ \text{g}.$$
 
 Verifica: l'ordine di grandezza è ragionevole (circa 0,6 mol di ossido, che contiene il doppio di moli di Al, con una massa molare moderata, dà qualche decina di grammi).
+:::
 
 Il procedimento è lo stesso dei calcoli stechiometrici già visti in [Calcoli stechiometrici e reagente limitante](ref:chapter/4#p4), con la differenza che qui il dato di partenza è il calore scambiato, convertito in moli tramite $\Delta H_r$, invece della massa o del volume di un reagente.
 
-**Errore tipico 7.4.** Usare direttamente i coefficienti dell'equazione bilanciata con i numeri interi minimi ($2\,Al_2O_3 \to 4\,Al + 3\,O_2$) insieme al valore di $\Delta H_r$ dato per mole di $Al_2O_3$: se $\Delta H_r$ è riferito a 1 mol della sostanza di riferimento, occorre prima riscalare l'intera equazione in modo che quella sostanza abbia coefficiente 1, altrimenti il calcolo delle moli a partire dal calore risulta sbagliato di un fattore 2.
+:::mistake{id="7.4"}
+Usare direttamente i coefficienti dell'equazione bilanciata con i numeri interi minimi ($2\,Al_2O_3 \to 4\,Al + 3\,O_2$) insieme al valore di $\Delta H_r$ dato per mole di $Al_2O_3$: se $\Delta H_r$ è riferito a 1 mol della sostanza di riferimento, occorre prima riscalare l'intera equazione in modo che quella sostanza abbia coefficiente 1, altrimenti il calcolo delle moli a partire dal calore risulta sbagliato di un fattore 2.
+:::
 
 ### Stima di $\Delta H$ dalle energie di legame
 
-**Definizione 7.5** (energia di legame). Per una molecola biatomica $AB$ gassosa, l'energia di legame (anche detta entalpia di legame o forza di legame) è la variazione standard di entalpia associata alla rottura del legame in 1 mol di molecole gassose:
+:::definition{id="7.5" title="energia di legame"}
+Per una molecola biatomica $AB$ gassosa, l'energia di legame (anche detta entalpia di legame o forza di legame) è la variazione standard di entalpia associata alla rottura del legame in 1 mol di molecole gassose:
 
 $$
 AB_{(g)} \to A_{(g)} + B_{(g)} .
 $$
+:::
 
 La rottura di un legame è sempre un processo endotermico, quindi l'energia di legame è per definizione una grandezza positiva; equivalentemente, è la differenza di energia tra gli atomi legati e gli atomi separati. Poiché la stessa quantità di energia assorbita per rompere il legame viene rilasciata quando il legame si forma, la formazione di un legame è un processo esotermico, con variazione di entalpia negativa.
 
@@ -231,11 +255,13 @@ Le energie di legame dipendono dagli atomi coinvolti (configurazione elettronica
 
 Si può interpretare una reazione chimica come un bilancio tra l'energia assorbita per rompere i legami dei reagenti e l'energia rilasciata quando si formano i legami dei prodotti: l'entalpia di reazione risulta dalla differenza tra le forze dei legami rotti e quelle dei legami formati.
 
-**Esempio svolto 7.4.** Per la reazione $H_{2(g)} + F_{2(g)} \to 2\,HF_{(g)}$ a $25\ \text{°C}$ si misura $\Delta H = -546\ \text{kJ/mol}$. Per spiegare l'origine di questo valore si scompongono i contributi all'energia interna delle molecole coinvolte.
+:::example{id="7.4"}
+Per la reazione $H_{2(g)} + F_{2(g)} \to 2\,HF_{(g)}$ a $25\ \text{°C}$ si misura $\Delta H = -546\ \text{kJ/mol}$. Per spiegare l'origine di questo valore si scompongono i contributi all'energia interna delle molecole coinvolte.
 
 La reazione può essere vista, in modo approssimato, come un bilancio tra le energie dei legami rotti nei reagenti e quelle dei legami formati nei prodotti, poiché è soprattutto la riorganizzazione dei legami covalenti a determinare la variazione di entalpia complessiva; altri contributi energetici (cinetici e potenziali diversi dall'interazione di legame) non vengono isolati in questa stima.
 
 Poiché $\Delta H < 0$, l'energia rilasciata nella formazione dei legami $H$–$F$ nei prodotti supera l'energia assorbita per rompere i legami $H$–$H$ e $F$–$F$ nei reagenti: questo eccesso di energia rilasciata è l'origine del valore negativo di $\Delta H$.
+:::
 
 In generale, lo stesso ragionamento permette una stima di $\Delta H$ a partire dalle energie di legame tabulate, sommando le energie necessarie per rompere tutti i legami dei reagenti e sottraendo le energie rilasciate nella formazione di tutti i legami dei prodotti:
 
@@ -248,7 +274,9 @@ Per la reazione $H_{2(g)} + F_{2(g)} \to 2\,HF_{(g)}$, con $D(H\text{-}H) = 436\
 :::image{src="assets/b686730a-ciclo-energie-legame-h2-f2.svg" alt="Diagramma a livelli con i reagenti H2 più F2 come livello di partenza, gli atomi separati come livello intermedio più alto raggiunto rompendo i legami (436 più 159 kJ assorbiti), e i prodotti 2 HF come livello finale più basso raggiunto formando i legami (2 volte 565 kJ rilasciati), con ΔH netto di circa meno 535 kJ per mole" caption="Fig. 7.3 — Stima di ΔH dalle energie di legame per H2(g) + F2(g) → 2 HF(g): energia assorbita per rompere i legami H-H e F-F, energia rilasciata nella formazione dei legami H-F, e ΔH netto risultante"}
 :::
 
-**Errore tipico 7.5.** Trattare l'energia di legame come se fosse l'entalpia di formazione della molecola: l'energia di legame si riferisce alla rottura del legame in atomi gassosi isolati, non alla formazione del composto dagli elementi nei loro stati standard; i due calori sono legati, ma non sono la stessa grandezza, e andranno distinti chiaramente dalle entalpie standard di formazione trattate in [Legge di Hess ed entalpie standard di formazione](ref:chapter/7#p5).
+:::mistake{id="7.5"}
+Trattare l'energia di legame come se fosse l'entalpia di formazione della molecola: l'energia di legame si riferisce alla rottura del legame in atomi gassosi isolati, non alla formazione del composto dagli elementi nei loro stati standard; i due calori sono legati, ma non sono la stessa grandezza, e andranno distinti chiaramente dalle entalpie standard di formazione trattate in [Legge di Hess ed entalpie standard di formazione](ref:chapter/7#p5).
+:::
 
 ## p4 | Calorimetria
 
@@ -327,7 +355,8 @@ La legge di Hess permette di calcolare la variazione di entalpia di una reazione
 
 ### Enunciato e ipotesi della legge di Hess
 
-**Teorema 7.1** (legge di Hess). *Ipotesi*: tutte le reazioni considerate avvengono a pressione costante, cosicché il calore scambiato coincide con la variazione di entalpia ($\Delta H = q_p$, già introdotta in [Entalpia ed equazioni termochimiche](ref:chapter/7#p3)). *Tesi*: se una reazione complessiva può essere scomposta in una successione di reazioni parziali, la variazione di entalpia della reazione complessiva è uguale alla somma delle variazioni di entalpia delle singole tappe.
+:::theorem{id="7.1" title="legge di Hess"}
+*Ipotesi*: tutte le reazioni considerate avvengono a pressione costante, cosicché il calore scambiato coincide con la variazione di entalpia ($\Delta H = q_p$, già introdotta in [Entalpia ed equazioni termochimiche](ref:chapter/7#p3)). *Tesi*: se una reazione complessiva può essere scomposta in una successione di reazioni parziali, la variazione di entalpia della reazione complessiva è uguale alla somma delle variazioni di entalpia delle singole tappe.
 
 La legge di Hess è un'applicazione diretta del primo principio della termodinamica ai processi isobari: poiché $H$ dipende solo dallo stato iniziale e finale del sistema e non dal percorso seguito, il valore totale di $\Delta H$ è lo stesso sia che la trasformazione avvenga in un unico passaggio sia che avvenga attraverso stadi intermedi.
 
@@ -336,6 +365,7 @@ $$\Delta H_{\text{complessiva}} = \sum_i \Delta H_i$$
 :::
 
 dove la somma è estesa a tutte le equazioni termochimiche parziali, opportunamente manipolate, che si combinano per dare l'equazione obiettivo.
+:::
 
 Per applicare la legge si segue una procedura in quattro passi.
 
@@ -344,7 +374,8 @@ Per applicare la legge si segue una procedura in quattro passi.
 3. Si manipolano queste equazioni finché reagenti e prodotti non compaiono dalla parte corretta rispetto all'equazione obiettivo: se una reazione va invertita, il segno di $\Delta H$ cambia; se va moltiplicata per un fattore $n$, anche $\Delta H$ va moltiplicato per $n$.
 4. Si somma membro a membro le equazioni modificate, verificando che la somma delle specie coincida esattamente con l'equazione obiettivo (le specie che compaiono in uguale quantità da entrambe le parti si cancellano); la somma algebrica dei $\Delta H$ modificati fornisce il $\Delta H$ della reazione obiettivo.
 
-**Esempio svolto 7.5.** Date l'ossidazione del monossido di carbonio,
+:::example{id="7.5"}
+Date l'ossidazione del monossido di carbonio,
 
 $$
 \mathrm{CO_{(g)} + \tfrac{1}{2}O_{2(g)} \to CO_{2(g)}}, \qquad \Delta H_1 = -283{,}0 \ \text{kJ/mol}
@@ -373,16 +404,19 @@ l'ossigeno, presente con lo stesso coefficiente da entrambe le parti, si cancell
 $$\Delta H = \Delta H_1 + \Delta H_2' = -283{,}0 + (-90{,}3) = -373{,}3 \ \text{kJ/mol}$$
 
 *Verifica.* L'equazione somma coincide atomo per atomo con quella obiettivo e nessuna specie oltre all'ossigeno è stata introdotta o persa: la combinazione è corretta.
+:::
 
 ### Entalpie standard di formazione e calcolo di $\Delta H^\circ_r$
 
 Molti dati termodinamici sono tabulati riferendosi a uno stato standard: per un gas, 1 bar e comportamento ideale; per una specie in soluzione acquosa, concentrazione 1 mol/L; per una sostanza pura, la sua forma più stabile a 1 bar e 25 °C. Una grandezza misurata in queste condizioni porta un apice "°".
 
-**Definizione 7.6** (entalpia standard di formazione). L'entalpia standard di formazione $\Delta H^\circ_f$ di una sostanza è la variazione di entalpia della reazione in cui si forma una mole del composto, nel suo stato standard, a partire dagli elementi costituenti nei rispettivi stati standard. Per esempio, per il metano:
+:::definition{id="7.6" title="entalpia standard di formazione"}
+L'entalpia standard di formazione $\Delta H^\circ_f$ di una sostanza è la variazione di entalpia della reazione in cui si forma una mole del composto, nel suo stato standard, a partire dagli elementi costituenti nei rispettivi stati standard. Per esempio, per il metano:
 
 $$
 \mathrm{C_{(grafite)} + 2H_{2(g)} \to CH_{4(g)}}, \qquad \Delta H^\circ_f = -74{,}8 \ \text{kJ/mol a 25 °C}
 $$
+:::
 
 Due conseguenze della definizione vanno ricordate con cura.
 
@@ -397,7 +431,8 @@ $$\Delta H^\circ_r = \sum_{\text{prodotti}} m\, \Delta H^\circ_f - \sum_{\text{r
 
 dove $m$ e $n$ sono i coefficienti stechiometrici delle specie nell'equazione bilanciata.
 
-**Esempio svolto 7.6.** L'ammoniaca reagisce con l'ossigeno per produrre monossido di azoto e acqua gassosa, secondo:
+:::example{id="7.6"}
+L'ammoniaca reagisce con l'ossigeno per produrre monossido di azoto e acqua gassosa, secondo:
 
 $$
 \mathrm{4NH_{3(g)} + 5O_{2(g)} \to 4NO_{(g)} + 6H_2O_{(g)}}
@@ -416,6 +451,7 @@ $$\begin{aligned}
 \end{aligned}$$
 
 *Verifica.* Il valore è negativo, coerente con una combustione (fortemente esotermica); il risultato è riferito ai coefficienti scritti nell'equazione bilanciata, quindi a 4 mol di $\mathrm{NH_3}$ consumate.
+:::
 
 Lo stesso principio si applica a reazioni che non avvengono in modo pulito e diretto. La formazione del metano dalla grafite e dall'idrogeno non è misurabile sperimentalmente, ma si può ricostruire con la legge di Hess usando tre reazioni note. Si considerano la combustione del metano e le reazioni di formazione della $\mathrm{CO_2}$ e dell'acqua liquida:
 
@@ -445,31 +481,3 @@ $$\Delta H_r^\circ = -\Delta H_1^\circ + \Delta H_2^\circ + \Delta H_3^\circ = 8
 - **Trascurare lo stato di aggregazione.** Il $\Delta H^\circ_f$ dell'acqua liquida e quello dell'acqua gassosa sono diversi: la differenza tra i due corrisponde esattamente al calore di vaporizzazione, $\Delta H_{\text{vap}} \approx 44 \ \text{kJ/mol}$. Usare per errore il valore riferito alla fase sbagliata falsa completamente il risultato.
 - **Assegnare $\Delta H^\circ_f = 0$ a un elemento che non è nel suo stato standard.** La convenzione vale solo per la forma stabile a 25 °C e 1 bar (per esempio $\mathrm{Na_{(s)}}$, non $\mathrm{Na_{(g)}}$).
 - **Confondere il coefficiente stechiometrico della sostanza di riferimento.** Quando ci si riferisce al $\Delta H^\circ_f$ di una mole di un certo composto, quel composto deve avere coefficiente 1 nell'equazione, anche se questo costringe a usare coefficienti frazionari per le altre specie, come in $\mathrm{H_{2(g)} + \tfrac{1}{2}O_{2(g)} \to H_2O_{(l)}}$ e non $\mathrm{2H_{2(g)} + O_{2(g)} \to 2H_2O_{(l)}}$.
-
-## p6 | Come viene chiesto all'esame
-
-Nelle 4 sessioni d'esame esaminate, solo 1 conteneva domande su questo capitolo: la termochimica compare quindi di rado come tema a sé. Quando compare, è dentro un esercizio composito, in cui il calcolo termochimico viene dopo una parte sui gas e sulla stechiometria.
-
-Il test informatizzato iniziale ha 15 domande a risposta multipla, mentre la prova scritta dura 70 minuti e ha esercizi e domande teoriche. Qui conta il secondo formato, perché l'unica domanda disponibile è un esercizio da svolgere per intero. Non si possono consultare materiali didattici, quindi i valori delle costanti e delle masse molari vanno saputi o ricavati dai dati forniti.
-
-### L'unico tipo rilevato: esercizio composito gas, stechiometria ed entalpia
-
-Il quesito è **Tema d_esame 15 + soluzione, esercizio 2**. Un recipiente chiuso da 2500 cm³ contiene ossigeno e azoto a 25 °C. La prima parte dà la massa della miscela (0,012 kg) e la percentuale in peso dell'ossigeno (20%), e chiede frazioni molari e pressioni parziali. La seconda parte immagina che i due gas reagiscano in modo stechiometrico per formare ossido di diazoto. Gli argomenti indicati per il quesito comprendono "Entalpia e reazioni termochimiche", ma il testo che ho a disposizione si interrompe prima della richiesta finale. Non posso quindi dire con certezza quale grandezza termochimica si debba calcolare. Il metodo seguente copre ciò che il testo mostra.
-
-1. Converti i dati nelle unità giuste: 2500 cm³ = 2,500 L, 0,012 kg = 12 g, $T = 25 + 273{,}15 = 298{,}15$ K. Dichiara quale valore di R usi, per esempio 0,08206 L·atm/(mol·K).
-2. Dalla percentuale in peso ricava la massa di ciascun gas, poi le moli con la relazione tra moli, massa e massa molare [(2.4)](ref:formula/2.4). Per questa parte vedi [Masse atomiche, mole e massa molare](ref:chapter/2#p4).
-3. Calcola le frazioni molari [(6.9)](ref:formula/6.9) e la pressione totale con l'equazione di stato dei gas ideali [(6.5)](ref:formula/6.5). Le pressioni parziali seguono da [(6.10)](ref:formula/6.10). Il riferimento è [Densità, massa molare e miscele gassose](ref:chapter/6#p3).
-4. Scrivi l'equazione bilanciata della formazione di N₂O, con gli stati fisici. Con i rapporti molari [(4.2)](ref:formula/4.2) verifica se le moli iniziali sono davvero in rapporto stechiometrico. Altrimenti individua il reagente limitante, come spiegato in [Calcoli stechiometrici e reagente limitante](ref:chapter/4#p4).
-5. Se serve un calore o una variazione di entalpia, usa l'equazione termochimica: $\Delta H_r$ si riferisce ai coefficienti scritti. Per la sostanza di riferimento il calore scambiato è la quantità di sostanza che reagisce, divisa per il suo coefficiente, per $\Delta H_r$. Vedi [Entalpia ed equazioni termochimiche](ref:chapter/7#p3). Se l'esercizio chiedesse di ottenere $\Delta H_r$ dai dati di formazione, si applicherebbe {{formula:7.10}}, spiegata in [Legge di Hess ed entalpie standard di formazione](ref:chapter/7#p5).
-6. Se compare la differenza tra $\Delta H$ e $\Delta U$ in un sistema gassoso, usa {{formula:7.4}} con $\Delta n_{\text{gas}}$ calcolato sui coefficienti dell'equazione bilanciata: il risultato vale per la reazione come scritta e va riportato al campione come al punto 5.
-
-Gli errori tipici in questo esercizio sono quattro:
-
-- Usare 25 °C al posto di 298,15 K nell'equazione di stato.
-- Applicare la percentuale in peso come se fosse percentuale in moli. Le frazioni molari si ottengono solo dopo la conversione in moli.
-- Dimenticare di convertire i cm³ in litri o i kg in grammi.
-- Dimenticare che il calore dipende dalle moli che reagiscono davvero, e non da quelle presenti in totale. Se uno dei reagenti è limitante, conta solo quella quantità.
-
-### Cosa portare con sé
-
-Dato che il capitolo è emerso una sola volta, e dentro un esercizio misto, la preparazione più utile è saper collegare i tre passaggi: dai dati di massa alle moli, dalle moli alla stechiometria, dalla stechiometria al calore. Per consolidare i singoli strumenti, ripassa gli esempi di [Entalpia ed equazioni termochimiche](ref:chapter/7#p3), di [Calorimetria](ref:chapter/7#p4) e di [Sistemi, energia interna e primo principio](ref:chapter/7#p2). Il dato d'esame non permette di dire altro su altri tipi di richiesta.

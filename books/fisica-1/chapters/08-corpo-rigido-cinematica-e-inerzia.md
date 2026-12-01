@@ -15,7 +15,9 @@ Al termine del capitolo saprai descrivere la velocità dei punti di un corpo in 
 
 ### Definizione e proprietà del corpo rigido
 
-**Definizione 8.1** (corpo rigido). Un sistema fisico composto da un insieme di punti materiali sottoposti a un'interazione mutua tale da mantenerli in posizione fissa l'uno rispetto all'altro è chiamato corpo rigido. Equivalentemente, dati due punti qualsiasi $i$ e $j$ del corpo, con masse $m_i$ e $m_j$, la loro distanza reciproca resta costante nel tempo.
+:::definition{id="8.1" title="corpo rigido"}
+Un sistema fisico composto da un insieme di punti materiali sottoposti a un'interazione mutua tale da mantenerli in posizione fissa l'uno rispetto all'altro è chiamato corpo rigido. Equivalentemente, dati due punti qualsiasi $i$ e $j$ del corpo, con masse $m_i$ e $m_j$, la loro distanza reciproca resta costante nel tempo.
+:::
 
 Nel modello ideale il corpo rigido è indeformabile; nella realtà ogni corpo si deforma in qualche misura sotto l'azione delle forze, ma l'approssimazione di rigidità è ottima quando le deformazioni sono trascurabili rispetto alle dimensioni del problema.
 
@@ -214,8 +216,7 @@ $$I_{DD} = I_1 + I_2 = \frac{1}{2} m_1 R_1^2 + \frac{1}{2} m_2 R_2^2$$
 
 Se, per esempio, $R_2 = 2R_1$ e $m_2 = 1{,}5\, m_1$, si ottiene $I_{DD} = \frac12 m_1 R_1^2 + \frac12 \cdot 1{,}5\, m_1 (2R_1)^2 = \left(\frac12+3\right)m_1 R_1^2 = \frac{7}{2} m_1 R_1^2$.
 
-**Esempio 8.1** (disco e asta sovrapposti).
-
+:::example{id="8.1" title="disco e asta sovrapposti"}
 *Dati.* Un disco omogeneo di massa $m_D = 2{,}4$ kg e raggio $R=16$ cm ruota attorno al proprio asse verticale centrale con velocità angolare costante $\omega_1 = 10\ \text{s}^{-1}$. All'istante $t=0$ si appoggia sul disco, concentrica con esso, un'asta omogenea inizialmente ferma, di massa $m_A = m_D$ e lunghezza $d = 2R$, con il centro dell'asta coincidente con il centro del disco. Tra disco e asta c'è attrito, che li porta a ruotare insieme con velocità angolare $\omega_2$. Si chiede $\omega_2$.
 
 *Schema e riferimento.* Prendiamo come polo l'asse $z$ di rotazione, verticale, passante per i centri comuni di disco e asta. L'attrito tra disco e asta è una forza interna al sistema {disco+asta}; non ci sono momenti esterni assiali (il perno non esercita momento lungo $z$), quindi il momento angolare assiale $L_z$ si conserva durante l'interazione.
@@ -233,8 +234,11 @@ $$\omega_2 = \frac{\tfrac12 m_D R^2}{\tfrac12 m_D R^2 + \tfrac{1}{12} m_D (2R)^2
 *Numeri.* $I_D = \tfrac12(2{,}4\ \text{kg})(0{,}16\ \text{m})^2 = 0{,}0307\ \text{kg}\cdot\text{m}^2$; $I_A = \tfrac{1}{12}(2{,}4\ \text{kg})(0{,}32\ \text{m})^2 = 0{,}0205\ \text{kg}\cdot\text{m}^2$; $I_D+I_A = 0{,}0512\ \text{kg}\cdot\text{m}^2$. Quindi $\omega_2 = \dfrac{0{,}0307}{0{,}0512}\cdot 10\ \text{s}^{-1} = 6{,}0\ \text{s}^{-1}$.
 
 *Controllo.* Il risultato ha le dimensioni corrette di una velocità angolare; $\omega_2 < \omega_1$ come atteso, poiché il momento d'inerzia totale è aumentato (l'asta si aggiunge al disco) e il momento angolare, conservandosi, impone una velocità angolare più piccola.
+:::
 
-**Errore tipico 8.1.** Un errore frequente è sommare momenti d'inerzia calcolati rispetto ad assi diversi (per esempio il momento d'inerzia di una parte rispetto al proprio centro di massa e quello di un'altra parte rispetto a un asse esterno), oppure usare $I_A = \frac{1}{3}m_A d^2$ (formula per l'asse a un estremo) quando l'asse passa invece per il centro dell'asta: la formula corretta va scelta in base alla posizione effettiva dell'asse rispetto al corpo, non per abitudine. Un secondo errore tipico è dimenticare che il momento d'inerzia di un corpo continuo richiede un vero integrale sulla distribuzione di massa, e non può essere ottenuto trattando tutta la massa come concentrata nel centro di massa (questo darebbe $I=0$ per un corpo che ruota attorno a un asse passante per il proprio centro di massa, risultato in generale sbagliato). Infine, va sempre verificato che l'asse di integrazione sia quello richiesto dal problema: lo stesso corpo ha momenti d'inerzia diversi rispetto ad assi diversi, anche se paralleli, come mostrato dal confronto tra $I_{CM}=\frac{1}{12}ML^2$ e $I_p=\frac13ML^2$ per l'asta.
+:::mistake{id="8.1"}
+Un errore frequente è sommare momenti d'inerzia calcolati rispetto ad assi diversi (per esempio il momento d'inerzia di una parte rispetto al proprio centro di massa e quello di un'altra parte rispetto a un asse esterno), oppure usare $I_A = \frac{1}{3}m_A d^2$ (formula per l'asse a un estremo) quando l'asse passa invece per il centro dell'asta: la formula corretta va scelta in base alla posizione effettiva dell'asse rispetto al corpo, non per abitudine. Un secondo errore tipico è dimenticare che il momento d'inerzia di un corpo continuo richiede un vero integrale sulla distribuzione di massa, e non può essere ottenuto trattando tutta la massa come concentrata nel centro di massa (questo darebbe $I=0$ per un corpo che ruota attorno a un asse passante per il proprio centro di massa, risultato in generale sbagliato). Infine, va sempre verificato che l'asse di integrazione sia quello richiesto dal problema: lo stesso corpo ha momenti d'inerzia diversi rispetto ad assi diversi, anche se paralleli, come mostrato dal confronto tra $I_{CM}=\frac{1}{12}ML^2$ e $I_p=\frac13ML^2$ per l'asta.
+:::
 
 ## p4 | Teoremi di Huygens-Steiner e di König
 
@@ -244,15 +248,18 @@ Il secondo tema della sezione è l'estensione dei teoremi di König, già visti 
 
 ### Il teorema di Huygens-Steiner
 
-**Teorema 8.1** (di Huygens-Steiner). Sia un corpo rigido di massa $m$ e sia $z'$ un asse passante per il centro di massa del corpo. Sia $z$ un asse parallelo a $z'$, a distanza $a$ da esso. Allora il momento d'inerzia del corpo rispetto a $z$ si scrive
+:::theorem{id="8.1" title="di Huygens-Steiner"}
+Sia un corpo rigido di massa $m$ e sia $z'$ un asse passante per il centro di massa del corpo. Sia $z$ un asse parallelo a $z'$, a distanza $a$ da esso. Allora il momento d'inerzia del corpo rispetto a $z$ si scrive
 
 :::formula{id="8.13" label="Teorema di Huygens-Steiner"}
 $$I_z = I_{CM} + m a^2$$
 :::
 
 dove $I_{CM}$ è il momento d'inerzia del corpo rispetto all'asse $z'$ baricentrico.
+:::
 
-**Dimostrazione.** Si scelga $O$ come proiezione ortogonale del centro di massa sull'asse $z$. Si considerino due sistemi di coordinate con assi $z$ e $z'$ paralleli, il primo con origine $O$ e il secondo con origine nel centro di massa. Si orienti l'asse $y'$ lungo la congiungente $OO'$, così che la distanza tra i due assi sia $a$ e le coordinate siano legate da
+:::proof
+Si scelga $O$ come proiezione ortogonale del centro di massa sull'asse $z$. Si considerino due sistemi di coordinate con assi $z$ e $z'$ paralleli, il primo con origine $O$ e il secondo con origine nel centro di massa. Si orienti l'asse $y'$ lungo la congiungente $OO'$, così che la distanza tra i due assi sia $a$ e le coordinate siano legate da
 
 $$x = x', \qquad z = z', \qquad y = y' + a.$$
 
@@ -266,10 +273,13 @@ I_z &= \sum_i m_i\left(x_i^2+y_i^2\right) = \sum_i m_i\left[x_i'^2+(y_i'+a)^2\ri
 $$
 
 Il primo termine è per definizione il momento d'inerzia $I_{CM}$ rispetto all'asse baricentrico $z'$; il secondo termine è $ma^2$; il terzo termine è nullo perché $\sum_i m_i y_i' = m\, y'_{CM}$, e la coordinata $y'$ del centro di massa, valutata nel sistema con origine nel centro di massa stesso, è per definizione uguale a zero. Si ottiene così $I_z = I_{CM} + ma^2$. $\blacksquare$
+:::
 
 Il teorema è utile in due direzioni: permette di calcolare $I_z$ noto $I_{CM}$ (il caso più frequente), oppure, viceversa, di ricavare $I_{CM}$ a partire da un momento d'inerzia già noto rispetto a un asse decentrato. Si osservi che, per $a=0$, la formula si riduce all'identità $I_z = I_{CM}$: tra tutti gli assi paralleli a una direzione fissata, l'asse baricentrico è quello di momento d'inerzia minimo, poiché $ma^2 \ge 0$.
 
-**Errore tipico 8.2.** Il teorema si applica solo tra un asse qualsiasi e l'asse *parallelo passante per il centro di massa*: non è lecito applicarlo direttamente tra due assi paralleli entrambi non baricentrici. In tal caso occorre passare per l'asse baricentrico come tappa intermedia, cioè calcolare prima $I_{CM} = I_{z_1} - m a_1^2$ e poi $I_{z_2} = I_{CM} + m a_2^2$.
+:::mistake{id="8.2"}
+Il teorema si applica solo tra un asse qualsiasi e l'asse *parallelo passante per il centro di massa*: non è lecito applicarlo direttamente tra due assi paralleli entrambi non baricentrici. In tal caso occorre passare per l'asse baricentrico come tappa intermedia, cioè calcolare prima $I_{CM} = I_{z_1} - m a_1^2$ e poi $I_{z_2} = I_{CM} + m a_2^2$.
+:::
 
 ### Esempio: momento d'inerzia dell'asta rispetto a un estremo
 
@@ -342,7 +352,9 @@ Per il momento angolare relativo al centro di massa, essendo il centro di massa 
 
 **Controllo.** Le unità sono quelle corrette (joule per l'energia, $\text{kg}\cdot\text{m}^2/\text{s}$ per il momento angolare); entrambi i contributi (traslazione del CM e rotazione relativa) sono positivi, come deve essere per energia cinetica e per il modulo del momento angolare.
 
-**Errore tipico 8.3.** Un errore frequente è dimenticare il contributo $\frac{1}{2}Mv_{CM}^2$ quando il centro di massa è in moto (per esempio su una piattaforma mobile), limitandosi a calcolare solo l'energia cinetica di rotazione relativa: i due teoremi di König vanno applicati insieme, non sostituendo l'uno all'altro. Un secondo errore è usare $I_{CM}$ al posto di $I_z$ (o viceversa) senza prima verificare, tramite {{formula:8.13}}, a quale asse ci si riferisce: il momento d'inerzia non è una proprietà intrinseca del corpo, ma dipende sempre dalla posizione dell'asse scelto.
+:::mistake{id="8.3"}
+Un errore frequente è dimenticare il contributo $\frac{1}{2}Mv_{CM}^2$ quando il centro di massa è in moto (per esempio su una piattaforma mobile), limitandosi a calcolare solo l'energia cinetica di rotazione relativa: i due teoremi di König vanno applicati insieme, non sostituendo l'uno all'altro. Un secondo errore è usare $I_{CM}$ al posto di $I_z$ (o viceversa) senza prima verificare, tramite {{formula:8.13}}, a quale asse ci si riferisce: il momento d'inerzia non è una proprietà intrinseca del corpo, ma dipende sempre dalla posizione dell'asse scelto.
+:::
 
 ## p5 | Statica del corpo rigido
 
@@ -367,9 +379,9 @@ Questa osservazione completa quanto visto per la [prima equazione cardinale e qu
 
 Un fatto fondamentale, dimostrato in generale nella sezione sul [momento di una forza](ref:chapter/5#p2), è che se le due equazioni cardinali sono verificate per una certa scelta del polo $O$, allora sono verificate anche per qualsiasi altra scelta $O'$. L'equilibrio statico è dunque una proprietà del sistema, non del polo utilizzato per calcolare i momenti.
 
-**Errore tipico 8.4**
-
+:::mistake{id="8.4"}
 Un errore frequente consiste nel pensare che, una volta verificato $\vec{R}=\vec{0}$, l'equilibrio sia garantito anche dal punto di vista rotazionale. Non è così: occorre sempre imporre separatamente anche l'annullamento del momento risultante. Un altro errore tipico è ritenere le reazioni vincolari, le tensioni e le forze d'attrito statico dei dati del problema: sono invece incognite che vanno determinate proprio imponendo le equazioni cardinali.
+:::
 
 ### Scelta del polo e strategia risolutiva
 
@@ -387,8 +399,7 @@ Nel calcolo dei momenti è essenziale trasportare parallelamente il vettore forz
 
 ### Esempio svolto: il ponte levatoio
 
-**Esempio 8.2** (ponte levatoio)
-
+:::example{id="8.2" title="ponte levatoio"}
 Una tavola omogenea $AB$ di massa $m = 600$ kg e lunghezza $l = 4$ m è incernierata in $A$ e tenuta in equilibrio a un angolo $\theta = 30°$ rispetto all'orizzontale da una fune che la collega, nel punto $B$, a un punto $C$ posto sulla verticale per $A$ a distanza $l$ da $A$. Si vogliono determinare la tensione della fune e la reazione vincolare in $A$.
 
 Si definiscono gli assi $x$ orizzontale, $y$ verticale verso l'alto, $z$ uscente dal foglio. Le forze esterne sono il peso, la tensione $\vec{T}$ e la reazione vincolare $\vec{R}$ in $A$:
@@ -431,11 +442,11 @@ R_y = \frac{3}{4}mg = 4414\ \text{N}.
 $$
 
 Le due componenti hanno le dimensioni corrette di una forza (N) e il loro ordine di grandezza è compatibile con il peso della tavola ($mg \approx 5886$ N), come richiesto dalla verifica dimensionale.
+:::
 
 ### Esempio svolto: asta in equilibrio su un fulcro
 
-**Esempio 8.3** (asta con due masse appoggiate)
-
+:::example{id="8.3" title="asta con due masse appoggiate"}
 Un'asta omogenea di lunghezza $l$ e massa $m_a$, con due masse $m_1$ e $m_2$ appoggiate alle estremità, è in equilibrio orizzontale grazie a un fulcro posto a distanza $x_F$ dall'estremo sinistro.
 
 Le forze esterne sono i tre pesi e la reazione vincolare $\vec{R}$ del fulcro. Dalla prima equazione cardinale:
@@ -451,6 +462,7 @@ x_F\,m_1 - (l-x_F)\,m_2 - \left(\frac{l}{2}-x_F\right)m_a = 0 \;\;\Longrightarro
 $$
 
 Si verifica che il centro di massa dell'intero sistema, calcolabile con il metodo visto nella sezione sul [centro di massa](ref:chapter/7#p3), coincide esattamente con il fulcro $x_F$: risultato coerente, perché se il centro di massa fosse spostato rispetto al fulcro il peso totale genererebbe un momento non nullo.
+:::
 
 ### Errori tipici con l'attrito statico
 
@@ -458,9 +470,9 @@ Nei problemi di equilibrio con attrito (travi incastrate, ruote su piani inclina
 
 ### Esempio svolto: scala appoggiata a una parete
 
-**Esempio 8.4** (scala con attrito al suolo)
-
+:::example{id="8.4" title="scala con attrito al suolo"}
 Una scala omogenea di lunghezza $L = 5$ m e massa $m = 20$ kg è appoggiata, con l'estremo superiore, contro una parete verticale liscia e, con l'estremo inferiore, su un pavimento scabro con coefficiente di attrito statico $\mu_s = 0{,}4$. La scala forma un angolo $\theta = 60°$ con il pavimento. Si vuole verificare se la scala resta in equilibrio in questa configurazione.
+:::
 
 :::image{src="assets/84b6e82a-scala-geometria.svg" alt="Diagramma geometrico della scala inclinata di 60 gradi tra il pavimento scabro e la parete liscia" caption="Fig. 8.3 — Geometria della scala appoggiata: il piede, soggetto ad attrito statico sul pavimento scabro, e la sommità, a contatto con la parete verticale liscia, formano un angolo di 60° con il pavimento"}
 :::
@@ -502,9 +514,9 @@ ma non impone $|f_s| = \mu_s N$.
 
 ### Esempio svolto: mensola trattenuta per attrito in una guida scabra
 
-**Esempio 8.5** (mensola serrata per attrito)
-
+:::example{id="8.5" title="mensola serrata per attrito"}
 Una mensola rigida orizzontale a sbalzo, di peso trascurabile e lunghezza $l = 0{,}5$ m, sporge da una parete e sostiene all'estremo libero $B$ un carico $F = 100$ N diretto verso il basso. La mensola è trattenuta da due pioli posti nella parete, $A$ in alto e $A'$ in basso, distanti $d = 0{,}1$ m. I pioli esercitano sulla mensola forze normali orizzontali uguali e opposte, di modulo $N$; il coefficiente di attrito statico ai contatti è $\mu_s = 0{,}5$. Determiniamo la normale necessaria all'equilibrio e verifichiamo la condizione di aderenza.
+:::
 
 :::image{src="assets/84b6e82a-mensola-pioli.svg" alt="Diagramma della mensola orizzontale incastrata tra due pioli A e A' nella parete, con il carico applicato all'estremo libero B" caption="Fig. 8.4 — Schema della mensola a sbalzo: i pioli A e A' nella parete, distanti d = 0,1 m, trattengono la mensola per attrito, mentre il carico F = 100 N è applicato all'estremo libero B a distanza l = 0,5 m dalla parete"}
 :::
@@ -532,92 +544,71 @@ Sostituendo i dati numerici, $N = \dfrac{100\ \text{N}\cdot 0{,}5\ \text{m}}{0{,
 
 La forza d'attrito complessiva richiesta è $f_A+f_{A'}=F=100$ N. Per controllare l'aderenza ai due contatti, occorre verificare che esista una ripartizione delle forze d'attrito che soddisfi $|f_A|\leq\mu_s N$ e $|f_{A'}|\leq\mu_s N$. Una ripartizione simmetrica, $f_A=f_{A'}=50$ N, è possibile perché ciascun contatto può esercitare al massimo $\mu_sN=0{,}5\cdot500\ \text{N}=250$ N. La mensola resta quindi in equilibrio senza slittare.
 
-**Errore tipico 8.5**
-
+:::mistake{id="8.5"}
 È un errore frequente scrivere direttamente $f_s = \mu_s N\cos\theta$ (o $f_s=\mu_s mg\cos\theta$) come se l'attrito statico assumesse sempre il suo valore massimo: questo vale soltanto al limite di distacco, non in condizioni generali di equilibrio. In generale il valore vero di $f_s$ dipende dalle altre forze in gioco (tensioni, pesi, angoli) e deve essere ricavato risolvendo il sistema completo delle equazioni cardinali, come già segnalato nella sezione sulle [forze di attrito](ref:chapter/3#p6).
+:::
 
 Va infine ricordato, come richiamato nella sezione sul [metodo sperimentale e misure](ref:chapter/1#p2) a proposito dell'analisi dimensionale, che nelle equazioni cardinali ogni uguaglianza deve avere membri omogenei: non ha senso eguagliare un vettore a uno scalare, errore che si commette facilmente quando si scrivono momenti e forze senza tenere traccia della loro natura vettoriale.
 
 ## p6 | Come viene chiesto all'esame
 
-Il capitolo sul corpo rigido è comparso in 4 delle 6 sessioni d'esame passate. Il tipo di esercizio più frequente è l'urto tra un punto materiale e un corpo rigido, seguito dalla dinamica del rotolamento con carrucole e piani inclinati. Nello scritto da due ore questi argomenti stanno nei problemi strutturati a domande aperte, dove le richieste successive dipendono dai risultati delle precedenti. Un errore iniziale si propaga quindi su tutto il problema. Le dimostrazioni, per esempio quella della relazione sulle velocità nel corpo rigido o del teorema di Huygens-Steiner, possono invece uscire nella domanda di teoria o all'orale.
+Questo capitolo è chiesto spesso all'esame. Il tipo di esercizio più frequente è l'urto tra un punto materiale e un corpo rigido vincolato (asta o disco), che si risolve con il momento angolare. Segue il rotolamento di cilindri e dischi, con piani inclinati, fili e carrucole. In entrambi i casi il corpo rigido compare dentro uno dei due problemi strutturati della prova scritta, di solito come seconda parte di un esercizio che comincia con la dinamica del punto (attrito, energia). Nella domanda aperta di teoria possono essere richieste le dimostrazioni viste a lezione, in particolare quella del teorema di Huygens-Steiner e la relazione tra le velocità dei punti di un rigido.
 
-### Urto tra un punto materiale e un corpo rigido
+### Urto con un corpo rigido vincolato
 
-È il tipo più ricorrente, con quattro esercizi in tre sessioni. Un punto materiale colpisce un corpo rigido: un'asta vincolata nel centro, un'asta a cui il punto resta attaccato, un disco libero su un piano liscio. Si chiedono le velocità o la velocità angolare subito dopo l'urto, e spesso l'energia dissipata.
+**Cosa chiede l'esame.** Un punto materiale, spesso già accelerato o frenato da un piano scabro, colpisce un'asta o un disco libero di ruotare attorno a un asse fisso, oppure appoggiato su un piano liscio. Si chiede la velocità angolare subito dopo l'urto e talvolta la velocità del centro di massa. Seguono domande sull'energia dissipata, sull'impulso del vincolo o sull'angolo massimo raggiunto dopo l'urto.
 
-Il metodo, passo per passo:
+**Metodo.**
 
-1. Individuare il sistema (punto più corpo rigido) e scegliere un **polo** fisso, dichiarandolo. Con un'asta incernierata il polo naturale è il vincolo, perché la reazione vincolare ha momento nullo rispetto a esso.
-2. Verificare quali grandezze si conservano durante l'urto, che è istantaneo. Il momento angolare rispetto al polo si conserva se i momenti esterni sono nulli o trascurabili, come spiegato in [Urti con corpi rigidi](ref:chapter/9#p5). La quantità di moto invece non si conserva se c'è un vincolo fisso, perché la reazione del vincolo è impulsiva.
-3. Calcolare il momento d'inerzia del corpo rispetto all'asse di rotazione, usando i valori noti ([Momento d'inerzia](ref:chapter/8#p3)) e, se l'asse non passa per il centro di massa, il trasporto di Huygens-Steiner ([Teoremi di Huygens-Steiner e di König](ref:chapter/8#p4)).
-4. Scrivere il momento angolare prima e dopo l'urto: $L = r\,m\,v$ per il punto (con il braccio rispetto al polo). Per un rigido vincolato a ruotare attorno a un asse fisso si usa la componente assiale $L_z = I_z\omega$; la forma vettoriale $\vec L = I\vec\omega$ vale solo per un asse principale o di simmetria. Per un rigido libero il momento angolare rispetto al polo comprende anche il contributo orbitale del centro di massa, $\vec r_{CM}\times m\vec v_{CM}$, secondo il primo teorema di König. Se il sistema ruota attorno a un asse fisso e dopo l'urto il punto resta attaccato a distanza $r$ dall'asse, il suo contributo diventa $m r^2 \omega$ e va sommato a $I$; si risolve in $\omega$. Per un rigido libero le incognite sono due, $\vec v_{CM}$ e $\omega$: si scrivono insieme la conservazione della quantità di moto, valida se l'impulso esterno è trascurabile, e quella del momento angolare, con il centro di massa del sistema dopo l'urto e i teoremi di König.
-5. Per l'energia dissipata, confrontare l'energia cinetica prima e dopo, usando {{formula:8.15}} se il corpo si muove anche di traslazione.
-6. Controllare il segno del verso di rotazione (con la regola della mano destra) e le dimensioni.
+1. Si divide il problema in fasi: moto del punto prima dell'urto, urto, moto successivo. Per la prima fase si usano [lavoro ed energia cinetica](ref:chapter/4#p3), tenendo conto del lavoro dell'[attrito dinamico](ref:chapter/3#p6).
+2. Se il corpo ruota attorno a un asse fisso o a un perno, si sceglie come polo un punto sull'asse o nel perno: la reazione vincolare ha momento nullo rispetto ad esso e, durante l'urto, si conserva il momento angolare rispetto al polo, come mostra [(9.11)](ref:formula/9.11) (si veda [Urti con corpi rigidi](ref:chapter/9#p5)). Se il rigido è libero su un piano liscio, si conservano invece la quantità di moto nel piano e il momento angolare rispetto al centro di massa; rispetto a un polo diverso, il momento angolare include anche il contributo orbitale del centro di massa.
+3. Si calcola il momento d'inerzia del corpo rispetto all'asse di rotazione. Se l'asse non passa per il centro di massa si trasporta con {{formula:8.13}}, e se il punto resta conficcato si somma il suo contributo $m d^2$ ([Momento d'inerzia](ref:chapter/8#p3) e [Huygens-Steiner e König](ref:chapter/8#p4)).
+4. Per il corpo vincolato si scrive la conservazione di $\vec{L}_O$ prima e dopo l'urto, con il momento angolare del punto $\vec{r}\times m\vec{v}$ e quello del rigido $I\,\vec{\omega}$. Per il rigido libero si applicano le due conservazioni indicate al punto precedente ([Momento angolare di un sistema](ref:chapter/7#p5)). Si badi ai segni: la componente utile è quella lungo l'asse e il verso di rotazione va fissato prima.
+5. Per l'energia dissipata si confrontano le energie cinetiche prima e dopo, con {{formula:8.15}} per il rigido ([Energia nel moto del corpo rigido](ref:chapter/9#p3)). Per il moto dopo l'urto si applica la conservazione dell'energia meccanica o l'equazione della rotazione attorno all'asse fisso ([Rotazione attorno a un asse fisso](ref:chapter/9#p2)).
 
-Gli errori tipici sono questi:
+**Errori tipici.**
 
-- Imporre la conservazione della quantità di moto anche in presenza di un perno fisso.
-- Dimenticare di sommare il momento d'inerzia del punto che resta conficcato nell'asta.
-- Usare l'asse per il centro di massa quando l'asta ruota attorno a un estremo.
-- Trascurare il segno della velocità dopo il rimbalzo.
-- Pretendere che l'urto sia elastico senza che il testo lo dica.
+- Conservare la quantità di moto nell'urto con un vincolo, dimenticando che la reazione dell'asse è impulsiva.
+- Prendere il momento angolare del punto rispetto a un polo diverso da quello usato per il rigido, oppure sbagliare il braccio $|\vec{r}\times\vec{v}|$ quando la velocità non è perpendicolare al raggio.
+- Usare $I_{CM}$ al posto di $I$ rispetto all'asse di rotazione, o dimenticare il contributo del punto rimasto attaccato.
+- Trattare come elastico un urto in cui il punto si conficca, oppure ignorare nel bilancio energetico il rimbalzo del punto.
+- Dimenticare nella fase iniziale il lavoro dell'attrito, che cambia la velocità con cui il punto arriva all'urto.
 
-Esempi:
+**Esempi.**
 
-- **Prova scritta TEMA ESAME 2 - 2024, esercizio 2A.** Un'asta di lunghezza $L = 1$ m e massa $M = 12$ kg, vincolata nel centro, viene urtata a un estremo da un punto che poi rimbalza. Si imposta la conservazione del momento angolare rispetto al centro dell'asta, con $I$ dato da {{formula:8.5}}, e si ricava $\omega$ dopo l'urto.
-- **Prova scritta del 11 luglio 2022, esercizio 2A.** Un disco libero di massa $m = 10$ kg, fermo su un piano liscio, viene colpito da due corpi puntiformi in moto. Poiché il disco non ha vincoli, si usa il momento angolare totale rispetto a un polo fisso insieme a $I_{CM} = \tfrac{1}{2}mR^2$, e si descrive il moto dopo l'urto con {{formula:8.14}}.
+- Esame del 11 luglio 2022, esercizio 2A: un disco fermo su un piano liscio viene colpito da due corpi puntiformi in moto nel piano. Si imposta la conservazione di quantità di moto e di momento angolare del sistema e si usa $I_{CM}=\frac{1}{2}mR^2$ del disco per ricavarne la rotazione.
+- Esame del 11 luglio 2022, esercizio 2A1: un punto percorre una guida scabra, prima inclinata e poi orizzontale. Il teorema lavoro-energia con attrito dà la velocità in arrivo, poi si applica il metodo dell'urto con la conservazione del momento angolare.
+- Tema d'esame 2025 - 1, esercizio 1: il punto scende su un piano inclinato scabro, percorre un tratto liscio e si conficca nell'estremo di un'asta. Prima si ricava la velocità con l'energia, poi si conserva il momento angolare rispetto al vincolo con il momento d'inerzia di asta più punto.
+- Tema d'esame 2 - 2024, esercizio 2A: un punto urta l'estremo di un'asta vincolata nel centro e rimbalza. Il momento angolare rispetto al centro, con la velocità finale del punto assegnata, dà la velocità angolare dell'asta.
 
-### Esercizi a fasi: attrito ed energia, poi urto
+### Rotolamento e dinamica rotazionale con vincoli
 
-In due sessioni l'urto con il corpo rigido è preceduto da una fase di moto di un punto su una guida scabra. Il collegamento tra le fasi è la velocità del punto subito prima dell'urto.
+**Cosa chiede l'esame.** Cilindri o dischi rotolano su piani inclinati o su superfici curve, spesso collegati da un filo che passa su una carrucola con massa, talvolta con una molla. Si chiedono accelerazioni, tensioni del filo, la forza di attrito statico necessaria, la velocità dopo una certa discesa e la condizione perché il rotolamento avvenga senza strisciare.
 
-Il metodo:
+**Metodo.**
 
-1. Trattare ogni fase come un problema a sé, e scrivere in apertura quale grandezza passa da una fase alla successiva (di solito la velocità del punto).
-2. Nella fase sulla guida scabra, applicare il teorema dell'energia meccanica con il lavoro dell'attrito dinamico, $W = -\mu_d N s$ con $N$ che dipende dall'inclinazione ([Forze di attrito](ref:chapter/3#p6) e [Energia cinetica e teorema lavoro-energia](ref:chapter/4#p3)).
-3. Sul tratto inclinato e su quello orizzontale la reazione normale è diversa, quindi bisogna scrivere $N$ separatamente. Dove la guida è liscia, il lavoro dell'attrito è nullo.
-4. Applicare poi il metodo dell'urto del tipo precedente, partendo dalla velocità appena trovata.
-5. Se compare un'ulteriore fase dopo l'urto (per esempio la salita dell'asta), usare la conservazione dell'energia meccanica con la variazione di quota del centro di massa.
+1. Si disegna il diagramma delle forze di ogni corpo (peso, normale, attrito statico, tensione, eventuale forza elastica) e si fissa un verso positivo per ogni traslazione e per ogni rotazione ([Reazioni vincolari ed equilibrio](ref:chapter/3#p5) e [Forze di attrito](ref:chapter/3#p6)).
+2. Per ogni rigido si scrivono due equazioni: la prima equazione cardinale per il centro di massa e l'equazione della rotazione attorno all'asse del centro di massa con [(9.1)](ref:formula/9.1), usando il momento d'inerzia opportuno ([Momento d'inerzia](ref:chapter/8#p3)).
+3. Si impone il vincolo di puro rotolamento [(9.8)](ref:formula/9.8): la componente tangenziale dell'accelerazione del centro di massa soddisfa $a_{CM,t}=\alpha R$, con segni coerenti con i versi scelti. Su una traiettoria curva il centro di massa ha inoltre accelerazione normale $a_{CM,n}=\frac{v_{CM}^2}{\rho}$, dove $\rho$ è il raggio della sua traiettoria. Si impone lo stesso tipo di legame tra l'accelerazione del filo e quella angolare della carrucola ([Rotolamento](ref:chapter/9#p4)).
+4. Con una carrucola non ideale le tensioni dei due tratti di filo sono diverse. La differenza tra le tensioni provoca l'accelerazione angolare del disco: $(T_1-T_2)\,r=I_p\,\alpha_p$.
+5. Si risolve il sistema in forma letterale, si ricavano accelerazione e tensioni e si verifica con $|f_s|\le\mu_s N$ che l'attrito richiesto sia possibile. In alternativa, quando non servono forze, si usa l'energia con {{formula:8.15}}, che include il termine di rotazione ([Energia nel moto del corpo rigido](ref:chapter/9#p3)).
 
-Gli errori tipici:
+**Errori tipici.**
 
-- Usare la stessa $N$ sul piano inclinato e su quello orizzontale.
-- Usare l'angolo sbagliato nel calcolo della quota.
-- Perdere unità di misura nel passaggio tra le fasi, per esempio centimetri e metri.
+- Dimenticare l'energia cinetica di rotazione, oppure usare il momento d'inerzia sbagliato per cilindro pieno, anello o disco.
+- Porre l'attrito statico uguale a $\mu_s N$ invece di trattarlo come incognita da confrontare con il limite.
+- Assumere la stessa tensione ai due lati di una carrucola con massa.
+- Scegliere versi positivi incompatibili tra traslazione e rotazione, così che il vincolo $a=\alpha R$ perde o cambia segno.
+- Usare il lavoro dell'attrito statico come se fosse dissipativo: su un supporto fisso, nel puro rotolamento senza strisciamento il contatto non dissipa energia. L'energia meccanica del sistema completo si conserva se non vi sono lavori esterni non conservativi né dissipazioni; con corpi collegati da fili vanno inclusi tutti i corpi nel bilancio.
+- Nel rotolamento su una superficie curva, il raggio della traiettoria del centro di massa è $R+r$ per il contatto esterno e $R-r$ per quello interno. Si usa il raggio corrispondente per l'accelerazione normale e nella condizione di distacco, verificando anche che non avvenga slittamento.
 
-Esempi:
+**Esempi.**
 
-- **Prova scritta TEMA ESAME 2025 - 1, esercizio 1.** Un punto di massa $m = 0{,}5$ kg scende da una quota $h = 50$ cm su un piano inclinato scabro, procede su un tratto orizzontale liscio e si conficca nell'estremo inferiore di un'asta. Il bilancio energetico con attrito dà la velocità d'impatto, e poi la conservazione del momento angolare dà la velocità angolare del sistema punto più asta.
-- **Prova scritta del 11 luglio 2022, esercizio 2A1.** Un punto materiale si muove lungo una guida scabra, composta da un tratto inclinato di $60^\circ$ e da uno orizzontale, con $\mu_d = 0{,}6$. Si ricava la velocità con il teorema dell'energia meccanica sui due tratti, e il risultato alimenta la parte successiva del problema, che coinvolge momento angolare e momento d'inerzia.
+- Esame del 25 giugno 2026, esercizio 2A (e 2B, sullo stesso schema con altri valori): due corpi rigidi su piani inclinati simmetrici collegati da un filo che passa su una carrucola non ideale. Si scrivono le equazioni di traslazione e rotazione di ogni corpo e della carrucola, si impongono i vincoli di rotolamento e se ne ricavano accelerazione e tensioni.
+- Tema d'esame 2025 - 1, esercizio 2: un cilindro parte dalla sommità di una superficie cilindrica fissa e rotola senza strisciare. Si usa la conservazione dell'energia con il termine rotazionale per la velocità, poi si verifica con l'attrito statico necessario fino a quando il vincolo regge.
 
-### Rotolamento e dinamica rotazionale con carrucole
+Qualche altra tipologia compare più raramente: la dinamica di corpi rigidi liberi a cui si applicano impulsi, e la statica con reazioni vincolari di scale e travi ([Statica del corpo rigido](ref:chapter/8#p5)).
 
-Il problema compare nelle due tracce dello scritto del 25 giugno 2026 (2A e 2B) e, in forma diversa, nel TEMA ESAME 2025 - 1. Un corpo rigido, come un cilindro, rotola senza strisciare. Nelle tracce del 2026 è collegato da un filo a una carrucola con massa non trascurabile, e tra gli argomenti compare anche la forza elastica. Si chiedono accelerazioni, tensioni, forza di attrito, oppure velocità dopo un certo percorso.
+### Come prepararsi
 
-Il metodo:
-
-1. Disegnare il diagramma delle forze di ogni corpo, compresi la carrucola e il cilindro. Le due tensioni del filo ai lati della carrucola sono in generale diverse, perché la carrucola ha un momento d'inerzia non nullo.
-2. Per il centro di massa di ciascun corpo, scrivere la seconda legge di Newton lungo il piano e perpendicolarmente a esso.
-3. Per ogni corpo che ruota, scrivere l'equazione dei momenti rispetto al centro di massa o a un asse fisso, [(9.1)](ref:formula/9.1), con il giusto $I$ (per il cilindro pieno e per il disco della carrucola, $I=\tfrac{1}{2}mr^2$, {{formula:8.8}}).
-4. Collegare accelerazione lineare e angolare con il vincolo di puro rotolamento [(9.8)](ref:formula/9.8). Per la carrucola ad asse fisso, il centro di massa resta fermo; il vincolo di non slittamento lega invece l'accelerazione del filo all'accelerazione angolare tramite $a_f=\alpha_p R_p$, con i segni determinati dalle convenzioni scelte.
-5. Risolvere il sistema in forma letterale, poi sostituire i numeri con le unità.
-6. Verificare l'aderenza: la forza di attrito statico trovata deve soddisfare $|\vec{f}_s| \le \mu_s N$ ([Rotolamento](ref:chapter/9#p4) e [Rotazione attorno a un asse fisso](ref:chapter/9#p2)).
-7. Se si chiede una velocità dopo un tratto, si può usare l'energia, con {{formula:8.15}}, sommando i termini di traslazione e di rotazione ([Energia nel moto del corpo rigido](ref:chapter/9#p3)).
-
-Gli errori tipici:
-
-- Scrivere la stessa tensione su entrambi i lati della carrucola.
-- Usare $f_s = \mu_s N$ come uguaglianza, mentre nel puro rotolamento è solo un limite superiore.
-- Calcolare il lavoro dell'attrito statico: nel puro rotolamento il punto di contatto è fermo, quindi l'attrito statico non dissipa energia.
-- Scegliere $I$ rispetto all'asse sbagliato, o dimenticare che il cilindro ha anche energia di traslazione.
-- Dimenticare il contributo della forza elastica, quando c'è una molla.
-
-Esempi:
-
-- **Prova scritta del 25 giugno 2026, esercizio 2A.** Due corpi rigidi su piani inclinati simmetrici di $25^\circ$ sono collegati da un filo che passa su una carrucola a disco di massa $M_p = 2{,}2$ kg, e a sinistra c'è un cilindro pieno di massa $m_1 = 5{,}0$ kg. Si scrivono le equazioni di Newton per i corpi, quelle dei momenti per cilindro e carrucola, e il vincolo di rotolamento. L'esercizio 2B del medesimo appello ha la stessa struttura, con altri dati ($\theta = 30^\circ$).
-- **Prova scritta TEMA ESAME 2025 - 1, esercizio 2.** Un cilindro di raggio $r = 10$ cm parte dalla sommità di una superficie cilindrica fissa e rotola senza strisciare, con $\mu_s = 0{,}6$. Si usano la conservazione dell'energia con i due termini di König per la velocità in funzione della posizione, e la verifica dell'aderenza sul limite di attrito statico.
-
-### Quello che non è ancora uscito
-
-Nelle sessioni qui esaminate non compaiono esercizi di sola statica (scale, travi, mensole). Gli argomenti di [Statica del corpo rigido](ref:chapter/8#p5) restano comunque utili come base di teoria, perché lo scritto prevede anche domande aperte e l'orale può approfondirli.
+I testi delle varie sessioni cambiano soprattutto i dati numerici e lo schema geometrico (una carrucola, un'asta, un piano con angolo diverso), mentre la sequenza dei passaggi resta la stessa. Conviene quindi esercitarsi a risolvere in forma letterale e a sostituire i numeri solo alla fine, controllando le unità e l'ordine di grandezza. Si impari bene a scegliere il polo nell'urto e a scrivere le equazioni di ogni rigido separatamente. Tra le dimostrazioni, quella di Huygens-Steiner e quella della relazione $\vec{v}_P=\vec{v}_{O'}+\vec{\omega}\times\vec{O'P}$ ([Corpo rigido e suoi moti](ref:chapter/8#p2)) sono le più adatte a essere chieste nella parte di teoria.
