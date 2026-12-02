@@ -15,15 +15,19 @@ La formula di un composto non dice soltanto quali elementi lo costituiscono, ma 
 
 ### Composizione percentuale in massa
 
-**Definizione 4.1** (percentuale in massa). Dato un composto di massa molare $MM_{\text{composto}}$, in cui l'elemento $E$ (massa atomica media $MA_E$) compare con pedice $a$ nella formula, la percentuale in massa di $E$ è
+:::definition{id="4.1" title="percentuale in massa"}
+Dato un composto di massa molare $MM_{\text{composto}}$, in cui l'elemento $E$ (massa atomica media $MA_E$) compare con pedice $a$ nella formula, la percentuale in massa di $E$ è
 
 :::formula{id="4.1" label="Percentuale in massa di un elemento in un composto"}
 $$\%E = \frac{a \cdot MA_E}{MM_{\text{composto}}} \cdot 100$$
 :::
 
+:::
+
 Questa grandezza si calcola dividendo la massa dell'elemento contenuta in una mole di composto per la massa molare dell'intero composto, e moltiplicando per 100. È utile perché, conoscendo la massa totale di un campione, permette di risalire alla massa effettiva di un singolo elemento al suo interno, senza bisogno di analizzarlo separatamente.
 
-**Esempio svolto 4.1.** Calcolare la percentuale in massa di idrogeno nel glucosio, $C_6H_{12}O_6$.
+:::example{id="4.1"}
+Calcolare la percentuale in massa di idrogeno nel glucosio, $C_6H_{12}O_6$.
 
 1. Dati: $a_H = 12$, $MA_H = 1,01$ u, $MM_{C_6H_{12}O_6} = 180,18\ \text{g/mol}$.
 2. Strategia: applicare {{formula:4.1}} con l'elemento idrogeno.
@@ -32,14 +36,19 @@ Questa grandezza si calcola dividendo la massa dell'elemento contenuta in una mo
 $$\%H = \frac{12 \cdot 1,01}{180,18} \cdot 100 = 6,73\%$$
 
 4. Verifica: la somma delle percentuali di C, H e O nel glucosio deve dare 100%; il valore trovato per H (6,73%) è coerente con l'ordine di grandezza atteso, essendo l'idrogeno l'elemento più leggero presente in grande quantità relativa.
+:::
 
 Lo stesso procedimento, applicato al carbonato di ammonio, dà $\%H = 8,41\%$.
 
-**Errore tipico 4.1.** Confondere il pedice $a$ con il numero di atomi di $E$ in una singola molecola presente in un campione qualsiasi, invece di riconoscere che esso rappresenta anche il numero di moli di atomi di $E$ per mole di composto: il calcolo della percentuale in massa funziona proprio perché i pedici della formula si leggono indifferentemente come rapporto di atomi o come rapporto di moli.
+:::mistake{id="4.1"}
+Confondere il pedice $a$ con il numero di atomi di $E$ in una singola molecola presente in un campione qualsiasi, invece di riconoscere che esso rappresenta anche il numero di moli di atomi di $E$ per mole di composto: il calcolo della percentuale in massa funziona proprio perché i pedici della formula si leggono indifferentemente come rapporto di atomi o come rapporto di moli.
+:::
 
 ### Dalla composizione percentuale alla formula minima
 
-**Definizione 4.2** (formula minima). La formula minima, o empirica, indica il rapporto di numeri interi più semplice tra le quantità (in moli) di ciascun elemento presente in un composto. Per le sostanze ioniche o polimeriche, in cui non esistono molecole discrete, si usa di norma la formula minima (fanno eccezione i composti con ioni come $\mathrm{O_2^{2-}}$, per cui il perossido di sodio si scrive $\mathrm{Na_2O_2}$): ad esempio nel cloruro di sodio ogni ione Na+ è circondato da sei ioni Cl- e viceversa, con rapporto 1:1.
+:::definition{id="4.2" title="formula minima"}
+La formula minima, o empirica, indica il rapporto di numeri interi più semplice tra le quantità (in moli) di ciascun elemento presente in un composto. Per le sostanze ioniche o polimeriche, in cui non esistono molecole discrete, si usa di norma la formula minima (fanno eccezione i composti con ioni come $\mathrm{O_2^{2-}}$, per cui il perossido di sodio si scrive $\mathrm{Na_2O_2}$): ad esempio nel cloruro di sodio ogni ione Na+ è circondato da sei ioni Cl- e viceversa, con rapporto 1:1.
+:::
 
 Per ricavare la formula minima a partire da dati analitici si procede così.
 
@@ -49,7 +58,8 @@ Per ricavare la formula minima a partire da dati analitici si procede così.
 4. Se qualche pedice non è un numero intero (entro l'incertezza sperimentale), si moltiplicano tutti i pedici per il più piccolo intero che li rende tutti interi.
 5. Si scrivono gli elementi con i rispettivi pedici interi.
 
-**Esempio svolto 4.2.** Un composto ionico contiene 0,21 mol di zinco, 0,14 mol di fosforo e 0,56 mol di ossigeno. Determinare la formula minima.
+:::example{id="4.2"}
+Un composto ionico contiene 0,21 mol di zinco, 0,14 mol di fosforo e 0,56 mol di ossigeno. Determinare la formula minima.
 
 1. Dati: $n_{Zn} = 0,21$ mol, $n_P = 0,14$ mol, $n_O = 0,56$ mol.
 2. Strategia: dividere ogni valore per il più piccolo, poi eliminare eventuali frazioni.
@@ -60,10 +70,13 @@ $$\text{Zn}: \frac{0,21}{0,14} = 1,5 \qquad \text{P}: \frac{0,14}{0,14} = 1 \qqu
 Il pedice dello zinco (1,5) non è intero; moltiplicando tutti i pedici per 2 si ottengono numeri interi.
 
 4. Verifica: $\text{Zn}_3\text{P}_2\text{O}_8$ è la formula minima, ed è elettricamente coerente con ioni Zn2+ e PO4^3- (fosfato di zinco).
+:::
 
 ### Dalla formula minima alla formula molecolare
 
-**Definizione 4.3** (formula molecolare). La formula molecolare indica il numero reale di atomi di ciascun elemento presente in una molecola del composto; in alcuni casi coincide con la formula minima (come per H2O), in altri ne è un multiplo intero. Per determinarla serve conoscere, oltre alla composizione percentuale, anche la massa molare sperimentale del composto, perché la sola composizione percentuale non distingue, ad esempio, HO da H2O2.
+:::definition{id="4.3" title="formula molecolare"}
+La formula molecolare indica il numero reale di atomi di ciascun elemento presente in una molecola del composto; in alcuni casi coincide con la formula minima (come per H2O), in altri ne è un multiplo intero. Per determinarla serve conoscere, oltre alla composizione percentuale, anche la massa molare sperimentale del composto, perché la sola composizione percentuale non distingue, ad esempio, HO da H2O2.
+:::
 
 Il multiplo si trova con il fattore
 
@@ -71,7 +84,8 @@ $$f = \frac{MM_{\text{sperimentale}}}{MM_{\text{formula minima}}}$$
 
 già introdotto come [(3.1)](ref:formula/3.1) in [Simboli, formule e ioni](ref:chapter/3#p2); il valore di $f$, arrotondato all'intero più vicino, moltiplica tutti i pedici della formula minima.
 
-**Esempio svolto 4.3.** Un composto contiene 5,9% di H e 94,0% di O; la massa molecolare sperimentale è 34,10 u. Determinare la formula molecolare.
+:::example{id="4.3"}
+Un composto contiene 5,9% di H e 94,0% di O; la massa molecolare sperimentale è 34,10 u. Determinare la formula molecolare.
 
 1. Dati: in 100 g di composto, 5,9 g di H e 94,0 g di O; $MM_{\text{sper}} = 34,10$ g/mol.
 2. Strategia: ricavare prima la formula minima, poi applicare il fattore $f$.
@@ -80,6 +94,7 @@ già introdotto come [(3.1)](ref:formula/3.1) in [Simboli, formule e ioni](ref:c
 $$f = \frac{34,10}{17,01} \approx 2$$
 
 4. Verifica: moltiplicando i pedici di HO per 2 si ottiene la formula molecolare H2O2, perossido di idrogeno, coerente con la massa molecolare data.
+:::
 
 Anche l'acido lattico ($MM = 90,08$ g/mol, composizione 40,0% C, 6,71% H, 53,3% O) segue lo stesso schema: la formula minima risulta CH2O ($MM = 30,03$ g/mol) e, poiché $f = 90,08/30,03 \approx 3$, la formula molecolare è C3H6O3.
 
@@ -90,7 +105,8 @@ Anche l'acido lattico ($MM = 90,08$ g/mol, composizione 40,0% C, 6,71% H, 53,3% 
 
 Quando il composto incognito contiene carbonio e idrogeno, ed eventualmente un terzo elemento, un metodo sperimentale diffuso per ottenere le masse degli elementi costituenti è l'analisi per combustione: il campione viene bruciato in ossigeno puro in un apparecchio con una camera di combustione seguita da assorbitori che catturano in sequenza l'acqua prodotta, tutto l'idrogeno del campione, e il biossido di carbonio prodotto, tutto il carbonio del campione. Dalle masse di CO2 e H2O raccolte si calcolano le moli, e quindi le masse, di carbonio e idrogeno originari; la massa di un eventuale terzo elemento si ottiene per differenza rispetto alla massa totale del campione bruciato.
 
-**Esempio svolto 4.4.** 1,000 g di vitamina C ($MM = 176,12$ g/mol) viene bruciato, producendo un aumento di massa di 1,50 g nell'assorbitore di CO2 e di 0,410 g in quello di H2O. Determinare la formula molecolare.
+:::example{id="4.4"}
+1,000 g di vitamina C ($MM = 176,12$ g/mol) viene bruciato, producendo un aumento di massa di 1,50 g nell'assorbitore di CO2 e di 0,410 g in quello di H2O. Determinare la formula molecolare.
 
 1. Dati: $m_{CO_2} = 1,50$ g, $m_{H_2O} = 0,410$ g, massa campione $= 1,000$ g, $MM = 176,12$ g/mol.
 2. Strategia: ricavare le moli di C e H dalle moli di CO2 e H2O, ottenere la massa di O per differenza, calcolare i pedici e infine la formula molecolare con il fattore $f$.
@@ -105,11 +121,14 @@ Le masse corrispondenti sono $m_C = 0,408$ g e $m_H = 4,60 \times 10^{-2}$ g; pe
 Dividendo per il più piccolo valore ($3,40 \times 10^{-2}$ mol) si ottengono i pedici $C:1$, $H:1,34$, $O:1$; moltiplicando per 3 si eliminano le frazioni e si ottiene la formula minima C3H4O3, con $MM = 88,07$ g/mol.
 
 4. Verifica: il fattore $f = 176,12/88,07 \approx 2$ dà la formula molecolare C6H8O6, che è effettivamente la formula della vitamina C, l'acido ascorbico.
+:::
 
 :::image{src="assets/1910c3dc-acido-ascorbico-struttura.svg" alt="Struttura scheletrica dell'acido ascorbico C6H8O6" caption="Fig. 4.2 — Acido ascorbico, la vitamina C (C6H8O6): la formula molecolare ottenuta moltiplicando per 2 la formula minima C3H4O3 ricavata dall'analisi per combustione."}
 :::
 
-**Errore tipico 4.2.** Fermarsi alla formula minima quando la domanda chiede la formula molecolare, oppure dimenticare che la massa molare sperimentale del composto è un dato indispensabile, non deducibile dalla sola percentuale in massa, per calcolare il fattore $f$: senza di essa, infiniti multipli della formula minima restano compatibili con la composizione percentuale osservata.
+:::mistake{id="4.2"}
+Fermarsi alla formula minima quando la domanda chiede la formula molecolare, oppure dimenticare che la massa molare sperimentale del composto è un dato indispensabile, non deducibile dalla sola percentuale in massa, per calcolare il fattore $f$: senza di essa, infiniti multipli della formula minima restano compatibili con la composizione percentuale osservata.
+:::
 
 ## p3 | Equazioni chimiche e bilanciamento
 
@@ -131,15 +150,19 @@ Il primo passo nello studio di una reazione è tradurre in simboli la descrizion
 
 Ad esempio, la reazione tra magnesio metallico e ossigeno gassoso che produce ossido di magnesio solido si traduce prima come $Mg + O_2 \rightarrow MgO$, e, una volta bilanciata e completata con gli stati fisici, come $2\,Mg_{(s)} + O_{2(g)} \rightarrow 2\,MgO_{(s)}$.
 
-**Errore tipico 4.3**
-
+:::mistake{id="4.3"}
 Uno sbaglio frequente nella fase di traduzione è modificare una formula chimica già corretta per anticipare il bilanciamento (per esempio scrivere $MgO_2$ pensando di dover "usare" tutto l'ossigeno). Le formule delle sostanze coinvolte sono fissate dalla loro composizione reale e non si possono alterare: il bilanciamento si ottiene esclusivamente agendo sui coefficienti stechiometrici, mai sugli indici delle formule.
+:::
 
 ### Bilanciamento per ispezione
 
-**Definizione 4.4** (coefficiente stechiometrico). Un coefficiente stechiometrico è il numero intero che si antepone alla formula di un reagente o di un prodotto in un'equazione chimica; esso moltiplica tutti gli atomi presenti in quella formula e indica il rapporto in cui le entità (o le moli di entità) partecipano alla reazione. Per esempio, il coefficiente 2 davanti a $Ca(NO_3)_2$ significa 2 atomi di Ca, 4 di N e 12 di O, perché il coefficiente moltiplica tutti gli atomi della formula, inclusi quelli racchiusi tra parentesi.
+:::definition{id="4.4" title="coefficiente stechiometrico"}
+Un coefficiente stechiometrico è il numero intero che si antepone alla formula di un reagente o di un prodotto in un'equazione chimica; esso moltiplica tutti gli atomi presenti in quella formula e indica il rapporto in cui le entità (o le moli di entità) partecipano alla reazione. Per esempio, il coefficiente 2 davanti a $Ca(NO_3)_2$ significa 2 atomi di Ca, 4 di N e 12 di O, perché il coefficiente moltiplica tutti gli atomi della formula, inclusi quelli racchiusi tra parentesi.
+:::
 
-**Teorema 4.1** (legge di Lavoisier, o di conservazione della massa). In un sistema chiuso la somma delle masse delle sostanze prima della reazione è uguale alla somma delle masse delle sostanze dopo la reazione; la massa non può essere creata né distrutta, perché il numero e la natura degli atomi restano inalterati nel corso della trasformazione. Questa legge è la ragione per cui un'equazione chimica deve essere **bilanciata**: nei due membri deve comparire lo stesso numero di atomi di ciascun elemento.
+:::theorem{id="4.1" title="legge di Lavoisier, o di conservazione della massa"}
+In un sistema chiuso la somma delle masse delle sostanze prima della reazione è uguale alla somma delle masse delle sostanze dopo la reazione; la massa non può essere creata né distrutta, perché il numero e la natura degli atomi restano inalterati nel corso della trasformazione. Questa legge è la ragione per cui un'equazione chimica deve essere **bilanciata**: nei due membri deve comparire lo stesso numero di atomi di ciascun elemento.
+:::
 
 Il metodo più diretto per bilanciare un'equazione, adatto alla grande maggioranza delle reazioni non redox, è il **bilanciamento per ispezione**, che procede per tentativi secondo questi passi:
 
@@ -150,12 +173,8 @@ Il metodo più diretto per bilanciare un'equazione, adatto alla grande maggioran
 
 Un'equazione bilanciata resta bilanciata se si moltiplicano tutti i coefficienti per uno stesso numero; per convenzione, però, si adotta sempre la forma con i coefficienti stechiometrici interi più piccoli possibili, cioè non ulteriormente semplificabili fra loro. Durante il bilanciamento non si possono mai modificare le formule chimiche delle sostanze né aggiungere reagenti o prodotti non previsti dalla descrizione della reazione, perché in entrambi i casi si descriverebbe una reazione diversa da quella data.
 
-**Esempio svolto 4.5**
-
+:::example{id="4.5"}
 Si bilanci la reazione di combustione completa dell'ottano, $C_8H_{18}$, che produce anidride carbonica e acqua.
-
-:::image{src="assets/f0aef864-ottano-struttura.svg" alt="Struttura scheletrica dell'ottano (C8H18)" caption="Fig. 4.3 — Struttura scheletrica dell'ottano, C8H18, il reagente della combustione bilanciata nell'esempio svolto."}
-:::
 
 - *Dati*: reagenti $C_8H_{18}$ e $O_2$; prodotti $CO_2$ e $H_2O$.
 - *Strategia*: si bilanciano prima il carbonio, poi l'idrogeno, e infine l'ossigeno per ultimo, come richiede la regola generale.
@@ -180,16 +199,24 @@ Poiché i coefficienti devono essere interi, si moltiplica l'intera equazione pe
 $$2\,C_8H_{18} + 25\,O_2 \rightarrow 16\,CO_2 + 18\,H_2O$$
 
 - *Verifica*: al primo membro ci sono $2 \times 8 = 16$ atomi di C, $2 \times 18 = 36$ atomi di H e $25 \times 2 = 50$ atomi di O; al secondo membro, $16$ atomi di C (da $16\,CO_2$), $18 \times 2 = 36$ atomi di H (da $18\,H_2O$) e $16 \times 2 + 18 \times 1 = 50$ atomi di O. I coefficienti 2, 25, 16, 18 sono già nel minimo rapporto intero, quindi l'equazione bilanciata è quella scritta sopra.
+:::
+
+:::image{src="assets/f0aef864-ottano-struttura.svg" alt="Struttura scheletrica dell'ottano (C8H18)" caption="Fig. 4.3 — Struttura scheletrica dell'ottano, C8H18, il reagente della combustione bilanciata nell'esempio svolto."}
+:::
 
 ### Verifica quantitativa della massa e della carica
 
 Una volta bilanciata l'equazione, la legge di Lavoisier non è solo un vincolo formale sugli atomi, ma si può verificare numericamente passando dal numero di molecole al numero di moli (tramite la costante di Avogadro, vedi [Masse atomiche, mole e massa molare](ref:chapter/2#p4)) e quindi alla massa, tramite la massa molare. Per la sintesi dell'acqua,
-$$2\,H_2 + O_2 \rightarrow 2\,H_2O,$$
+
+$$
+2\,H_2 + O_2 \rightarrow 2\,H_2O,
+$$
+
 considerando le quantità in moli corrispondenti ai coefficienti si trova che 4 g di idrogeno reagiscono con 32 g di ossigeno per dare 36 g di acqua: la massa totale del sistema, 36 g, è la stessa prima e dopo la reazione. Analogamente, nella formazione del cloruro di sodio da sodio e cloro, 23 g di Na più 35,4 g di Cl danno 58,4 g di NaCl, in accordo con la conservazione della massa.
 
-**Errore tipico 4.4**
-
+:::mistake{id="4.4"}
 Un errore concettuale grave è pensare che i coefficienti stechiometrici indichino rapporti in grammi: l'affermazione "2 grammi di Mg più 1 grammo di $O_2$ danno 2 grammi di MgO" è falsa, perché i coefficienti si riferiscono a numero di entità o a moli di entità, non a masse dirette. La massa totale si conserva, ma il rapporto in massa tra le sostanze dipende anche dalle rispettive masse molari, e va sempre calcolato convertendo i coefficienti in moli e poi in grammi, come si vedrà nella sezione sui [Calcoli stechiometrici e reagente limitante](ref:chapter/4#p4).
+:::
 
 Anche le reazioni di ossidoriduzione, trattate in dettaglio in [Reazioni di ossidoriduzione](ref:chapter/5#p5), possono essere bilanciate per ispezione nei casi semplici, verificando poi il numero di atomi di ciascun elemento e la carica totale nei due membri. Il metodo delle semireazioni offre una procedura sistematica, utile soprattutto nei casi complessi e nelle equazioni ioniche: occorre assegnare i coefficienti in modo che il numero di elettroni persi dall'elemento che si ossida sia uguale al numero di elettroni acquistati dall'elemento che si riduce.
 
@@ -224,8 +251,7 @@ $$n_B = \frac{\nu_B}{\nu_A}\, n_A$$
 
 dove $\nu_A$ e $\nu_B$ sono i coefficienti stechiometrici di $A$ e $B$ nell'equazione bilanciata e $n_A$, $n_B$ le rispettive moli che reagiscono o si formano. Questa relazione vale sia che $A$ e $B$ siano entrambi reagenti, entrambi prodotti, oppure un reagente e un prodotto.
 
-**Esempio svolto 4.6** (massa di ossigeno necessaria a una combustione)
-
+:::example{id="4.6" title="massa di ossigeno necessaria a una combustione"}
 Il solfuro rameoso reagisce con l'ossigeno per produrre ossido rameoso e diossido di zolfo. Si vuole calcolare la massa di ossigeno necessaria per reagire con $1{,}59\ \mathrm{kg}$ di solfuro rameoso.
 
 *Dati.* $m_{\mathrm{Cu_2S}} = 1{,}59 \times 10^3\ \mathrm{g}$; $M_{\mathrm{Cu_2S}} = 159{,}14\ \mathrm{g/mol}$; $M_{\mathrm{O_2}} = 32{,}00\ \mathrm{g/mol}$.
@@ -243,33 +269,34 @@ $$n_{\mathrm{O_2}} = \frac{3}{2}\cdot 9{,}99 = 15{,}0\ \mathrm{mol}$$
 $$m_{\mathrm{O_2}} = 15{,}0 \cdot 32{,}00 = 480\ \mathrm{g}$$
 
 *Verifica.* Il rapporto tra i coefficienti $3/2$ corrisponde esattamente al rapporto tra le moli calcolate ($15{,}0/9{,}99 \approx 1{,}50$), e le cifre significative del risultato finale (tre) sono coerenti con quelle del dato di partenza.
+:::
 
 Lo stesso schema si applica quando reagenti e prodotti sono più di due. Un esempio frequente alle prove d'esame è la riduzione di un minerale: l'ossido ferrico (ematite) reagisce con monossido di carbonio per dare ferro metallico e diossido di carbonio. Bilanciando si ottiene $\mathrm{Fe_2O_3(s)} + 3\,\mathrm{CO(g)} \to 2\,\mathrm{Fe(s)} + 3\,\mathrm{CO_2(g)}$; da $10{,}0\ \mathrm{kg}$ di ematite ($M = 159{,}70\ \mathrm{g/mol}$) si ricavano $n_{\mathrm{Fe_2O_3}} = 10\,000/159{,}70 \approx 62{,}617\ \mathrm{mol}$, e poiché una mole di ematite produce due moli di ferro, $n_{\mathrm{Fe}} = 2 \cdot 62{,}617 \approx 125{,}23\ \mathrm{mol}$, pari a $m_{\mathrm{Fe}} = 125{,}23 \cdot 55{,}85 \approx 6{,}99 \times 10^3\ \mathrm{g}$.
 
-**Errore tipico 4.5**
-
+:::mistake{id="4.5"}
 Ragionare direttamente sui grammi, cercando una proporzione tra le masse dei reagenti e dei prodotti senza passare per le moli, porta a risultati sbagliati: per esempio $2\ \mathrm{g}$ di Mg non reagiscono con $1\ \mathrm{g}$ di $\mathrm{O_2}$ per dare $2\ \mathrm{g}$ di MgO, perché i coefficienti stechiometrici legano i numeri di moli, non le masse. Un altro errore comune è alterare le formule chimiche o aggiungere sostanze non previste pur di far tornare il bilanciamento: le formule non si possono modificare e non si possono introdurre reagenti o prodotti estranei, perché ciò corrisponderebbe a descrivere una reazione diversa.
+:::
 
 ### Reagente limitante ed eccesso
 
 Nei calcoli appena svolti si è sempre supposto che la quantità di ogni reagente diverso da quello esaminato fosse sufficiente a farlo reagire completamente. Nella maggior parte dei problemi reali, invece, sono note le quantità iniziali di più reagenti contemporaneamente, ed è necessario stabilire quale di essi si esaurisce per primo: questo si chiama reagente limitante, perché la sua quantità determina la quantità massima di prodotto ottenibile e il suo esaurimento comporta l'arresto della reazione. Gli altri reagenti, presenti in quantità superiore a quella richiesta dai rapporti stechiometrici, rimangono parzialmente non reagiti e sono detti reagenti in eccesso.
 
-**Definizione 4.5** (reagente limitante)
-
+:::definition{id="4.5" title="reagente limitante"}
 Dato un insieme di reagenti $A, B, \dots$ con coefficienti stechiometrici $\nu_A, \nu_B, \dots$ in un'equazione bilanciata e disponibili rispettivamente in quantità $n_A, n_B, \dots$ moli, il reagente limitante è quello per cui il rapporto $n/\nu$ è minimo.
 
 :::formula{id="4.3" label="Criterio del reagente limitante"}
 $$\text{limitante} = \arg\min_i \frac{n_i}{\nu_i}$$
 :::
 
+:::
+
 È essenziale sottolineare che il reagente limitante non è necessariamente quello presente in numero assoluto minore di moli: il confronto va condotto dividendo le moli di ciascun reagente per il proprio coefficiente stechiometrico, non confrontando semplicemente i valori di $n$. Questo è l'errore più frequente in questo tipo di esercizio.
 
-**Errore tipico 4.6**
-
+:::mistake{id="4.6"}
 Scegliere come limitante il reagente che ha il minor numero di moli assolute, ignorando i coefficienti stechiometrici. Per esempio, se un reagente ha coefficiente $1$ e l'altro coefficiente $3$, può benissimo essere limitante quello presente in maggior numero di moli, se il suo rapporto $n/\nu$ risulta comunque più piccolo.
+:::
 
-**Esempio svolto 4.7** (individuazione del reagente limitante e calcolo del prodotto)
-
+:::example{id="4.7" title="individuazione del reagente limitante e calcolo del prodotto"}
 $6{,}4\ \mathrm{mol}$ di idrazina ($\mathrm{N_2H_4}$) reagiscono con $5{,}2\ \mathrm{mol}$ di tetrossido di diazoto ($\mathrm{N_2O_4}$), producendo azoto e acqua secondo l'equazione bilanciata $2\,\mathrm{N_2H_4} + \mathrm{N_2O_4} \to 3\,\mathrm{N_2} + 4\,\mathrm{H_2O}$. Si vogliono calcolare le moli di azoto prodotte.
 
 *Strategia.* Si dividono le moli disponibili di ciascun reagente per il proprio coefficiente stechiometrico e si confrontano i risultati; il più piccolo individua il reagente limitante, le cui moli (corrette per il coefficiente) determinano la quantità di prodotto.
@@ -283,6 +310,7 @@ Poiché $3{,}2 < 5{,}2$, l'idrazina $\mathrm{N_2H_4}$ è il reagente limitante, 
 $$n_{\mathrm{N_2}} = \frac{3}{2}\cdot 6{,}4 = 9{,}6\ \mathrm{mol}$$
 
 *Verifica.* Confrontando con l'altro reagente, $5{,}2\ \mathrm{mol}$ di $\mathrm{N_2O_4}$ potrebbero produrre al più $3 \cdot 5{,}2 = 15{,}6\ \mathrm{mol}$ di $\mathrm{N_2}$, un valore maggiore di $9{,}6\ \mathrm{mol}$: questo conferma che è davvero l'idrazina a limitare la reazione, perché con le sue moli si ottiene meno prodotto.
+:::
 
 Un metodo equivalente, spesso più intuitivo, consiste nel calcolare direttamente quante moli di uno stesso prodotto si otterrebbero da ciascun reagente, supponendo che l'altro sia in eccesso, e nel confrontare questi valori: il reagente che dà la quantità minore di prodotto è il limitante. Per esempio, nella reazione $3\,\mathrm{NO_2} + \mathrm{H_2O} \to 2\,\mathrm{HNO_3} + \mathrm{NO}$, disponendo di $5\ \mathrm{mol}$ di $\mathrm{NO_2}$ e $2\ \mathrm{mol}$ di $\mathrm{H_2O}$, da $3\ \mathrm{mol}$ di $\mathrm{NO_2}$ si ottengono $2\ \mathrm{mol}$ di $\mathrm{HNO_3}$ e da $1\ \mathrm{mol}$ di $\mathrm{H_2O}$ si ottengono altrettante $2\ \mathrm{mol}$ di $\mathrm{HNO_3}$; con $5\ \mathrm{mol}$ di $\mathrm{NO_2}$ si otterrebbero quindi $5 \cdot 2/3 \approx 3{,}3\ \mathrm{mol}$ di $\mathrm{HNO_3}$, mentre con $2\ \mathrm{mol}$ di $\mathrm{H_2O}$ se ne otterrebbero $4\ \mathrm{mol}$: il diossido di azoto, che fornisce la quantità minore di prodotto, è il reagente limitante.
 
@@ -318,8 +346,7 @@ Resa reale e resa teorica devono essere espresse nella stessa grandezza (entramb
 
 Per calcolare la resa teorica si procede esattamente come nei calcoli stechiometrici con reagente limitante trattati nella sezione su [calcoli stechiometrici e reagente limitante](ref:chapter/4#p4): si individua il reagente limitante, si calcolano le sue moli, si usa il rapporto stechiometrico per ottenere le moli teoriche di prodotto e infine, se richiesto, si convertono in massa tramite la massa molare [(2.4)](ref:formula/2.4).
 
-**Esempio svolto 4.8** (resa di una reazione di sintesi)
-
+:::example{id="4.8" title="resa di una reazione di sintesi"}
 100,0 kg di silice (diossido di silicio) reagiscono con carbonio in eccesso per produrre carburo di silicio e monossido di carbonio; si ottengono 51,4 kg di carburo di silicio. Calcolare la resa della reazione.
 
 1. Dati: $m_{SiO_2} = 100{,}0 \text{ kg}$, $m_{SiC,\,reale} = 51{,}4 \text{ kg}$, carbonio in eccesso (quindi SiO$_2$ è il reagente limitante).
@@ -341,6 +368,7 @@ $$n_{SiC,\,reali} = \frac{51{,}4 \times 10^3 \text{ g}}{40{,}1 \text{ g/mol}} = 
 $$\eta = \frac{1{,}282 \times 10^3 \text{ mol}}{1{,}664 \times 10^3 \text{ mol}} \times 100 = 77{,}0\%$$
 
 4. Verifica: $\eta$ è compresa tra 0 e 100, come deve essere per una resa percentuale; il risultato è riportato con tre cifre significative, coerentemente con i dati di partenza.
+:::
 
 Lo stesso schema si applica a qualunque altra coppia reagente/prodotto; per esempio, facendo reagire 10,0 g di carbonato di calcio con acido cloridrico in eccesso e ottenendo 3,65 g di diossido di carbonio, si trova $\eta = 83{,}0\%$.
 
@@ -354,8 +382,7 @@ $$\text{resa teorica} = \frac{\text{resa reale}}{\eta} \times 100$$
 
 La prima relazione si usa quando si conoscono la resa percentuale di un processo (nota per esempio da dati sperimentali precedenti) e la resa teorica calcolata stechiometricamente dalle quantità di reagenti disponibili, e si vuole prevedere quanto prodotto si otterrà realmente. La seconda si usa quando si vuole programmare una sintesi: nota la resa percentuale tipica del processo e la quantità di prodotto reale che si desidera ottenere, si calcola la resa teorica necessaria, da cui, tramite i rapporti stechiometrici, si ricava la quantità di reagente limitante da impiegare.
 
-**Esempio svolto 4.9** (problema inverso)
-
+:::example{id="4.9" title="problema inverso"}
 Una reazione ha resa nota del 77,0%. Si vogliono produrre 2,00 kg di carburo di silicio reale a partire da silice e carbonio. Quanta silice occorre impiegare?
 
 1. Dati: $\eta = 77{,}0\%$, resa reale desiderata $= 2{,}00 \times 10^3$ g di SiC.
@@ -371,6 +398,7 @@ $$n_{SiC,\,teoriche} = \frac{2{,}597 \times 10^3 \text{ g}}{40{,}1 \text{ g/mol}
 $$n_{SiO_2} = n_{SiC,\,teoriche} = 64{,}76 \text{ mol} \qquad m_{SiO_2} = 64{,}76 \times 60{,}09 = 3{,}89 \times 10^3 \text{ g} = 3{,}89 \text{ kg}$$
 
 4. Verifica: applicando all'indietro la resa del 77,0% alla resa teorica trovata si riottiene $2{,}00 \times 10^3$ g, coerentemente con il dato di partenza.
+:::
 
 ### Errori tipici
 
@@ -382,74 +410,81 @@ Infine, nei calcoli a più passaggi tipici di questi problemi è opportuno conse
 
 ## p6 | Come viene chiesto all'esame
 
-Nelle quattro sessioni d'esame a disposizione, tutte e quattro contengono almeno un esercizio su questo capitolo. Il tipo che ritorna più spesso è il calcolo stechiometrico: una reazione da bilanciare, poi quantità di reagenti e prodotti, quasi sempre accompagnati da una legge dei gas o da una concentrazione. Gli esercizi di sola stechiometria sono rari. Il capitolo compare soprattutto come passaggio intermedio dentro problemi che toccano altri argomenti.
+Questo capitolo è chiesto quasi sempre all'esame. Il tipo di esercizio più comune è il problema a più passaggi: si scrive e si bilancia una reazione, poi si calcola la massa o il volume di un prodotto a partire da quantità date, spesso con un reagente limitante. Il capitolo compare nella prova scritta (massimo 22 punti), dentro un esercizio più lungo, e sostiene anche parecchie domande del test informatizzato. Raramente è una domanda teorica a sé, perché i concetti si verificano attraverso i calcoli. Non si può consultare nessun materiale, quindi masse atomiche e costanti vanno fornite dal testo oppure ricordate.
 
-Gli enunciati sono qui riportati solo in parte, e la parte visibile non contiene richieste isolate di composizione percentuale o di resa. Quelle sezioni restano comunque il lessico del calcolo: la resa e le percentuali in massa possono comparire nei testi completi, per cui conviene conoscerle ([Composizione percentuale e formule empiriche](ref:chapter/4#p2), [Resa di reazione](ref:chapter/4#p5)).
+### Bilanciare la reazione descritta a parole
 
-Il test informatizzato e la prova scritta da 70 minuti non permettono di consultare materiale. Il bilanciamento e le masse molari devono quindi diventare automatici, perché gli errori di partenza si propagano su tutti i punti successivi.
+**Cosa chiede l'esame.** Il testo descrive reagenti e prodotti con i loro nomi, a volte con la sola schematizzazione delle formule, e chiede di scrivere e bilanciare l'equazione. Spesso è il primo punto di un esercizio più lungo e, se è sbagliato, compromette tutti i calcoli successivi. Le reazioni sono frequentemente redox, con acqua e ambiente acido o basico tra le specie coinvolte.
 
-### Tipo 1: scrivere e bilanciare la reazione descritta a parole
+**Metodo.**
 
-Quasi ogni esercizio parte da qui. Il testo nomina reagenti e prodotti (a volte con la formula già scritta) e chiede l'equazione bilanciata. Nelle sessioni viste la reazione è spesso una redox, in cui il bilanciamento per ispezione semplice non basta.
+1. Traduci i nomi in formule, riconoscendo la classe di ogni composto e gli ioni coinvolti ([Classi di composti e regole di nomenclatura](ref:chapter/3#p4), [Simboli, formule e ioni](ref:chapter/3#p2)).
+2. Scrivi lo schema con reagenti e prodotti e bilancia per ispezione gli atomi, lasciando H e O per ultimi ([Equazioni chimiche e bilanciamento](ref:chapter/4#p3)).
+3. Se la reazione è redox, assegna i numeri di ossidazione, scrivi le semireazioni e uguaglia gli elettroni scambiati ([Reazioni di ossidoriduzione](ref:chapter/5#p5)).
+4. Riduci ai coefficienti interi minimi e verifica la conservazione di atomi e carica.
 
-Metodo, che si appoggia su [Equazioni chimiche e bilanciamento](ref:chapter/4#p3) e su [Reazioni di ossidoriduzione](ref:chapter/5#p5):
+**Errori tipici.**
 
-1. Traduci i nomi in formule, controllando le cariche degli ioni e i numeri di ossidazione (nomenclatura Stock, per esempio stagno(II)).
-2. Assegna i numeri di ossidazione e individua chi si ossida e chi si riduce. Se un elemento sale e scende nella stessa reazione, si tratta di una dismutazione.
-3. Scrivi le semireazioni, bilancia gli atomi e le cariche, pareggia gli elettroni scambiati e somma.
-4. Riporta i coefficienti nell'equazione molecolare e bilancia a vista gli ioni spettatori e l'acqua.
-5. Verifica atomo per atomo, in particolare O e H per ultimi, e controlla che i coefficienti siano interi minimi.
+- Sbagliare la formula di un composto, per esempio la carica dello stagno(II) rispetto allo stagno(IV) o il numero di cromo nel dicromato.
+- Dimenticare che l'acqua e l'acido cloridrico partecipano al bilancio degli atomi anche se non cambiano numero di ossidazione.
+- Fermarsi a coefficienti non minimi oppure non verificare il bilancio finale di O e H.
 
-Errori tipici: dimenticare che l'acido (HCl, H₂SO₄) fa anche da mezzo e non solo da reagente; bilanciare O e H prima degli altri elementi; non ridurre i coefficienti ai minimi; trascurare un ione spettatore che compare tra i prodotti.
+**Esempi.**
 
-Esempi.
+- Tema d'esame 14, esercizio 1: cloro e idrossido di sodio danno cloruro e clorato di sodio e acqua. Il cloro si ossida e si riduce insieme, quindi si scrivono le due semireazioni, si uguagliano gli elettroni e si sommano.
+- Tema d'esame 15, esercizio 1: nitrato di piombo(II), rame e acido solforico danno solfato di piombo(II), solfato rameico, monossido di azoto e acqua. Si bilancia con il metodo ionico-elettronico sulla coppia rame/azoto e poi si sistemano gli altri atomi.
 
-- Tema d'esame 14 + soluzione, n. 1: $\mathrm{Cl_2 + NaOH \to NaCl + NaClO_3 + H_2O}$ è una dismutazione. Il cloro passa da 0 a $-1$ e a $+5$, e gli elettroni pareggiati danno $3\,\mathrm{Cl_2} + 6\,\mathrm{NaOH} \to 5\,\mathrm{NaCl} + \mathrm{NaClO_3} + 3\,\mathrm{H_2O}$.
-- Tema d'esame 16 + soluzione (Savorani), n. 1: dicromato, cloruro di stagno(II) e acido cloridrico. Il cromo scende da $+6$ a $+3$ e lo stagno sale da $+2$ a $+4$, quindi servono 3 Sn per ogni dicromato. L'equazione finale è $\mathrm{K_2Cr_2O_7} + 3\,\mathrm{SnCl_2} + 14\,\mathrm{HCl} \to 2\,\mathrm{CrCl_3} + 3\,\mathrm{SnCl_4} + 2\,\mathrm{KCl} + 7\,\mathrm{H_2O}$. Il conteggio dei Cl (20 a sinistra, 20 a destra) è la verifica finale.
+### Calcolo della massa di prodotto con reagente limitante
 
-La stessa logica compare in Tema d_esame 15 + soluzione, n. 1 (nitrato di piombo(II), rame e acido solforico). Lì il rame passa da 0 a $+2$ e l'azoto da $+5$ a $+2$, e si ottiene $3\,\mathrm{Cu} + \mathrm{Pb(NO_3)_2} + 4\,\mathrm{H_2SO_4} \to \mathrm{PbSO_4} + 3\,\mathrm{CuSO_4} + 2\,\mathrm{NO} + 4\,\mathrm{H_2O}$.
+**Cosa chiede l'esame.** Dopo il bilanciamento, il testo fornisce le quantità di due reagenti, spesso una massa e un volume di soluzione di data percentuale, e chiede la massa di un prodotto. Per questo bisogna capire quale reagente si esaurisce per primo.
 
-### Tipo 2: quantità di prodotto e reagente limitante con dati di natura diversa
+**Metodo.**
 
-Dopo il bilanciamento l'esame fornisce le quantità dei reagenti in forme diverse: grammi di un solido, litri di una soluzione concentrata data in percentuale, volumi di gas. Si chiede la massa (o le moli) di un prodotto, e a volte anche quanto resta del reagente in eccesso.
+1. Converti ogni dato in moli: massa con la massa molare ([Masse atomiche, mole e massa molare](ref:chapter/2#p4)); per le soluzioni usa concentrazione, densità e percentuale ([Espressioni della concentrazione](ref:chapter/11#p3)).
+2. Per ciascun reagente calcola il rapporto $n_i/\nu_i$; il minimo indica il reagente limitante ([Calcoli stechiometrici e reagente limitante](ref:chapter/4#p4)).
+3. Con i coefficienti passa dalle moli del limitante a quelle del prodotto richiesto.
+4. Riconverti in grammi, rispettando le cifre significative ([Grandezze, unità e cifre significative](ref:chapter/1#p2)). Se il testo parla di resa, applica la percentuale solo alla fine ([Resa di reazione](ref:chapter/4#p5)).
 
-Metodo, con riferimento a [Calcoli stechiometrici e reagente limitante](ref:chapter/4#p4) e a [Masse atomiche, mole e massa molare](ref:chapter/2#p4):
+**Errori tipici.**
 
-1. Porta ogni dato in moli, con $n = m/M$ per i solidi (formula [(2.4)](ref:formula/2.4)), con la molarità per le soluzioni (formula [(11.3)](ref:formula/11.3)) e con l'equazione di stato per i gas.
-2. Per una soluzione data in percentuale in massa, passa dal volume alla massa con la densità e poi alla massa di soluto con la percentuale (vedi [Espressioni della concentrazione](ref:chapter/11#p3)).
-3. Per ogni reagente calcola $n_i/\nu_i$. Il più piccolo è il reagente limitante, secondo il criterio {{formula:4.3}}.
-4. Con il rapporto molare {{formula:4.2}} passa dalle moli del limitante a quelle del prodotto richiesto, poi converti in grammi.
-5. Se serve l'eccesso residuo, sottrai alle moli iniziali dell'altro reagente quelle consumate.
-6. Controlla l'ordine di grandezza e le cifre significative (vedi [Grandezze, unità e cifre significative](ref:chapter/1#p2)).
+- Scegliere il limitante confrontando le moli o le masse senza dividere per il coefficiente.
+- Usare i $2{,}0\,\mathrm{L}$ di soluzione acida come se fossero litri di acido puro, senza passare da densità e percentuale in massa.
+- Calcolare il prodotto a partire dal reagente in eccesso.
+- Arrotondare troppo presto i risultati intermedi.
 
-Errori tipici: scegliere il limitante confrontando direttamente le moli o le masse, senza dividere per i coefficienti; usare i litri di una soluzione concentrata come se fossero i litri del soluto; mescolare mL e L, g e mg, cm³ e m³; arrotondare i risultati intermedi.
+**Esempi.**
 
-Esempio. Tema d_esame 16 + soluzione (Savorani), n. 1, seconda richiesta: i grammi di CrCl₃ ottenibili da 565,0 g di SnCl₂ e da 2,0 L di HCl al 37,0 %. Si converte lo SnCl₂ in moli con la sua massa molare. Si ricavano le moli di HCl dalla soluzione, dopo averla tradotta in massa di soluto. Con i coefficienti 3 : 14 : 2 si individua il limitante e si calcolano i grammi di CrCl₃.
+- Tema d'esame 16 (Savorani), esercizio 1: dopo aver bilanciato la redox tra dicromato, cloruro di stagno(II) e acido cloridrico, si chiede la massa di cloruro di cromo(III) ottenibile da $565{,}0\,\mathrm{g}$ di cloruro di stagno(II) e $2{,}0\,\mathrm{L}$ di acido cloridrico al $37{,}0\,\%$. Si convertono i due reagenti in moli, si individua il limitante e si procede con i coefficienti.
+- Tema d'esame 15, esercizio 1: si chiede la concentrazione dello ione rameico in una soluzione preparata sciogliendo una massa nota di solfato rameico prodotto; si usano massa molare, volume totale e rapporto tra moli e volume, tenendo conto del prelievo di una frazione.
 
-Un secondo esempio con dati misti è Tema d_esame 15 + soluzione, n. 1: 780 mg di CuSO₄ prodotto sono disciolti in acqua fino a 980 cm³ e se ne prelevano 100 mL. Qui il collegamento con la stechiometria è la molarità, calcolata dalle moli del prodotto, e il prelievo parziale è una semplice proporzione sul volume.
+### Stechiometria combinata con i gas
 
-### Tipo 3: stechiometria con gas ideali
+**Cosa chiede l'esame.** Reagenti o prodotti sono gassosi: si danno volumi, pressioni e temperature e si chiede una pressione finale, una massa di prodotto o una composizione. Questo tipo di esercizio è molto frequente e unisce il capitolo di stechiometria alle leggi dei gas.
 
-È il tipo più frequente nelle quattro sessioni. I gas sono dati con volume, temperatura e pressione, e il testo chiede la pressione finale di una miscela dopo la reazione, oppure le moli o la pressione parziale di un componente. Gli stati iniziale e finale hanno quasi sempre condizioni diverse, per questo l'esercizio non si risolve con un solo passaggio.
+**Metodo.**
 
-Metodo, con riferimento a [Pressione e leggi dei gas ideali](ref:chapter/6#p2), [Densità, massa molare e miscele gassose](ref:chapter/6#p3) e alla sezione sui calcoli stechiometrici:
+1. Bilancia la reazione ([Equazioni chimiche e bilanciamento](ref:chapter/4#p3)).
+2. Converti i dati sui gas in moli con l'equazione di stato dei gas ideali, usando $T$ in kelvin e dichiarando il valore di $R$ ([(6.5)](ref:formula/6.5); [Pressione e leggi dei gas ideali](ref:chapter/6#p2)). Se sono dati solo volumi nelle stesse condizioni, i volumi sono proporzionali alle moli.
+3. Trova il reagente limitante e fai il bilancio di moli: iniziali, consumate, finali ([Calcoli stechiometrici e reagente limitante](ref:chapter/4#p4)).
+4. Calcola pressione, volume o massa finali con le moli totali del gas rimasto, usando le pressioni parziali quando serve ([Densità, massa molare e miscele gassose](ref:chapter/6#p3)).
 
-1. Converti ogni gas in moli con l'equazione di stato [(6.5)](ref:formula/6.5), usando le condizioni a cui il dato è stato misurato. Dichiara il valore di $R$ scelto, per esempio $R = 0{,}08206$ L·atm/(mol·K), e usa $T$ in kelvin ($T = t + 273{,}15$).
-2. Bilancia la reazione e individua il limitante con il rapporto $n_i/\nu_i$.
-3. Costruisci il bilancio "iniziale / variazione / finale" in moli, per ogni specie gassosa, solidi esclusi dal conteggio della pressione.
-4. Somma le moli gassose finali e applica di nuovo $PV = nRT$, questa volta con il volume del recipiente e con la temperatura finale.
-5. Per le pressioni parziali usa la frazione molare, formula [(6.10)](ref:formula/6.10), e verifica che la somma restituisca la pressione totale (legge di Dalton, [(6.8)](ref:formula/6.8)).
+**Errori tipici.**
 
-Errori tipici: usare i °C nell'equazione di stato; applicare il volume e la temperatura iniziali al calcolo finale; contare un solido (o l'acqua liquida) tra le moli gassose; usare 22,414 L/mol fuori dalle condizioni STP.
+- Usare i gradi Celsius nell'equazione di stato.
+- Dimenticare che durante la reazione cambia il numero totale di moli di gas, oppure includere nel conteggio un solido come lo ZnS o lo ZnO.
+- Usare nell'equazione di stato il volume iniziale dei reagenti invece di quello del recipiente finale.
+- Mescolare unità: $\mathrm{cm^3}$, $\mathrm{L}$ e $\mathrm{m^3}$ nello stesso calcolo, o $\mathrm{atm}$ con la $R$ in $\mathrm{J/(mol\cdot K)}$.
 
-Esempi.
+**Esempi.**
 
-- Tema d_esame 3 + soluzione, n. 1: miscela di 100,0 mL di N₂ e 400,0 mL di H₂ a 0 °C e 1 atm, poi pressione in 0,700 L a 225 °C. A temperatura e pressione uguali i volumi sono proporzionali alle moli [(6.4)](ref:formula/6.4), dunque $\mathrm{N_2} + 3\,\mathrm{H_2} \to 2\,\mathrm{NH_3}$ si legge direttamente in mL. Il limitante è N₂ (100 contro 400/3). Restano 100 mL di H₂ e si formano 200 mL di NH₃, in totale 300 mL, pari a $n = 0{,}3000/22{,}414 = 0{,}01338$ mol. Alla fine $P = nRT/V \approx 0{,}78$ atm. L'esercizio contiene anche la domanda teorica D1 sulla definizione di acido e base secondo Brønsted-Lowry, che si studia in [Teorie acido-base e forza degli acidi](ref:chapter/13#p2).
-- Tema d_esame 16 + soluzione (Savorani), n. 2: 40 g di ZnS e un volume di O₂ misurato a 10 °C e 3 atm, in un recipiente da 1 m³ portato a 900 °C. Le moli di O₂ si calcolano con le condizioni di 10 °C e 3 atm, e quelle di ZnS dalla massa. La reazione bilanciata $2\,\mathrm{ZnS} + 3\,\mathrm{O_2} \to 2\,\mathrm{ZnO} + 2\,\mathrm{SO_2}$ dice poi chi è limitante e quante moli di SO₂ si formano. Per gli eventuali valori a 900 °C si passa all'equazione di stato con la nuova temperatura.
-- Tema d_esame 15 + soluzione, n. 2: una miscela di O₂ e N₂ in 2500 cm³ a 25 °C, con massa 0,012 kg e il 20 % in massa di ossigeno. Prima si ricavano le moli dalle masse, quindi le frazioni molari e le pressioni parziali. Poi si studia la reazione stechiometrica verso N₂O, per la quale servono anche dati termochimici (tratti in [Entalpia ed equazioni termochimiche](ref:chapter/7#p3)).
+- Tema d'esame 3, esercizio 1: $100{,}0\,\mathrm{mL}$ di azoto e $400{,}0\,\mathrm{mL}$ di idrogeno a $0\,^\circ\mathrm{C}$ e $1\,\mathrm{atm}$ reagiscono fino a esaurimento del reagente in difetto; si chiede la pressione della miscela in un recipiente di $0{,}700\,\mathrm{L}$ a $225\,^\circ\mathrm{C}$. A pari condizioni i volumi sono proporzionali alle moli, quindi l'azoto è il limitante; si calcolano le moli di gas rimaste e si applica l'equazione di stato.
+- Tema d'esame 16 (Savorani), esercizio 2: $40\,\mathrm{g}$ di solfuro di zinco e ossigeno ($50\,\mathrm{L}$ a $10\,^\circ\mathrm{C}$ e $3\,\mathrm{atm}$) reagiscono a $900\,^\circ\mathrm{C}$ formando ossido di zinco e anidride solforosa. Dopo il bilanciamento si convertono i due reagenti in moli, si individua il limitante e si ricavano le quantità finali.
+- Tema d'esame 15, esercizio 2: in un recipiente di $2500\,\mathrm{cm^3}$ si hanno ossigeno e azoto con massa totale e composizione in peso note. Dalle masse si ottengono moli, frazioni molari e pressioni parziali; poi si ragiona sulla reazione stechiometrica che dà ossido di diazoto.
 
-### Altri tipi, visti in una sola sessione
+### Altri tipi di richiesta
 
-Tre richieste compaiono in una sola sessione e non meritano un metodo a sé. Tema d'esame 14 + soluzione, n. 1, punto b, chiede un'elettrolisi di NaCl con resa faradica unitaria, che si affronta con le leggi di Faraday ([Elettrolisi e leggi di Faraday](ref:chapter/16#p5)) usando i coefficienti per le moli di gas sviluppate agli elettrodi. Tema d'esame 14 + soluzione, n. 2, parte da un eccesso di ZnO con 2 mol di H₂ e porta all'equilibrio, con $K_p = 1{,}12\,\mathrm{atm}$ a 3,20 atm; la stechiometria dà solo la tabella "iniziale / variazione / equilibrio" ed è l'equilibrio a chiudere il calcolo ([Quoziente di reazione e calcoli di equilibrio](ref:chapter/12#p3)). La domanda teorica D1 del Tema 3 è già stata citata più sopra.
+Più raramente la stechiometria compare come primo passo di un problema di equilibrio, come nel Tema d'esame 14, esercizio 2: si bilancia la reazione tra ossido di zinco e idrogeno, si imposta il bilancio delle moli e poi si usa $K_p$ per ricavare le moli di zinco gassoso all'equilibrio. In altri casi la stechiometria precede un'elettrolisi (Tema d'esame 14, esercizio 1, punto b) oppure si accompagna a una domanda di teoria sugli acidi e le basi secondo Brønsted-Lowry, come nel Tema d'esame 3.
 
-In tutti questi casi il primo passo resta lo stesso: una reazione bilanciata e le moli di ogni specie.
+### Come prepararsi
+
+Le tracce cambiano sostanze, quantità e condizioni, ma l'impianto è sempre lo stesso: bilanciare, passare alle moli, individuare il limitante, tornare alla grandezza richiesta. Esercitati a seguire sempre questa sequenza, scrivendo ogni passaggio con le unità, e a controllare a fine calcolo che il risultato abbia ordine di grandezza plausibile. Allena a mano i calcoli con le percentuali e con le conversioni di volume, perché all'esame non si può usare materiale di appoggio.

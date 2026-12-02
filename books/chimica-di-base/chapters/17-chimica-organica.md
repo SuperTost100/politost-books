@@ -13,7 +13,9 @@ Al termine saprai riconoscere le principali famiglie di composti organici e asse
 
 ### Perché il carbonio forma tanti composti
 
-**Definizione 17.1** (composto organico). La chimica organica studia le proprietà e le trasformazioni dei composti del carbonio. Per convenzione, gli ossidi $\mathrm{CO}$ e $\mathrm{CO_2}$, i carbonati e gli idrogenocarbonati sono trattati come composti inorganici. Molti composti organici contengono anche idrogeno; possono inoltre contenere ossigeno, azoto, zolfo, fosforo o alogeni. La sola presenza di carbonio, quindi, non basta per classificare un composto come organico.
+:::definition{id="17.1" title="composto organico"}
+La chimica organica studia le proprietà e le trasformazioni dei composti del carbonio. Per convenzione, gli ossidi $\mathrm{CO}$ e $\mathrm{CO_2}$, i carbonati e gli idrogenocarbonati sono trattati come composti inorganici. Molti composti organici contengono anche idrogeno; possono inoltre contenere ossigeno, azoto, zolfo, fosforo o alogeni. La sola presenza di carbonio, quindi, non basta per classificare un composto come organico.
+:::
 
 La **versatilità** del carbonio dipende da tre proprietà collegate. In quasi tutti i suoi composti forma quattro legami covalenti; può legarsi ripetutamente ad altri atomi di carbonio, dando luogo a catene lineari, ramificate e cicliche; può infine formare legami semplici, doppi e tripli. Le sue piccole dimensioni favoriscono legami carbonio–carbonio relativamente corti e forti. Questa capacità di costruire scheletri diversi si chiama **catenazione**.
 
@@ -28,7 +30,9 @@ Cambiare la disposizione dei carboni o degli altri atomi può produrre molecole 
 :::image{src="assets/bc2608a5-eteroatomi-tavola-periodica.svg" alt="Tavola periodica con ossigeno, azoto, zolfo, fosforo e alogeni evidenziati come eteroatomi" caption="Fig. 17.1 — Gli eteroatomi più comuni nei composti organici: ossigeno, azoto, zolfo, fosforo e gli alogeni."}
 :::
 
-**Definizione 17.2** (gruppo funzionale). Un gruppo funzionale è una disposizione riconoscibile di atomi e legami che conferisce a una molecola un comportamento chimico caratteristico. Legami multipli e legami polari carbonio–eteroatomo sono spesso i siti in cui avviene la trasformazione. Per esempio, il legame $\mathrm{C-O}$ è polare, mentre $\mathrm{C-C}$ e $\mathrm{C-H}$ sono in genere poco polari. Questa è una guida alla reattività, non una regola secondo cui i legami poco polari non possano mai reagire: l’alogenazione degli alcani coinvolge proprio un legame $\mathrm{C-H}$, in condizioni adatte. Le singole famiglie sono trattate in [Gruppi funzionali](ref:chapter/17#p5).
+:::definition{id="17.2" title="gruppo funzionale"}
+Un gruppo funzionale è una disposizione riconoscibile di atomi e legami che conferisce a una molecola un comportamento chimico caratteristico. Legami multipli e legami polari carbonio–eteroatomo sono spesso i siti in cui avviene la trasformazione. Per esempio, il legame $\mathrm{C-O}$ è polare, mentre $\mathrm{C-C}$ e $\mathrm{C-H}$ sono in genere poco polari. Questa è una guida alla reattività, non una regola secondo cui i legami poco polari non possano mai reagire: l’alogenazione degli alcani coinvolge proprio un legame $\mathrm{C-H}$, in condizioni adatte. Le singole famiglie sono trattate in [Gruppi funzionali](ref:chapter/17#p5).
+:::
 
 ### Addizione, sostituzione ed eliminazione
 
@@ -40,14 +44,18 @@ Queste tre categorie descrivono **come cambia la connettività** attorno allo sc
 
 - **Eliminazione.** Due atomi o gruppi vengono rimossi, di solito da carboni vicini, e fra quei carboni si forma un legame multiplo. Per esempio, eliminando formalmente $\mathrm{HCl}$ da un aloalcano si può ottenere un alchene; nelle condizioni riportate per la reazione con un alcossido, i prodotti comprendono anche il sale dell’alogenuro e l’alcol corrispondente all’alcossido. Nell’eliminazione non si perde un atomo dello scheletro carbonioso.
 
-**Esempio svolto 17.1.** Si classifichino le trasformazioni $\mathrm{CH_2=CH_2+HCl\to CH_3CH_2Cl}$, $\mathrm{CH_4+Cl_2\to CH_3Cl+HCl}$ e la trasformazione formale $\mathrm{CH_3CH_2Cl\to CH_2=CH_2+HCl}$. L’ultima equazione indica il bilancio degli atomi di un’eliminazione, senza specificarne reagenti ausiliari e condizioni sperimentali.
+:::example{id="17.1"}
+Si classifichino le trasformazioni $\mathrm{CH_2=CH_2+HCl\to CH_3CH_2Cl}$, $\mathrm{CH_4+Cl_2\to CH_3Cl+HCl}$ e la trasformazione formale $\mathrm{CH_3CH_2Cl\to CH_2=CH_2+HCl}$. L’ultima equazione indica il bilancio degli atomi di un’eliminazione, senza specificarne reagenti ausiliari e condizioni sperimentali.
 
 1. **Dati.** Nella prima trasformazione l’etene presenta un doppio legame; nella seconda cambia un gruppo legato al carbonio del metano; nella terza il cloroetano perde un idrogeno e un cloro.
 2. **Strategia.** Si osserva se diminuisce o aumenta l’ordine di un legame carbonio–carbonio e si controlla se un gruppo prende il posto di un altro sullo stesso carbonio.
 3. **Calcolo.** Nel primo caso $\mathrm{C=C}$ diventa $\mathrm{C-C}$ e si aggiungono $\mathrm{H}$ e $\mathrm{Cl}$: **addizione**. Nel secondo un legame $\mathrm{C-H}$ è rimpiazzato da $\mathrm{C-Cl}$: **sostituzione**. Nel terzo $\mathrm{C-C}$ diventa $\mathrm{C=C}$ mentre si perde $\mathrm{HCl}$: **eliminazione**.
 4. **Verifica.** In ciascuna equazione il numero degli atomi di ogni elemento è conservato. Inoltre, il primo processo aumenta il numero di atomi direttamente legati ai due carboni dell’etene, il secondo lascia invariato quello del carbonio del metano e il terzo lo riduce sui due carboni del cloroetano.
+:::
 
-**Errore tipico 17.1.** Chiamare «sostituzione» qualsiasi reazione in cui compare un nuovo atomo nella molecola organica. Nell’addizione di $\mathrm{HCl}$ all’etene non viene rimpiazzato alcun gruppo: entrambi gli atomi del reagente si legano allo scheletro e il doppio legame diventa semplice. Un altro errore è assumere che «eliminazione» significhi sempre scomparsa di carbonio: negli esempi ordinari descritti qui rimane lo stesso scheletro carbonioso.
+:::mistake{id="17.1"}
+Chiamare «sostituzione» qualsiasi reazione in cui compare un nuovo atomo nella molecola organica. Nell’addizione di $\mathrm{HCl}$ all’etene non viene rimpiazzato alcun gruppo: entrambi gli atomi del reagente si legano allo scheletro e il doppio legame diventa semplice. Un altro errore è assumere che «eliminazione» significhi sempre scomparsa di carbonio: negli esempi ordinari descritti qui rimane lo stesso scheletro carbonioso.
+:::
 
 ## p3 | Idrocarburi
 
@@ -57,34 +65,44 @@ Per prevedere una reazione, conviene riconoscere prima la classe e poi il legame
 
 ### Alcani e cicloalcani
 
-**Definizione 17.3**. Gli **alcani** sono idrocarburi a catena aperta con soli legami singoli. Se hanno $n$ atomi di carbonio, la loro formula generale è $\mathrm{C}_n\mathrm{H}_{2n+2}$, con $n$ intero positivo. Ogni carbonio è ibridato $sp^3$ e presenta geometria tetraedrica; il suffisso del nome è **-ano**. Le radici dei primi termini sono met-, et-, prop-, but-, pent- ed es-, da cui metano, etano, propano, butano, pentano ed esano.
+:::definition{id="17.3"}
+Gli **alcani** sono idrocarburi a catena aperta con soli legami singoli. Se hanno $n$ atomi di carbonio, la loro formula generale è $\mathrm{C}_n\mathrm{H}_{2n+2}$, con $n$ intero positivo. Ogni carbonio è ibridato $sp^3$ e presenta geometria tetraedrica; il suffisso del nome è **-ano**. Le radici dei primi termini sono met-, et-, prop-, but-, pent- ed es-, da cui metano, etano, propano, butano, pentano ed esano.
+:::
 
 Per nominare un alcano ramificato si sceglie la catena continua più lunga; tra catene di uguale lunghezza si preferisce quella con più sostituenti. Si numera dall’estremità che assegna ai sostituenti i numeri più bassi e si antepone al nome della catena la posizione di ciascun gruppo alchilico. Un gruppo alchilico deriva formalmente da un alcano privato di un atomo di idrogeno: per esempio, metano dà metil-. Per sostituenti uguali si usano di-, tri- e così via. In $\mathrm{CH_3-CH(CH_3)-CH_3}$ la catena principale ha tre carboni e il metile è sul secondo: il nome è **2-metilpropano**, detto anche isobutano.
 
 Gli alcani reagiscono poco con molti reagenti comuni. Una reazione caratteristica è la **sostituzione radicalica** con un alogeno: sotto luce adatta o per riscaldamento, un atomo di idrogeno viene sostituito da un atomo di alogeno. La clorazione del metano, per esempio, può dare $\mathrm{CH_3Cl}$ e $\mathrm{HCl}$; possono avvenire anche sostituzioni successive. In presenza di ossigeno sufficiente, gli alcani subiscono inoltre **combustione completa**, producendo $\mathrm{CO_2}$ e $\mathrm{H_2O}$. Con ossigeno insufficiente la combustione può essere incompleta.
 
-**Definizione 17.4**. I **cicloalcani** sono idrocarburi con un anello di atomi di carbonio uniti da legami singoli. Per un solo anello, privo di doppi legami, la formula è $\mathrm{C}_n\mathrm{H}_{2n}$, con $n\geq 3$: chiudere la catena comporta la perdita di due atomi di idrogeno rispetto all’alcano corrispondente. Il nome aggiunge **ciclo-** a quello dell’alcano con lo stesso numero di carboni nell’anello, per esempio ciclopropano. L’anello è di norma la struttura principale; se una catena laterale contiene più carboni dell’anello, questo può essere nominato come sostituente. In un anello sostituito si sceglie la numerazione che dà i numeri più bassi ai sostituenti: due gruppi sullo stesso carbonio del ciclopropano danno, per esempio, **1-etil-1-metilciclopropano**.
+:::definition{id="17.4"}
+I **cicloalcani** sono idrocarburi con un anello di atomi di carbonio uniti da legami singoli. Per un solo anello, privo di doppi legami, la formula è $\mathrm{C}_n\mathrm{H}_{2n}$, con $n\geq 3$: chiudere la catena comporta la perdita di due atomi di idrogeno rispetto all’alcano corrispondente. Il nome aggiunge **ciclo-** a quello dell’alcano con lo stesso numero di carboni nell’anello, per esempio ciclopropano. L’anello è di norma la struttura principale; se una catena laterale contiene più carboni dell’anello, questo può essere nominato come sostituente. In un anello sostituito si sceglie la numerazione che dà i numeri più bassi ai sostituenti: due gruppi sullo stesso carbonio del ciclopropano danno, per esempio, **1-etil-1-metilciclopropano**.
+:::
 
 I cicloalcani subiscono combustione e sostituzione radicalica come gli alcani. Il **ciclopropano** costituisce un caso particolare: la tensione del suo piccolo anello può favorire reazioni di addizione che aprono l’anello. La formula $\mathrm{C}_n\mathrm{H}_{2n}$, da sola, non distingue quindi un cicloalcano da un alchene a catena aperta.
 
 ### Alcheni
 
-**Definizione 17.5**. Gli **alcheni** contengono almeno un doppio legame $\mathrm{C=C}$. Un alchene a catena aperta con **un solo** doppio legame e nessun altro legame multiplo ha formula $\mathrm{C}_n\mathrm{H}_{2n}$, con $n\geq 2$. I due carboni del doppio legame sono ibridati $sp^2$ e hanno disposizione trigonale planare. Il suffisso è **-ene**: $\mathrm{C_2H_4}$ è etene, detto anche etilene.
+:::definition{id="17.5"}
+Gli **alcheni** contengono almeno un doppio legame $\mathrm{C=C}$. Un alchene a catena aperta con **un solo** doppio legame e nessun altro legame multiplo ha formula $\mathrm{C}_n\mathrm{H}_{2n}$, con $n\geq 2$. I due carboni del doppio legame sono ibridati $sp^2$ e hanno disposizione trigonale planare. Il suffisso è **-ene**: $\mathrm{C_2H_4}$ è etene, detto anche etilene.
+:::
 
 La catena principale deve contenere il doppio legame. La si numera dall’estremità che assegna al doppio legame il numero più basso, anche se così un sostituente riceve un numero più alto. La posizione del doppio legame è quella del primo dei due carboni coinvolti: $\mathrm{CH_2=CH-CH_2-CH_3}$ è **1-butene**, mentre $\mathrm{CH_3-CH=CH-CH_3}$ è **2-butene**. In $\mathrm{CH_2=C(CH_3)-CH_3}$ la catena principale ha tre carboni e si ottiene **2-metil-1-propene**.
 
 Il doppio legame comprende un legame $\sigma$ e un legame $\pi$. Nelle reazioni tipiche di **addizione**, il legame $\pi$ viene consumato e ai due carboni si legano nuovi atomi o gruppi: l’addizione di idrogeno trasforma un alchene in un alcano, quella di un alogeno introduce due atomi di alogeno. Molte addizioni agli alcheni sono elettrofile. La rotazione attorno al doppio legame è impedita: per questo, se ciascun carbonio del doppio legame porta due gruppi diversi, esistono due isomeri geometrici distinti.
 
-**Esempio svolto 17.2**. Si nomini $\mathrm{CH_3-CH_2-CH=CH_2}$ e si preveda il prodotto della sua addizione di idrogeno.
+:::example{id="17.2"}
+Si nomini $\mathrm{CH_3-CH_2-CH=CH_2}$ e si preveda il prodotto della sua addizione di idrogeno.
 
 1. **Dati**. La catena contiene quattro carboni e un doppio legame terminale.
 2. **Strategia**. Si numera a partire dal carbonio più vicino al doppio legame. L’idrogeno si aggiunge ai due carboni del doppio legame, che diventa singolo.
 3. **Calcolo**. Il doppio legame comincia sul carbonio $1$: il reagente è **1-butene**. Con un catalizzatore adatto, la reazione è $\mathrm{C_4H_8}_{(g)}+\mathrm{H_2}_{(g)}\rightarrow\mathrm{C_4H_{10}}_{(g)}$. Il prodotto è **butano**.
 4. **Verifica**. Il numero di atomi di carbonio resta $4$; gli atomi di idrogeno passano da $8+2$ a $10$. Il prodotto possiede solo legami singoli.
+:::
 
 ### Alchini
 
-**Definizione 17.6**. Gli **alchini** contengono almeno un triplo legame $\mathrm{C\equiv C}$. Per una catena aperta con **un solo** triplo legame e nessun altro legame multiplo la formula generale è $\mathrm{C}_n\mathrm{H}_{2n-2}$, con $n\geq 2$. I carboni del triplo legame sono ibridati $sp$ e la geometria locale è lineare. Il suffisso è **-ino**: $\mathrm{C_2H_2}$ si chiama etino, o acetilene.
+:::definition{id="17.6"}
+Gli **alchini** contengono almeno un triplo legame $\mathrm{C\equiv C}$. Per una catena aperta con **un solo** triplo legame e nessun altro legame multiplo la formula generale è $\mathrm{C}_n\mathrm{H}_{2n-2}$, con $n\geq 2$. I carboni del triplo legame sono ibridati $sp$ e la geometria locale è lineare. Il suffisso è **-ino**: $\mathrm{C_2H_2}$ si chiama etino, o acetilene.
+:::
 
 Come per gli alcheni, la catena principale contiene il legame multiplo e la numerazione gli assegna il numero più basso. Così $\mathrm{CH\equiv C-CH_2-CH_3}$ è **1-butino**, mentre $\mathrm{CH_3-C\equiv C-CH_3}$ è **2-butino**. Gli alchini reagiscono soprattutto per **addizione** al triplo legame: in condizioni opportune una prima addizione può dare un alchene; un’ulteriore addizione può portare a un prodotto saturo. Gli alchini che hanno un idrogeno legato direttamente a un carbonio del triplo legame, detti terminali, mostrano anche un’acidità assente negli alchini interni.
 
@@ -97,13 +115,17 @@ Il **benzene**, $\mathrm{C_6H_6}$, è il riferimento più semplice per gli idroc
 
 Per nominare i derivati più semplici si usa **benzene** come nome della struttura principale e si indica il sostituente: un gruppo metile dà **metilbenzene**, chiamato anche toluene. Con due sostituenti occorre indicarne le posizioni sull’anello; le coppie di posizioni $1, 2$, $1, 3$ e $1, 4$ sono dette rispettivamente **orto**, **meta** e **para**. La reazione caratteristica dell’anello è la **sostituzione elettrofila aromatica**, nella quale un elettrofilo prende il posto di un idrogeno e l’anello aromatico viene conservato. Un esempio è la nitrazione del benzene. Il gruppo laterale di un derivato, come il metile del toluene, può invece reagire in condizioni diverse per sostituzione radicalica.
 
-**Errore tipico 17.2**. Applicare la formula $\mathrm{C}_n\mathrm{H}_{2n}$ a qualunque molecola con un doppio legame, o la formula $\mathrm{C}_n\mathrm{H}_{2n-2}$ a qualunque molecola con un triplo legame: queste formule valgono, rispettivamente, per catene aperte con un solo doppio o un solo triplo legame. Un altro errore è prevedere per il benzene la stessa addizione tipica degli alcheni, ignorando la delocalizzazione dell’anello.
+:::mistake{id="17.2"}
+Applicare la formula $\mathrm{C}_n\mathrm{H}_{2n}$ a qualunque molecola con un doppio legame, o la formula $\mathrm{C}_n\mathrm{H}_{2n-2}$ a qualunque molecola con un triplo legame: queste formule valgono, rispettivamente, per catene aperte con un solo doppio o un solo triplo legame. Un altro errore è prevedere per il benzene la stessa addizione tipica degli alcheni, ignorando la delocalizzazione dell’anello.
+:::
 
 ## p4 | Isomeria
 
 ### Che cosa significa isomeria
 
-**Definizione 17.7**. Due composti sono **isomeri** se hanno la stessa formula molecolare, quindi lo stesso numero di atomi di ciascun elemento, ma differiscono nella struttura. La formula molecolare da sola non basta a identificare una sostanza: isomeri diversi possono avere proprietà fisiche e comportamento chimico differenti.
+:::definition{id="17.7"}
+Due composti sono **isomeri** se hanno la stessa formula molecolare, quindi lo stesso numero di atomi di ciascun elemento, ma differiscono nella struttura. La formula molecolare da sola non basta a identificare una sostanza: isomeri diversi possono avere proprietà fisiche e comportamento chimico differenti.
+:::
 
 La distinzione riguarda ciò che cambia. Negli **isomeri costituzionali**, o **di struttura**, cambia il modo in cui gli atomi sono collegati.
 
@@ -115,13 +137,16 @@ Il butano, $\mathrm{CH_3CH_2CH_2CH_3}$, e il $2$-metilpropano, $\mathrm{CH_3CH(C
 
 Nel but-$1$-ene e nel but-$2$-ene cambia invece la **posizione** del doppio legame lungo la stessa catena di quattro atomi di carbonio: sono isomeri costituzionali di posizione. L’etanolo, $\mathrm{CH_3CH_2OH}$, e il dimetiletere, $\mathrm{CH_3OCH_3}$, hanno entrambi formula $\mathrm{C_2H_6O}$, ma l’ossigeno è collegato agli altri atomi in modo diverso: sono isomeri di funzione.
 
-**Errore tipico 17.3**. Contare soltanto gli atomi e concludere che due disegni rappresentino la stessa molecola. Dopo aver verificato la formula molecolare, bisogna confrontare i collegamenti: una ramificazione, un doppio legame spostato o un gruppo funzionale diverso possono individuare composti distinti.
+:::mistake{id="17.3"}
+Contare soltanto gli atomi e concludere che due disegni rappresentino la stessa molecola. Dopo aver verificato la formula molecolare, bisogna confrontare i collegamenti: una ramificazione, un doppio legame spostato o un gruppo funzionale diverso possono individuare composti distinti.
+:::
 
 ## p5 | Gruppi funzionali
 
 ### Riconoscere e nominare i gruppi funzionali
 
-**Definizione 17.8**. Un gruppo funzionale è una parte della struttura molecolare che conferisce proprietà e reattività caratteristiche ai composti che la contengono. La distribuzione degli elettroni nel gruppo permette spesso di prevedere dove avverrà una reazione. Nelle formule seguenti, $R$ e $R'$ indicano resti organici; $X$ indica un alogeno. I due resti possono essere uguali o diversi.
+:::definition{id="17.8"}
+Un gruppo funzionale è una parte della struttura molecolare che conferisce proprietà e reattività caratteristiche ai composti che la contengono. La distribuzione degli elettroni nel gruppo permette spesso di prevedere dove avverrà una reazione. Nelle formule seguenti, $R$ e $R'$ indicano resti organici; $X$ indica un alogeno. I due resti possono essere uguali o diversi.
 
 - **Alcoli**: $R{-}OH$, con il gruppo ossidrile legato a un carbonio saturo. Il suffisso è **-olo**; si numera la catena per assegnare al carbonio che porta $OH$ il numero più basso possibile. $\mathrm{CH_3OH}$ è metanolo, mentre $\mathrm{CH_3CH(OH)CH_3}$ è propan-2-olo. Un alcol è primario, secondario o terziario secondo che il carbonio legato a $OH$ sia unito, rispettivamente, a uno, due o tre altri atomi di carbonio; il metanolo è un caso a sé, privo di legami carbonio–carbonio.
 - **Eteri**: $R{-}O{-}R'$. L'ossigeno è inserito fra due resti organici e non porta un idrogeno. $\mathrm{CH_3OCH_2CH_3}$ si chiama metossietano nella nomenclatura sistematica; si incontra anche il nome di classe *etere etilmetilico*, formato dai nomi dei due gruppi.
@@ -133,6 +158,7 @@ Nel but-$1$-ene e nel but-$2$-ene cambia invece la **posizione** del doppio lega
 - **Esteri**: $R{-}COO{-}R'$. Il nome indica prima la parte derivata dall'acido, con terminazione **-oato**, poi il gruppo legato all'ossigeno: $\mathrm{CH_3COOCH_2CH_3}$ è etanoato di etile.
 - **Ammidi**: $R{-}CONH_2$ è la forma più semplice; uno o entrambi gli idrogeni dell'azoto possono essere sostituiti da resti organici. Il suffisso è **-ammide**: $\mathrm{CH_3CONH_2}$ è etanammide.
 - **Nitrili**: $R{-}C{\equiv}N$. Il carbonio del gruppo nitrile fa parte della catena nominata con il suffisso **-nitrile**: $\mathrm{CH_3CN}$ è etanenitrile.
+:::
 
 ### Dalla struttura alle proprietà
 
@@ -154,40 +180,18 @@ Il gruppo carbossilico può reagire con un alcol formando un estere e acqua. Est
 
 ### Esempio svolto ed errori tipici
 
-**Esempio svolto 17.3**. Riconoscere e nominare $\mathrm{CH_3COOCH_2CH_3}$, distinguendolo da un etere e da un acido carbossilico.
+:::example{id="17.3"}
+Riconoscere e nominare $\mathrm{CH_3COOCH_2CH_3}$, distinguendolo da un etere e da un acido carbossilico.
 
 1. **Dati**. La formula di struttura condensata contiene la sequenza $\mathrm{C(=O)O}$; il carbonio carbonilico è legato a $\mathrm{CH_3}$ e l'ossigeno singolarmente legato è unito a $\mathrm{CH_2CH_3}$.
 2. **Strategia**. Si riconosce $R{-}COO{-}R'$ come estere. La parte $\mathrm{CH_3COO{-}}$ proviene dall'acido etanoico; la parte $\mathrm{{-}CH_2CH_3}$ è il gruppo etile.
 3. **Calcolo del nome**. Il nome è **etanoato di etile**. Qui non occorre un calcolo numerico: occorre attribuire correttamente i due lati del legame $C(=O){-}O$.
 4. **Verifica**. Non è un etere semplice, perché possiede $C{=}O$; non è un acido carbossilico, perché l'ossigeno singolarmente legato porta etile anziché idrogeno. La formula molecolare ricavata contando gli atomi è $\mathrm{C_4H_8O_2}$.
+:::
 
 :::image{src="assets/3925a881-etanoato-di-etile.svg" alt="Struttura dell'etanoato di etile: carbonile e ossigeno legato al gruppo etile (C4H8O2)" caption="Fig. 17.3 — Etanoato di etile: il gruppo estere comprende entrambi gli ossigeni e il carbonio del carbonile."}
 :::
 
-**Errore tipico 17.4**. Classificare ogni composto con ossigeno fra due carboni come etere. Prima di assegnare il nome bisogna controllare se uno di quei carboni porta anche un doppio legame con ossigeno: in tal caso, se l'altro carbonio non è a sua volta carbonilico, la sequenza $C(=O){-}O$ identifica un estere. Analogamente, $R{-}CHO$ è un'aldeide perché il carbonio carbonilico porta un idrogeno; $R{-}CO{-}R'$ è un chetone perché porta due resti carboniosi.
-
-## p6 | Come viene chiesto all'esame
-
-Nell'archivio delle prove passate compaiono domande sugli argomenti di questo capitolo. Tra queste c'è un esercizio misto: un calcolo di proprietà colligative a cui si affianca una domanda breve di chimica organica sul riconoscimento del gruppo funzionale e sull'ibridazione.
-
-Le domande disponibili non bastano per individuare tipi ricorrenti. Questa sezione descrive quelle documentate e indica come affrontarle.
-
-Per il test informatizzato e per le altre sessioni questa sezione non dice nulla, perché le domande a disposizione non le coprono.
-
-Nell'esame di tipo "Tema d_esame 3 + soluzione", esercizio 2, il testo chiede prima la quantità di glicerolo (propan-1,2,3-triolo) che innalza di 0,150 °C la temperatura di ebollizione di 285 mL di acqua. Poi, nella sottodomanda D2, chiede di scrivere la formula di semistruttura, di indicare l'ibridazione di ciascun atomo di carbonio e di dire a quale classe di composti organici appartiene la molecola.
-
-La parte numerica si risolve con [(11.9)](ref:formula/11.9) e con le concentrazioni, che trovi in [Proprietà colligative](ref:chapter/11#p4) e in [Espressioni della concentrazione](ref:chapter/11#p3). Il glicerolo non è un elettrolita, quindi $i = 1$. Dalla variazione di temperatura si ottiene la molalità, $m = 0{,}150/0{,}512 \approx 0{,}293$ mol/kg. Con la massa di solvente $285 \times 0{,}996 \approx 283{,}9$ g si ricavano circa $0{,}0832$ mol e, con $M \approx 92{,}09$ g/mol, circa $7{,}66$ g di glicerolo.
-
-Per la sottodomanda D2 il metodo ha questi passi:
-
-1. Ricava la struttura dal nome. Il suffisso *-triolo* indica tre gruppi $-\mathrm{OH}$ e *propan-* indica tre atomi di carbonio in catena, con gli $-\mathrm{OH}$ sulle posizioni 1, 2 e 3. La semistruttura è $\mathrm{HOCH_2{-}CH(OH){-}CH_2OH}$. I suffissi e la nomenclatura degli alcoli sono in [Gruppi funzionali](ref:chapter/17#p5).
-2. Assegna l'ibridazione contando i legami del carbonio. Ognuno dei tre atomi di C forma quattro legami $\sigma$ e nessun legame $\pi$, quindi è $sp^3$. Il criterio è nella sezione [Legame di valenza e ibridazione](ref:chapter/9#p6), e [Il carbonio e le molecole organiche](ref:chapter/17#p2) lo applica ai legami del carbonio.
-3. Indica la classe di appartenenza. Il glicerolo è un **alcol**, in particolare un polialcol (triolo), perché ogni $-\mathrm{OH}$ è legato a un carbonio saturo.
-
-Gli errori tipici che questa domanda invita a evitare sono i seguenti:
-
-- **Errore tipico 17.5**: scrivere la formula senza i tre $-\mathrm{OH}$, o con due di essi sullo stesso carbonio, perché non si è letta con attenzione la numerazione 1,2,3.
-- **Errore tipico 17.6**: attribuire ibridazione $sp^2$ ai carboni legati all'ossigeno. L'ibridazione dipende dal numero di legami $\pi$ e di coppie di legame, non dalla presenza di un eteroatomo: qui non ci sono doppi legami.
-- **Errore tipico 17.7**: classificare il glicerolo come un acido carbossilico, o come un etere, per confusione con l'atomo di ossigeno. Un $-\mathrm{OH}$ legato a un carbonio saturo è sempre un alcol.
-
-Per prepararti, tieni presente che la struttura dell'esame è questa: il test informatizzato iniziale e la prova scritta con esercizi e domande teoriche, senza materiale didattico. Una domanda come la sottodomanda D2 si risolve a memoria, perché richiede solo di saper scrivere la semistruttura, contare i legami e riconoscere il gruppo funzionale. Prima di una prova, allenati a passare dal nome alla formula e viceversa per i gruppi funzionali del capitolo, e a ricavare l'ibridazione di ogni carbonio. Puoi ripassare l'isomeria costituzionale in [Isomeria](ref:chapter/17#p4).
+:::mistake{id="17.4"}
+Classificare ogni composto con ossigeno fra due carboni come etere. Prima di assegnare il nome bisogna controllare se uno di quei carboni porta anche un doppio legame con ossigeno: in tal caso, se l'altro carbonio non è a sua volta carbonilico, la sequenza $C(=O){-}O$ identifica un estere. Analogamente, $R{-}CHO$ è un'aldeide perché il carbonio carbonilico porta un idrogeno; $R{-}CO{-}R'$ è un chetone perché porta due resti carboniosi.
+:::

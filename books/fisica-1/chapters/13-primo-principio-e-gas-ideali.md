@@ -29,7 +29,9 @@ Questa è la stessa convenzione già usata nella sezione [Calore e lavoro](ref:c
 
 Si consideri un sistema che, oltre a scambiare lavoro meccanico con l'ambiente, possa scambiare anche calore, cioè energia trasmessa senza che vi sia un corrispondente moto macroscopico osservabile. Si trova sperimentalmente, in ogni caso esaminato, il seguente risultato.
 
-**Teorema 13.1** (primo principio della termodinamica). Per un sistema chiuso, se durante una trasformazione da uno stato di equilibrio $A$ a uno stato di equilibrio $B$ le variazioni delle energie cinetica e potenziale macroscopiche sono nulle, allora la differenza $Q_{A\to B}-W_{A\to B}$ dipende solo dagli stati estremi $A$ e $B$, anche se $Q_{A\to B}$ e $W_{A\to B}$ dipendono individualmente dal percorso seguito.
+:::theorem{id="13.1" title="primo principio della termodinamica"}
+Per un sistema chiuso, se durante una trasformazione da uno stato di equilibrio $A$ a uno stato di equilibrio $B$ le variazioni delle energie cinetica e potenziale macroscopiche sono nulle, allora la differenza $Q_{A\to B}-W_{A\to B}$ dipende solo dagli stati estremi $A$ e $B$, anche se $Q_{A\to B}$ e $W_{A\to B}$ dipendono individualmente dal percorso seguito.
+:::
 
 Questo fatto sperimentale permette di scrivere
 
@@ -61,7 +63,9 @@ Il primo principio costituisce quindi l'espressione del bilancio energetico di u
 
 Il termine energia interna non indica l'energia cinetica del sistema considerato come un unico corpo macroscopico (quella è già energia meccanica, trattata nei capitoli precedenti), ma un'energia legata alle proprietà microscopiche del sistema, come il moto disordinato delle molecole e le interazioni intramolecolari; tale energia non dipende dal moto del sistema nel suo insieme, ma dal suo stato termodinamico, e in particolare, come si vedrà, dalla sua temperatura.
 
-**Definizione 13.1** (differenziale esatto e non esatto). La variazione infinitesima di energia interna $dU$ è un differenziale esatto: il suo integrale lungo un qualunque cammino chiuso è nullo, e $\int_A^B dU$ dipende solo dagli estremi $A$, $B$. Le quantità infinitesime di calore $\delta Q$ e di lavoro $\delta W$ non sono invece differenziali esatti: i loro integrali lungo cammini diversi che congiungono $A$ a $B$ danno in generale risultati diversi, e per questo si scrivono con il simbolo $\delta$ e non con $d$.
+:::definition{id="13.1" title="differenziale esatto e non esatto"}
+La variazione infinitesima di energia interna $dU$ è un differenziale esatto: il suo integrale lungo un qualunque cammino chiuso è nullo, e $\int_A^B dU$ dipende solo dagli estremi $A$, $B$. Le quantità infinitesime di calore $\delta Q$ e di lavoro $\delta W$ non sono invece differenziali esatti: i loro integrali lungo cammini diversi che congiungono $A$ a $B$ danno in generale risultati diversi, e per questo si scrivono con il simbolo $\delta$ e non con $d$.
+:::
 
 Una conseguenza immediata, utile nel calcolo pratico, è che in una trasformazione ciclica (lo stato finale coincide con lo stato iniziale) si ha sempre $\Delta U = 0$, e dunque $Q = W$: il calore netto assorbito in un ciclo è pari al lavoro netto compiuto dal sistema. Questa osservazione sarà il punto di partenza per lo studio delle macchine termiche nei capitoli successivi.
 
@@ -69,7 +73,8 @@ Essendo $U$ una funzione di stato, per calcolarne la variazione tra due stati $A
 
 ### Esempio svolto
 
-**Esempio 13.1.** Un sistema termodinamico passa da uno stato $A$ a uno stato $B$ lungo due trasformazioni diverse.
+:::example{id="13.1"}
+Un sistema termodinamico passa da uno stato $A$ a uno stato $B$ lungo due trasformazioni diverse.
 
 Lungo la trasformazione (I) il sistema assorbe un calore $Q_{\mathrm I} = 500\ \mathrm{J}$ e compie un lavoro $W_{\mathrm I} = 200\ \mathrm{J}$ sull'ambiente.
 
@@ -94,8 +99,10 @@ Sostituendo nella trasformazione (II):
 $$Q_{\mathrm{II}} = 300\ \mathrm{J} + 50\ \mathrm{J} = 350\ \mathrm{J}.$$
 
 *Controllo.* $\Delta U$ è la stessa nei due casi (300 J), come deve essere trattandosi di una funzione di stato, mentre $Q$ e $W$ sono diversi nei due percorsi (500 J e 200 J contro 350 J e 50 J): questo è proprio il contenuto fisico del primo principio enunciato sopra. Il segno positivo di $Q_{\mathrm{II}}$ indica calore assorbito dal sistema, coerente con la convenzione adottata.
+:::
 
-**Esempio 13.2** (ciclo). Un sistema compie il ciclo $A\to B\to C\to A$. Nel tratto $A\to B$ assorbe $Q_{AB}=600\ \mathrm{J}$ e compie $W_{AB}=250\ \mathrm{J}$. Nel tratto $B\to C$, a volume costante e senza altre forme di lavoro, cede $400\ \mathrm{J}$ di calore. Nel tratto $C\to A$ l'ambiente compie sul sistema un lavoro di $150\ \mathrm{J}$. Si chiedono $Q_{CA}$ e le variazioni di energia interna di ciascun tratto.
+:::example{id="13.2" title="ciclo"}
+Un sistema compie il ciclo $A\to B\to C\to A$. Nel tratto $A\to B$ assorbe $Q_{AB}=600\ \mathrm{J}$ e compie $W_{AB}=250\ \mathrm{J}$. Nel tratto $B\to C$, a volume costante e senza altre forme di lavoro, cede $400\ \mathrm{J}$ di calore. Nel tratto $C\to A$ l'ambiente compie sul sistema un lavoro di $150\ \mathrm{J}$. Si chiedono $Q_{CA}$ e le variazioni di energia interna di ciascun tratto.
 
 *Schema.* Nel tratto isocoro $W_{BC}=0$ e $Q_{BC}=-400\ \mathrm{J}$ (calore ceduto); il lavoro subìto nel tratto $CA$ vale $W_{CA}=-150\ \mathrm{J}$. Su tutto il ciclo $\Delta U=0$, quindi $Q_{\text{tot}}=W_{\text{tot}}$.
 
@@ -112,8 +119,10 @@ cioè calore ceduto. Per i singoli tratti, con {{formula:13.1}}:
 $$\Delta U_{AB} = 600\ \mathrm{J} - 250\ \mathrm{J} = 350\ \mathrm{J}, \quad \Delta U_{BC} = -400\ \mathrm{J} - 0\ \mathrm{J} = -400\ \mathrm{J}, \quad \Delta U_{CA} = -100\ \mathrm{J} - (-150\ \mathrm{J}) = 50\ \mathrm{J}.$$
 
 *Controllo.* La somma $350-400+50=0$ conferma che $U$ è funzione di stato; il lavoro netto positivo (100 J) è pari al calore netto assorbito, quindi il ciclo si comporta come una macchina termica.
+:::
 
-**Esempio 13.3** (trasformazione in più passaggi). Una mole di gas ideale monoatomico ($c_V=\tfrac32 R$) si trova nello stato $A$ con $p_A=2{,}0\times10^{5}\ \mathrm{Pa}$ e $V_A=10\ \mathrm{L}$. Il gas si espande a pressione costante fino a $V_B=25\ \mathrm{L}$ (tratto $A\to B$); poi viene raffreddato a volume costante fino a tornare alla temperatura $T_A$ (tratto $B\to C$). Si calcolano $Q$, $W$ e $\Delta U$ per i due tratti e per il complesso.
+:::example{id="13.3" title="trasformazione in più passaggi"}
+Una mole di gas ideale monoatomico ($c_V=\tfrac32 R$) si trova nello stato $A$ con $p_A=2{,}0\times10^{5}\ \mathrm{Pa}$ e $V_A=10\ \mathrm{L}$. Il gas si espande a pressione costante fino a $V_B=25\ \mathrm{L}$ (tratto $A\to B$); poi viene raffreddato a volume costante fino a tornare alla temperatura $T_A$ (tratto $B\to C$). Si calcolano $Q$, $W$ e $\Delta U$ per i due tratti e per il complesso.
 
 *Tratto $A\to B$ (isobara).* Il lavoro è
 
@@ -130,16 +139,19 @@ $$\Delta U_{AB} = n c_V \Delta T = \tfrac32\, p_A\,\Delta V = 4500\ \mathrm{J}, 
 $$Q_{AC}=7500-4500=3000\ \mathrm{J}, \quad W_{AC}=3000+0=3000\ \mathrm{J}, \quad \Delta U_{AC}=0.$$
 
 *Controllo.* Essendo $T_C=T_A$, $\Delta U_{AC}=0$ e quindi $Q_{AC}=W_{AC}$, come richiede il primo principio per una trasformazione che non cambia la temperatura di un gas ideale.
+:::
 
 ### Errore tipico
 
-**Errore tipico 13.1.** Uno degli errori concettuali più gravi, e più frequenti, consiste nello scrivere $\Delta Q_{A\to B}$ o $\Delta W_{A\to B}$ al posto di $Q_{A\to B}$ e $W_{A\to B}$. Il simbolo $\Delta f$ ha senso solo se $f$ è una funzione di stato, cioè una funzione definita in ogni punto dello spazio delle coordinate termodinamiche, di cui si possa calcolare la differenza $\Delta f \doteq f(B) - f(A)$ tra due stati. Scrivere $\Delta W_{A\to B}$ significherebbe trattare il lavoro come una funzione di stato di cui si calcola la variazione $W(B)-W(A)$, e analogamente per $\Delta Q_{A\to B}$; ma il primo principio stabilisce esattamente il contrario, cioè che né $Q$ né $W$ sono funzioni di stato, mentre lo è $U$. Chi scrive $\Delta Q_{A\to B}$ o $\Delta W_{A\to B}$, anche se esegue correttamente i calcoli numerici, dimostra di non avere compreso il contenuto del primo principio. La notazione corretta è dunque sempre
+:::mistake{id="13.1"}
+Uno degli errori concettuali più gravi, e più frequenti, consiste nello scrivere $\Delta Q_{A\to B}$ o $\Delta W_{A\to B}$ al posto di $Q_{A\to B}$ e $W_{A\to B}$. Il simbolo $\Delta f$ ha senso solo se $f$ è una funzione di stato, cioè una funzione definita in ogni punto dello spazio delle coordinate termodinamiche, di cui si possa calcolare la differenza $\Delta f \doteq f(B) - f(A)$ tra due stati. Scrivere $\Delta W_{A\to B}$ significherebbe trattare il lavoro come una funzione di stato di cui si calcola la variazione $W(B)-W(A)$, e analogamente per $\Delta Q_{A\to B}$; ma il primo principio stabilisce esattamente il contrario, cioè che né $Q$ né $W$ sono funzioni di stato, mentre lo è $U$. Chi scrive $\Delta Q_{A\to B}$ o $\Delta W_{A\to B}$, anche se esegue correttamente i calcoli numerici, dimostra di non avere compreso il contenuto del primo principio. La notazione corretta è dunque sempre
 
 $$\Delta U_{A\to B} = Q_{A\to B} - W_{A\to B},$$
 
 con $Q_{A\to B}$ e $W_{A\to B}$ (senza $\Delta$) a indicare le quantità di calore e di lavoro scambiate durante quella particolare trasformazione.
 
 Un secondo errore di notazione, dello stesso tipo, consiste nello scrivere $\Delta U = n c_V\, dT$ al posto della forma corretta per una trasformazione finita, $\Delta U = n c_V \Delta T$: il simbolo $d$ va riservato alle quantità infinitesime, il simbolo $\Delta$ alle variazioni finite fra due stati; mescolarli produce espressioni dimensionalmente ambigue e concettualmente scorrette. La dimostrazione di questa relazione per il gas ideale, e il ruolo del calore specifico molare $c_V$, sono oggetto della sezione [Gas ideali](ref:chapter/13#p3).
+:::
 
 ## p3 | Gas ideali
 
@@ -172,12 +184,13 @@ Si considera un recipiente a pareti rigide e diatermiche, diviso in due parti ug
 
 Da questa osservazione seguono due conseguenze. Primo, il gas non scambia calore con il calorimetro ($Q=0$) né compie lavoro sull'esterno ($W=0$), perché l'espansione avviene nel vuoto e non contro alcuna pressione esterna; dal primo principio si ha quindi $\Delta U = Q - W = 0$. L'espansione libera è in realtà una trasformazione adiabatica irreversibile: non essendo quasi-statica, le variabili termodinamiche non sono definite negli stati intermedi, che non sono stati di equilibrio.
 
-**Definizione 13.2** (espansione libera adiabatica). Un gas in espansione libera adiabatica, in un sistema chiuso che non scambia calore con l'esterno, non varia la propria energia interna. Se il gas potesse scambiare calore con l'ambiente durante l'espansione, l'assenza di lavoro ($W=0$) non basterebbe a garantire $\Delta U = 0$, poiché dal primo principio resterebbe $\Delta U = Q$.
+:::definition{id="13.2" title="espansione libera adiabatica"}
+Un gas in espansione libera adiabatica, in un sistema chiuso che non scambia calore con l'esterno, non varia la propria energia interna. Se il gas potesse scambiare calore con l'ambiente durante l'espansione, l'assenza di lavoro ($W=0$) non basterebbe a garantire $\Delta U = 0$, poiché dal primo principio resterebbe $\Delta U = Q$.
+:::
 
 Secondo, nell'esperimento la temperatura finale coincide con quella iniziale, mentre pressione e volume differiscono tra i due stati. L'esperimento di Joule descritto sopra confronta soltanto uno stato iniziale e uno stato finale in cui il volume raddoppia; il risultato si generalizza però a un rapporto qualsiasi tra volume iniziale e finale, ripetendo l'esperimento con recipienti di forma e frazioni di volume diverse: in ogni caso la temperatura finale coincide con quella iniziale. Questa generalizzazione, assunta qui come fatto sperimentale per il modello di gas ideale, troverà una giustificazione microscopica nella sezione sulla [Teoria cinetica ed equipartizione](ref:chapter/13#p5), dove si mostra che, nel modello di molecole rigide privo di struttura interna, l'energia interna del gas ideale coincide con la sola energia cinetica delle molecole, funzione della sola temperatura e indipendente dal volume occupato. Se le molecole possiedono anche gradi di libertà vibrazionali, come illustrato in quella stessa sezione, all'energia cinetica si aggiunge un'energia potenziale intramolecolare associata alle vibrazioni; tuttavia, per il principio di equipartizione, anche questo contributo dipende soltanto dalla temperatura e non dal volume occupato dal gas, cosicché l'energia interna del gas ideale resta comunque funzione della sola $T$. Per concludere che, nel gas ideale, $U$ dipende soltanto dalla temperatura occorre dunque estendere l'invarianza dell'energia interna osservata sperimentalmente alle espansioni libere tra volumi iniziali e finali arbitrari. Nei gas reali si possono invece osservare variazioni di temperatura nell'espansione libera, segno di una dipendenza residua dell'energia interna dal volume.
 
-**Dimostrazione richiesta all'esame.**
-
+:::proof{title="richiesta all'esame"}
 Si vuole mostrare che l'energia interna di un gas ideale dipende solo dalla temperatura. Le ipotesi sono: il gas è ideale, cioè obbedisce a $pV=nRT$; la quantità di sostanza $n$ è fissata; il gas è contenuto in un recipiente con pareti adiabatiche e si espande nel vuoto (espansione libera di Joule).
 
 Poiché lo stato di equilibrio è individuato da due variabili indipendenti, si può scrivere $U=U(T,V)$. Nell'espansione libera adiabatica si ha $Q=0$, perché le pareti sono adiabatiche, e $W=0$, perché il gas si espande nel vuoto e non vince alcuna pressione esterna. Dal primo principio $\Delta U = Q - W = 0$, quindi $U_{\text{fin}} = U_{\text{in}}$. La temperatura misurata non cambia: $T_{\text{fin}} = T_{\text{in}} = T$. Il volume invece passa da $V_1$ a $V_2 \neq V_1$, e anche la pressione cambia, da $p_1$ a $p_2$.
@@ -187,6 +200,7 @@ Lo stato iniziale $(T,V_1)$ e lo stato finale $(T,V_2)$ hanno dunque la stessa t
 $$U(T,V_1) = U(T,V_2).$$
 
 Poiché $V_1$ e $V_2$ sono arbitrari, a $T$ fissata $U$ non varia al variare di $V$. Dall'equazione di stato, a $T$ fissata $p$ è determinata da $V$, quindi $U$ non dipende nemmeno da $p$. Ne segue $U = U(T)$.
+:::
 
 Il risultato vale solo per il gas ideale, nelle ipotesi indicate: per i gas reali l'espansione libera può variare la temperatura e $U$ dipende anche da $V$. La teoria cinetica mostra che $U$ è funzione della sola temperatura. Nel modello con $c_V$ costante e scegliendo lo zero dell'energia interna a $T=0$, si può scrivere $U = n c_V T$.
 
@@ -204,33 +218,46 @@ Questa relazione è il cuore del risultato: a differenza di quanto accade per so
 
 ### Esempio svolto
 
-**Esempio 13.4.** Una mole di gas ideale biatomico occupa un volume $V_A = 10\ \mathrm{L}$ ed è tenuta alla pressione $p_A = 1$ bar. Calcolare la temperatura del gas.
+:::example{id="13.4"}
+Una mole di gas ideale biatomico occupa un volume $V_A = 10\ \mathrm{L}$ ed è tenuta alla pressione $p_A = 1$ bar. Calcolare la temperatura del gas.
 
 Dati: $n = 1$ mol, $V_A = 10\ \mathrm{L}$, $p_A = 1$ bar.
 
 Si convertono tutti i dati nelle unità del Sistema Internazionale prima di sostituire nell'equazione di stato:
-$$V_A = 10\ \mathrm{L} = 10\cdot10^{-3}\ \mathrm{m^3} = 10^{-2}\ \mathrm{m^3}, \qquad p_A = 1\ \mathrm{bar} = 10^5\ \mathrm{Pa}.$$
+
+$$
+V_A = 10\ \mathrm{L} = 10\cdot10^{-3}\ \mathrm{m^3} = 10^{-2}\ \mathrm{m^3}, \qquad p_A = 1\ \mathrm{bar} = 10^5\ \mathrm{Pa}.
+$$
 
 Dall'equazione di stato {{formula:13.3}} si ricava la temperatura:
-$$T_A = \frac{p_A V_A}{nR}.$$
+
+$$
+T_A = \frac{p_A V_A}{nR}.
+$$
 
 Sostituendo i valori numerici con le relative unità:
-$$T_A = \frac{(1\cdot10^5\ \mathrm{N/m^2})(10^{-2}\ \mathrm{m^3})}{(1\ \mathrm{mol})\left(8{,}314\ \mathrm{J/(mol\,K)}\right)} = \frac{10^3\ \mathrm{N\,m}}{8{,}314\ \mathrm{J/K}} = 120{,}3\ \mathrm{K}.$$
+
+$$
+T_A = \frac{(1\cdot10^5\ \mathrm{N/m^2})(10^{-2}\ \mathrm{m^3})}{(1\ \mathrm{mol})\left(8{,}314\ \mathrm{J/(mol\,K)}\right)} = \frac{10^3\ \mathrm{N\,m}}{8{,}314\ \mathrm{J/K}} = 120{,}3\ \mathrm{K}.
+$$
+
+Il controllo dimensionale è immediato: $\mathrm{N\,m} = \mathrm{J}$, quindi il numeratore ha unità $\mathrm{J}$ e il denominatore unità $\mathrm{J/K}$. Il rapporto ha dunque unità $\mathrm{J}/(\mathrm{J/K}) = \mathrm{K}$. L'ordine di grandezza, poco più di cento kelvin, è compatibile con un gas a bassa pressione racchiuso in un piccolo volume.
+:::
 
 :::image{src="assets/861fbdaf-isoterma-esempio-gas-ideale.svg" alt="Curva p in funzione di V per T costante, con il punto A alle coordinate dell'esempio" caption="Fig. 13.2 — Isoterma a T = 120,3 K nel piano di Clapeyron: il punto A corrisponde ai dati dell'esempio, V_A = 10 L e p_A = 1 bar"}
 :::
 
-Il controllo dimensionale è immediato: $\mathrm{N\,m} = \mathrm{J}$, quindi il numeratore ha unità $\mathrm{J}$ e il denominatore unità $\mathrm{J/K}$. Il rapporto ha dunque unità $\mathrm{J}/(\mathrm{J/K}) = \mathrm{K}$. L'ordine di grandezza, poco più di cento kelvin, è compatibile con un gas a bassa pressione racchiuso in un piccolo volume.
-
 ### Errore tipico
 
-**Errore tipico 13.2** (unità di misura non convertite). Un errore ricorrente consiste nell'applicare l'equazione di stato sostituendo direttamente i numeri dati nell'enunciato senza convertirli nelle unità del Sistema Internazionale, ad esempio scrivendo
+:::mistake{id="13.2" title="unità di misura non convertite"}
+Un errore ricorrente consiste nell'applicare l'equazione di stato sostituendo direttamente i numeri dati nell'enunciato senza convertirli nelle unità del Sistema Internazionale, ad esempio scrivendo
 
 $$
 T_A = \frac{p_A V_A}{nR} = \frac{1\cdot10}{1\cdot 8{,}314} = 1{,}203\ \mathrm{K} \qquad \text{(SBAGLIATO)}
 $$
 
 usando $p_A$ in bar e $V_A$ in litri senza conversione. L'errore produce due difetti: un risultato numericamente sbagliato di diversi ordini di grandezza, e un'uguaglianza priva di significato fisico tra un numero puro (il rapporto fra i dati non convertiti) e una grandezza dimensionata (la temperatura). La regola, già richiamata nella sezione su [Temperatura e termometria](ref:chapter/12#p3), è di convertire sempre pressione, volume e temperatura nelle unità SI (Pa, $\mathrm{m^3}$, K) prima di sostituire nell'equazione di stato.
+:::
 
 ## p4 | Trasformazioni dei gas ideali
 
@@ -261,8 +288,7 @@ coincidendo, come deve, con $W_{AB} = p(V_B - V_A) = nR(T_B - T_A)$ ottenuto dir
 $$Q = n c_p \Delta T, \qquad W = p\Delta V = nR\Delta T$$
 :::
 
-**Dimostrazione richiesta all'esame.**
-
+:::proof{title="richiesta all'esame"}
 **Relazione di Mayer.** Confrontando le due trasformazioni precedenti fra gli stessi estremi di temperatura si ricava il legame fra $c_p$ e $c_V$. Si considerino due trasformazioni con la stessa $\Delta T$: una isocora da $A$ a $B$ e una isobara da $A$ a $C$. Per l'isocora
 
 $$Q_V = n c_V \Delta T = \Delta U, \qquad W=0$$
@@ -284,6 +310,7 @@ $$\gamma = \frac{c_p}{c_V} > 1$$
 :::
 
 i valori previsti dal modello cinetico (ripresi nella sezione successiva) sono $\gamma = 5/3$ per i gas monoatomici e $\gamma = 7/5$ per i gas biatomici; dalla relazione di Mayer segue anche $c_V = R/(\gamma-1)$.
+:::
 
 **Trasformazione isoterma reversibile.** Il gas è a contatto con una sorgente di calore a temperatura $T$ costante, cosicché $\Delta U = 0$ e $Q_{AB}=W_{AB}$. Se la trasformazione è reversibile il lavoro si calcola esplicitamente usando $p=nRT/V$:
 
@@ -301,8 +328,7 @@ $$\Delta U = -W$$
 
 ossia tutto il lavoro compiuto dal gas (o sul gas) proviene esclusivamente dalla variazione della sua energia interna.
 
-**Dimostrazione richiesta all'esame.**
-
+:::proof{title="richiesta all'esame"}
 Se l'adiabatica è anche reversibile, si può ricavare l'equazione della curva nel piano di Clapeyron partendo dal primo principio in forma infinitesima:
 
 $$\delta Q = dU + \delta W = n c_V\,dT + p\,dV = 0$$
@@ -319,6 +345,8 @@ che, integrata tra lo stato iniziale $A$ e lo stato finale $B$ assumendo $\gamma
 
 :::formula{id="13.9" label="Equazione delle adiabatiche reversibili in T e V"}
 $$T\,V^{\gamma-1} = \text{costante}$$
+:::
+
 :::
 
 Per dimostrarlo basta riscrivere $TV^{\gamma-1}=\text{costante}$ con l'equazione di stato. Sostituendo $T = pV/(nR)$ si ha $\frac{pV}{nR}\,V^{\gamma-1} = \frac{pV^{\gamma}}{nR} = \text{costante}$, e poiché $nR$ è costante segue $pV^\gamma=\text{costante}$. Sostituendo invece $V = nRT/p$ si ha $T\left(\frac{nRT}{p}\right)^{\gamma-1} = (nR)^{\gamma-1}\,T^{\gamma}p^{1-\gamma} = \text{costante}$; elevando alla potenza $1/\gamma$ si ottiene $T\,p^{\frac{1-\gamma}{\gamma}}=\text{costante}$. Si hanno così le due forme equivalenti
@@ -340,7 +368,8 @@ $$W_{AB} = -\Delta U_{AB} = n c_V (T_A - T_B) = \frac{p_A V_A - p_B V_B}{\gamma 
 
 espressione equivalente ricavata usando $c_V = R/(\gamma-1)$ e l'equazione di stato nei due stati.
 
-**Esempio 13.5.** Due moli di un gas ideale monoatomico ($\gamma = 5/3$, $c_V = \tfrac{3}{2}R$) occupano inizialmente $V_A = 10{,}0\ \text{L}$ a $T_A = 400\ \text{K}$. Il gas si espande adiabaticamente e reversibilmente fino a $V_B = 20{,}0\ \text{L}$. Si vogliono $T_B$, $\Delta U$, $Q$ e $W$.
+:::example{id="13.5"}
+Due moli di un gas ideale monoatomico ($\gamma = 5/3$, $c_V = \tfrac{3}{2}R$) occupano inizialmente $V_A = 10{,}0\ \text{L}$ a $T_A = 400\ \text{K}$. Il gas si espande adiabaticamente e reversibilmente fino a $V_B = 20{,}0\ \text{L}$. Si vogliono $T_B$, $\Delta U$, $Q$ e $W$.
 
 Dalla formula {{formula:13.9}}:
 
@@ -351,6 +380,7 @@ L'energia interna varia secondo {{formula:13.4}}, con $c_V = \tfrac{3}{2}(8{,}31
 $$\Delta U = n c_V (T_B - T_A) = 2\ \text{mol} \cdot 12{,}47\ \frac{\text{J}}{\text{mol·K}} \cdot (252 - 400)\ \text{K} \approx -3{,}69\cdot 10^3\ \text{J}$$
 
 Essendo adiabatica, $Q=0$, e dal primo principio $W = Q - \Delta U = 3{,}69\cdot 10^3\ \text{J}$. Il controllo con la formula {{formula:13.11}} usando $p_A V_A = nRT_A = 6{,}65\cdot 10^3\ \text{J}$ e $p_B V_B = nRT_B = 4{,}19\cdot 10^3\ \text{J}$ dà $W = (6{,}65 - 4{,}19)\cdot 10^3/(2/3) \approx 3{,}69\cdot 10^3\ \text{J}$, in accordo. Il segno positivo di $W$ è coerente con un'espansione: il gas compie lavoro sull'ambiente a spese della propria energia interna, che infatti diminuisce e la temperatura scende.
+:::
 
 ### Trasformazioni irreversibili
 
@@ -375,7 +405,9 @@ $$Q = 0, \qquad W = 0 \implies \Delta U = 0$$
 
 questo risultato, già usato nella sezione sui [Gas ideali](ref:chapter/13#p3) per dimostrare che $U$ dipende solo da $T$, mostra ora un'altra faccia importante: l'espansione libera è adiabatica ($Q=0$) e collega due stati di equilibrio, iniziale e finale, alla stessa temperatura ($T_A=T_B$, perché $\Delta U=0$ per un gas ideale), ma non è una trasformazione isoterma né quasi-statica. Durante il processo il gas passa per stati di non equilibrio in cui pressione e temperatura non sono uniformi nel volume, quindi la trasformazione non può essere descritta dall'equazione $pV^\gamma = \text{costante}$, valida solo per le adiabatiche reversibili: solo gli stati iniziale e finale, entrambi di equilibrio, sono legati da $p_A V_A = nRT_A$ e $p_B V_B = nRT_B$ con $T_A=T_B$.
 
-**Errore tipico 13.3.** Uno sbaglio frequente è applicare $pV^\gamma=\text{costante}$ a una qualunque trasformazione con $Q=0$: questa relazione vale soltanto se la trasformazione adiabatica è anche reversibile (quasi-statica). Nell'espansione libera, pur essendo $Q=0$, la trasformazione è fortemente irreversibile e la relazione $pV^\gamma=\text{costante}$ non si applica agli stati intermedi; usarla per calcolare, ad esempio, una pressione o un volume intermedio porta a un risultato privo di significato fisico. Un secondo errore comune è calcolare il lavoro con $W=\int p\,dV$ usando la pressione del gas anche quando la trasformazione è irreversibile: in questi casi occorre invece usare la pressione esterna, nota e costante, oppure, se non c'è nessuna resistenza (espansione libera), porre $W=0$ per definizione del processo, non per un calcolo integrale.
+:::mistake{id="13.3"}
+Uno sbaglio frequente è applicare $pV^\gamma=\text{costante}$ a una qualunque trasformazione con $Q=0$: questa relazione vale soltanto se la trasformazione adiabatica è anche reversibile (quasi-statica). Nell'espansione libera, pur essendo $Q=0$, la trasformazione è fortemente irreversibile e la relazione $pV^\gamma=\text{costante}$ non si applica agli stati intermedi; usarla per calcolare, ad esempio, una pressione o un volume intermedio porta a un risultato privo di significato fisico. Un secondo errore comune è calcolare il lavoro con $W=\int p\,dV$ usando la pressione del gas anche quando la trasformazione è irreversibile: in questi casi occorre invece usare la pressione esterna, nota e costante, oppure, se non c'è nessuna resistenza (espansione libera), porre $W=0$ per definizione del processo, non per un calcolo integrale.
+:::
 
 ## p5 | Teoria cinetica ed equipartizione
 
@@ -383,12 +415,14 @@ questo risultato, già usato nella sezione sui [Gas ideali](ref:chapter/13#p3) p
 
 La sezione precedente ha introdotto l'equazione di stato {{formula:13.3}} come legge empirica e ha mostrato, tramite l'esperienza di Joule, che l'energia interna di un gas ideale dipende solo dalla temperatura ([testo](ref:chapter/13#p3)). Il modello cinetico spiega questi fatti macroscopici a partire da un'immagine microscopica del gas, interpretato come un insieme di un numero enorme di molecole in moto disordinato.
 
-**Definizione 13.3** (ipotesi del modello cinetico). Un gas ideale è costituito da molecole identiche che soddisfano le seguenti ipotesi.
+:::definition{id="13.3" title="ipotesi del modello cinetico"}
+Un gas ideale è costituito da molecole identiche che soddisfano le seguenti ipotesi.
 
 1. Le molecole sono in moto continuo e disordinato (caos molecolare): la velocità media di insieme è nulla e la densità è uniforme nel recipiente.
 2. Gli urti tra molecole e tra molecole e pareti sono perfettamente elastici, cioè conservano energia cinetica totale e quantità di moto.
 3. Le forze intermolecolari agiscono solo durante gli urti; al di fuori degli urti l'energia potenziale di interazione è trascurabile, per cui l'unica forma di energia presente è quella cinetica.
 4. La distanza media tra le molecole è molto maggiore delle loro dimensioni, cosicché il volume occupato dalle molecole stesse è trascurabile rispetto al volume del recipiente.
+:::
 
 Sotto queste ipotesi la pressione che il gas esercita sulle pareti del recipiente non è altro che l'effetto macroscopico medio degli urti di un numero enorme di molecole contro la superficie, e può essere calcolata a partire dalla dinamica di un singolo urto elastico, come mostrato nel paragrafo successivo.
 
@@ -432,8 +466,7 @@ $$\bar{K} = \frac{3}{2}k_BT$$
 
 Questo risultato dà alla temperatura assoluta un'interpretazione microscopica precisa: $T$ è la misura dell'energia cinetica media del moto di agitazione termica delle molecole, indipendentemente dalla loro massa o dalla natura chimica del gas. In particolare $T=0\ \text{K}$ corrisponde, in questo modello classico, all'arresto completo del moto molecolare disordinato.
 
-**Dimostrazione richiesta all'esame.**
-
+:::proof{title="richiesta all'esame"}
 Si considerano $N$ molecole puntiformi di massa $m$ in un cubo di lato $L$ e volume $V=L^3$, con urti elastici tra molecole e pareti e moto disordinato. Per questa derivazione si trascurano gli urti intermolecolari tra due urti consecutivi contro la stessa parete. Si studia la parete $x=L$.
 
 1. Una molecola con componente della velocità $v_x$ urta la parete. L'urto è elastico, quindi $v_x\to -v_x$ mentre $v_y$ e $v_z$ non cambiano. La molecola subisce la variazione di quantità di moto $-2mv_x$ e la parete riceve l'impulso $2mv_x$.
@@ -453,11 +486,14 @@ $$pV = \frac{1}{3}Nm\,\overline{v^2} = \frac{2}{3}N\,\overline{\tfrac{1}{2}mv^2}
 
 $$\bar{K} = \frac{3}{2}k_BT.$$
 
+:::
+
 ### Equipartizione dell'energia
 
 Il fattore $3$ in {{formula:13.15}} deriva dal fatto che la posizione di una molecola puntiforme (gas monoatomico) richiede tre coordinate indipendenti, cioè tre **gradi di libertà**. Il principio di equipartizione generalizza questa osservazione.
 
-**Teorema 13.2** (equipartizione dell'energia, Maxwell-Boltzmann). Nel regime classico e all'equilibrio termico, ogni termine quadratico indipendente presente nell'energia contribuisce in media con un'energia pari a $\tfrac{1}{2}k_BT$. Il teorema si applica ai termini quadratici attivi, cinetici o potenziali, e non indistintamente a ogni grado di libertà geometrico. Per esempio, un modo vibratorio armonico attivo comprende un termine quadratico cinetico e uno potenziale, ciascuno con contributo medio $\tfrac{1}{2}k_BT$, per un contributo totale di $k_BT$. Nei gas reali alcuni modi possono restare inattivi per effetto della quantizzazione, soprattutto a basse temperature.
+:::theorem{id="13.2" title="equipartizione dell'energia, Maxwell-Boltzmann"}
+Nel regime classico e all'equilibrio termico, ogni termine quadratico indipendente presente nell'energia contribuisce in media con un'energia pari a $\tfrac{1}{2}k_BT$. Il teorema si applica ai termini quadratici attivi, cinetici o potenziali, e non indistintamente a ogni grado di libertà geometrico. Per esempio, un modo vibratorio armonico attivo comprende un termine quadratico cinetico e uno potenziale, ciascuno con contributo medio $\tfrac{1}{2}k_BT$, per un contributo totale di $k_BT$. Nei gas reali alcuni modi possono restare inattivi per effetto della quantizzazione, soprattutto a basse temperature.
 
 $$\bar{E} = \frac{f}{2}k_BT. $$
 
@@ -466,6 +502,7 @@ $$\bar{E} = \frac{f}{2}k_BT$$
 :::
 
 Il numero $f$ nella relazione di equipartizione conta i termini quadratici indipendenti e attivi dell'energia, non le coordinate geometriche. Nei modelli molecolari rigidi considerati qui, il conteggio geometrico dei gradi di libertà coincide con quello dei termini quadratici cinetici attivi.
+:::
 
 - Una molecola **monoatomica** è assimilabile a un punto materiale: basta conoscere le sue tre coordinate cartesiane per individuarne la posizione, quindi $f=3$ (solo energia cinetica traslazionale, con tre termini quadratici indipendenti).
 - Una molecola **biatomica rigida** è costituita da due atomi a distanza fissata. Le posizioni dei due atomi richiederebbero $6$ coordinate cartesiane, ma la condizione di rigidità (distanza costante tra i due atomi) elimina un grado di libertà, lasciandone $f = 6-1 = 5$. Questi cinque gradi di libertà corrispondono a tre traslazioni del centro di massa e due rotazioni attorno agli assi perpendicolari alla congiungente degli atomi (la rotazione attorno all'asse della molecola non contribuisce, per ragioni di simmetria del momento d'inerzia).
@@ -530,68 +567,57 @@ Un secondo errore tipico, già incontrato nella sezione sui [Gas ideali](ref:cha
 
 ## p6 | Come viene chiesto all'esame
 
-Il capitolo è comparso in 4 sessioni d'esame su 6. Il tipo di esercizio più frequente è la sequenza di trasformazioni di un gas ideale (isoterma reversibile, isocora, spesso una terza trasformazione), di cui si chiedono calore, lavoro e variazione di energia interna. In tutti i casi la traccia è l'**Esercizio 3**, il terzo esercizio dello scritto, e i temi dell'elenco associano al primo principio anche macchine termiche, calorimetria o entropia.
+Questo capitolo è chiesto spesso all'esame. Compare quasi sempre nel problema di termodinamica della prova scritta, un esercizio strutturato a domande aperte in cui una certa quantità di gas ideale compie un ciclo di trasformazioni. Il primo principio e le formule del gas ideale servono per i primi punti dell'esercizio. Le domande successive spostano la discussione su entropia e rendimento, trattati nei capitoli seguenti. Nel test informatizzato lo stesso materiale compare come domande a risposta chiusa su segni di $Q$ e $W$ e sul calcolo di $\Delta U$. Nelle domande di teoria si chiedono a volte le dimostrazioni viste a lezione, come la dipendenza di $U$ dalla sola temperatura o la relazione di Mayer.
 
-### Sequenza di trasformazioni con bilancio energetico
+### Calcolo di $Q$, $W$ e $\Delta U$ lungo le trasformazioni di un ciclo
 
-**Cosa chiede l'esame.** Un gas ideale con $n$ moli parte da uno stato $A$ con $T_A$ nota. Compie un'isoterma reversibile fino a un volume dato, poi un'isocora a contatto con una sorgente a temperatura diversa. Quest'isocora è irreversibile; per renderla reversibile occorrerebbe variare la temperatura della sorgente per passi infinitesimi. Seguono altri tratti, che nelle tracce riportate sono troncati. Si chiedono $Q$, $W$ e $\Delta U$ dei singoli tratti e del percorso complessivo.
-
-**Metodo.**
-
-1. Scrivi i dati con le unità SI (volumi in m³, temperature in K) e dichiara se il gas è monoatomico ($c_V = \tfrac{3}{2}R$) o biatomico ($c_V = \tfrac{5}{2}R$), come illustrato in [Teoria cinetica ed equipartizione](ref:chapter/13#p5).
-2. Per ogni stato ricava le variabili mancanti con {{formula:13.3}}, dopo aver convertito le unità come spiegato in [Gas ideali](ref:chapter/13#p3).
-3. Tratta ogni tratto separatamente, con le formule di [Trasformazioni dei gas ideali](ref:chapter/13#p4).
-   - Nell'isoterma reversibile $\Delta U = 0$, quindi $Q = W$ si calcola con {{formula:13.8}}.
-   - Nell'isocora $W = 0$ e $Q = \Delta U = n c_V \Delta T$.
-   - Nell'adiabatica reversibile $Q = 0$ e vale {{formula:13.9}}, con $W = -\Delta U$.
-4. Calcola $\Delta U = n c_V \Delta T$ con {{formula:13.4}} per ogni tratto, qualunque sia la trasformazione. Controlla poi con il primo principio, {{formula:13.1}}, che $Q - W = \Delta U$ in ogni tratto.
-5. Somma i contributi dei tratti. Per $\Delta U$ complessivo basta confrontare lo stato iniziale e quello finale, perché $U$ è funzione di stato ([Primo principio ed energia interna](ref:chapter/13#p2)). $Q$ e $W$ invece si sommano tratto per tratto.
-6. Controlla segni, unità e ordine di grandezza. Una compressione ha $W<0$, un gas che si riscalda ha $\Delta U>0$.
-
-**Errori tipici.**
-
-- Usare $pV^\gamma = \text{costante}$ per un'isoterma, o $pV = \text{costante}$ per un'adiabatica.
-- Scrivere $Q = n c_V \Delta T$ anche per l'isoterma o per un tratto non isocoro.
-- Dimenticare che in una compressione il lavoro compiuto dal gas è negativo con la convenzione $\Delta U = Q - W$.
-- Inserire il rapporto $V_B/V_A$ nel logaritmo con il verso sbagliato: in una compressione deve risultare $\ln(V_B/V_A)<0$.
-
-**Esempi.**
-
-- *Esame del 25 giugno 2026, esercizio 3A*: due moli di gas monoatomico, compressione isoterma reversibile da $A$ a $B$ con $V_B = 0{,}75\,V_A$, poi isocora fino a $T_C = 400$ K. Il metodo si applica tratto per tratto: nell'isoterma $Q = W = nRT_A\ln(V_B/V_A)$, nell'isocora $Q = \Delta U = n\tfrac{3}{2}R(T_C - T_B)$.
-- *Esame del 25 giugno 2026, esercizio 3B*: stessa struttura con sei moli di gas biatomico e un'espansione fino a $V_B = 1{,}5\,V_A$. Cambiano il segno del lavoro nell'isoterma e il valore di $c_V$, che passa a $\tfrac{5}{2}R$.
-
-### Isoterma in un bagno di ghiaccio e fusione
-
-**Cosa chiede l'esame.** Il gas compie un'isoterma reversibile a contatto con una miscela di acqua e ghiaccio (con $T_A = 273{,}2$ K) tra due volumi dati, poi viene messo a contatto con una sorgente. Questo schema ricorre in due sessioni, con la stessa coppia di volumi $V_A = 5\cdot10^{-3}$ m³ e $V_B = 2\cdot10^{-3}$ m³ e $n = 2$ mol di gas monoatomico.
+**Cosa chiede l'esame.** Un gas ideale, monoatomico o biatomico, passa per più stati: tipicamente un'isoterma reversibile, un'isocora a contatto con una sorgente a temperatura diversa e un tratto adiabatico o comunque un ritorno allo stato iniziale. Per ogni tratto si chiedono calore scambiato, lavoro e variazione di energia interna, e poi i totali sul ciclo.
 
 **Metodo.**
 
-1. Riconosci che la temperatura del gas coincide con quella della miscela durante tutto il tratto. L'isoterma ha $\Delta U = 0$ e quindi $Q = W$.
-2. Calcola il lavoro con {{formula:13.8}} usando i volumi dati, che sono già in m³, e il valore di $R$ indicato nella traccia (8,31 J/(mol·K) nel tema 2025).
-3. Per i tratti successivi usa lo stato $B$ ricavato con {{formula:13.3}} e prosegui come nel tipo precedente.
-4. Se compare un calore scambiato con acqua o ghiaccio, scrivi il bilancio con le formule di [Calorimetria](ref:chapter/12#p5) e non con quelle del gas. Il tema 2024 lo associa infatti alla calorimetria e all'entropia.
+1. Scrivere i dati con le unità del SI (moli, kelvin, metri cubi) e ricavare con l'equazione di stato, vedi [Gas ideali](ref:chapter/13#p3), le grandezze mancanti di ogni stato: $p = nRT/V$.
+2. Dedurre $c_V$ e $\gamma$ dal tipo di gas, come spiega [Teoria cinetica ed equipartizione](ref:chapter/13#p5): $c_V = \tfrac{3}{2}R$ per il monoatomico, $c_V = \tfrac{5}{2}R$ per il biatomico, e $c_p = c_V + R$ per la {{formula:13.6}}.
+3. Classificare ogni tratto e usare le formule di [Trasformazioni dei gas ideali](ref:chapter/13#p4). Nell'isoterma $\Delta U = 0$ e $Q = W = nRT\ln(V_f/V_i)$, secondo la {{formula:13.8}}. Nell'isocora $W = 0$ e $Q = n c_V \Delta T$. Nell'adiabatica $Q = 0$ e $W = -\Delta U$.
+4. Per ogni tratto calcolare $\Delta U = n c_V \Delta T$ e verificare con il primo principio, {{formula:13.1}}, che $\Delta U = Q - W$ torni, seguendo la convenzione dei segni di [Primo principio ed energia interna](ref:chapter/13#p2).
+5. Sommare sul ciclo: $\Delta U_{ciclo} = 0$, quindi $Q_{tot} = W_{tot}$. Questo è un controllo gratuito dei calcoli.
+6. Controllare i segni: una compressione ha $W < 0$, un gas che si scalda ha $Q > 0$ nell'isocora.
 
 **Errori tipici.**
 
-- Convertire male i volumi (litri in m³) oppure usare la temperatura in °C nel fattore $nRT$ o nell'equazione di stato.
-- Confondere il calore ceduto dal gas con quello assorbito dal bagno: sono uguali in modulo e opposti in segno.
+- Usare $Q = W$ per tutte le trasformazioni: vale quando $\Delta U = 0$; l'isoterma di un gas ideale è un caso particolare.
+- Dimenticare il segno del logaritmo in una compressione, con $V_f < V_i$, e quindi un lavoro positivo.
+- Usare $c_p$ al posto di $c_V$ nel calcolo di $\Delta U$ in una trasformazione non isobara. L'energia interna si calcola sempre con $c_V$.
+- Applicare $pV^\gamma = \text{costante}$ a un'adiabatica irreversibile.
+- Dare $\Delta U \neq 0$ sul ciclo completo, o trattare $\Delta Q$ e $\Delta W$ come variazioni di funzioni di stato.
 
 **Esempi.**
 
-- *Prova scritta, Tema Esame 2025 - 1, esercizio 3*: isoterma reversibile da $V_A$ a $V_B$ a contatto con una miscela d'acqua e ghiaccio. Si calcola $W = Q$ con il logaritmo del rapporto dei volumi e poi si prosegue sulle trasformazioni successive.
-- *Prova scritta, Tema Esame 2 - 2024, esercizio 3A*: gli stessi dati, con compressione reversibile del gas. La stessa formula dà $W<0$ e un calore ceduto alla miscela.
+- Esame del 25 giugno 2026, esercizio 3A: due moli di gas monoatomico, compressione isoterma reversibile da $T_A = 300\,\mathrm{K}$ con $V_B = 0{,}75\,V_A$, poi riscaldamento isocoro fino a $T_C = 400\,\mathrm{K}$. Si trattano i tratti uno alla volta con il metodo, ottenendo $Q$, $W$ e $\Delta U$ di ciascuno.
+- Esame del 25 giugno 2026, esercizio 3B: stessa struttura con sei moli di gas biatomico e un'espansione isoterma fino a $V_B = 1{,}5\,V_A$. Il metodo è identico, cambiano $c_V$ e i segni.
 
-### Collegamento con macchine termiche ed entropia
+### Stati del gas e bilancio con sorgenti a temperatura data
 
-Tutti i quattro esercizi sono associati anche a domande di **entropia** e, per quattro dei sei esercizi elencati, di **macchine termiche**. Per questo il bilancio energetico del gas va svolto con ordine e tenuto da parte: serve poi per il calcolo del rendimento ([Macchine termiche e frigoriferi](ref:chapter/14#p2)) e delle $\Delta S$ ([Calcolo delle variazioni di entropia](ref:chapter/14#p6)). Un errore su $Q$ o $W$ si propaga a tutte le domande successive.
+**Cosa chiede l'esame.** Il gas è messo a contatto con sorgenti a temperatura nota, per esempio una miscela di acqua e ghiaccio a $273{,}2\,\mathrm{K}$. Si chiedono temperature, pressioni e volumi degli stati e poi il calore scambiato con ciascuna sorgente, che alimenta le domande successive su entropia e rendimento.
 
-### Tipi che compaiono in una sola sessione
+**Metodo.**
 
-Nella sessione dell'11 luglio 2022 compaiono due tipi che le altre non mostrano.
+1. Individuare per ogni tratto quale variabile è fissata: la temperatura della sorgente per un'isoterma reversibile, il volume per un'isocora. Gli stati si ricavano da [Gas ideali](ref:chapter/13#p3) con $pV = nRT$.
+2. Per un tratto adiabatico reversibile usare le {{formula:13.9}} o {{formula:13.10}} e il $\gamma$ del gas, come in [Trasformazioni dei gas ideali](ref:chapter/13#p4).
+3. Calcolare il calore scambiato con ciascuna sorgente tratto per tratto, con il segno secondo [Primo principio ed energia interna](ref:chapter/13#p2): positivo se assorbito dal gas.
+4. Separare il calore assorbito da quello ceduto e conservare i valori, perché serviranno per il rendimento in [Macchine termiche e frigoriferi](ref:chapter/14#p2) e per le variazioni di entropia in [Calcolo delle variazioni di entropia](ref:chapter/14#p6).
 
-- *Esame dell'11 luglio 2022, esercizio 3A1*: trasformazione reversibile di un gas monoatomico con $pV^2$ costante, di cui è noto il rapporto tra le temperature. È una politropica, diversa dall'adiabatica perché l'esponente non è $\gamma$.
-- *Esame dell'11 luglio 2022, esercizio 3*: ciclo di una mole di gas biatomico con isoterme reversibili, un'espansione irreversibile $BC$ in cui il gas cede $Q_{BC} = -750$ J e una compressione adiabatica reversibile. Qui il calore del tratto irreversibile è un dato e non va ricavato da formule reversibili, come spiegato nella parte sulle trasformazioni irreversibili di [Trasformazioni dei gas ideali](ref:chapter/13#p4).
+**Errori tipici.**
 
-### Cosa portare all'esame
+- Mettere nel conto la temperatura iniziale del gas invece di quella della sorgente quando il gas è già in equilibrio con essa.
+- Lasciare il volume in litri o la pressione in atmosfere nell'equazione di stato.
+- Perdere il segno del calore ceduto e ottenere quindi un rendimento sbagliato.
+- Usare $T_A$ e $T_B$ in gradi Celsius.
 
-Lo scritto dura 2 ore e il problema sul gas ideale è uno dei due problemi strutturati: conviene saper svolgere in modo rapido e senza errori la sequenza isoterma, isocora e adiabatica. Le domande di teoria dello scritto e l'eventuale orale possono chiedere le dimostrazioni, quindi vanno preparate la relazione di Mayer {{formula:13.6}} e l'equazione delle adiabatiche reversibili {{formula:13.10}}.
+**Esempi.**
+
+- Esame TEMA ESAME 2025 - 1, esercizio 3: due moli di gas monoatomico con $V_A = 5\cdot10^{-3}\,\mathrm{m^3}$ e $T_A = 273{,}2\,\mathrm{K}$ compiono un'isoterma reversibile con ghiaccio e acqua fino a $V_B = 2\cdot10^{-3}\,\mathrm{m^3}$, poi vengono messe a contatto con un'altra sorgente. Si ricavano gli stati con $pV = nRT$ e i calori scambiati con ciascuna sorgente.
+- Esame TEMA ESAME 2 - 2024, esercizio 3A: stesso gas e stesse condizioni iniziali, con compressione reversibile a contatto con la miscela di acqua e ghiaccio fino a $V_B = 2\cdot10^{-3}\,\mathrm{m^3}$ e successivo contatto con un'altra sorgente. Il metodo dà $Q$ e $W$ di ogni tratto, con il calore dell'isoterma ceduto alla miscela.
+
+Più raramente il testo assegna una legge diversa dalle trasformazioni classiche. Nell'esame dell'11 luglio 2022, esercizio 3A1, una trasformazione reversibile mantiene costante $pV^2$ e un dato sul rapporto tra le temperature permette di ricavare gli stati: il lavoro si calcola integrando $p\,dV$ lungo la legge assegnata, $\Delta U$ con $c_V$ e $Q$ dal primo principio. Altrettanto rara è la presenza di un tratto irreversibile in un ciclo. Nell'esame dell'11 luglio 2022, esercizio 3, con una mole di gas biatomico, un'espansione irreversibile cede una quantità di calore nota a una sorgente. Non si può usare un'equazione di trasformazione: si impone il primo principio, usando il calore dato e $\Delta U = n c_V \Delta T$ tra gli stati estremi. Per determinare $\Delta T$ servono i dati o le condizioni dell'esercizio che fissano le temperature iniziale e finale; il fatto che $U$ sia funzione di stato garantisce solo che $\Delta U$ dipende dagli stati estremi, non ne determina le temperature.
+
+I testi di una stessa sessione differiscono spesso solo per le costanti: numero di moli, gas monoatomico o biatomico, compressione o espansione, temperature delle sorgenti. Conviene dunque allenarsi sul metodo e non sulle singole cifre: costruire per ogni esercizio l'elenco degli stati con $(p, V, T)$, scrivere $Q$, $W$ e $\Delta U$ per ciascun tratto e verificare sempre che $\Delta U_{ciclo} = 0$ e $Q_{tot} = W_{tot}$. Eseguire il controllo dei segni prima di passare alle domande su rendimento ed entropia evita che un errore iniziale si propaghi a tutto l'esercizio.

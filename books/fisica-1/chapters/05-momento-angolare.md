@@ -17,11 +17,13 @@ Al termine saprai calcolare il momento di una forza e il momento angolare rispet
 
 Nello studio della dinamica rotazionale non basta conoscere l'intensità di una forza applicata a un corpo: conta anche *dove* essa è applicata rispetto a un punto di riferimento, perché a parità di forza l'effetto di rotazione può essere molto diverso. Questa informazione geometrica è catturata dal momento della forza.
 
-**Definizione 5.1** (Momento di una forza). Data una forza $\vec{F}$ applicata nel punto $P$ e scelto arbitrariamente un punto $O$, detto polo, il momento della forza rispetto a $O$ è il vettore
+:::definition{id="5.1" title="Momento di una forza"}
+Data una forza $\vec{F}$ applicata nel punto $P$ e scelto arbitrariamente un punto $O$, detto polo, il momento della forza rispetto a $O$ è il vettore
 
 $$\vec{M}_O=\vec{r}\times\vec{F}$$
 
 dove $\vec{r}=P-O$ è il vettore posizione di $P$ rispetto al polo $O$.
+:::
 
 Dalle proprietà del prodotto vettoriale, già introdotte nella sezione su [vettori e versori](ref:chapter/1#p3), $\vec{M}_O$ è perpendicolare sia a $\vec{r}$ sia a $\vec{F}$, quindi perpendicolare al piano individuato da $\vec{r}$ e da $\vec{F}$; il suo verso si stabilisce con la regola della mano destra. L'unità di misura nel SI è
 
@@ -43,15 +45,18 @@ Quando il punto di applicazione non è un singolo punto materiale ma un corpo ri
 
 Nella pratica è spesso più comodo calcolare il modulo del momento senza passare per le componenti del prodotto vettoriale.
 
-**Definizione 5.2** (Braccio). Si traccia la retta $r$ lungo la direzione di azione di $\vec{F}$ (la retta d'azione) e si chiama braccio $b$ la distanza tra questa retta e il polo $O$. Vale
+:::definition{id="5.2" title="Braccio"}
+Si traccia la retta $r$ lungo la direzione di azione di $\vec{F}$ (la retta d'azione) e si chiama braccio $b$ la distanza tra questa retta e il polo $O$. Vale
 
 $$
 b = |\vec{r}|\sin\alpha,
 $$
 
 dove $\alpha$ è l'angolo tra $\vec{r}$ e $\vec{F}$.
+:::
 
-**Teorema 5.1** (Modulo del momento tramite il braccio). Con le notazioni precedenti,
+:::theorem{id="5.1" title="Modulo del momento tramite il braccio"}
+Con le notazioni precedenti,
 
 $$
 |\vec{M}_O| = bF.
@@ -59,6 +64,8 @@ $$
 
 :::formula{id="5.2" label="Modulo del momento tramite il braccio"}
 $$|\vec{M}_O| = b\,F = |\vec{r}|\,F\sin\alpha$$
+:::
+
 :::
 
 Da questa relazione seguono due osservazioni molto usate negli esercizi. Il momento è massimo quando $\vec{r}$ è perpendicolare a $\vec{F}$, cioè quando $\vec{r}\perp\vec{F}$ ($\alpha=\pi/2$), ed è nullo quando $\vec{r}$ è parallelo a $\vec{F}$: in tal caso la retta d'azione di $\vec{F}$ passa per il polo $O$, il braccio è nullo ($b=0$).
@@ -128,7 +135,8 @@ Il verso è entrante nel foglio ($-\hat{u}_z$), coerente con una forza che tende
 
 ### Errori tipici
 
-**Errore tipico 5.1** (scritture prive di significato per il momento). Alcune scritture ricorrenti negli elaborati sono formalmente scorrette e vanno evitate.
+:::mistake{id="5.1" title="scritture prive di significato per il momento"}
+Alcune scritture ricorrenti negli elaborati sono formalmente scorrette e vanno evitate.
 
 - $\vec{M} = fR$ (con la freccia solo su un fattore, o freccia "più lunga" sopra il prodotto): è priva di significato, perché il prodotto vettoriale non è un'operazione fra uno scalare e un vettore, né un semplice prodotto con il simbolo di vettore spostato.
 - $\vec{M} = R\times f$, dove $R$ e $f$ compaiono senza freccia: anche questa è priva di significato, perché il prodotto vettoriale $\times$ è definito solo fra due vettori, non fra due scalari.
@@ -141,6 +149,7 @@ $$
 $$
 
 con entrambi i fattori scritti come vettori e il risultato perpendicolare al piano individuato da $\vec{r}$ e dalla forza. Un secondo errore frequente consiste nel dimenticare che il momento dipende dal polo scelto, confrontando o sommando momenti calcolati rispetto a poli diversi come se fossero la stessa grandezza; prima di ogni calcolo è quindi indispensabile dichiarare esplicitamente il polo $O$ usato.
+:::
 
 ## p3 | Momento angolare del punto
 
@@ -148,13 +157,15 @@ con entrambi i fattori scritti come vettori e il risultato perpendicolare al pia
 
 Il teorema dell'impulso, visto nella sezione su [quantità di moto e impulso](ref:chapter/3#p4), lega la variazione della quantità di moto all'azione di una forza nel tempo. Esiste un teorema analogo per le rotazioni, che lega la variazione di una nuova grandezza vettoriale, il momento angolare, al momento delle forze applicate, definito nella sezione precedente su [momento di una forza](ref:chapter/5#p2).
 
-**Definizione 5.3** (Momento angolare). Dato un punto materiale di massa $m$, posizione $\vec{r}$ rispetto a un polo $O$ scelto in modo arbitrario, e velocità $\vec{v}$, si definisce momento angolare del punto rispetto al polo $O$ la quantità vettoriale
+:::definition{id="5.3" title="Momento angolare"}
+Dato un punto materiale di massa $m$, posizione $\vec{r}$ rispetto a un polo $O$ scelto in modo arbitrario, e velocità $\vec{v}$, si definisce momento angolare del punto rispetto al polo $O$ la quantità vettoriale
 
 :::formula{id="5.3" label="Momento angolare di un punto materiale"}
 $$\vec{L}_O = \vec{r} \times m\vec{v} = \vec{r} \times \vec{p}$$
 :::
 
 dove $\vec{r} = P - O$ è il vettore posizione del punto rispetto al polo e $\vec{p} = m\vec{v}$ è la quantità di moto. Per questo motivo $\vec{L}_O$ è detto anche momento della quantità di moto. La sua direzione è perpendicolare al piano individuato da $\vec{r}$ e $\vec{v}$, e il verso è fissato dalla regola della mano destra applicata al prodotto vettoriale $\vec{r}\times\vec{v}$.
+:::
 
 Come già osservato per il momento di una forza, anche $\vec{L}_O$ dipende in generale dal polo scelto: cambiando $O$ cambia sia il vettore $\vec{r}$ sia, quindi, il momento angolare. Il modulo di $\vec{L}_O$ è massimo quando $\vec{r}\perp\vec{p}$ ed è nullo quando $\vec{r}$ e $\vec{p}$ sono paralleli, cioè quando, in quell'istante, la velocità è diretta radialmente rispetto al polo, ossia la retta tangente alla traiettoria in quel punto passa per $O$. Questa è, in generale, una condizione soltanto istantanea: una forza applicata successivamente può incurvare la traiettoria, cosicché gli istanti successivi non siano più radiali rispetto a $O$. Solo in un moto interamente radiale l'intera traiettoria giace su una retta passante per il polo.
 
@@ -174,15 +185,18 @@ essendo $v = r\left|d\theta/dt\right| = r|\omega|$, avendo scelto $\theta$ cresc
 
 Il legame fra il momento angolare e il momento delle forze applicate è espresso dal seguente teorema.
 
-**Teorema 5.2** (del momento angolare, polo fisso). Sia $O$ un punto fisso in un sistema di riferimento inerziale, e sia $\vec{M}_O$ il momento risultante di tutte le forze applicate a un punto materiale di massa $m$, calcolato rispetto a $O$. Allora
+:::theorem{id="5.2" title="del momento angolare, polo fisso"}
+Sia $O$ un punto fisso in un sistema di riferimento inerziale, e sia $\vec{M}_O$ il momento risultante di tutte le forze applicate a un punto materiale di massa $m$, calcolato rispetto a $O$. Allora
 
 :::formula{id="5.5" label="Teorema del momento angolare (polo fisso)"}
 $$\frac{d\vec{L}_O}{dt} = \vec{M}_O$$
 :::
 
 ossia la derivata rispetto al tempo del momento angolare rispetto a un polo fisso è uguale al momento risultante delle forze rispetto allo stesso polo.
+:::
 
-**Dimostrazione.** Derivando la definizione di $\vec{L}_O = \vec{r} \times m\vec{v}$ rispetto al tempo, con $O$ fisso,
+:::proof
+Derivando la definizione di $\vec{L}_O = \vec{r} \times m\vec{v}$ rispetto al tempo, con $O$ fisso,
 
 $$\frac{d\vec{L}_O}{dt} = \frac{d\vec{r}}{dt} \times m\vec{v} + \vec{r} \times m\frac{d\vec{v}}{dt}.$$
 
@@ -191,6 +205,7 @@ Il primo termine contiene $d\vec{r}/dt$, che essendo $O$ fisso coincide con la v
 $$\frac{d\vec{L}_O}{dt} = \vec{0} + \vec{M}_O = \vec{M}_O,$$
 
 dimostrando l'enunciato. $\blacksquare$
+:::
 
 Se il polo $O$ non è fisso ma si muove con velocità $\vec{v}_O$, un calcolo analogo (nel quale $d\vec{r}/dt = \vec{v} - \vec{v}_O$) porta alla relazione più generale
 
@@ -204,7 +219,8 @@ Osserviamo l'analogia completa fra il teorema del momento angolare e la forma ge
 
 Il teorema del momento angolare fornisce immediatamente la condizione di conservazione.
 
-**Corollario 5.1** (conservazione del momento angolare). Se il momento risultante delle forze agenti su un punto materiale, calcolato rispetto a un polo fisso $O$, è nullo in ogni istante,
+:::theorem{id="5.3" kind="corollary" title="conservazione del momento angolare"}
+Se il momento risultante delle forze agenti su un punto materiale, calcolato rispetto a un polo fisso $O$, è nullo in ogni istante,
 
 $$\vec{M}_O = \vec{0} \quad \Longrightarrow \quad \frac{d\vec{L}_O}{dt} = \vec{0},$$
 
@@ -215,6 +231,7 @@ $$\vec{L}_O = \text{costante}$$
 :::
 
 durante tutto il moto.
+:::
 
 Questa condizione si verifica in due situazioni tipiche: quando la forza risultante è nulla (il punto non è soggetto ad alcuna accelerazione, caso banale già incluso nella conservazione della quantità di moto), oppure, più interessante, quando la forza risultante non è nulla ma la sua direzione passa sempre per il polo $O$. In quest'ultimo caso $\vec{r}$ e $\vec{F}$ sono paralleli, e quindi $\vec{M}_O = \vec{r}\times\vec{F} = \vec{0}$ anche se $\vec{F} \ne \vec{0}$: questa situazione, in cui $\vec{L}$ si conserva pur in presenza di forze, è caratteristica delle forze centrali e sarà approfondita nella sezione dedicata alle [forze centrali](ref:chapter/5#p4).
 
@@ -252,11 +269,17 @@ $$m r_1 v_{\theta,1} = m r_2 v_{\theta,2} \quad \Longrightarrow \quad v_{\theta,
 
 ### Errori tipici
 
-**Errore tipico 5.2** (scrivere il prodotto vettoriale come un prodotto scalare mascherato). Come già segnalato per il momento di una forza, è sbagliato scrivere $\vec{L} = m r v$ come se fosse una definizione vettoriale: l'espressione $mrv$ è soltanto il modulo di $\vec{L}_O$ nel caso particolare del moto circolare con polo nel centro, {{formula:5.4}}; in generale $\vec{L}_O$ è un vettore ortogonale al piano di $\vec{r}$ e $\vec{v}$, e la sua direzione non coincide con quella di nessuno dei due vettori fattori. Lo stesso errore, descritto nella sezione sul [momento di una forza](ref:chapter/5#p2), si ripete qui se si scrive $\vec{L} = \vec{r}\,\vec{v}\,m$ o simili: il prodotto vettoriale non è un semplice prodotto di moduli con una freccia sopra.
+:::mistake{id="5.2" title="scrivere il prodotto vettoriale come un prodotto scalare mascherato"}
+Come già segnalato per il momento di una forza, è sbagliato scrivere $\vec{L} = m r v$ come se fosse una definizione vettoriale: l'espressione $mrv$ è soltanto il modulo di $\vec{L}_O$ nel caso particolare del moto circolare con polo nel centro, {{formula:5.4}}; in generale $\vec{L}_O$ è un vettore ortogonale al piano di $\vec{r}$ e $\vec{v}$, e la sua direzione non coincide con quella di nessuno dei due vettori fattori. Lo stesso errore, descritto nella sezione sul [momento di una forza](ref:chapter/5#p2), si ripete qui se si scrive $\vec{L} = \vec{r}\,\vec{v}\,m$ o simili: il prodotto vettoriale non è un semplice prodotto di moduli con una freccia sopra.
+:::
 
-**Errore tipico 5.3** (dimenticare che la conservazione dipende dal polo). $\vec{L}_O$ può conservarsi rispetto a un certo polo $O$ e non conservarsi rispetto a un altro polo $O'$, perché il momento delle forze $\vec{M}_O$ dipende dalla scelta del polo. Prima di applicare la conservazione del momento angolare occorre sempre verificare che il momento risultante delle forze sia nullo rispetto allo specifico polo scelto nel problema, non rispetto a un polo generico.
+:::mistake{id="5.3" title="dimenticare che la conservazione dipende dal polo"}
+$\vec{L}_O$ può conservarsi rispetto a un certo polo $O$ e non conservarsi rispetto a un altro polo $O'$, perché il momento delle forze $\vec{M}_O$ dipende dalla scelta del polo. Prima di applicare la conservazione del momento angolare occorre sempre verificare che il momento risultante delle forze sia nullo rispetto allo specifico polo scelto nel problema, non rispetto a un polo generico.
+:::
 
-**Errore tipico 5.4** (confondere conservazione di $\vec{L}$ con conservazione delle sue singole componenti scalari). Quando $\vec{L}_O$ è costante, resta costante l'intero vettore: se si esprime $\vec{L}_O$ come prodotto $m r v$ di grandezze scalari (come nel moto circolare), non è lecito concludere che $r$ e $v$ siano separatamente costanti, ma soltanto che il loro prodotto lo è, come mostrato nell'esempio precedente dove $r$ varia e $v$ varia di conseguenza.
+:::mistake{id="5.4" title="confondere conservazione di $\vec{L}$ con conservazione delle sue singole componenti scalari"}
+Quando $\vec{L}_O$ è costante, resta costante l'intero vettore: se si esprime $\vec{L}_O$ come prodotto $m r v$ di grandezze scalari (come nel moto circolare), non è lecito concludere che $r$ e $v$ siano separatamente costanti, ma soltanto che il loro prodotto lo è, come mostrato nell'esempio precedente dove $r$ varia e $v$ varia di conseguenza.
+:::
 
 ## p4 | Forze centrali
 
@@ -264,13 +287,15 @@ $$m r_1 v_{\theta,1} = m r_2 v_{\theta,2} \quad \Longrightarrow \quad v_{\theta,
 
 Una classe di forze particolarmente importante in fisica, sia a livello microscopico sia macroscopico, è quella delle forze centrali.
 
-**Definizione 5.4** (forza centrale). Si definisce forza centrale una forza agente in una certa regione dello spazio con le seguenti proprietà: in qualsiasi punto la sua direzione passa sempre per un punto fisso, detto centro della forza, e il suo modulo è funzione soltanto della distanza dal centro stesso. Scegliendo come polo $O$ il centro della forza e indicando con $\hat{u}_r$ il versore radiale uscente da $O$, una forza centrale si scrive
+:::definition{id="5.4" title="forza centrale"}
+Si definisce forza centrale una forza agente in una certa regione dello spazio con le seguenti proprietà: in qualsiasi punto la sua direzione passa sempre per un punto fisso, detto centro della forza, e il suo modulo è funzione soltanto della distanza dal centro stesso. Scegliendo come polo $O$ il centro della forza e indicando con $\hat{u}_r$ il versore radiale uscente da $O$, una forza centrale si scrive
 
 :::formula{id="5.7" label="Definizione di forza centrale"}
 $$\vec{F} = F(r)\,\hat{u}_r$$
 :::
 
 dove $F(r) > 0$ corrisponde a una forza repulsiva e $F(r) < 0$ a una forza attrattiva. Un esempio tipico è la forza gravitazionale $\vec{F} = -\dfrac{G m_1 m_2}{r^2}\hat{u}_r$, ma la trattazione che segue vale per qualunque $F(r)$.
+:::
 
 Il punto cruciale è che, scegliendo come polo $O$ proprio il centro della forza, il momento della forza (già definito in [Momento di una forza](ref:chapter/5#p2) come {{formula:5.1}}) è sempre nullo, perché $\vec{r}$ e $\vec{F}$ sono paralleli:
 
@@ -280,11 +305,12 @@ Questa osservazione, insieme al teorema del momento angolare già dimostrato in 
 
 ### Conservazione del momento angolare: moto piano e velocità areolare costante
 
-**Teorema 5.3.** Sia $P$ un punto materiale di massa $m$ soggetto a una forza centrale di centro $O$, con $O$ scelto come polo fisso in un riferimento inerziale. Allora il momento angolare $\vec{L}_O = \vec{r}\times m\vec{v}$ è costante nel tempo; di conseguenza il moto avviene in un piano fisso passante per $O$ e il raggio vettore $\vec{r}$ spazza aree uguali in tempi uguali (velocità areolare costante).
+:::theorem{id="5.4"}
+Sia $P$ un punto materiale di massa $m$ soggetto a una forza centrale di centro $O$, con $O$ scelto come polo fisso in un riferimento inerziale. Allora il momento angolare $\vec{L}_O = \vec{r}\times m\vec{v}$ è costante nel tempo; di conseguenza il moto avviene in un piano fisso passante per $O$ e il raggio vettore $\vec{r}$ spazza aree uguali in tempi uguali (velocità areolare costante).
+:::
 
-**Dimostrazione richiesta all'esame.**
-
-*Dimostrazione.* Si procede in tre passi: conservazione di $\vec{L}_O$, planarità del moto, velocità areolare. Derivando $\vec{L}_O = \vec{r}\times m\vec{v}$ rispetto al tempo, con $O$ fisso, si ha $\frac{d\vec{L}_O}{dt} = \vec{v}\times m\vec{v} + \vec{r}\times m\vec{a}$; il primo termine è nullo perché $\vec{v}$ è parallelo a se stesso e, in un riferimento inerziale, $m\vec{a}=\vec{F}$. Si ottiene così il teorema del momento angolare del punto materiale, $\frac{d\vec{L}_O}{dt} = \vec{M}_O$, e osservando che per una forza centrale $\vec{M}_O = \vec{r}\times\vec{F} = r\hat{u}_r \times F(r)\hat{u}_r = 0$, si ottiene
+:::proof{title="richiesta all'esame"}
+Si procede in tre passi: conservazione di $\vec{L}_O$, planarità del moto, velocità areolare. Derivando $\vec{L}_O = \vec{r}\times m\vec{v}$ rispetto al tempo, con $O$ fisso, si ha $\frac{d\vec{L}_O}{dt} = \vec{v}\times m\vec{v} + \vec{r}\times m\vec{a}$; il primo termine è nullo perché $\vec{v}$ è parallelo a se stesso e, in un riferimento inerziale, $m\vec{a}=\vec{F}$. Si ottiene così il teorema del momento angolare del punto materiale, $\frac{d\vec{L}_O}{dt} = \vec{M}_O$, e osservando che per una forza centrale $\vec{M}_O = \vec{r}\times\vec{F} = r\hat{u}_r \times F(r)\hat{u}_r = 0$, si ottiene
 
 :::formula{id="5.8" label="Conservazione del momento angolare in un campo di forze centrali"}
 $$\frac{d\vec{L}_O}{dt} = \vec{r}\times\vec{F} = 0 \quad\Longrightarrow\quad \vec{L}_O = \vec{r}\times m\vec{v} = \text{costante}$$
@@ -303,6 +329,7 @@ $$\frac{dA}{dt} = \frac12 r^2\frac{d\theta}{dt} = \frac{L}{2m} = \text{costante}
 :::
 
 poiché sia $L$ sia $m$ sono costanti. In sintesi: la traiettoria di un punto che si muove in un campo di forze centrali giace in un piano fisso passante per il centro ed è percorsa in modo tale che la velocità areolare rimanga costante. Questo è esattamente il contenuto geometrico della seconda legge di Keplero, che sarà ripreso in [Gravitazione e leggi di Keplero](ref:chapter/10#p2).
+:::
 
 Un'applicazione immediata è il caso di un corpo vincolato a un filo teso che si muove su un piano orizzontale liscio, dove la tensione $\vec{T}=-T(r)\hat{u}_r$ è una forza centrale rispetto al centro della circonferenza: il momento della tensione è nullo e dunque $L_z = m\,r\,v_\theta(r)$ si conserva, così che, se il raggio passa da $r_1$ a $r_2$, $r_1 v_{\theta,1} = r_2 v_{\theta,2}$, cioè $v_{\theta,2} = v_{\theta,1}\dfrac{r_1}{r_2}$; quando in ciascuna delle due fasi il moto è circolare, la velocità trasversa coincide con la velocità totale del punto, e la relazione si scrive semplicemente $m r_1 v_1 = m r_2 v_2$, cioè $v_2 = v_1 \dfrac{r_1}{r_2}$.
 
@@ -310,9 +337,12 @@ Un'applicazione immediata è il caso di un corpo vincolato a un filo teso che si
 
 Le forze centrali godono anche di una seconda proprietà notevole: sono sempre conservative, indipendentemente dalla forma specifica di $F(r)$.
 
-**Teorema 5.4.** Ogni forza centrale $\vec{F}=F(r)\hat{u}_r$ è conservativa.
+:::theorem{id="5.5"}
+Ogni forza centrale $\vec{F}=F(r)\hat{u}_r$ è conservativa.
+:::
 
-*Dimostrazione.* Il lavoro elementare lungo un generico spostamento $d\vec{s}$ è
+:::proof
+Il lavoro elementare lungo un generico spostamento $d\vec{s}$ è
 
 $$W_{AB} = \int_A^B \vec{F}\cdot d\vec{s} = \int_A^B F(r)\,\hat{u}_r\cdot d\vec{s} .$$
 
@@ -323,6 +353,7 @@ $$W_{AB} = \int_{r_A}^{r_B} F(r)\,dr = E_p(r_A) - E_p(r_B)$$
 :::
 
 essendo il risultato una funzione soltanto delle distanze $r_A$ ed $r_B$ dal centro, e non del cammino seguito: questa è precisamente la condizione che definisce una forza conservativa, enunciata in [Forze conservative ed energia potenziale](ref:chapter/4#p4). Ne segue che a ogni forza centrale è associata un'energia potenziale $E_p(r)$ con $\vec{F}=-\vec{\nabla}E_p$, come già visto per il caso gravitazionale.
+:::
 
 ### Energia meccanica e momento angolare nei problemi di orbita
 
@@ -347,7 +378,8 @@ $$L_z^a = m\,r_a v_a = m\,r_p v_p = L_z^p$$
 
 Questa relazione, combinata con la conservazione dell'energia meccanica tra afelio e perielio, costituisce il sistema tipico per determinare le due velocità incognite $v_a$ e $v_p$ a partire dai raggi $r_a$, $r_p$ (o viceversa).
 
-**Esempio 5.1.** Un pianeta di massa $m$ descrive un'orbita ellittica attorno al Sole, di massa $M\gg m$, con distanza al perielio $r_p$ e distanza all'afelio $r_a$. Determinare le velocità $v_p$ e $v_a$ nei due punti, sapendo che in essi $\vec{r}$ e $\vec{v}$ sono ortogonali.
+:::example{id="5.1"}
+Un pianeta di massa $m$ descrive un'orbita ellittica attorno al Sole, di massa $M\gg m$, con distanza al perielio $r_p$ e distanza all'afelio $r_a$. Determinare le velocità $v_p$ e $v_a$ nei due punti, sapendo che in essi $\vec{r}$ e $\vec{v}$ sono ortogonali.
 
 *Schema e riferimento.* Polo $O$ nel Sole, assunto fisso in quanto $M\gg m$; la forza gravitazionale esercitata dal Sole sul pianeta è centrale rispetto a $O$, quindi si conservano sia il momento angolare $\vec{L}_O$ sia l'energia meccanica $E_m$ del pianeta.
 
@@ -358,50 +390,21 @@ Questa relazione, combinata con la conservazione dell'energia meccanica tra afel
 $$v_p = \sqrt{\frac{2GM\,r_a}{r_p(r_a+r_p)}}, \qquad v_a = \sqrt{\frac{2GM\,r_p}{r_a(r_a+r_p)}} .$$
 
 *Controllo.* Le dimensioni di $v_p$ e $v_a$ sono quelle di una velocità. Nel limite di orbita circolare, $r_p=r_a=r$, entrambe le espressioni si riducono a $v_p=v_a=\sqrt{GM/r}$, coerente con la velocità orbitale circolare già ricavata in [Gravitazione e leggi di Keplero](ref:chapter/10#p2). Inoltre $v_p>v_a$ poiché $r_a>r_p$, come richiesto dalla costanza della velocità areolare.
+:::
 
 :::image{src="assets/f00793db-orbita-ellittica-perielio-afelio.svg" alt="Ellisse con il Sole posto in uno dei due fuochi, con il punto di perielio più vicino e il punto di afelio più lontano evidenziati sull'asse maggiore." caption="Fig. 5.5 — Orbita ellittica con il Sole in un fuoco: il perielio è il punto di distanza minima rₚ, l'afelio il punto di distanza massima rₐ; in entrambi r e v sono ortogonali."}
 :::
 
 ### Errori tipici
 
-**Errore tipico 5.5.** Scrivere il momento di una forza centrale come un'uguaglianza vettore-scalare, ad esempio $\vec{M} = \vec{R}\times f$ con $f$ scalare, oppure usare simboli come $\vec{f}R$ senza alcun significato; il prodotto vettoriale va sempre scritto tra due vettori, indicando esplicitamente il polo rispetto a cui si calcola il momento, $\vec{M}_O=\vec{r}\times\vec{F}$.
+:::mistake{id="5.5"}
+Scrivere il momento di una forza centrale come un'uguaglianza vettore-scalare, ad esempio $\vec{M} = \vec{R}\times f$ con $f$ scalare, oppure usare simboli come $\vec{f}R$ senza alcun significato; il prodotto vettoriale va sempre scritto tra due vettori, indicando esplicitamente il polo rispetto a cui si calcola il momento, $\vec{M}_O=\vec{r}\times\vec{F}$.
+:::
 
-**Errore tipico 5.6.** Concludere erroneamente che, poiché $\vec{L}_O$ è costante, anche $r$ e $v_\theta$ separatamente debbano restarlo: la costanza riguarda il prodotto vettoriale nel suo complesso, non le singole componenti del moto, come mostra la relazione $v_\theta(r)=v_{\theta,1} r_1/r$. La sola conservazione del momento angolare determina $v_\theta(r)$, ma non il modulo della velocità totale $v(r)$; nel campo centrale conservativo trattato qui, quest'ultimo si può determinare anche per orbite non circolari usando anche la conservazione dell'energia meccanica.
+:::mistake{id="5.6"}
+Concludere erroneamente che, poiché $\vec{L}_O$ è costante, anche $r$ e $v_\theta$ separatamente debbano restarlo: la costanza riguarda il prodotto vettoriale nel suo complesso, non le singole componenti del moto, come mostra la relazione $v_\theta(r)=v_{\theta,1} r_1/r$. La sola conservazione del momento angolare determina $v_\theta(r)$, ma non il modulo della velocità totale $v(r)$; nel campo centrale conservativo trattato qui, quest'ultimo si può determinare anche per orbite non circolari usando anche la conservazione dell'energia meccanica.
+:::
 
-**Errore tipico 5.7.** Usare la sola conservazione dell'energia meccanica, senza la conservazione del momento angolare, per determinare due incognite (ad esempio velocità all'afelio e al perielio): le due leggi vanno sempre combinate, perché l'energia meccanica da sola non distingue le direzioni di $\vec{v}$ in punti diversi dell'orbita.
-
-## p5 | Come viene chiesto all'esame
-
-Il capitolo sul momento angolare è comparso in 1 sessione d'esame su 6. L'unica domanda disponibile è un esercizio misto, in cui il momento di una forza serve per risolvere un problema di equilibrio e non viene chiesto come argomento a sé.
-
-### Che cosa mostra l'unica domanda
-
-Si tratta della Prova scritta - TEMA ESAME 2 - 2024, esercizio 1A. Le etichette di argomento dell'esercizio sono: momento della forza, energia potenziale e forze conservative, urti, moto circolare. Il momento angolare del punto e le forze centrali non compaiono tra queste etichette. Su queste basi non si può dire che l'esame le richieda in forma di esercizio. Con una sola domanda non si può nemmeno parlare di tipi ricorrenti, quindi qui non distinguo sottotipi.
-
-L'enunciato descrive un pendolo semplice, con $m_1 = 0,2$ kg e $L = 0,5$ m. È tenuto in equilibrio a $\theta = 60^\circ$ dalla verticale da una forza orizzontale $\vec{F}$, di cui si chiede il modulo. Poi $\vec{F}$ viene rimossa e il pendolo oscilla. Quando passa per la verticale urta centralmente un punto materiale di massa $m_2 = 0,1$ kg. Il testo di cui dispongo si interrompe qui, e non descrivo il seguito della domanda.
-
-### Metodo per la parte sull'equilibrio
-
-Il primo quesito, il modulo di $\vec{F}$, è dove entra il momento di una forza. Si procede così:
-
-1. Si dichiara il polo: il punto di sospensione $O$ del filo. Rispetto a $O$ la tensione ha momento nullo, perché la sua retta d'azione passa per il polo ([Momento di una forza](ref:chapter/5#p2)).
-2. Si disegnano le forze sulla massa $m_1$: peso, tensione del filo e $\vec{F}$ orizzontale.
-3. Si impone che il momento risultante rispetto a $O$ sia nullo. Con il metodo del braccio, il braccio del peso è $L\sin\theta$ e il braccio di $\vec{F}$ è $L\cos\theta$. L'equilibrio dà quindi $F\,L\cos\theta = m_1 g\,L\sin\theta$, cioè $F = m_1 g\tan\theta$.
-4. In alternativa si scrivono le due equazioni di equilibrio delle forze, secondo la direzione orizzontale e verticale, e si elimina la tensione ([Reazioni vincolari ed equilibrio](ref:chapter/3#p5)).
-5. Si inseriscono i numeri con le unità e si controlla il risultato. Con i dati dell'enunciato viene $F \approx 3,4$ N. È un valore ragionevole: supera il peso $m_1 g \approx 2,0$ N perché $\tan 60^\circ > 1$.
-
-Gli errori da evitare sono quelli già segnalati nella sezione sul momento di una forza. Il primo è scrivere il momento come prodotto di scalari senza il braccio corretto, usando $L$ al posto di $L\cos\theta$ o di $L\sin\theta$. Il secondo è dimenticare di dichiarare il polo.
-
-### Le parti successive dell'esercizio
-
-Le etichette indicano che il seguito dell'esercizio richiede altri risultati, che i capitoli di riferimento trattano per intero:
-
-- la discesa del pendolo dopo la rimozione di $\vec{F}$ si risolve con la conservazione dell'energia ([Forze conservative ed energia potenziale](ref:chapter/4#p4));
-- l'urto centrale con $m_2$ si risolve con la conservazione della quantità di moto ([Urti](ref:chapter/7#p7));
-- lo studio del moto lungo l'arco di circonferenza è l'argomento di [Moto circolare](ref:chapter/2#p6) e di [Dinamica del moto curvilineo](ref:chapter/3#p8).
-
-### Come usare queste indicazioni
-
-Il formato dell'esame prevede, nello scritto, due problemi strutturati a domande aperte e domande di teoria, che possono includere le dimostrazioni svolte durante il corso. Per questo capitolo è quindi prudente saper ripetere le dimostrazioni del [teorema del momento angolare](ref:chapter/5#p3) e della [costanza della velocità areolare](ref:chapter/5#p4). Questo però è un consiglio basato sul regolamento della prova, e le domande passate non lo confermano.
-
-Un problema strutturato può combinare il momento di una forza con energia e urti, come nell'esercizio 1A. Conviene perciò dichiarare sempre il polo e scrivere i passaggi nell'ordine dato dall'enunciato.
+:::mistake{id="5.7"}
+Usare la sola conservazione dell'energia meccanica, senza la conservazione del momento angolare, per determinare due incognite (ad esempio velocità all'afelio e al perielio): le due leggi vanno sempre combinate, perché l'energia meccanica da sola non distingue le direzioni di $\vec{v}$ in punti diversi dell'orbita.
+:::

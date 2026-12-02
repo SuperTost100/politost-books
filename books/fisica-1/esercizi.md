@@ -127,6 +127,7 @@ Calcola il prodotto vettoriale componente per componente. Il suo modulo è l’a
 
 :::solution
 Il prodotto vettoriale, calcolato con il determinante {{formula:1.10}}, è
+
 $$
 \vec{a}\times\vec{b}=
 \begin{vmatrix}
@@ -136,11 +137,15 @@ $$
 \end{vmatrix}
 =(4,-2,-5).
 $$
+
 Il modulo è
+
 $$
 |\vec{a}\times\vec{b}|=\sqrt{4^2+(-2)^2+(-5)^2}=\sqrt{45}=3\sqrt{5}.
 $$
+
 Per la formula del modulo del prodotto vettoriale {{formula:1.9}}, questo modulo è l’area del parallelogramma. Un versore normale è il prodotto vettoriale diviso per il suo modulo:
+
 $$
 \hat{n}=\frac{\vec{a}\times\vec{b}}{|\vec{a}\times\vec{b}|}=\left(\frac{4}{3\sqrt{5}},-\frac{2}{3\sqrt{5}},-\frac{5}{3\sqrt{5}}\right).
 $$

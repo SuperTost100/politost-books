@@ -34,9 +34,9 @@ $$
 
 che ha dimensioni di $\mathrm{kg/m^3}$ nel SI, anche se in laboratorio si usa frequentemente $\mathrm{g/cm^3}$ o $\mathrm{g/mL}$.
 
-**Errore tipico 1.1**
-
+:::mistake{id="1.1"}
 Molti studenti classificano come intensiva una grandezza non additiva solo perché "importante", oppure assumono che tutte le grandezze molari siano intensive: la quantità di sostanza $n$ (misurata in moli) è invece estensiva, mentre una grandezza molare come il volume molare $V/n$ è intensiva, proprio perché è il rapporto di due estensive.
+:::
 
 Per esprimere quantitativamente una proprietà fisica si usa un simbolo in corsivo (per esempio $m$ per la massa) e un valore numerico accompagnato da un'unità di misura (per esempio $15\ \mathrm{kg}$, cioè 15 volte l'unità kg). Il Sistema Internazionale (SI) definisce sette unità di misura fondamentali, sulla cui base si esprimono tutte le altre grandezze fisiche:
 
@@ -81,8 +81,7 @@ $$
 
 Lo stesso principio vale per qualunque grandezza derivata: il calore specifico ha dimensioni $\mathrm{J/(g \cdot K)}$, la molarità ha dimensioni $\mathrm{mol/L}$ e la molalità $\mathrm{mol/kg}$, il joule, unità SI dell'energia, ha dimensioni $J = \mathrm{kg \cdot m^2/s^2}$. Il metodo pratico per convertire un'unità in un'altra consiste nel moltiplicare il dato per una catena di fattori di conversione, ciascuno pari a 1 (per esempio $\frac{1\ \mathrm{m}}{100\ \mathrm{cm}}$), scelti in modo che le unità indesiderate si semplifichino passo dopo passo fino a ottenere l'unità cercata.
 
-**Esempio svolto 1.1**
-
+:::example{id="1.1"}
 Si vuole esprimere una densità di $4{,}79\ \mathrm{g/cm^3}$ (selenio) calcolando la massa corrispondente a un volume di $6{,}5\ \mathrm{cm^3}$.
 
 1. Dati: $\rho = 4{,}79\ \mathrm{g/cm^3}$; $V = 6{,}5\ \mathrm{cm^3}$.
@@ -94,6 +93,7 @@ m = 4{,}79\ \frac{\mathrm{g}}{\mathrm{cm^3}} \times 6{,}5\ \mathrm{cm^3} = 31{,}
 $$
 
 4. Verifica e cifre significative: il dato con meno cifre significative ($6{,}5$) ne ha due, quindi il risultato va arrotondato a $31\ \mathrm{g}$.
+:::
 
 ### Cifre significative, precisione e accuratezza
 
@@ -124,9 +124,9 @@ per esempio $1{,}23 + 1{,}6 = 2{,}8$, perché $1{,}6$ ha una sola cifra decimale
 
 Per evitare che gli arrotondamenti intermedi distorcano il risultato finale, nella risoluzione di un esercizio è buona norma conservare una o due cifre significative in più a ogni passaggio e arrotondare soltanto alla fine, come previsto dalla convenzione adottata in questo testo. Un caso particolare riguarda i logaritmi, come il $\mathrm{pH}$: poiché un logaritmo è composto da una parte intera (caratteristica) e da una parte decimale (mantissa), si considerano significative solo le cifre della mantissa, perché solo queste riflettono la precisione con cui è nota la concentrazione di partenza; questo aspetto verrà ripreso trattando l'[autoionizzazione dell'acqua e il pH](ref:chapter/13#p3).
 
-**Errore tipico 1.2**
-
+:::mistake{id="1.2"}
 Uno sbaglio frequente è arrotondare ogni risultato intermedio al numero "giusto" di cifre significative prima di proseguire nel calcolo: questo introduce un errore di arrotondamento che si propaga e può alterare l'ultima cifra del risultato finale. È inoltre comune dimenticare che gli zeri a sinistra non sono mai significativi, sovrastimando la precisione di numeri come $0{,}0023$.
+:::
 
 Distinta dal numero di cifre significative è la questione della qualità della misura, descritta da due concetti complementari. La **precisione** di una misura indica quanto i valori ottenuti da misurazioni ripetute siano vicini tra loro; l'**accuratezza** indica invece quanto il valore medio di una serie di misurazioni si avvicini al valore vero, o accettato come tale. Una serie di misurazioni può dunque essere, indipendentemente l'una dall'altra: precisa e accurata; precisa ma non accurata; non precisa ma accurata (in media); oppure né precisa né accurata.
 
@@ -134,8 +134,7 @@ Le cause di scostamento dal valore vero si dividono in due categorie. L'**errore
 
 Operativamente, dato un insieme di misure ripetute, il **valore attendibile** si calcola come media aritmetica dei risultati; l'**escursione** è la differenza tra il valore massimo e il valore minimo misurati, e fornisce una stima della dispersione delle misure attorno alla media; quando è disponibile un valore di riferimento (per esempio un valore certificato), l'**errore assoluto** è il valore assoluto della differenza tra il valore attendibile e quel riferimento, e l'**errore relativo** è il rapporto tra l'errore assoluto e il valore di riferimento, utile per confrontare la qualità di misure di grandezze diverse.
 
-**Esempio svolto 1.2**
-
+:::example{id="1.2"}
 Quattro pesate successive di uno stesso campione danno i valori $12{,}01\ \mathrm{g}$, $12{,}03\ \mathrm{g}$, $11{,}99\ \mathrm{g}$ e $12{,}02\ \mathrm{g}$, mentre il valore certificato del campione è $12{,}50\ \mathrm{g}$.
 
 1. Dati: quattro misure ripetute e un valore di riferimento noto.
@@ -148,6 +147,7 @@ $$
 
 l'escursione è $12{,}03 - 11{,}99 = 0{,}04\ \mathrm{g}$, mentre l'errore assoluto rispetto al valore certificato è $|12{,}01 - 12{,}50| = 0{,}49\ \mathrm{g}$.
 4. Verifica e conclusione: le quattro misure sono molto vicine tra loro (escursione piccola), quindi la serie è precisa; tuttavia la media $12{,}01\ \mathrm{g}$ è lontana dal valore certificato $12{,}50\ \mathrm{g}$ (errore assoluto $0{,}49\ \mathrm{g}$), quindi la serie non è accurata, compatibilmente con la presenza di un errore sistematico (per esempio una bilancia non tarata).
+:::
 
 ## p3 | Energia, calore e lavoro
 
@@ -218,18 +218,25 @@ $$q = n \cdot C_m \cdot \Delta T$$
 
 Lo strumento con cui si misura sperimentalmente il calore scambiato in una trasformazione è il calorimetro; il metodo verrà approfondito in [Calorimetria](ref:chapter/7#p4).
 
-**Esempio svolto 1.3.** Calcolare il calore necessario per riscaldare una lamina di rame di massa 125 g da 25,0 °C a 300 °C, sapendo che il calore specifico del rame è $0,387 \text{ J}\,\text{g}^{-1}\,\text{K}^{-1}$.
+:::example{id="1.3"}
+Calcolare il calore necessario per riscaldare una lamina di rame di massa 125 g da 25,0 °C a 300 °C, sapendo che il calore specifico del rame è $0,387 \text{ J}\,\text{g}^{-1}\,\text{K}^{-1}$.
 
 Dati: $m = 125 \text{ g}$, $c = 0,387 \text{ J}\,\text{g}^{-1}\,\text{K}^{-1}$, $\Delta T = 300 - 25,0 = 275,0$ (in °C, ma la differenza ha lo stesso valore numerico in kelvin).
 
 Strategia: applicare la formula {{formula:1.8}}.
 
 Calcolo:
-$$q = 125 \cdot 0,387 \cdot 275,0 = 1,33 \times 10^4 \text{ J}$$
+
+$$
+q = 125 \cdot 0,387 \cdot 275,0 = 1,33 \times 10^4 \text{ J}
+$$
 
 Il risultato va arrotondato a tre cifre significative, coerentemente con il dato meno preciso.
+:::
 
-**Errore tipico 1.3.** Nel calcolo di $\Delta T$ non è necessario convertire i °C in kelvin, perché l'ampiezza del grado è identica nelle due scale e la relazione coinvolge solo una differenza di temperature: va invece sempre convertito in kelvin il valore assoluto di $T$ quando compare da solo in una formula, come già indicato nella conversione $T = t + 273,15$ discussa nella sezione precedente. Un secondo errore frequente è pensare al calore come a una sostanza contenuta nei corpi: il calore esiste solo come energia in transito durante uno scambio, non come proprietà statica di un sistema.
+:::mistake{id="1.3"}
+Nel calcolo di $\Delta T$ non è necessario convertire i °C in kelvin, perché l'ampiezza del grado è identica nelle due scale e la relazione coinvolge solo una differenza di temperature: va invece sempre convertito in kelvin il valore assoluto di $T$ quando compare da solo in una formula, come già indicato nella conversione $T = t + 273,15$ discussa nella sezione precedente. Un secondo errore frequente è pensare al calore come a una sostanza contenuta nei corpi: il calore esiste solo come energia in transito durante uno scambio, non come proprietà statica di un sistema.
+:::
 
 ## p4 | Stati di aggregazione
 
@@ -245,9 +252,9 @@ Nello stato **liquido** le particelle restano a contatto, con un'intensità dell
 
 Nello stato **gassoso** l'energia di attrazione è trascurabile rispetto all'energia cinetica delle particelle, che sono quindi mediamente molto distanti tra loro e si muovono di moto casuale, urtandosi e rimbalzando in direzioni diverse. Macroscopicamente un gas occupa interamente il volume del recipiente che lo contiene, ha bassa densità, è facilmente comprimibile e mostra elevata fluidità e diffusione.
 
-**Errore tipico 1.4**
-
+:::mistake{id="1.4"}
 Non bisogna confondere il concetto di stato di aggregazione con quello di **fase**. Una fase è una porzione di sistema con proprietà fisiche e composizione chimica uniformi; uno stesso stato di aggregazione può comparire in più fasi distinte all'interno dello stesso sistema. Una miscela di acqua e olio, per esempio, è interamente allo stato liquido, ma costituisce due fasi liquide separate.
+:::
 
 ### Transizioni di fase
 
@@ -266,14 +273,14 @@ Fusione, evaporazione e sublimazione sono processi **endotermici**: richiedono e
 
 Per una sostanza pura a pressione costante, durante una transizione di fase, se si riscalda (o si raffredda) il campione a velocità costante, il calore scambiato modifica l'energia potenziale delle interazioni tra le particelle, mentre la temperatura resta costante: si parla di **sosta termica**, durante la quale sono presenti contemporaneamente entrambi gli stati di aggregazione. Solo una volta completato il passaggio di stato il calore torna a far variare l'energia cinetica media e quindi la temperatura.
 
-**Esempio svolto 1.4**
-
+:::example{id="1.4"}
 Si fornisce calore a velocità costante a un campione di acqua solida (ghiaccio) a $-20\ ^\circ\mathrm{C}$ e pressione atmosferica, fino a portarlo allo stato di vapore.
 
 1. Dati: il campione parte come solido a $-20\ ^\circ\mathrm{C}$; si vuole descrivere l'andamento della temperatura durante il riscaldamento.
 2. Strategia: la temperatura aumenta con continuità mentre il campione resta in una sola fase; resta invece costante durante ogni transizione di fase, perché il calore fornito è impiegato per rompere le interazioni intermolecolari.
 3. Descrizione: la temperatura del ghiaccio sale fino a $0\ ^\circ\mathrm{C}$; a quella temperatura si ha una sosta termica (fusione) durante la quale coesistono ghiaccio e acqua liquida; completata la fusione, la temperatura del liquido sale fino a $100\ ^\circ\mathrm{C}$; a quella temperatura si ha una seconda sosta termica (evaporazione), con liquido e vapore coesistenti; completata l'evaporazione, la temperatura del vapore continua a salire.
 4. Verifica: durante ciascuna sosta termica sono presenti entrambi gli stati di aggregazione coinvolti nella transizione, in accordo con la definizione di transizione di fase come equilibrio dinamico tra due fasi.
+:::
 
 :::image{src="assets/311a745e-curva-riscaldamento-acqua-a74917b5.svg" alt="Curva di riscaldamento di 1 mol di acqua da -20 a 120 gradi Celsius in funzione del calore fornito" caption="Fig. 1.3 — Curva di riscaldamento di 1 mol (18 g) di acqua da -20 a 120 °C: la sosta di fusione dura da 0,75 a 6,76 kJ (circa 6 kJ), mentre la sosta di ebollizione dura da 14,28 a 54,98 kJ (circa 41 kJ), cioè circa 7 volte più a lungo, pur avvenendo a un'unica temperatura costante come la fusione."}
 :::

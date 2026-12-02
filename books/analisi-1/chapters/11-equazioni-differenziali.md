@@ -21,21 +21,29 @@ Risolvere un'equazione differenziale significa trovare tutte le funzioni $y$ che
 
 ### Ordine e forma normale
 
-**Definizione 11.1 (ordine).** Si dice **ordine** di un'equazione differenziale il massimo ordine di derivazione dell'incognita che compare nell'equazione.
+:::definition{id="11.1" title="ordine"}
+Si dice **ordine** di un'equazione differenziale il massimo ordine di derivazione dell'incognita che compare nell'equazione.
+:::
 
 Ad esempio $y'=y$ è un'equazione del primo ordine, mentre $y'' + y^3 = 0$ è un'equazione del secondo ordine, perché la derivata di ordine più alto che vi figura è $y''$.
 
-**Definizione 11.2 (forma normale).** Un'equazione differenziale di ordine $n$ si dice scritta in **forma normale** quando la derivata di ordine massimo è esplicitata al primo membro:
+:::definition{id="11.2" title="forma normale"}
+Un'equazione differenziale di ordine $n$ si dice scritta in **forma normale** quando la derivata di ordine massimo è esplicitata al primo membro:
 
 :::formula{id="11.1" label="Equazione differenziale in forma normale"}
 $$y^{(n)}(t) = g\left(t,\, y(t),\, y'(t),\, \ldots,\, y^{(n-1)}(t)\right)$$
 :::
 
+:::
+
 Un'equazione può già essere data in questa forma, oppure può essere necessario qualche passaggio algebrico per ricondurla ad essa. Per esempio $y'=y$ è già in forma normale, $y''+y^3=0$ non lo è, ma basta isolare $y''$ per ottenere $y''=-y^3$, che è di nuovo in forma normale.
 
-**Definizione 11.3 (soluzione).** Una funzione $y: I \to \mathbb{R}$, con $I$ intervallo, derivabile $n$ volte su $I$, è **soluzione** dell'equazione differenziale sull'intervallo $I$ se e solo se
+:::definition{id="11.3" title="soluzione"}
+Una funzione $y: I \to \mathbb{R}$, con $I$ intervallo, derivabile $n$ volte su $I$, è **soluzione** dell'equazione differenziale sull'intervallo $I$ se e solo se
 
 $$F\left(t,\, y(t),\, y'(t),\, \ldots,\, y^{(n)}(t)\right) = 0 \quad \text{per ogni } t \in I.$$
+
+:::
 
 In particolare, se l'equazione è scritta in forma normale come in {{formula:11.1}}, la condizione di soluzione si riduce a $y^{(n)}(t) = g\left(t,\, y(t),\, y'(t),\, \ldots,\, y^{(n-1)}(t)\right)$ per ogni $t \in I$, dove $g$ è la funzione a secondo membro della forma normale, in generale distinta dalla $F$ dell'equazione implicita.
 
@@ -49,25 +57,30 @@ In questo capitolo tratteremo tre famiglie di equazioni per cui esiste un metodo
 - **Equazioni a variabili separabili**, della forma $y' = f(y)\cdot g(t)$, cioè prodotto di una funzione della sola $y$ per una funzione della sola $t$. Ad esempio $y' = \cos y \cdot (t^2+1)$ ha $f(y) = \cos y$ e $g(t) = t^2+1$.
 - **Equazioni lineari del secondo ordine a coefficienti costanti**, della forma $y'' + ay' + by = f(t)$ con $a, b \in \mathbb{R}$. Un esempio tipico, proveniente dalla fisica, è l'equazione dell'oscillatore armonico $y'' + ky = 0$, che corrisponde ad $a=0$, $b=k$, $f(t)=0$.
 
-**Errore tipico 11.1.** Non sempre la classificazione è immediata a prima vista: spesso occorre svolgere prodotti, raccogliere termini o semplificare prima di riconoscere il tipo di equazione. Per esempio $y' = t^3(y+1)$ non è scritta né come lineare né come a variabili separabili nella forma canonica, ma svolgendo il prodotto diventa $y' = t^3 y + t^3$, che è lineare con $a(t) = t^3$ e $b(t) = t^3$. Al contrario, un'equazione come $y' = y + \cos ty$ può sembrare a variabili separabili per la presenza del prodotto $ty$ dentro al coseno, ma non è né lineare né a variabili separabili, perché il termine $\cos(ty)$ non si fattorizza come prodotto di una funzione di sola $y$ per una di sola $t$.
+:::mistake{id="11.1"}
+Non sempre la classificazione è immediata a prima vista: spesso occorre svolgere prodotti, raccogliere termini o semplificare prima di riconoscere il tipo di equazione. Per esempio $y' = t^3(y+1)$ non è scritta né come lineare né come a variabili separabili nella forma canonica, ma svolgendo il prodotto diventa $y' = t^3 y + t^3$, che è lineare con $a(t) = t^3$ e $b(t) = t^3$. Al contrario, un'equazione come $y' = y + \cos ty$ può sembrare a variabili separabili per la presenza del prodotto $ty$ dentro al coseno, ma non è né lineare né a variabili separabili, perché il termine $\cos(ty)$ non si fattorizza come prodotto di una funzione di sola $y$ per una di sola $t$.
+:::
 
 ### Il problema di Cauchy
 
 Un'equazione differenziale, da sola, ammette tipicamente infinite soluzioni al variare di una o più costanti arbitrarie: per fissare una soluzione specifica occorre imporre delle condizioni iniziali.
 
-**Definizione 11.4 (problema di Cauchy).** Dato un'equazione differenziale in forma normale di ordine $n$, con secondo membro $g$, si dice **problema di Cauchy** (o problema ai valori iniziali) il sistema
+:::definition{id="11.4" title="problema di Cauchy"}
+Dato un'equazione differenziale in forma normale di ordine $n$, con secondo membro $g$, si dice **problema di Cauchy** (o problema ai valori iniziali) il sistema
 
 :::formula{id="11.2" label="Problema di Cauchy"}
 $$\begin{cases} y^{(n)}(t) = g\left(t,\, y(t),\, y'(t),\, \ldots,\, y^{(n-1)}(t)\right) \\ y(t_0) = y_0 \\ y'(t_0) = y_1 \\ \;\;\vdots \\ y^{(n-1)}(t_0) = y_{n-1} \end{cases}$$
 :::
 
 per qualche $t_0, y_0, y_1, \ldots, y_{n-1} \in \mathbb{R}$. Il numero di condizioni iniziali richieste è sempre pari all'ordine $n$ dell'equazione.
+:::
 
 Una funzione $\bar y: I \to \mathbb{R}$ è **soluzione del problema di Cauchy** se $\bar y$ è soluzione dell'equazione differenziale sull'intervallo $I$, se $t_0 \in I$, e se $\bar y$ e le sue derivate fino all'ordine $n-1$ soddisfano le condizioni iniziali date.
 
 In sintesi, mentre l'equazione differenziale da sola seleziona una famiglia di soluzioni (al variare di costanti arbitrarie), il problema di Cauchy, imponendo le condizioni iniziali, seleziona (quando va bene) un'unica soluzione all'interno di quella famiglia.
 
-**Esempio 11.1.** Consideriamo il problema di Cauchy
+:::example{id="11.1"}
+Consideriamo il problema di Cauchy
 
 $$\begin{cases} y' = y \\ y(1) = 3. \end{cases}$$
 
@@ -79,6 +92,8 @@ Sostituendo si ottiene l'unica soluzione del problema di Cauchy:
 
 $$y(t) = \frac{3}{e}\,e^t = 3e^{t-1}.$$
 
+:::
+
 :::image{src="assets/085f8d30-soluzione-cauchy-esponenziale.svg" alt="grafico di y = 3 e^(t-1) con il punto (1,3) evidenziato" caption="Fig. 11.1 — La curva integrale che passa per il punto (1,3): tra tutte le y = k e^t, la condizione iniziale seleziona k = 3/e"}
 :::
 
@@ -88,7 +103,8 @@ Questo esempio illustra bene il meccanismo generale: l'equazione da sola fornisc
 
 Le condizioni iniziali sono essenziali non solo per selezionare una soluzione, ma perché, senza ulteriori ipotesi sui dati dell'equazione, la soluzione del problema di Cauchy potrebbe non esistere oppure non essere unica. Per ciascuna delle famiglie di equazioni che studieremo esiste un teorema che garantisce, sotto opportune ipotesi di regolarità, esistenza e unicità della soluzione. Li anticipiamo qui negli enunciati generali; le rispettive dimostrazioni e i metodi risolutivi sono trattati nelle sezioni dedicate.
 
-**Teorema 11.1 (esistenza e unicità, caso lineare del primo ordine).** Sia
+:::theorem{id="11.1" title="esistenza e unicità, caso lineare del primo ordine"}
+Sia
 
 $$y' = a(t)y + b(t)$$
 
@@ -98,9 +114,12 @@ con $a, b: I \to \mathbb{R}$ continue su un intervallo $I$. Allora, per ogni $t_
 $$\begin{cases} y' = a(t)y+b(t) \\ y(t_0) = y_0 \end{cases} \quad \Longrightarrow \quad \text{esiste un'unica soluzione definita su tutto } I.$$
 :::
 
+:::
+
 L'ipotesi chiave è la sola continuità di $a$ e $b$ su $I$: sotto questa ipotesi la soluzione non solo esiste ed è unica, ma è anche definita sull'intero intervallo $I$ in cui $a$ e $b$ sono continue, senza bisogno di restringere il dominio. Questo risultato sarà dimostrato e applicato in dettaglio nella sezione sulle [equazioni lineari del primo ordine](ref:chapter/11#p3).
 
-**Teorema 11.2 (esistenza e unicità locale, caso a variabili separabili).** Sia
+:::theorem{id="11.2" title="esistenza e unicità locale, caso a variabili separabili"}
+Sia
 
 $$y' = f(y)\,g(t)$$
 
@@ -109,16 +128,21 @@ con $g$ continua in un intorno di $t_0$ e $f$ continua in un intorno di $y_0$. A
 $$\begin{cases} y' = f(y)g(t) \\ y(t_0) = y_0 \end{cases}$$
 
 ammette almeno una soluzione locale, definita cioè su un intervallo sufficientemente piccolo attorno a $t_0$. Se inoltre $f$ è di classe $C^1$ in un intorno di $y_0$ (cioè derivabile con derivata continua), la soluzione è localmente unica: esiste un intervallo (eventualmente più piccolo) attorno a $t_0$ in cui la soluzione del problema di Cauchy è unica. Una conseguenza dell'unicità locale è che due soluzioni che si incontrano in un punto in cui le ipotesi del teorema sono verificate, cioè dove $f$ è di classe $C^1$, coincidono in tutto un intorno di quel punto: lì non possono attraversarsi. Possono però separarsi più avanti, in un punto in cui $f$ non è di classe $C^1$, e due soluzioni distinte possono incontrarsi proprio in un punto di questo tipo. Per escludere intersezioni lungo tutto l'intervallo comune di definizione occorre quindi verificare che le ipotesi di unicità valgano in ogni punto attraversato dalle soluzioni, e non solo nell'intorno del dato iniziale.
+:::
 
 Si noti la differenza rispetto al caso lineare: qui l'esistenza e l'unicità sono garantite solo **localmente**, cioè in un intorno di $t_0$, e non necessariamente su tutto l'intervallo di continuità dei dati. Questa distinzione sarà approfondita nella sezione sulle [equazioni a variabili separabili](ref:chapter/11#p4), dove introdurremo la nozione di intervallo massimale di una soluzione.
 
-**Teorema 11.3 (esistenza e unicità, caso lineare del secondo ordine a coefficienti costanti).** Se $f: I \to \mathbb{R}$ è continua, allora per ogni $t_0 \in I$ e per ogni $y_0, y_1 \in \mathbb{R}$ il problema di Cauchy
+:::theorem{id="11.3" title="esistenza e unicità, caso lineare del secondo ordine a coefficienti costanti"}
+Se $f: I \to \mathbb{R}$ è continua, allora per ogni $t_0 \in I$ e per ogni $y_0, y_1 \in \mathbb{R}$ il problema di Cauchy
 
 $$\begin{cases} y'' + ay' + by = f(t) \\ y(t_0) = y_0 \\ y'(t_0) = y_1 \end{cases} \qquad t_0 \in I$$
 
 ammette un'unica soluzione definita su tutto $I$. Questo risultato richiede, coerentemente con quanto visto per l'ordine dell'equazione, esattamente due condizioni iniziali (il valore della funzione e della sua derivata prima in $t_0$): sarà usato nella sezione sulle [equazioni lineari del secondo ordine a coefficienti costanti](ref:chapter/11#p5) insieme al polinomio caratteristico per costruire esplicitamente l'integrale generale.
+:::
 
-**Osservazione 11.1.** In tutti e tre i casi il numero di condizioni iniziali richieste coincide con l'ordine dell'equazione, e la regolarità richiesta sui dati (continuità, eventualmente di classe $C^1$) è l'ipotesi che garantisce l'unicità: quando tale ipotesi manca, come accade in alcuni problemi a variabili separabili con $f$ solo continua e non derivabile, l'esistenza può ancora sussistere ma l'unicità può venire a mancare. Per questo motivo, prima di applicare uno di questi teoremi, è indispensabile verificare con cura quale forma assume l'equazione e quali ipotesi di regolarità sono effettivamente soddisfatte dai coefficienti o dalle funzioni $f$ e $g$ coinvolte.
+:::remark{id="11.1"}
+In tutti e tre i casi il numero di condizioni iniziali richieste coincide con l'ordine dell'equazione, e la regolarità richiesta sui dati (continuità, eventualmente di classe $C^1$) è l'ipotesi che garantisce l'unicità: quando tale ipotesi manca, come accade in alcuni problemi a variabili separabili con $f$ solo continua e non derivabile, l'esistenza può ancora sussistere ma l'unicità può venire a mancare. Per questo motivo, prima di applicare uno di questi teoremi, è indispensabile verificare con cura quale forma assume l'equazione e quali ipotesi di regolarità sono effettivamente soddisfatte dai coefficienti o dalle funzioni $f$ e $g$ coinvolte.
+:::
 
 ## p3 | Equazioni lineari del primo ordine
 
@@ -170,7 +194,9 @@ $$y(t) = k\,e^{\int a(t)\,dt}, \qquad k \in \mathbb{R}.$$
 
 coerentemente con il fatto che l'integrale che compare a fattore si annulla.
 
-**Osservazione 11.2.** La formula risolutiva mostra che, per trovare l'integrale generale di un'equazione lineare del primo ordine, occorrono sempre due calcoli di primitiva: uno per ottenere $A(t) = \int a(t)\,dt$ (il fattore integrante) e uno per ottenere $\int e^{-A(t)}b(t)\,dt$. Conviene quindi prima calcolare $A(t)$ con attenzione, poi sostituire e risolvere l'integrale rimanente, eventualmente con le tecniche viste nella sezione sugli [integrali indefiniti](ref:chapter/9#p2).
+:::remark{id="11.2"}
+La formula risolutiva mostra che, per trovare l'integrale generale di un'equazione lineare del primo ordine, occorrono sempre due calcoli di primitiva: uno per ottenere $A(t) = \int a(t)\,dt$ (il fattore integrante) e uno per ottenere $\int e^{-A(t)}b(t)\,dt$. Conviene quindi prima calcolare $A(t)$ con attenzione, poi sostituire e risolvere l'integrale rimanente, eventualmente con le tecniche viste nella sezione sugli [integrali indefiniti](ref:chapter/9#p2).
+:::
 
 ### Esistenza e unicità del problema di Cauchy
 
@@ -178,13 +204,16 @@ Associando all'equazione lineare una condizione iniziale si ottiene il problema 
 
 $$\begin{cases} y' = a(t)\,y + b(t) \\ y(t_0) = y_0. \end{cases}$$
 
-**Teorema 11.4 (esistenza e unicità per le equazioni lineari).** *Siano $a, b : I \to \mathbb{R}$ continue su un intervallo $I$ e sia $t_0 \in I$. Allora, per ogni $y_0 \in \mathbb{R}$, il problema di Cauchy*
+:::theorem{id="11.4" title="esistenza e unicità per le equazioni lineari"}
+*Siano $a, b : I \to \mathbb{R}$ continue su un intervallo $I$ e sia $t_0 \in I$. Allora, per ogni $y_0 \in \mathbb{R}$, il problema di Cauchy*
 
 $$\begin{cases} y' = a(t)\,y + b(t) \\ y(t_0) = y_0 \end{cases}$$
 
 *ammette una e una sola soluzione $y : I \to \mathbb{R}$, definita su tutto l'intervallo $I$*.
+:::
 
-*Dimostrazione.* Dalla formula risolutiva, ogni soluzione è della forma $y(t) = e^{A(t)}\lbrack G(t) + k\rbrack $, dove $A(t)$ è una primitiva fissata di $a(t)$ e $G(t)$ è una primitiva fissata di $e^{-A(t)}b(t)$, al variare della costante $k \in \mathbb{R}$. Imponendo la condizione iniziale,
+:::proof
+Dalla formula risolutiva, ogni soluzione è della forma $y(t) = e^{A(t)}\lbrack G(t) + k\rbrack $, dove $A(t)$ è una primitiva fissata di $a(t)$ e $G(t)$ è una primitiva fissata di $e^{-A(t)}b(t)$, al variare della costante $k \in \mathbb{R}$. Imponendo la condizione iniziale,
 
 $$y(t_0) = e^{A(t_0)}\big[G(t_0) + k\big] = y_0.$$
 
@@ -197,6 +226,7 @@ da cui
 $$k = e^{-A(t_0)}y_0 - G(t_0).$$
 
 Questa equazione determina $k$ in modo unico, quindi esiste una e una sola costante $k$ che soddisfa la condizione iniziale, e dunque una e una sola soluzione del problema di Cauchy. $\square$
+:::
 
 A differenza di quanto accade per equazioni non lineari (dove l'intervallo massimale di esistenza può essere più piccolo del dominio dei coefficienti, come si vedrà per le equazioni a variabili separabili), per le equazioni lineari la soluzione è **sempre definita su tutto l'intervallo $I$** su cui $a$ e $b$ sono continue: non ci sono "esplosioni" né restringimenti dell'intervallo da cercare a posteriori.
 
@@ -268,7 +298,9 @@ $$y(t)=k\text{ è soluzione costante su }I \iff k\in\operatorname{dom}f\text{ e 
 
 Se $g$ non è identicamente nulla su $I$, le soluzioni costanti corrispondono esattamente agli zeri di $f$. Se invece $g$ è identicamente nulla, ogni costante $k\in\operatorname{dom}f$ è soluzione.
 
-**Esempio 11.2.** Per $y' = y(y-1)$, con $f(y) = y^2 - y$ e $g(t) = 1$, imponendo $f(k)=0$ si ottiene $k(k-1)=0$, quindi $k=0$ e $k=1$ sono le due soluzioni costanti $y(t)=0$ e $y(t)=1$.
+:::example{id="11.2"}
+Per $y' = y(y-1)$, con $f(y) = y^2 - y$ e $g(t) = 1$, imponendo $f(k)=0$ si ottiene $k(k-1)=0$, quindi $k=0$ e $k=1$ sono le due soluzioni costanti $y(t)=0$ e $y(t)=1$.
+:::
 
 ### Separazione delle variabili e integrazione
 
@@ -304,7 +336,9 @@ $$\begin{cases} y' = f(y)\,g(t) \\ y(t_0) = y_0 \end{cases}$$
 
 Una funzione derivabile $P:I\to\mathbb{R}$ è soluzione del problema di Cauchy se $I$ è un intervallo contenente $t_0$ sul quale $g$ è definita, $P(t)\in\operatorname{dom}f$ e $P'(t)=f(P(t))g(t)$ per ogni $t\in I$, e $P(t_0)=y_0$.
 
-**Teorema 11.5 (esistenza e unicità locale).** Dato il problema di Cauchy $y' = f(y)g(t)$, $y(t_0) = y_0$, se $g$ è continua in un intorno $I(t_0)$ e $f$ è continua in un intorno $I(y_0)$, allora esiste una soluzione locale $P \colon \tilde I(t_0) \to \hat I(y_0)$. Se inoltre $f$ è di classe $C^1$ in $I(y_0)$, la soluzione è anche unica in un opportuno intorno $\tilde I(t_0)$.
+:::theorem{id="11.5" title="esistenza e unicità locale"}
+Dato il problema di Cauchy $y' = f(y)g(t)$, $y(t_0) = y_0$, se $g$ è continua in un intorno $I(t_0)$ e $f$ è continua in un intorno $I(y_0)$, allora esiste una soluzione locale $P \colon \tilde I(t_0) \to \hat I(y_0)$. Se inoltre $f$ è di classe $C^1$ in $I(y_0)$, la soluzione è anche unica in un opportuno intorno $\tilde I(t_0)$.
+:::
 
 La continuità garantisce l'esistenza locale, mentre l'ipotesi $f\in C^1$ garantisce l'unicità locale. Supponendo $g$ continua, se due soluzioni passano per un punto in cui $f$ è di classe $C^1$ in un intorno del valore assunto, coincidono in un intorno di quel punto. Se tale ipotesi vale per tutti i valori assunti dalle soluzioni, due soluzioni che si incontrano coincidono su tutto l'intervallo comune di definizione. In particolare, dove vale questa ipotesi, una soluzione non costante non può attraversare una soluzione costante $y=k$.
 
@@ -403,21 +437,26 @@ Il caso $\Delta < 0$ produce soluzioni **oscillanti** con ampiezza modulata dal 
 :::image{src="assets/a3e900b7-soluzione-oscillante-omogenea.svg" alt="Grafico di una funzione oscillante con ampiezza che decresce esponenzialmente, insieme alle sue due curve inviluppo" caption="Fig. 11.3 — Soluzione dell'omogenea nel caso di radici complesse coniugate, con l'inviluppo esponenziale che la contiene"}
 :::
 
-**Errore tipico 11.2.** Molti studenti confondono il caso $\Delta = 0$ con il caso $\Delta > 0$ e scrivono $c_1 e^{\lambda t} + c_2 e^{\lambda t}$, che è in realtà un'unica funzione (le due soluzioni sarebbero proporzionali, con $k=1$) e non l'integrale generale. La seconda soluzione indipendente va cercata moltiplicando per $t$, esattamente come indicato nel caso $\Delta = 0$.
+:::mistake{id="11.2"}
+Molti studenti confondono il caso $\Delta = 0$ con il caso $\Delta > 0$ e scrivono $c_1 e^{\lambda t} + c_2 e^{\lambda t}$, che è in realtà un'unica funzione (le due soluzioni sarebbero proporzionali, con $k=1$) e non l'integrale generale. La seconda soluzione indipendente va cercata moltiplicando per $t$, esattamente come indicato nel caso $\Delta = 0$.
+:::
 
 ### Equazione completa
 
 Per l'equazione completa $y'' + a y' + b y = f(t)$ vale il seguente risultato di struttura.
 
-**Teorema 11.6 (struttura dell'integrale generale).** L'integrale generale dell'equazione completa è dato da
+:::theorem{id="11.6" title="struttura dell'integrale generale"}
+L'integrale generale dell'equazione completa è dato da
 
 $$y(t) = y_{om}(t) + y_p(t),$$
 
 dove $y_{om}(t)$ è l'integrale generale dell'equazione omogenea associata e $y_p(t)$ è una qualsiasi soluzione particolare dell'equazione completa.
+:::
 
 L'esistenza e l'unicità della soluzione del problema di Cauchy associato sono garantite dal seguente teorema.
 
-**Teorema 11.7 (esistenza e unicità).** Se $f : I \to \mathbb{R}$ è continua, allora per ogni $t_0 \in I$ e per ogni $y_0, y_1 \in \mathbb{R}$ esiste un'unica soluzione del problema di Cauchy
+:::theorem{id="11.7" title="esistenza e unicità"}
+Se $f : I \to \mathbb{R}$ è continua, allora per ogni $t_0 \in I$ e per ogni $y_0, y_1 \in \mathbb{R}$ esiste un'unica soluzione del problema di Cauchy
 
 $$
 \begin{cases}
@@ -436,6 +475,8 @@ y(t_0) = y_0 \\
 y'(t_0) = y_1
 \end{cases}
 $$
+:::
+
 :::
 
 Si noti che, come già osservato per il problema di Cauchy in generale, le condizioni iniziali richieste sono tante quante l'ordine dell'equazione: qui due, una su $y$ e una su $y'$, entrambe nello stesso punto $t_0$.
@@ -483,7 +524,8 @@ Quando il termine noto è somma di più contributi, $f(t) = b_1(t) + b_2(t)$, si
 $$f(t) = b_1(t) + b_2(t) \quad \Longrightarrow \quad y_p(t) = y_{p,1}(t) + y_{p,2}(t)$$
 :::
 
-**Esempio 11.3.** Risolviamo il problema di Cauchy
+:::example{id="11.3"}
+Risolviamo il problema di Cauchy
 
 $$
 \begin{cases}
@@ -528,6 +570,8 @@ che, risolto, dà $c_1 = 0$ e $c_2 = -\dfrac{17}{48}$. La soluzione del problema
 
 $$y(t) = -\frac{17}{48} e^{-3t} - \frac{1}{16} e^t.$$
 
+:::
+
 Come sempre accade con un problema di Cauchy, le due condizioni iniziali selezionano, tra le infinite soluzioni dell'equazione differenziale (parametrizzate da $c_1, c_2$), un'unica soluzione; senza di esse resterebbe una famiglia a due parametri.
 
 **Errori tipici.**
@@ -539,96 +583,85 @@ Come sempre accade con un problema di Cauchy, le due condizioni iniziali selezio
 
 ## p6 | Come viene chiesto all'esame
 
-Il capitolo sulle equazioni differenziali è comparso in 18 sessioni d'esame su 83. Quasi sempre è l'esercizio 2 della prova scritta, e il tipo più frequente è l'equazione lineare del secondo ordine a coefficienti costanti, con una parte di teoria seguita da una verifica o dal calcolo dell'integrale generale. Seguono il problema di Cauchy a variabili separabili e le domande su equazioni lineari del primo ordine.
+Questo capitolo è chiesto a volte all'esame. Compare soprattutto nell'esercizio 2 della prova scritta, che vale circa 5 punti ed è diviso in sottopunti. Il sottopunto di teoria (una definizione o una breve dimostrazione) precede quasi sempre uno o due sottopunti di calcolo. Le domande a risposta multipla del test al calcolatore possono toccare gli stessi argomenti, in particolare la classificazione di un'equazione e il polinomio caratteristico.
 
-Quasi tutti questi esercizi hanno la stessa struttura: un punto (a) di definizione, un punto (b) di dimostrazione o verifica, un punto (c) di calcolo. Conviene quindi studiare le definizioni con la stessa cura dei metodi di calcolo, perché valgono punti a sé.
+### Definizioni e dimostrazioni brevi
 
-### Tipo 1: definizioni e piccole dimostrazioni sulle soluzioni
-
-**Cosa chiede l'esame.** Una definizione da scrivere (soluzione su un intervallo, soluzione di un problema di Cauchy, equazione a variabili separabili, integrale particolare) e subito dopo una dimostrazione breve. Nella dimostrazione si mostra che una combinazione di soluzioni è ancora soluzione, oppure che una traslata di una soluzione è soluzione.
+**Cosa chiede l'esame.** Il primo sottopunto è spesso teorico. Si chiede di scrivere la definizione di soluzione di un'equazione su un intervallo, di soluzione di un problema di Cauchy (del primo o del secondo ordine), di equazione a variabili separabili o di integrale particolare. Altre volte si chiede di classificare un'equazione. Più raramente si chiede una dimostrazione di due righe. Per esempio: una combinazione lineare di soluzioni di $y''+5y=0$ è ancora soluzione, oppure una traslata di una soluzione di un'equazione autonoma è ancora soluzione.
 
 **Metodo.**
-1. Scrivi la definizione completa: la funzione è derivabile quanto serve su un intervallo $I$ e sostituita nell'equazione la rende un'identità per ogni $x\in I$. Per il problema di Cauchy aggiungi le condizioni iniziali, tante quanto l'ordine ([Generalità e problema di Cauchy](ref:chapter/11#p2)).
-2. Per la combinazione lineare, sostituisci nell'equazione e usa la linearità della derivata. Per $y''+5y=0$ si ha
-$\displaystyle (2f_1-3f_2)''+5(2f_1-3f_2)=2\,(f_1''+5f_1)-3\,(f_2''+5f_2)=0,$
-perché ciascuna parentesi è nulla.
-3. Per la traslata, calcola $y_k'(x)=y'(x+k)$ e osserva che, se il secondo membro dipende solo da $y$, l'equazione calcolata nel punto $x+k$ è proprio quella richiesta.
-4. Concludi esplicitando su quale intervallo vale l'identità.
 
-**Errori tipici.** Scrivere "soluzione" senza nominare l'intervallo. Dimenticare nel problema di Cauchy una delle due condizioni iniziali del secondo ordine. Applicare la linearità a un'equazione che non è lineare. Nella traslata, usare l'argomento $x$ al posto di $x+k$.
+1. Per classificare l'equazione, individuare l'ordine e l'incognita, portarla in forma normale e riconoscere se è lineare o a variabili separabili, come in [Generalità e problema di Cauchy](ref:chapter/11#p2).
+2. Per la definizione di soluzione, scrivere che $y$ è derivabile (tante volte quanto l'ordine) su un intervallo $I$ e che l'equazione è verificata per ogni $x\in I$. Per il problema di Cauchy aggiungere le condizioni iniziali, tante quante l'ordine, nel punto $x_0\in I$. Si veda ancora [Generalità e problema di Cauchy](ref:chapter/11#p2).
+3. Per la dimostrazione, scrivere la funzione proposta, derivarla usando la linearità della derivata e sostituire nell'equazione. Se l'equazione è lineare omogenea il calcolo si chiude subito, come nelle [equazioni lineari del secondo ordine](ref:chapter/11#p5).
+4. Per la traslazione $y_k(x)=y(x+k)$, derivare con la regola della composta ($y_k'(x)=y'(x+k)$) e osservare che il secondo membro dipende solo da $y$, non esplicitamente da $x$. Questo è il caso delle [equazioni a variabili separabili](ref:chapter/11#p4) autonome.
+
+**Errori tipici.**
+
+- Dimenticare di dire su quale intervallo la funzione è soluzione, oppure dimenticare le condizioni iniziali nella definizione di problema di Cauchy.
+- Applicare la linearità a un'equazione non omogenea: la combinazione di due soluzioni di $y''+ay'+by=f$ non risolve la stessa equazione.
+- Scrivere una definizione valida per un solo tipo di equazione: «a variabili separabili» significa $y'=f(y)g(x)$ con $f,g$ continue, non genericamente «si separano $x$ e $y$».
 
 **Esempi.**
-- Esame del 11 aprile 2024, esercizio 2: chiede cosa significa essere soluzione di $y''+5y=0$ e di dimostrare che $2f_1-3f_2$ è soluzione. Si risolve con il calcolo del punto 2.
-- Esame del 3 luglio 2018, esercizio 2: stessa equazione, con combinazione $5f_1-2f_2$. Il metodo è identico.
-- Esame del 25 gennaio 2024 - turno 2, esercizio 2: parte dal classificare $y'=y(2-y)$ e chiede di dimostrare che la traslata $y(x+k)$ è soluzione. L'equazione è a variabili separabili e autonoma, perché non dipende esplicitamente da $x$, e per questo la traslazione funziona.
 
-### Tipo 2: verificare una soluzione e scrivere l'integrale generale (secondo ordine)
+- Esame dell'11 aprile 2024, esercizio 2: dopo la definizione di soluzione di $y''+5y=0$ e la dimostrazione che $2f_1-3f_2$ è ancora soluzione, c'è uno studio delle soluzioni dell'equazione completa con termine esponenziale, al variare di $\alpha$. Il metodo è il punto 3, poi il metodo di somiglianza.
+- Esame del 3 luglio 2018, esercizio 2: stessa struttura, con la combinazione $5f_1-2f_2$.
+- Esame del 25 gennaio 2024 - turno 2, esercizio 2: si classifica $y'=y(2-y)$ (del primo ordine, autonoma, a variabili separabili, non lineare) e si dimostra che $y(x+k)$ è soluzione. Una terza domanda riguarda il dato iniziale $y_0\in\lbrack 0,+\infty\lbrack $.
+- Esame del 17 giugno 2022, esercizio 2, punto (a): definizione di equazione a variabili separabili.
+- Esame del 10 febbraio 2016, esercizio 2, punto (a), ed Esame del 17 giugno 2015, esercizio 2, punto (a): definizione di soluzione di $y'=f(t)g(y)$ con $y(t_0)=y_0$.
 
-**Cosa chiede l'esame.** Questo è il tipo più ripetuto. Nelle cinque versioni del turno 1 del 31 gennaio 2024 si danno una funzione come $\varphi(x)=\sin^2 x$ e un'equazione come $y''+2y=2-2\sin^2 x$. Si chiede di verificare che $\varphi$ è soluzione e poi di scrivere la soluzione generale. Tra le versioni cambiano la funzione ($\sin^2$, $\cos^2$, $\sinh^2$, $\cosh^2$) e il segno del coefficiente.
+### Equazioni a variabili separabili e problema di Cauchy
+
+**Cosa chiede l'esame.** Si assegna un'equazione $y'=f(y)g(t)$, con o senza dato iniziale. Si chiede «tutte le soluzioni», oppure la soluzione di un problema di Cauchy, di solito con l'intervallo su cui è definita.
 
 **Metodo.**
-1. Calcola $\varphi'$ e $\varphi''$, usando le formule di duplicazione per semplificare. Per $\varphi=\sin^2 x$ si ottiene $\varphi'=\sin 2x$ e $\varphi''=2\cos 2x=2-4\sin^2 x$.
-2. Sostituisci nel primo membro e confronta con il secondo: $\varphi''+2\varphi=2-4\sin^2x+2\sin^2x=2-2\sin^2 x$.
-3. Scrivi il polinomio caratteristico dell'omogenea e applica {{formula:11.10}}. Per $y''+2y=0$ si ha $p(\lambda)=\lambda^2+2$, con radici $\pm i\sqrt2$, quindi $y_{om}(x)=c_1\cos(\sqrt2x)+c_2\sin(\sqrt2x)$. Per $y''-2y=0$ le radici sono $\pm\sqrt2$ e $y_{om}(x)=c_1e^{\sqrt2x}+c_2e^{-\sqrt2x}$.
-4. Usa la funzione verificata come $y_p$ e scrivi $y(x)=y_{om}(x)+y_p(x)$ ([Equazioni lineari del secondo ordine a coefficienti costanti](ref:chapter/11#p5)). Non serve ricalcolare una soluzione particolare con la somiglianza: la verifica del punto (b) la fornisce già.
 
-**Errori tipici.** Sbagliare il segno del discriminante e scambiare esponenziali reali con funzioni trigonometriche. Per $\cosh 2x$ usare erroneamente la formula $2\cosh^2x+1$. Scrivere solo $y_p$ o solo $y_{om}$ come "soluzione generale".
+1. Riconoscere la struttura $y'=f(y)g(t)$ e controllare le ipotesi di continuità, come nella [sezione sulle variabili separabili](ref:chapter/11#p4).
+2. Cercare le soluzioni costanti, cioè gli zeri di $f$: sono soluzioni a tutti gli effetti e vanno scritte esplicitamente.
+3. Dove $f(y)\neq 0$, separare le variabili e integrare i due membri, ottenendo $F(y)=G(t)+c$ come in {{formula:11.8}}. Gli integrali richiedono le tecniche di [integrazione](ref:chapter/9#p2) viste nel capitolo sugli integrali indefiniti.
+4. Ricavare $y$ in forma esplicita, se possibile.
+5. Con il dato iniziale, determinare la costante $c$. Se il dato iniziale è uno zero di $f$, la funzione costante corrispondente è soluzione, ed è l'unica quando vale l'unicità.
+6. Determinare l'intervallo massimale: è il più grande intervallo contenente $t_0$ su cui l'espressione trovata è definita e soddisfa l'equazione. Controllare dove si annullano i denominatori e dove i logaritmi e le radici perdono senso. Se a un estremo la soluzione raggiunge uno zero di $f$, controllare anche se si prolunga con la soluzione costante. Si veda l'esempio di $y'=y^2$ nella [sezione sulle variabili separabili](ref:chapter/11#p4).
+
+**Errori tipici.**
+
+- Dividere per $f(y)$ senza prima aver isolato le soluzioni costanti, e quindi perderle.
+- Dimenticare la costante $c$ al momento dell'integrazione, oppure assegnarle un valore prima di usare il dato iniziale.
+- Non specificare l'intervallo di definizione della soluzione, o prendere l'intero dominio dell'espressione trovata invece del solo intervallo che contiene $t_0$.
+- Non osservare che, quando è garantita l'unicità del problema di Cauchy, per esempio se $f$ è di classe $C^1$ in un intorno del valore della soluzione costante, il grafico di una soluzione non costante non può incontrare una soluzione costante.
 
 **Esempi.**
-- Esame del 31 gennaio 2024 - turno 1 - versione 4, esercizio 2: la funzione è $\cosh^2x$ nell'equazione $y''-2y=2\cosh^2x-2$. Si ha $\varphi''=4\cosh^2x-2$, da cui $\varphi''-2\varphi=2\cosh^2x-2$. Poi $y_{om}$ si scrive con $\pm\sqrt2$.
-- Esame del 31 gennaio 2024 - turno 1 - versione 2, esercizio 2: la funzione è $\cos^2x$ in $y''+2y=2-2\cos^2x$. Il metodo è lo stesso, con la verifica e $y_{om}$ trigonometrico.
 
-### Tipo 3: integrale generale con il metodo di somiglianza
+- Esame del 17 giugno 2022, esercizio 2, punto (b): tutte le soluzioni di $y'=(y^2-1)(x+1)$. Si trovano le soluzioni costanti $y=\pm1$, poi si separa e si integra con una frazione semplice.
+- Esame del 10 febbraio 2016, esercizio 2, punto (b): il problema $y'=te^{-t^2}(y+1)^3$ con $y(0)=-\tfrac12$. Si separa $(y+1)^{-3}\,dy=te^{-t^2}\,dt$, si integra, si impone il dato iniziale e si ricava $y$ esplicitamente.
+- Esame del 17 giugno 2015, esercizio 2, punto (b): il problema con termine $\frac{1}{t}\,3e^{y}\log t$ e $y(1)=0$. Si separa in $e^{-y}\,dy$ e $\frac{3\log t}{t}\,dt$, e l'intervallo massimale è contenuto in $\rbrack 0,+\infty\lbrack $.
+- Esame del 25 gennaio 2024 - turno 2, esercizio 2: l'equazione $y'=y(2-y)$ ha le soluzioni costanti $0$ e $2$, che governano il comportamento delle altre soluzioni al variare di $y_0$.
 
-**Cosa chiede l'esame.** Un'equazione del secondo ordine con termine noto polinomiale, di cui si chiede l'integrale generale. A volte si aggiunge una domanda qualitativa sull'omogenea associata, per esempio se esistono soluzioni limitate su $\mathbb{R}$.
+### Equazioni del secondo ordine: integrale generale e soluzione particolare
+
+**Cosa chiede l'esame.** Si assegna $y''+ay'+by=f(x)$ con $f$ polinomio, esponenziale o combinazione trigonometrica. Si chiede l'integrale generale, a volte dopo aver verificato che una funzione data è soluzione. Altre volte si chiede una proprietà dell'omogenea, per esempio l'esistenza di soluzioni limitate su $\mathbb{R}$.
 
 **Metodo.**
-1. Risolvi l'omogenea con il polinomio caratteristico $p(\lambda)$.
-2. Scegli la forma di $y_p$ con {{formula:11.12}}. Se $0$ è radice di $p$, moltiplica la forma polinomiale per $x$ se $0$ è radice semplice e per $x^2$ se è radice doppia.
-3. Sostituisci $y_p$ nell'equazione e uguaglia i coefficienti delle potenze di $x$.
-4. Scrivi $y(x)=y_{om}(x)+y_p(x)$.
-5. Se il termine noto è somma di più termini, tratta ciascuno separatamente e somma i risultati {{formula:11.14}}.
 
-**Errori tipici.** Cercare $y_p=ax$ quando serve anche il termine noto $b$, cioè provare con un polinomio di grado troppo basso. Dimenticare la risonanza quando l'equazione non contiene $y$. Calcolare i coefficienti di $y_p$ ma non sommare $y_{om}$.
+1. Scrivere il polinomio caratteristico $p(\lambda)=\lambda^2+a\lambda+b$ e calcolare le radici, come in {{formula:11.9}}.
+2. Scrivere $y_{om}$ secondo il segno di $\Delta$ {{formula:11.10}}. Per le soluzioni limitate, osservare quali combinazioni di $e^{\lambda x}$ restano limitate su tutto $\mathbb{R}$ (sia per $x\to+\infty$ sia per $x\to-\infty$).
+3. Se è assegnata una $\varphi$, verificare che sia soluzione derivandola due volte e sostituendo. In tal caso $y_p=\varphi$ e non serve altro: l'integrale generale è $y=y_{om}+\varphi$.
+4. Altrimenti cercare $y_p$ con il metodo di somiglianza ([equazioni del secondo ordine](ref:chapter/11#p5)). Controllare se l'esponente del termine noto è radice di $p(\lambda)$: se lo è, moltiplicare per $x$ (o per $x^2$ se la radice è doppia). Se il secondo membro è somma di più termini, applicare il principio di sovrapposizione {{formula:11.14}}.
+5. Scrivere $y(x)=y_{om}(x)+y_p(x)$. Per un problema di Cauchy, imporre le due condizioni su $y$ e $y'$ solo alla fine.
 
-**Esempi.**
-- Esame del 14 febbraio 2017 - Io turno, esercizio 2, punto a): $y''+4y=2x$. Le radici sono $\pm2i$ e $y_p=ax+b$ dà $a=\tfrac12$, $b=0$. Quindi $y(x)=c_1\cos2x+c_2\sin2x+\tfrac{x}{2}$.
-- Esame del 23 giugno 2016 - IIo turno, esercizio 2: $y''+3y'=3x$. Le radici sono $0$ e $-3$, quindi $y_{om}(x)=c_1+c_2e^{-3x}$. La costante è una soluzione limitata dell'omogenea. Poiché $0$ è radice semplice, $y_p=x(ax+b)$ e si trova $y_p=\tfrac{x^2}{2}-\tfrac{x}{3}$.
+**Errori tipici.**
 
-### Tipo 4: problema di Cauchy a variabili separabili
-
-**Cosa chiede l'esame.** Dopo la definizione di soluzione di un problema di Cauchy, si chiede di risolverlo esplicitamente. La soluzione si vuole in forma esplicita e, quando serve, con il suo intervallo di definizione.
-
-**Metodo.**
-1. Riconosci la forma $y'=f(y)g(t)$ e cerca gli zeri di $f$: sono le soluzioni costanti {{formula:11.7}}. Controlla se il dato iniziale ne coincide con una: in tal caso, se $f$ è di classe $C^1$ in un intorno di $y_0$, quella costante è l'unica soluzione (Teorema 11.5).
-2. Se $y_0$ non è uno zero di $f$, separa le variabili e integra entrambi i membri con {{formula:11.8}} ([Equazioni a variabili separabili](ref:chapter/11#p4)).
-3. Imponi la condizione iniziale per fissare la costante $c$.
-4. Esplicita $y$, scegliendo il segno della radice o il ramo coerente con il dato iniziale.
-5. Determina l'intervallo massimale verificando l'equazione sull'intervallo in cui la soluzione è definita; il dominio dell'espressione, da solo, non basta. Se possibile, considera prolungamenti della soluzione.
-
-**Errori tipici.** Dividere per $f(y)$ senza prima aver considerato i suoi zeri e perdere le soluzioni costanti. Fissare la costante $c$ dopo aver già cambiato segno o preso il modulo senza ricontrollare. Dimenticare il dominio dopo aver esplicitato $y$. Quando il testo chiede "tutte le soluzioni", fermarsi alla famiglia con $c$ e non elencare le costanti.
+- Omettere la risonanza: per $y''+3y'=3x$ il termine noto è un polinomio, che corrisponde all'esponente $0$, ed è radice di $p(\lambda)=\lambda^2+3\lambda$. La soluzione cercata è $x(\alpha x+\beta)$, non $\alpha x+\beta$.
+- Imporre le condizioni iniziali su $y_{om}$ prima di aver sommato $y_p$.
+- Dimenticare il termine $\cos$ o $\sin$ complementare nella ricerca di $y_p$ trigonometrica.
+- Concludere che $e^{-3x}$ sia limitata perché tende a zero a $+\infty$: su $\mathbb{R}$ diverge per $x\to-\infty$.
 
 **Esempi.**
-- Esame del 10 febbraio 2016 - IIIo turno, esercizio 2: $y'=te^{-t^2}(y+1)^3$ con $y(0)=-\tfrac12$. Si separa in $(y+1)^{-3}\,dy=te^{-t^2}\,dt$ e il dato iniziale dà $c=-\tfrac32$. Quindi $\dfrac{1}{(y+1)^2}=e^{-t^2}+3$ e, poiché $y(0)+1>0$, $y=-1+\dfrac{1}{\sqrt{e^{-t^2}+3}}$ su tutto $\mathbb{R}$.
-- Esame del 17 giugno 2015, esercizio 2: nella lettura $y'=\frac1t\,(3e^y)\log t$ con $y(1)=0$ si ha $e^{-y}\,dy=\dfrac{3\log t}{t}\,dt$. Si ottiene $y=-\log\!\left(1-\tfrac32\log^2t\right)$, da definire solo dove l'argomento del logaritmo è positivo. Qui il dominio dell'espressione fissa l'intervallo massimale.
-- Esame del 17 giugno 2022, esercizio 2: dopo la definizione di equazione a variabili separabili, si chiedono tutte le soluzioni di $y'=(y^2-1)(x+1)$. Vanno scritte sia le costanti $y=\pm1$ sia la famiglia ottenuta separando le variabili.
 
-### Tipo 5: equazioni lineari del primo ordine, senza risolvere fino in fondo
+- Esame del 31 gennaio 2024, esercizio 2, in tutte le versioni (con $\sin^2x$, $\cos^2x$, $\sinh^2x$ o $\cosh^2x$): si verifica che $\varphi$ risolve $y''\pm2y=\dots$ e si scrive l'integrale generale. La $\varphi$ è già $y_p$; resta da trovare $y_{om}$, con radici complesse coniugate o reali.
+- Esame del 14 febbraio 2017, esercizio 2, punto (a): $y''+4y=2x$. Radici $\pm2i$, $y_p$ polinomio di primo grado senza risonanza.
+- Esame del 23 giugno 2016 - IIo turno, esercizio 2: per $y''+3y'=3x$ l'omogenea ha $y_{om}=c_1+c_2e^{-3x}$, quindi le sole soluzioni limitate su $\mathbb{R}$ sono le costanti. Per l'integrale generale c'è risonanza semplice.
 
-**Cosa chiede l'esame.** Domande che sfruttano la struttura dell'equazione e non richiedono sempre la soluzione esplicita: la definizione di integrale particolare, il valore del dato iniziale che rende $x_0$ un punto critico, oppure la retta tangente alla soluzione di un problema di Cauchy.
+Il primo ordine lineare compare più raramente come domanda autonoma. Nell'Esame del 29 gennaio 2020 - IIo turno, esercizio 2, per $y'+a(x)y=b(x)$ si dà la definizione di integrale particolare e si cerca per quali $y_0$ il punto $x_0$ è critico: basta sostituire $x_0$ nell'equazione, perché $\varphi'(x_0)=b(x_0)-a(x_0)y_0$, e quindi $y_0=b(x_0)/a(x_0)$. Si veda [Equazioni lineari del primo ordine](ref:chapter/11#p3). Un'altra variante, ancora più rara, chiede di ricavare informazioni sulla soluzione senza risolvere l'equazione. Nell'Esame del 14 febbraio 2017, esercizio 2, punto (b), dal problema $y'=3e^{xy}$, $y(1)=2$ si ottiene $y'(1)=3e^{2}$ per sostituzione diretta. La retta tangente è $y=2+3e^{2}(x-1)$.
 
-**Metodo.**
-1. Scrivi la definizione richiesta usando i coefficienti continui sull'intervallo $I$ ([Equazioni lineari del primo ordine](ref:chapter/11#p3)).
-2. Per un punto critico usa la forma $y'=a(x)y+b(x)$: calcolata in $x_0$ con $y(x_0)=y_0$, dà $\varphi'(x_0)=a(x_0)y_0+b(x_0)$. Se $a(x_0)\ne0$, imponendo $\varphi'(x_0)=0$ si trova $y_0=-\dfrac{b(x_0)}{a(x_0)}$. Se $a(x_0)=0$, ogni $y_0$ è critico quando $b(x_0)=0$; se $b(x_0)\ne0$, nessun $y_0$ è critico.
-3. Per la retta tangente non risolvere l'equazione: ricava $y'(x_0)$ dall'equazione e dal dato iniziale, poi scrivi $y=y(x_0)+y'(x_0)(x-x_0)$ ([Derivata e retta tangente](ref:chapter/7#p2)).
-4. Per l'integrale generale applica {{formula:11.5}}.
-
-**Errori tipici.** Risolvere l'equazione completa quando bastava la derivata nel punto. Dimenticare di cambiare segno al coefficiente passando da $y'+a(x)y=b(x)$ a $y'=-a(x)y+b(x)$. Applicare un metodo da variabili separabili a un'equazione lineare non omogenea che non si scrive nella forma $y'=f(y)g(x)$.
-
-**Esempi.**
-- Esame del 29 gennaio 2020 - IIo turno, esercizio 2: definizione di integrale particolare di $y'+a(x)y=b(x)$ e ricerca dei valori $y_0$ che rendono $x_0$ un punto critico. Si risolve con il passo 2.
-- Esame del 14 febbraio 2017 - Io turno, esercizio 2, punto b): da $y'=3e^{x}y$ con $y(1)=2$ segue $y'(1)=6e$. La tangente nel punto $(1,2)$ è quindi $y=2+6e\,(x-1)$.
-
-### Presenza in esercizi di altro tipo
-
-Quattro sessioni, il 9 febbraio 2021, il 27 gennaio 2021 - Io turno, il 10 settembre 2019 e il 30 gennaio 2019 - Io turno, associano il capitolo a un esercizio 1 che inizia con uno studio di funzione. Nei testi disponibili si leggono soltanto le richieste sullo studio di funzione, quindi la parte di equazioni differenziali di queste sessioni non si può descrivere qui. Per prepararti, rivedi l'esercizio come esercizio di studio di funzione.
+Per prepararsi, conviene esercitarsi sul metodo e non sulle singole funzioni. Le versioni dello stesso esercizio cambiano segni e costanti (per esempio $\sin^2x$ al posto di $\cos^2x$, o $5y$ al posto di $2y$) ma non la struttura. Chi sa classificare l'equazione, cercare le soluzioni costanti, distinguere i tre casi di $\Delta$ e riconoscere la risonanza risolve ogni variante nello stesso modo.

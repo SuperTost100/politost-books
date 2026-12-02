@@ -62,7 +62,8 @@ Una volta nota la derivata, l'equazione della retta tangente al grafico di $f$ n
 $$y = f(x_0) + f'(x_0)(x - x_0)$$
 :::
 
-**Esempio 7.1.** Calcoliamo con la definizione la derivata di $f(x) = x^2$ in un punto generico $x_0 \in \mathbb{R}$. Si ha
+:::example{id="7.1"}
+Calcoliamo con la definizione la derivata di $f(x) = x^2$ in un punto generico $x_0 \in \mathbb{R}$. Si ha
 
 $$\frac{f(\overline{x}) - f(x_0)}{\overline{x} - x_0} = \frac{\overline{x}^2 - x_0^2}{\overline{x} - x_0} = \frac{(\overline{x}-x_0)(\overline{x}+x_0)}{\overline{x}-x_0} = \overline{x} + x_0,$$
 
@@ -73,6 +74,8 @@ $$f'(x_0) = \lim_{\overline{x}\to x_0} (\overline{x} + x_0) = 2x_0.$$
 Per esempio, nel punto $x_0 = 1$ si ha $f(1) = 1$ e $f'(1) = 2$, quindi la retta tangente al grafico di $f(x) = x^2$ nel punto $(1,1)$ è
 
 $$y = 1 + 2(x-1) = 2x - 1.$$
+
+:::
 
 ### Prima formula dell'incremento finito
 
@@ -88,25 +91,33 @@ $$f(x) = f(x_0) + f'(x_0)(x-x_0) + o(x-x_0)$$
 
 La derivata $f'(x_0)$, che è una costante rispetto a $x$, è dunque il numero che rende vera questa approssimazione lineare: la retta tangente è, in questo senso, la migliore approssimazione lineare del grafico di $f$ vicino a $x_0$.
 
-**Esempio 7.2.** Sia $f(x) = \sin x$ e $x_0 = 0$. Anticipando la derivata del seno (che enunceremo tra poco), si ha $f(0) = \sin 0 = 0$ e $f'(0) = \cos 0 = 1$. La prima formula dell'incremento finito diventa
+:::example{id="7.2"}
+Sia $f(x) = \sin x$ e $x_0 = 0$. Anticipando la derivata del seno (che enunceremo tra poco), si ha $f(0) = \sin 0 = 0$ e $f'(0) = \cos 0 = 1$. La prima formula dell'incremento finito diventa
 
 $$f(x) = f(0) + f'(0)(x-0) + o(x-0) = 0 + 1 \cdot x + o(x) \implies f(x) = x + o(x),$$
 
 che ritroveremo come limite notevole del seno quando $x \to 0$.
+:::
 
 ### Derivabilità e continuità
 
 Il legame tra derivabilità e continuità è il risultato più importante di questa sezione.
 
-**Teorema 7.1 (derivabilità implica continuità).** Sia $f: I \to \mathbb{R}$ e $x_0 \in I$. Se $f$ è derivabile in $x_0$, allora $f$ è continua in $x_0$.
+:::theorem{id="7.1" title="derivabilità implica continuità"}
+Sia $f: I \to \mathbb{R}$ e $x_0 \in I$. Se $f$ è derivabile in $x_0$, allora $f$ è continua in $x_0$.
+:::
 
-*Dimostrazione.* Dalla prima formula dell'incremento finito {{formula:7.3}} si ha, per $x$ vicino a $x_0$,
+:::proof
+Dalla prima formula dell'incremento finito {{formula:7.3}} si ha, per $x$ vicino a $x_0$,
 
 $$f(x) = f(x_0) + f'(x_0)(x-x_0) + o(x-x_0).$$
 
 Poiché $f'(x_0)(x-x_0) \to 0$ e $o(x-x_0) \to 0$ quando $x \to x_0$, si ottiene $\lim_{x\to x_0} f(x) = f(x_0)$, che è esattamente la definizione di continuità di $f$ in $x_0$ data in [continuità tramite il limite](ref:chapter/5#p2). $\square$
+:::
 
-**Errore tipico 7.1.** Il teorema precedente non si inverte: continuità **non** implica derivabilità. Non è lecito dedurre che una funzione continua in $x_0$ sia anche derivabile in $x_0$; l'implicazione vale in un solo senso. L'esempio canonico è $f(x) = |x|$, già introdotto in [Valore assoluto](ref:chapter/1#p4): la funzione è continua su tutto $\mathbb{R}$, ma in $x_0 = 0$ il rapporto incrementale vale $+1$ da destra e $-1$ da sinistra, quindi $f$ presenta un punto angoloso e non è derivabile in $0$. Lo studio sistematico di questi casi (punti angolosi, cuspidi, flessi a tangente verticale) è l'oggetto della sezione successiva, [Punti di non derivabilità](ref:chapter/7#p3).
+:::mistake{id="7.1"}
+Il teorema precedente non si inverte: continuità **non** implica derivabilità. Non è lecito dedurre che una funzione continua in $x_0$ sia anche derivabile in $x_0$; l'implicazione vale in un solo senso. L'esempio canonico è $f(x) = |x|$, già introdotto in [Valore assoluto](ref:chapter/1#p4): la funzione è continua su tutto $\mathbb{R}$, ma in $x_0 = 0$ il rapporto incrementale vale $+1$ da destra e $-1$ da sinistra, quindi $f$ presenta un punto angoloso e non è derivabile in $0$. Lo studio sistematico di questi casi (punti angolosi, cuspidi, flessi a tangente verticale) è l'oggetto della sezione successiva, [Punti di non derivabilità](ref:chapter/7#p3).
+:::
 
 :::image{src="assets/4b1d9574-valore-assoluto-angoloso.svg" alt="Grafico di f(x)=|x| con punto angoloso nell'origine" caption="Fig. 7.2 — La funzione |x| è continua in 0 ma non derivabile: le derivate laterali valgono +1 e -1"}
 :::
@@ -139,17 +150,26 @@ $$\begin{aligned}
 
 A queste si aggiungono i due teoremi seguenti, relativi alla composizione e all'inversione di funzioni.
 
-**Teorema 7.2 (derivata della funzione composta).** Siano $f: A \to \mathbb{R}$ e $g: B \to \mathbb{R}$, con $A, B \subseteq \mathbb{R}$, $x_0 \in B$ interno a $B$ e tale che esista un intorno $I(x_0) \subseteq B$ con $g(I(x_0)) \subseteq A$. Se $g$ è derivabile in $x_0$ e $f$ è derivabile in $g(x_0)$, allora $h = f \circ g$ è derivabile in $x_0$ e
+:::theorem{id="7.2" title="derivata della funzione composta"}
+Siano $f: A \to \mathbb{R}$ e $g: B \to \mathbb{R}$, con $A, B \subseteq \mathbb{R}$, $x_0 \in B$ interno a $B$ e tale che esista un intorno $I(x_0) \subseteq B$ con $g(I(x_0)) \subseteq A$. Se $g$ è derivabile in $x_0$ e $f$ è derivabile in $g(x_0)$, allora $h = f \circ g$ è derivabile in $x_0$ e
 
 $$h'(x_0) = f'(g(x_0)) \cdot g'(x_0).$$
 
-**Teorema 7.3 (derivata della funzione inversa).** Sia $f$ continua e invertibile in un intorno $I$ di $x_0$, con $I \subseteq \operatorname{dom} f$, sia $f$ derivabile in $x_0$ con $f'(x_0) \neq 0$ e sia $y_0 = f(x_0)$. Allora $f^{-1}$ è derivabile in $y_0$ e
+:::
+
+:::theorem{id="7.3" title="derivata della funzione inversa"}
+Sia $f$ continua e invertibile in un intorno $I$ di $x_0$, con $I \subseteq \operatorname{dom} f$, sia $f$ derivabile in $x_0$ con $f'(x_0) \neq 0$ e sia $y_0 = f(x_0)$. Allora $f^{-1}$ è derivabile in $y_0$ e
 
 $$(f^{-1})'(y_0) = \frac{1}{f'(x_0)}.$$
 
-**Esempio 7.3.** Calcoliamo la derivata di $h(x) = \log(1 + x^2)$ usando la regola della composta con $g(x) = 1 + x^2$ e $f(u) = \log u$. Si ha $g'(x) = 2x$ e $f'(u) = \dfrac{1}{u}$, quindi
+:::
+
+:::example{id="7.3"}
+Calcoliamo la derivata di $h(x) = \log(1 + x^2)$ usando la regola della composta con $g(x) = 1 + x^2$ e $f(u) = \log u$. Si ha $g'(x) = 2x$ e $f'(u) = \dfrac{1}{u}$, quindi
 
 $$h'(x) = f'(g(x)) \cdot g'(x) = \frac{1}{1+x^2} \cdot 2x = \frac{2x}{1+x^2}.$$
+
+:::
 
 ### Errori tipici
 
@@ -227,31 +247,40 @@ Un **errore tipico** è applicare questo criterio dimenticando l'ipotesi di cont
 
 ### Esempi svolti
 
-**Esempio 7.4 (punto angoloso).** Studiamo la derivabilità di $f(x) = |x|$ in $x_0 = 0$. Per $x > 0$ si ha $f(x) = x$, quindi $f'(x) = 1$; per $x < 0$ si ha $f(x) = -x$, quindi $f'(x) = -1$. Applicando il criterio unilatero del teorema tappabuchi a destra e a sinistra, otteniamo
+:::example{id="7.4" title="punto angoloso"}
+Studiamo la derivabilità di $f(x) = |x|$ in $x_0 = 0$. Per $x > 0$ si ha $f(x) = x$, quindi $f'(x) = 1$; per $x < 0$ si ha $f(x) = -x$, quindi $f'(x) = -1$. Applicando il criterio unilatero del teorema tappabuchi a destra e a sinistra, otteniamo
 
 $$\lim_{x \to 0^+} f'(x) = 1, \qquad \lim_{x \to 0^-} f'(x) = -1.$$
 
 I due limiti sono finiti ma diversi, quindi $x_0 = 0$ è un punto angoloso.
+:::
 
-**Esempio 7.5 (cuspide).** Studiamo $f(x) = \sqrt{|x|}$ in $x_0 = 0$. Per $x > 0$, $f(x) = \sqrt{x}$ e $f'(x) = \dfrac{1}{2\sqrt{x}}$; per $x < 0$, $f(x) = \sqrt{-x}$ e $f'(x) = -\dfrac{1}{2\sqrt{-x}}$. Allora
+:::example{id="7.5" title="cuspide"}
+Studiamo $f(x) = \sqrt{|x|}$ in $x_0 = 0$. Per $x > 0$, $f(x) = \sqrt{x}$ e $f'(x) = \dfrac{1}{2\sqrt{x}}$; per $x < 0$, $f(x) = \sqrt{-x}$ e $f'(x) = -\dfrac{1}{2\sqrt{-x}}$. Allora
 
 $$\lim_{x \to 0^+} f'(x) = +\infty, \qquad \lim_{x \to 0^-} f'(x) = -\infty.$$
 
 I due limiti sono infiniti e di segno opposto: $x_0 = 0$ è una cuspide.
+:::
 
-**Esempio 7.6 (flesso a tangente verticale).** Studiamo $f(x) = \sqrt[3]{x}$ in $x_0 = 0$. Si ha $f'(x) = \dfrac{1}{3 x^{2/3}}$ per $x \neq 0$, e
+:::example{id="7.6" title="flesso a tangente verticale"}
+Studiamo $f(x) = \sqrt[3]{x}$ in $x_0 = 0$. Si ha $f'(x) = \dfrac{1}{3 x^{2/3}}$ per $x \neq 0$, e
 
 $$\lim_{x \to 0^+} f'(x) = +\infty, \qquad \lim_{x \to 0^-} f'(x) = +\infty,$$
 
 I due limiti mostrano che il grafico ha tangente verticale in $x_0=0$. Inoltre $f''(x)=-\dfrac{2}{9x^{5/3}}$ per $x\neq 0$: è positiva a sinistra di $0$ e negativa a destra. La concavità cambia, quindi $x_0=0$ è un flesso a tangente verticale.
+:::
 
-**Esempio 7.7 (derivabilità con parametro).** Consideriamo
+:::example{id="7.7" title="derivabilità con parametro"}
+Consideriamo
 
 $$f(x) = \begin{cases} x^2 + a x & x \geq 0 \\ \sin(bx) & x < 0 \end{cases}$$
 
 e determiniamo $a, b \in \mathbb{R}$ affinché $f$ sia derivabile su tutto $\mathbb{R}$. Innanzitutto $f$ deve essere continua in $x_0 = 0$: $f(0^+) = 0$ e $f(0^-) = \lim_{x \to 0^-} \sin(bx) = 0$ per ogni $b$, quindi la continuità è automatica. Calcoliamo ora le derivate laterali: per $x > 0$, $f'(x) = 2x + a$, quindi $f'_+(0) = a$; per $x < 0$, $f'(x) = b\cos(bx)$, quindi $f'_-(0) = b$. Il criterio unilatero del teorema tappabuchi mostra che questi sono i limiti dei rispettivi rapporti incrementali. Dunque $f$ è derivabile in $0$ se e solo se $f'_+(0) = f'_-(0)$, cioè $a = b$. La funzione risulta derivabile su tutto $\mathbb{R}$ per ogni scelta di $a = b \in \mathbb{R}$; per qualsiasi altra scelta di parametri, $x_0 = 0$ è un punto angoloso.
+:::
 
-**Osservazione 7.1 (derivate successive).** La funzione $f(x) = x|x|$ è derivabile su tutto $\mathbb{R}$, con
+:::remark{id="7.1" title="derivate successive"}
+La funzione $f(x) = x|x|$ è derivabile su tutto $\mathbb{R}$, con
 
 $$f'(x) = \begin{cases} 2x & x \geq 0 \\ -2x & x < 0 \end{cases},$$
 
@@ -260,6 +289,7 @@ che è continua su $\mathbb{R}$ (dunque $f \in C^1(\mathbb{R})$); tuttavia $f'$ 
 $$f''(x) = \begin{cases} 2 & x > 0 \\ -2 & x < 0 \end{cases}$$
 
 presenta un salto in $0$: $f \in C^1(\mathbb{R})$ ma $f \notin C^2(\mathbb{R})$. Questo mostra che un punto di non derivabilità non riguarda solo $f$ stessa, ma può ripresentarsi, con la stessa classificazione fatta per $f$, a livello delle derivate successive.
+:::
 
 ### Perché questi punti contano negli altri teoremi
 
@@ -289,13 +319,17 @@ $$x_0 \text{ è un punto stazionario (o critico) di } f \iff f \text{ è derivab
 
 Questa nozione rende precisa l'idea intuitiva per cui, nei punti di massimo o minimo relativo, la retta tangente al grafico è orizzontale.
 
-**Teorema 7.4 (di Fermat).** Sia $f: I \to \mathbb{R}$ con $I$ intervallo, $x_0$ interno a $I$ e $f$ derivabile in $x_0$. Se $x_0$ è un punto di massimo relativo oppure di minimo relativo per $f$, allora $f'(x_0) = 0$.
+:::theorem{id="7.4" title="di Fermat"}
+Sia $f: I \to \mathbb{R}$ con $I$ intervallo, $x_0$ interno a $I$ e $f$ derivabile in $x_0$. Se $x_0$ è un punto di massimo relativo oppure di minimo relativo per $f$, allora $f'(x_0) = 0$.
 
 :::formula{id="7.10" label="Teorema di Fermat"}
 $$x_0 \text{ punto di massimo/minimo relativo (interno, } f \text{ derivabile in } x_0) \implies f'(x_0) = 0$$
 :::
 
-**Dimostrazione.** Trattiamo il caso in cui $x_0$ è punto di massimo relativo (il caso di minimo è analogo). Per ipotesi $f$ è derivabile in $x_0$, quindi il limite seguente esiste ed è uguale ai due limiti unilateri.
+:::
+
+:::proof
+Trattiamo il caso in cui $x_0$ è punto di massimo relativo (il caso di minimo è analogo). Per ipotesi $f$ è derivabile in $x_0$, quindi il limite seguente esiste ed è uguale ai due limiti unilateri.
 
 $$f'(x_0) = \lim_{x\to x_0} \frac{f(x)-f(x_0)}{x-x_0}$$
 
@@ -310,6 +344,7 @@ $$\frac{f(x)-f(x_0)}{x-x_0} \le 0 \implies \lim_{x\to x_0^+} \frac{f(x)-f(x_0)}{
 $$\frac{f(x)-f(x_0)}{x-x_0} \ge 0 \implies \lim_{x\to x_0^-} \frac{f(x)-f(x_0)}{x-x_0} \ge 0.$$
 
 Poiché $f$ è derivabile in $x_0$, i due limiti unilateri coincidono entrambi con $f'(x_0)$; dalle due disuguaglianze segue $f'(x_0) \le 0$ e $f'(x_0) \ge 0$ simultaneamente, dunque $f'(x_0) = 0$. $\square$
+:::
 
 È importante notare che il teorema di Fermat fornisce una condizione **necessaria** ma non sufficiente: un punto con $f'(x_0)=0$ non è automaticamente un massimo o un minimo (si pensi a $f(x)=x^3$ in $x_0=0$). Inoltre le ipotesi (punto interno e derivabilità in quel punto) sono essenziali: agli estremi di un intervallo chiuso, o nei punti di non derivabilità, la derivata può non annullarsi anche in presenza di un estremo relativo.
 
@@ -323,7 +358,8 @@ Questa osservazione risponde alla domanda centrale: dove cercare i punti di mass
 
 Si calcola il valore di $f$ in tutti questi punti e si confrontano: il più grande è il massimo assoluto, il più piccolo è il minimo assoluto.
 
-**Esempio 7.8.** Determiniamo massimo e minimo assoluti di $f(x) = x^3 - 3x$ su $\lbrack -2,3\rbrack $.
+:::example{id="7.8"}
+Determiniamo massimo e minimo assoluti di $f(x) = x^3 - 3x$ su $\lbrack -2,3\rbrack $.
 
 La funzione è un polinomio, quindi continua e derivabile su tutto $\mathbb{R}$; non ci sono punti di non derivabilità da esaminare. Calcoliamo la derivata:
 
@@ -338,20 +374,27 @@ f(-2) = -8+6 = -2, \quad f(-1) = -1+3 = 2, \quad f(1) = 1-3 = -2, \quad f(3) = 2
 $$
 
 Confrontando i quattro valori, il massimo assoluto vale $18$ in $x=3$, mentre il minimo assoluto vale $-2$ e viene raggiunto in due punti, $x=-2$ e $x=1$ (il minimo assoluto non deve essere unico).
+:::
 
-**Errore tipico 7.2.** Molti studenti si limitano a cercare gli zeri della derivata e dimenticano di confrontare anche i valori agli estremi dell'intervallo: in questo esempio, scordando $f(3)=18$ si concluderebbe erroneamente che il massimo assoluto è $2$. Un secondo errore frequente è commettere sbagli nel calcolo della derivata stessa, che si propagano a tutta l'analisi di massimi, minimi e monotonia.
+:::mistake{id="7.2"}
+Molti studenti si limitano a cercare gli zeri della derivata e dimenticano di confrontare anche i valori agli estremi dell'intervallo: in questo esempio, scordando $f(3)=18$ si concluderebbe erroneamente che il massimo assoluto è $2$. Un secondo errore frequente è commettere sbagli nel calcolo della derivata stessa, che si propagano a tutta l'analisi di massimi, minimi e monotonia.
+:::
 
 ### Rolle, Lagrange e monotonia
 
 Il teorema di Rolle è un caso particolare del teorema di Lagrange, in cui gli estremi dell'intervallo assumono lo stesso valore.
 
-**Teorema 7.5 (di Rolle).** Siano $a,b \in \mathbb{R}$ con $a<b$ e sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$ continua su $\lbrack a,b\rbrack $ e derivabile (almeno) sull'intervallo aperto $\rbrack a,b\lbrack $. Se $f(a) = f(b)$, allora esiste $c \in \,\rbrack a,b\lbrack \,$ tale che $f'(c) = 0$.
+:::theorem{id="7.5" title="di Rolle"}
+Siano $a,b \in \mathbb{R}$ con $a<b$ e sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$ continua su $\lbrack a,b\rbrack $ e derivabile (almeno) sull'intervallo aperto $\rbrack a,b\lbrack $. Se $f(a) = f(b)$, allora esiste $c \in \,\rbrack a,b\lbrack \,$ tale che $f'(c) = 0$.
 
 :::formula{id="7.11" label="Teorema di Rolle"}
 $$a<b, \quad f \in C(\lbrack a,b\rbrack ), \ f \text{ derivabile in } \rbrack a,b\lbrack , \ f(a)=f(b) \implies \exists c \in \,\rbrack a,b\lbrack \, : f'(c) = 0$$
 :::
 
-**Dimostrazione.** Per il teorema di Weierstrass, essendo $f$ continua su $\lbrack a,b\rbrack $ chiuso e limitato, esistono $x_m, x_M \in \lbrack a,b\rbrack $ punti di minimo e massimo assoluti.
+:::
+
+:::proof
+Per il teorema di Weierstrass, essendo $f$ continua su $\lbrack a,b\rbrack $ chiuso e limitato, esistono $x_m, x_M \in \lbrack a,b\rbrack $ punti di minimo e massimo assoluti.
 
 Distinguiamo due casi.
 
@@ -359,6 +402,7 @@ Distinguiamo due casi.
 
 - **Caso 2: nessuno dei due è interno**, cioè entrambi coincidono con gli estremi: $x_m = a$, $x_M = b$ (o viceversa). Per ipotesi $f(a) = f(b)$, dunque $f(x_m) = f(x_M)$. Ma $x_m$ e $x_M$ sono rispettivamente il punto di minimo e di massimo assoluti, quindi per ogni $x \in \lbrack a,b\rbrack $ vale $f(x_m) \le f(x) \le f(x_M)$; essendo i due estremi uguali, $f(x)$ è compresa tra due valori uguali, cioè $f$ è costante su $\lbrack a,b\rbrack $: $f(x) = f(a) = f(b)$ per ogni $x$.
  La derivata di una funzione costante è nulla ovunque, quindi $f'(c) = 0$ per ogni $c \in \,\rbrack a,b\lbrack \,$. $\square$
+:::
 
 Geometricamente, il teorema di Rolle afferma che se una funzione continua "parte" da una certa ordinata e deve tornarci, esiste necessariamente un punto con tangente orizzontale. Le tre ipotesi sono tutte indispensabili: se $f$ non fosse continua potrebbe presentare un salto che le permette di risalire da $f(a)$ a $f(b)=f(a)$ senza mai avere derivata nulla; se non fosse derivabile su tutto $\rbrack a,b\lbrack $, potrebbe avere un punto angoloso che consente lo stesso effetto.
 
@@ -367,7 +411,8 @@ Geometricamente, il teorema di Rolle afferma che se una funzione continua "parte
 
 Quando $f(a) \ne f(b)$, il teorema di Rolle non si applica direttamente, ma la sua generalizzazione è il teorema di Lagrange, detto anche **teorema del valor medio**.
 
-**Teorema 7.6 (di Lagrange).** Siano $a,b \in \mathbb{R}$ con $a<b$ e sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$ tale che $f$ sia continua in $\lbrack a,b\rbrack $ e derivabile in $\rbrack a,b\lbrack $. Allora esiste $x_0 \in \,\rbrack a,b\lbrack \,$ tale che
+:::theorem{id="7.6" title="di Lagrange"}
+Siano $a,b \in \mathbb{R}$ con $a<b$ e sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$ tale che $f$ sia continua in $\lbrack a,b\rbrack $ e derivabile in $\rbrack a,b\lbrack $. Allora esiste $x_0 \in \,\rbrack a,b\lbrack \,$ tale che
 
 $$f'(x_0) = \frac{f(b)-f(a)}{b-a}.$$
 
@@ -375,12 +420,15 @@ $$f'(x_0) = \frac{f(b)-f(a)}{b-a}.$$
 $$a<b, \quad f \in C(\lbrack a,b\rbrack ), \ f \text{ derivabile in } \rbrack a,b\lbrack  \implies \exists x_0 \in \,\rbrack a,b\lbrack \, : f'(x_0) = \frac{f(b)-f(a)}{b-a}$$
 :::
 
+:::
+
 Il rapporto $\frac{f(b)-f(a)}{b-a}$ è la pendenza (il coefficiente angolare) della retta secante al grafico di $f$ passante per $(a,f(a))$ e $(b,f(b))$; il teorema afferma che esiste almeno un punto $x_0$, detto punto di Lagrange, in cui la retta tangente al grafico è parallela a tale secante.
 
 :::image{src="assets/1636db53-teorema-di-lagrange.svg" alt="Grafico di una parabola con la secante tra gli estremi e la tangente parallela in un punto intermedio" caption="Fig. 7.6 — Teorema di Lagrange: la tangente in x0 è parallela alla secante che congiunge (a, f(a)) e (b, f(b))."}
 :::
 
-**Dimostrazione.** Si costruisce una funzione ausiliaria che soddisfa le ipotesi del teorema di Rolle. Poniamo
+:::proof
+Si costruisce una funzione ausiliaria che soddisfa le ipotesi del teorema di Rolle. Poniamo
 
 $$g(x) = f(x) - \frac{f(b)-f(a)}{b-a}(x-a).$$
 
@@ -396,6 +444,8 @@ Quindi $g$ soddisfa tutte le ipotesi del teorema di Rolle sull'intervallo $\lbra
 
 $$f'(x_0) - \frac{f(b)-f(a)}{b-a} = 0 \implies f'(x_0) = \frac{f(b)-f(a)}{b-a}. \qquad \square$$
 
+:::
+
 **Dal teorema di Lagrange al test di monotonia.** Una delle applicazioni più importanti del teorema di Lagrange è la deduzione rigorosa del legame tra segno della derivata e monotonia della funzione.
 
 :::formula{id="7.13" label="Test di monotonia tramite la derivata"}
@@ -408,17 +458,21 @@ f'(x) = 0 \ \forall x \in I &\implies f \text{ costante su } I
 \end{aligned}$$
 :::
 
-**Dimostrazione (caso crescente).** Sia $I$ un intervallo, $f$ derivabile su $I$ con $f'(x) \ge 0$ per ogni $x \in I$. Siano $x_1, x_2 \in I$ con $x_1 < x_2$; poiché $\lbrack x_1,x_2\rbrack  \subseteq I$, $f$ è continua su $\lbrack x_1,x_2\rbrack $ e derivabile su $\rbrack x_1,x_2\lbrack \,$, quindi per il teorema di Lagrange esiste $c \in \,\rbrack x_1,x_2\lbrack \,$ tale che
+:::proof{title="caso crescente"}
+Sia $I$ un intervallo, $f$ derivabile su $I$ con $f'(x) \ge 0$ per ogni $x \in I$. Siano $x_1, x_2 \in I$ con $x_1 < x_2$; poiché $\lbrack x_1,x_2\rbrack  \subseteq I$, $f$ è continua su $\lbrack x_1,x_2\rbrack $ e derivabile su $\rbrack x_1,x_2\lbrack \,$, quindi per il teorema di Lagrange esiste $c \in \,\rbrack x_1,x_2\lbrack \,$ tale che
 
 $$f(x_2) - f(x_1) = f'(c)(x_2-x_1).$$
 
 Poiché $x_2 - x_1 > 0$ e per ipotesi $f'(c) \ge 0$, segue $f(x_2) - f(x_1) \ge 0$, cioè $f(x_1) \le f(x_2)$: questa è esattamente la definizione di funzione crescente. $\square$
+:::
 
 Gli altri quattro casi si dimostrano in modo identico, sostituendo $\ge 0$ con $>0$, $\le 0$, $<0$ oppure $=0$ e ottenendo rispettivamente $f(x_1) < f(x_2)$ (stretta crescenza), $f(x_1) \ge f(x_2)$ (decrescenza), $f(x_1) > f(x_2)$ (stretta decrescenza) e $f(x_1) = f(x_2)$ per ogni $x_1,x_2 \in I$ (funzione costante).
 
 Questo risultato è lo strumento operativo che userete sistematicamente: per studiare la monotonia di $f$ basta calcolare $f'(x)$, studiarne il segno con le tecniche già note per le disequazioni, e tradurre il segno in intervalli di crescenza o decrescenza. È anche alla base del test sui punti stazionari (massimo relativo se $f'$ passa da positiva a negativa, minimo relativo nel caso opposto), che verrà formalizzato nella sezione sulla [caratterizzazione dei punti critici](ref:chapter/8#p3).
 
-**Errore tipico 7.3.** Un errore frequente consiste nell'applicare il teorema di Lagrange (o Rolle) su un intervallo in cui $f$ non è continua, oppure non è derivabile in tutti i punti interni, senza verificarlo esplicitamente: le conclusioni dei teoremi diventano in generale false se una sola delle ipotesi viene a mancare, anche solo in un punto. Un secondo errore è confondere il punto $c$ (o $x_0$) fornito dal teorema, che esiste ma non è in generale calcolabile esplicitamente né unico, con un punto da determinare sempre con metodi algebrici espliciti: in molte applicazioni il teorema serve solo a garantirne l'esistenza, non a trovarlo.
+:::mistake{id="7.3"}
+Un errore frequente consiste nell'applicare il teorema di Lagrange (o Rolle) su un intervallo in cui $f$ non è continua, oppure non è derivabile in tutti i punti interni, senza verificarlo esplicitamente: le conclusioni dei teoremi diventano in generale false se una sola delle ipotesi viene a mancare, anche solo in un punto. Un secondo errore è confondere il punto $c$ (o $x_0$) fornito dal teorema, che esiste ma non è in generale calcolabile esplicitamente né unico, con un punto da determinare sempre con metodi algebrici espliciti: in molte applicazioni il teorema serve solo a garantirne l'esistenza, non a trovarlo.
+:::
 
 ## p5 | Teorema di de l'Hôpital
 
@@ -428,7 +482,8 @@ Il calcolo dei limiti di forme indeterminate $\frac{0}{0}$ e $\frac{\infty}{\inf
 
 ### Enunciato e ipotesi
 
-**Teorema 7.7 (di de l'Hôpital).** Siano $f, g: I \to \mathbb{R}$ due funzioni derivabili in un intervallo aperto $I$ contenente il punto $x_0$ (tranne eventualmente in $x_0$ stesso). Supponiamo che:
+:::theorem{id="7.7" title="di de l'Hôpital"}
+Siano $f, g: I \to \mathbb{R}$ due funzioni derivabili in un intervallo aperto $I$ contenente il punto $x_0$ (tranne eventualmente in $x_0$ stesso). Supponiamo che:
 
 1. $\lim_{x\to x_0} f(x) = \lim_{x\to x_0} g(x) = 0$, oppure $\lim_{x\to x_0} f(x) = \lim_{x\to x_0} g(x) = \pm\infty$;
 2. $g'(x) \neq 0$ per ogni $x \in I \setminus \{x_0\}$;
@@ -440,9 +495,13 @@ Allora
 $$\lim_{x\to x_0} \frac{f(x)}{g(x)} = \lim_{x\to x_0} \frac{f'(x)}{g'(x)}$$
 :::
 
+:::
+
 Il teorema vale anche sostituendo $x \to x_0$ con $x \to x_0^+$, $x \to x_0^-$, $x \to +\infty$ oppure $x \to -\infty$, con le opportune modifiche sull'intorno in cui valgono le ipotesi. Inoltre può essere applicato più volte in successione, a patto che a ogni passo le ipotesi del teorema continuino a essere verificate.
 
-**Osservazione 7.2.** Il teorema si trova enunciato in forme leggermente diverse: alcune richiedono $g'(x) \neq 0$ solo in un intorno di $x_0$ privato del punto stesso, altre lo richiedono su tutto $I \setminus \{x_0\}$. In pratica, nella risoluzione degli esercizi è sufficiente verificare che $g'(x) \neq 0$ in un intorno sufficientemente piccolo di $x_0$, perché il limite è un fenomeno locale.
+:::remark{id="7.2"}
+Il teorema si trova enunciato in forme leggermente diverse: alcune richiedono $g'(x) \neq 0$ solo in un intorno di $x_0$ privato del punto stesso, altre lo richiedono su tutto $I \setminus \{x_0\}$. In pratica, nella risoluzione degli esercizi è sufficiente verificare che $g'(x) \neq 0$ in un intorno sufficientemente piccolo di $x_0$, perché il limite è un fenomeno locale.
+:::
 
 ### Dimostrazione (caso $0/0$, con derivate continue in $x_0$)
 
@@ -462,7 +521,8 @@ La dimostrazione generale (senza supporre l'esistenza di $f'(x_0)$, $g'(x_0)$, m
 
 ### Esempi svolti
 
-**Esempio 7.9 (forma $0/0$, applicazione ripetuta).** Calcoliamo
+:::example{id="7.9" title="forma $0/0$, applicazione ripetuta"}
+Calcoliamo
 
 $$\lim_{x\to 0} \frac{x - \sin x}{x^3}.$$
 
@@ -478,7 +538,10 @@ usando [(6.6)](ref:formula/6.6). Poiché l'ultimo limite esiste (finito), per il
 
 $$\lim_{x\to 0} \frac{x - \sin x}{x^3} = \frac{1}{6}.$$
 
-**Esempio 7.10 (forma $\infty/\infty$).** Calcoliamo
+:::
+
+:::example{id="7.10" title="forma $\infty/\infty$"}
+Calcoliamo
 
 $$\lim_{x\to +\infty} \frac{\log x}{x}.$$
 
@@ -487,6 +550,7 @@ Entrambi numeratore e denominatore divergono a $+\infty$; con $f(x) = \log x$, $
 $$\lim_{x\to +\infty} \frac{1/x}{1} = 0,$$
 
 quindi $\lim_{x\to +\infty} \frac{\log x}{x} = 0$, in accordo con la gerarchia degli infiniti già nota (si veda [Infiniti e infinitesimi](ref:chapter/6#p3)).
+:::
 
 :::image{src="assets/914c6d87-esempio-x-seno-x.svg" alt="Grafico di (x - sin x)/x^3 vicino a zero" caption="Fig. 7.7 — L'andamento di (x-sin x)/x³ vicino a x=0: il limite vale 1/6, coerente con l'applicazione ripetuta di de l'Hôpital"}
 :::
@@ -509,103 +573,88 @@ usando il teorema dei carabinieri. Questo è l'errore tipico più insidioso: con
 
 **Il teorema non conviene.** Anche quando le ipotesi sono verificate, derivare può complicare l'espressione (ad esempio in presenza di prodotti o radici che, derivati, generano espressioni più complesse del limite di partenza) invece di semplificarla; in questi casi è preferibile usare i limiti notevoli o il principio di sostituzione con gli infinitesimi/infiniti (si vedano le sezioni [Limiti notevoli](ref:chapter/6#p2) e [Principio di sostituzione e calcolo dei limiti](ref:chapter/6#p4)).
 
-**Errore tipico 7.4.** Un errore molto diffuso e penalizzante negli scritti è sbagliare il calcolo di $f'$ o $g'$: un segno o un fattore errato porta a un risultato finale completamente scorretto, compromettendo anche l'eventuale studio di monotonia o di punti critici costruito sopra quel limite. Conviene sempre ricontrollare le derivate prima di concludere l'esercizio.
+:::mistake{id="7.4"}
+Un errore molto diffuso e penalizzante negli scritti è sbagliare il calcolo di $f'$ o $g'$: un segno o un fattore errato porta a un risultato finale completamente scorretto, compromettendo anche l'eventuale studio di monotonia o di punti critici costruito sopra quel limite. Conviene sempre ricontrollare le derivate prima di concludere l'esercizio.
+:::
 
 ## p6 | Come viene chiesto all'esame
 
-Il calcolo differenziale è comparso in 61 delle 83 sessioni d'esame passate. Il tipo di esercizio più frequente è lo studio di funzione, quasi sempre con un valore assoluto, una radice o un parametro. In quel caso la derivabilità e la classificazione dei punti di non derivabilità occupano il punto (b). Seguono gli esercizi di teoria breve, con enunciato o dimostrazione su Rolle, Lagrange o la definizione di derivata, e le domande su derivabilità in un punto specifico.
+Questo capitolo è chiesto spesso all'esame. Il tipo più comune è lo studio di funzione dell'esercizio 1 (9 punti nei testi recenti), dove la derivabilità, i punti di non derivabilità e gli estremi sono i punti centrali. Segue la derivabilità in un singolo punto di una funzione con valore assoluto, di solito come sottopunto di un esercizio più breve. Infine compaiono le domande di teoria dell'esercizio 2 (6 punti), su Rolle, Lagrange e sulla definizione di derivata, con una piccola verifica o dimostrazione.
 
-Nelle prove scritte questi argomenti compaiono nell'Esercizio 1 (di solito 8 o 9 punti) e, in forma teorica, nell'Esercizio 2. Il test a risposta multipla può inoltre contenere domande teoriche sugli stessi enunciati.
+### Studio di funzione con derivabilità e punti di non derivabilità
 
-### Studio di funzione con derivabilità e punti critici
-
-**Che cosa chiede l'esame.** La struttura si ripete quasi identica per anni: (a) dominio, limiti e asintoti; (b) continuità e derivabilità, con classificazione dei punti di non derivabilità e calcolo di $f'$; (c) intervalli di monotonia e punti di massimo e minimo, relativi o assoluti; poi grafico qualitativo e a volte un'ultima domanda sul numero di soluzioni di un'equazione. Le funzioni contengono tipicamente $|x|$, radici o radici cubiche, logaritmi di valori assoluti, oppure sono definite a tratti.
+**Cosa chiede l'esame.** Una funzione con valore assoluto, radice, esponente frazionario o definita a tratti. Si chiedono dominio, limiti e asintoti, poi continuità e derivabilità con classificazione dei punti di non derivabilità, il calcolo di $f'$, gli intervalli di monotonia con gli estremi relativi e assoluti, e infine il grafico qualitativo.
 
 **Metodo.**
 
-1. Determinare il dominio e riscrivere ogni valore assoluto a tratti, separando i casi in cui l'argomento è positivo o negativo.
-2. Calcolare $f'$ con le regole di derivazione (vedi [Derivata e retta tangente](ref:chapter/7#p2)) separatamente su ciascun tratto, dove la funzione è derivabile.
-3. Nei punti di raccordo e nei punti in cui compaiono radici o potenze frazionarie, studiare i limiti di $f'(x)$ da destra e da sinistra, oppure i limiti laterali del rapporto incrementale. Se $f$ è continua nel punto, il teorema tappabuchi {{formula:7.8}} permette di dedurre le derivate laterali dal limite di $f'$. Classificare il punto come angoloso, cuspide o flesso a tangente verticale ([Punti di non derivabilità](ref:chapter/7#p3)).
-4. Studiare il segno di $f'$ e dedurre la monotonia con il test di monotonia {{formula:7.13}} ([Teoremi di Fermat, Rolle e Lagrange](ref:chapter/7#p4)).
-5. Elencare i candidati estremi: punti stazionari, punti di non derivabilità interni ed estremi del dominio. Classificarli con il segno di $f'$ ([Caratterizzazione dei punti critici](ref:chapter/8#p3)).
-6. Distinguere massimi e minimi relativi da quelli assoluti confrontando con i limiti agli estremi del dominio, poi tracciare il grafico ([Studio di funzione completo](ref:chapter/8#p4)).
+1. Determinare dominio, simmetrie, limiti agli estremi e asintoti, seguendo [funzioni e dominio](ref:chapter/3#p2), [simmetrie](ref:chapter/3#p4) e [algebra dei limiti](ref:chapter/4#p6).
+2. Studiare la continuità e classificare le eventuali discontinuità o i prolungamenti, come in [funzioni continue](ref:chapter/5#p2) e [punti di discontinuità](ref:chapter/5#p3).
+3. Spezzare ogni [valore assoluto](ref:chapter/1#p4) nei punti in cui l'argomento si annulla e derivare ramo per ramo con le regole di [derivazione](ref:chapter/7#p2).
+4. Individuare i punti sospetti: quelli in cui si annulla l'argomento del modulo, il radicando o il denominatore della derivata. Calcolare i limiti di $f'$ oppure le derivate laterali con il rapporto incrementale, e usare {{formula:7.8}} solo se $f$ è continua nel punto. Poi classificare il punto come angoloso, cuspide o flesso a tangente verticale ([punti di non derivabilità](ref:chapter/7#p3)).
+5. Studiare il segno di $f'$ con il {{formula:7.13}} e trarne estremi relativi e assoluti, includendo tra i candidati i punti di non derivabilità e confrontando con i limiti agli estremi ([punti critici](ref:chapter/8#p3)), come si fa in [Fermat, Rolle e Lagrange](ref:chapter/7#p4).
+6. Tracciare il grafico qualitativo e rispondere ai quesiti finali (numero di zeri, immagine, prolungamento) con il metodo dello [studio di funzione](ref:chapter/8#p4).
 
 **Errori tipici.**
 
-- Derivare un valore assoluto come se fosse una funzione liscia, dimenticando che nei punti di annullamento dell'argomento la derivata può non esistere.
-- Dichiarare derivabile un punto solo perché $f'$ esiste a destra e a sinistra: servono derivate laterali uguali e, per il teorema tappabuchi, la continuità di $f$ nel punto.
-- Trascurare i punti di non derivabilità tra i candidati estremi: in molti testi il minimo assoluto sta proprio in una cuspide o in un punto angoloso.
-- Confondere estremo relativo e assoluto, senza confrontare con i limiti agli estremi del dominio.
+- Derivare $|u(x)|$ come se fosse $u(x)$, senza distinguere i due rami o dimenticando il segno di $u'$.
+- Dimenticare di studiare la derivabilità nei punti in cui la derivata calcolata con le regole non è definita, per esempio dove si annulla un radicando.
+- Scambiare cuspide e punto angoloso: conta il segno dei limiti infiniti del rapporto incrementale, non solo il fatto che siano infiniti.
+- Escludere i punti di non derivabilità dai candidati estremi, oppure classificarli senza guardare il segno di $f'$ a destra e a sinistra.
+- Dichiarare un estremo assoluto senza confrontare il valore con gli asintoti e con i limiti agli estremi del dominio.
 
 **Esempi.**
 
-- Esame del 31 gennaio 2024, esercizio 1: funzione del tipo $x^3/\sqrt{|x^4-1|}$ (con varianti). Il dominio è $\mathbb{R}\setminus\{-1,1\}$; $x=0$ è derivabile, mentre $x=\pm1$ non appartengono al dominio e non sono punti di non derivabilità da classificare.
-- Esame del 14 febbraio 2017, primo turno, esercizio 1: $f(x)=\sqrt[3]{3x^2-x^3}$. In $x=0$ le derivate laterali sono infinite e di segno opposto, quindi il punto è una cuspide.
-- Esame del 21 giugno 2024, esercizio 1: funzione definita a tratti con $e^{1/x}$ o $e^{-1/x}$ e valore $0$ sull'altro tratto. La derivabilità nel punto di raccordo si studia con i limiti laterali del rapporto incrementale e si ricollega a continuità e retta tangente.
-- Esame del 12 febbraio 2019, secondo turno, esercizio 1: $f(x)=e^{-1/\log(x^2-4)}$ con prolungamento continuo. Prima si prolunga per continuità, poi si studia la derivabilità della funzione prolungata.
+- Esame del 31 gennaio 2024, esercizio 1: funzione con modulo sotto radice al denominatore. Si chiedono simmetrie, asintoti e punti di non derivabilità. Gli zeri di $|x^4-\cdots|$ sono esclusi dal dominio: lì si studiano i limiti e gli asintoti verticali, mentre la derivabilità si controlla nei punti del dominio.
+- Esame del 11 febbraio 2020, esercizio 1: funzione del tipo $|(x+1)\sqrt[3]{1-x}|$. In $x=1$ la funzione è $(x+1)|x-1|^{1/3}$: le derivate laterali tendono rispettivamente a $-\infty$ e $+\infty$, quindi il punto è una cuspide. Il modulo crea un punto angoloso dove si annulla il fattore $x+1$; il segno di $f'$ decide poi i massimi e i minimi.
+- Esame del 14 febbraio 2017, esercizio 1, primo turno: funzione $\sqrt{3x^2-x^3}$. Si cercano gli zeri, si studiano le derivate laterali nei punti di non derivabilità e si ricavano monotonia ed estremi assoluti e relativi.
+- Esame del 21 giugno 2024, esercizio 1: funzione definita a tratti con $e^{-1/x}$. Si studiano continuità e derivabilità nel punto di raccordo tramite limiti del rapporto incrementale.
 
-### Derivabilità in un punto con valore assoluto
+### Derivabilità in un punto e natura del punto
 
-**Che cosa chiede l'esame.** Una funzione del tipo $f(x)=g(x)\,|x-x_0|$, con $g$ liscia, e la domanda se $f$ sia derivabile in $x_0$ e se $x_0$ sia un punto di estremo locale.
+**Cosa chiede l'esame.** Una funzione del tipo $f(x)=g(x)\,|x-x_0|$ con $g$ regolare, come $(e^x\tan x)\cdot|x-\pi|$. Si chiedono la definizione di derivabilità o di estremo locale, se $f$ è derivabile in $x_0$ e se $x_0$ è un estremo locale.
 
 **Metodo.**
 
-1. Scrivere la definizione di derivabilità tramite il limite del rapporto incrementale, in $x_0$ ([Derivata e retta tangente](ref:chapter/7#p2)).
-2. Calcolare $f(x_0)=0$ e il rapporto incrementale: $\frac{f(x)-f(x_0)}{x-x_0}=g(x)\frac{|x-x_0|}{x-x_0}$.
-3. Calcolare i limiti da destra e da sinistra: valgono $\pm g(x_0)$. La funzione è derivabile se e solo se $g(x_0)=0$; altrimenti $x_0$ è un punto angoloso ([Punti di non derivabilità](ref:chapter/7#p3)).
-4. Se $g(x_0)\neq 0$, il punto angoloso è di minimo locale quando $g(x_0)>0$ (infatti $f\ge 0=f(x_0)$ vicino a $x_0$) e di massimo locale quando $g(x_0)<0$.
-5. Se $g(x_0)=0$, la funzione è derivabile con $f'(x_0)=0$ e bisogna studiare il segno di $f$ attorno al punto.
+1. Scrivere la {{formula:7.1}} per $x_0$ e calcolare le derivate laterali del rapporto incrementale: poiché $f(x_0)=0$, si ottiene $f'_\pm(x_0)=\pm g(x_0)$ ([derivata e retta tangente](ref:chapter/7#p2)).
+2. Concludere: $f$ è derivabile in $x_0$ se e solo se $g(x_0)=0$, altrimenti $x_0$ è un punto angoloso ([punti di non derivabilità](ref:chapter/7#p3)).
+3. Per l'estremo locale, studiare il segno di $f$ in un intorno di $x_0$, dove $f(x_0)=0$, usando il segno di $g$. Se $g$ cambia segno in $x_0$ non c'è estremo, se non cambia c'è un massimo o un minimo locale ([punti critici](ref:chapter/8#p3)).
 
 **Errori tipici.**
 
-- Usare la regola del prodotto sul valore assoluto, che non è derivabile in $x_0$.
-- Concludere che non c'è estremo perché la funzione non è derivabile: Fermat è solo una condizione necessaria nei punti derivabili.
-- Dimenticare che $g$ può cambiare segno intorno al punto.
+- Dire che $f$ non è derivabile solo perché compare un valore assoluto, senza valutare $g(x_0)$.
+- Cercare l'estremo con $f'(x_0)=0$ e concludere che il punto è di estremo: un punto stazionario può essere anche un flesso.
+- Confondere la definizione di massimo locale con quella di massimo assoluto.
 
 **Esempi.**
 
-- Esame del 7 febbraio 2025, turno 1, versione 1, esercizio 2: $f(x)=(e^x\tan x)\,|x-\pi|$. Qui $g(\pi)=e^\pi\tan\pi=0$, quindi il prodotto è derivabile in $\pi$.
-- Esame del 7 febbraio 2025, turno 1, versione 4, esercizio 2: $f(x)=(e^x\cot x)\,|x-\pi/2|$, dove $\cot(\pi/2)=0$ dà ancora derivabilità. Le versioni 2 e 3 variano la funzione $g$ e il punto.
+- Esame del 7 febbraio 2025 - turno 1 - versione 1, esercizio 2: derivabilità e natura di $x_0=\pi$ per $(e^x\tan x)|x-\pi|$. Si calcola $g(\pi)$ e si studia il segno di $g$ vicino a $\pi$.
+- Esame del 7 febbraio 2025 - turno 1 - versione 4, esercizio 2: stesso schema in $x_0=\pi/2$ con un fattore cotangente, preceduto dalle definizioni di massimo e minimo locale.
 
-### Rolle, Lagrange e Fermat: enunciati e applicazioni
+### Domande di teoria su Fermat, Rolle e Lagrange
 
-**Che cosa chiede l'esame.** Enunciare il teorema (di Rolle o di Lagrange) con tutte le ipotesi, verificare se una funzione concreta le soddisfa, cercare punti stazionari, oppure dimostrare una conseguenza di Lagrange.
+**Cosa chiede l'esame.** Enunciare un teorema con tutte le ipotesi, poi applicarlo a una funzione concreta, oppure usarlo per una piccola dimostrazione. L'esercizio 2 vale in genere 6 punti.
 
 **Metodo.**
 
-1. Enunciare il teorema con le tre ipotesi: continuità su $\lbrack a,b\rbrack $, derivabilità su $\rbrack a,b\lbrack $ e, per Rolle, $f(a)=f(b)$ ({{formula:7.11}}, {{formula:7.12}}).
-2. Verificare le ipotesi una alla volta, calcolando la derivata e determinando dove si annulla o non esiste ([Teoremi di Fermat, Rolle e Lagrange](ref:chapter/7#p4)).
-3. Per una disuguaglianza sulla derivata, usare Lagrange su $\lbrack a,x\rbrack $: $f(x)-f(a)=f'(c)(x-a)$ e maggiorare $f'(c)$.
-4. Per un'affermazione vera o falsa su una funzione di cui si danno alcuni valori e segni delle derivate, usare Lagrange e il segno di $f''$ per ricavare una contraddizione oppure costruire un esempio.
+1. Enunciare il teorema richiesto completo di ipotesi: continuità su $\lbrack a,b\rbrack $, derivabilità su $\rbrack a,b\lbrack $ e, per Rolle, $f(a)=f(b)$ ([teorema di Rolle](ref:chapter/7#p4)); la tesi è $f'(c)=0$ per un $c\in\,\rbrack a,b\lbrack $ come in {{formula:7.11}}, mentre Lagrange dà $f'(c)=\frac{f(b)-f(a)}{b-a}$ come in {{formula:7.12}}.
+2. Verificare le ipotesi su un esempio: la derivabilità in un punto interno si controlla con le derivate laterali. Le radici di funzioni pari o di moduli, come $\sqrt{\cosh x-1}$ o $\sqrt{1-\cos(\pi x)}$, hanno un punto angoloso in $0$ e quindi non soddisfano le ipotesi, pur con $g(a)=g(b)$.
+3. Per dedurre una conseguenza sul comportamento di $f$ o di $f'$, scrivere la formula di Lagrange fra due punti e stimare $f'(c)$ con l'ipotesi data ([test di monotonia](ref:chapter/7#p4)).
+4. Se la domanda chiede di dimostrare una proprietà di derivabilità con una maggiorazione, usare il teorema dei carabinieri sul rapporto incrementale ([teoremi sui limiti](ref:chapter/4#p4)).
 
 **Errori tipici.**
 
-- Dimenticare una ipotesi, soprattutto la derivabilità in tutti i punti interni.
-- Cercare i punti stazionari senza controllare che la derivata esista agli estremi o in punti interni problematici.
-- Dedurre che Rolle non vale perché c'è un punto non derivabile: significa solo che le ipotesi non sono soddisfatte, non che non esistano punti stazionari.
+- Omettere un'ipotesi nell'enunciato, per esempio $f(a)=f(b)$ per Rolle.
+- Dire che $g$ ha punti stazionari perché ha un minimo, senza controllare che sia derivabile in quel punto.
+- Concludere che «Rolle non vale» per una funzione che non soddisfa le ipotesi: il teorema non si applica, ma la tesi può anche valere.
+- Scegliere arbitrariamente $c$ senza verificare che soddisfi la tesi del teorema; in alcuni esercizi è possibile determinarlo esplicitamente.
 
 **Esempi.**
 
-- Esame del 16 febbraio 2024, turno 1, versione 1, esercizio 2: $g(x)=\sqrt{\cosh x-1}$ su $\lbrack -2,2\rbrack $. Si osserva che $g'$ si annulla solo se $\sinh x=0$, ma in $x=0$ la funzione è come $|x|/\sqrt{2}$ e non è derivabile, quindi non ci sono punti stazionari e Rolle non si applica. Le versioni 2, 3 e 4 cambiano funzione e intervallo.
-- Esame del 1 febbraio 2017, secondo turno, esercizio 2: enunciare Lagrange, dare un esempio di funzione che non ne soddisfa la tesi, e dimostrare che $f'(x)<-3$ implica $\lim_{x\to+\infty}f(x)=-\infty$ usando $f(x)-f(0)=f'(c)\,x<-3x$.
-- Esame del 25 gennaio 2023, secondo turno, esercizio 2: dato $f\in C^2(\mathbb{R})$ con $f(0)=5$, $f(2)=9$, $f'(0)=1$ e $f''<0$ per $x\ge0$. Lagrange fornisce un punto con $f'=2$, ma $f'$ è decrescente e parte da $1$: contraddizione.
+- Esame del 16 febbraio 2024, esercizio 2: enunciare Rolle, cercare i punti stazionari di $\sqrt{\cosh x-1}$ su $\lbrack -2,2\rbrack $ e verificare le ipotesi. La derivata laterale in $0$ è diversa da destra e da sinistra, quindi $g$ non è derivabile in $0$.
+- Esame del 25 gennaio 2023 - turno 2, esercizio 2: definizione di funzione crescente, enunciato di Lagrange e verifica che condizioni su $f(0)$, $f(2)$, $f'(0)$ e $f''<0$ sono incompatibili. Lagrange dà un $c$ con $f'(c)=2$, mentre $f''<0$ impone $f'(c)<f'(0)=1$.
+- Esame del 1 febbraio 2017 - IIo turno, esercizio 2: enunciare Lagrange e mostrare che $f'<-3$ implica $\lim_{x\to+\infty}f(x)=-\infty$, applicando Lagrange su $\lbrack 0,x\rbrack $.
+- Esame del 22 gennaio 2025 - turno 1 - versione 4, esercizio 2: se $|g(x)|\le(x-2)^2$ allora $g(2)=0$ e il rapporto incrementale è maggiorato da $|x-2|$, quindi $g'(2)=0$ per carabinieri.
 
-### Teoria breve con derivata e limiti
+Più raramente il capitolo compare in forma diversa. Si può chiedere di approssimare una funzione inversa vicino a un punto, per esempio $f^{-1}(x)=m(x-x_0)+o(x-x_0)$ per $f(x)=e^{3x}+x^5$, e il metodo è trovare $x_0=f(0)$ e $m=1/f'(0)$ con il teorema di derivazione della funzione inversa. In altri casi de l'Hôpital serve a calcolare un limite agli estremi del dominio di uno studio di funzione, ma conviene sempre provare prima con i limiti notevoli.
 
-**Che cosa chiede l'esame.** Dimostrare che una maggiorazione del tipo $|g(x)|\le (x-x_0)^2$ implica la derivabilità in $x_0$.
-
-**Metodo.**
-
-1. Dedurre $g(x_0)=0$ dalla maggiorazione in $x=x_0$.
-2. Scrivere il rapporto incrementale $\frac{g(x)-g(x_0)}{x-x_0}=\frac{g(x)}{x-x_0}$ e maggiorarlo in valore assoluto con $|x-x_0|$.
-3. Usare il teorema dei due carabinieri per ottenere che il limite è $0$, quindi $g'(x_0)=0$ ([Derivata e retta tangente](ref:chapter/7#p2)).
-
-**Errore tipico 7.5.** Scrivere il limite senza giustificare $g(x_0)=0$, o tentare di derivare la maggiorazione invece di usare la definizione.
-
-**Esempio 7.11.** Esame del 22 gennaio 2025, turno 1, versioni 1-4, esercizio 2: enunciare i carabinieri, dimostrare la continuità da $|g(x)|\le |x-x_0|$ e la derivabilità da $|g(x)|\le (x-x_0)^2$.
-
-### De l'Hôpital e altri casi isolati
-
-Il teorema di de l'Hôpital compare in genere come strumento dentro lo studio di funzione, per calcolare un limite agli estremi del dominio o un limite di prolungamento, per esempio nell'Esame del 23 giugno 2016, primo turno, esercizio 1, e nell'Esame del 10 febbraio 2016, terzo turno, esercizio 1. Prima di applicarlo bisogna verificare che il limite sia una forma $0/0$ o $\infty/\infty$ ([Teorema di de l'Hôpital](ref:chapter/7#p5)). Spesso gli sviluppi o i limiti notevoli sono più rapidi.
-
-Un caso a sé, presente in una sola sessione, è la funzione inversa: nell'Esame del 11 febbraio 2020, primo turno, esercizio 2 (versione D), si chiede lo sviluppo di $f^{-1}$ al primo ordine, che si ottiene dalla derivata dell'inversa, $(f^{-1})'(y_0)=1/f'(x_0)$.
+Gli stessi esercizi si ripresentano con segni, costanti e punti $x_0$ cambiati, quindi conviene allenare il metodo e non la funzione particolare. Prima di calcolare una derivata chiedetevi dove si annullano moduli e radicandi, perché lì si decide quasi tutto. Per la teoria, imparate gli enunciati completi di ipotesi e tesi e provate a scrivere da soli le dimostrazioni brevi.

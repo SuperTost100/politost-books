@@ -333,9 +333,17 @@ cioè $z_k = 2\, e^{i\theta_k}$ con $\theta_0 = \tfrac{\pi}{4}$, $\theta_1 = \tf
 
 In forma algebrica:
 
-$$z_0 = 2\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right) = \sqrt{2}+\sqrt{2}\,i,$$
-$$z_1 = \sqrt{2}\cdot(-1)+\sqrt{2}\,i = -\sqrt{2}+\sqrt{2}\,i,$$
-$$z_2 = -\sqrt{2}-\sqrt{2}\,i, \qquad z_3 = \sqrt{2}-\sqrt{2}\,i.$$
+$$
+z_0 = 2\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right) = \sqrt{2}+\sqrt{2}\,i,
+$$
+
+$$
+z_1 = \sqrt{2}\cdot(-1)+\sqrt{2}\,i = -\sqrt{2}+\sqrt{2}\,i,
+$$
+
+$$
+z_2 = -\sqrt{2}-\sqrt{2}\,i, \qquad z_3 = \sqrt{2}-\sqrt{2}\,i.
+$$
 
 I quattro punti si dispongono sui vertici di un quadrato inscritto nella circonferenza di raggio $2$ centrata nell'origine, ciascuno ruotato di $\tfrac{\pi}{2}$ rispetto al precedente.
 :::
@@ -362,9 +370,17 @@ con $\theta_0 = \tfrac{\pi}{6}$, $\theta_1 = \tfrac{5\pi}{6}$, $\theta_2 = \tfra
 
 In forma algebrica:
 
-$$w_0 = 2\left(\cos\frac{\pi}{6}+i\sin\frac{\pi}{6}\right) = \sqrt{3}+i,$$
-$$w_1 = 2\left(\cos\frac{5\pi}{6}+i\sin\frac{5\pi}{6}\right) = -\sqrt{3}+i,$$
-$$w_2 = 2\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right) = -2i.$$
+$$
+w_0 = 2\left(\cos\frac{\pi}{6}+i\sin\frac{\pi}{6}\right) = \sqrt{3}+i,
+$$
+
+$$
+w_1 = 2\left(\cos\frac{5\pi}{6}+i\sin\frac{5\pi}{6}\right) = -\sqrt{3}+i,
+$$
+
+$$
+w_2 = 2\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right) = -2i.
+$$
 
 Tornando a $z = w-2$:
 
@@ -522,7 +538,10 @@ Calcola $f'(x)$ con la regola del prodotto, studia il segno di $1-2x^2$ e confro
 
 :::solution
 Calcoliamo la derivata con la regola del prodotto:
-$$f'(x) = e^{-x^2} + x\cdot(-2x)e^{-x^2} = e^{-x^2}(1-2x^2).$$
+
+$$
+f'(x) = e^{-x^2} + x\cdot(-2x)e^{-x^2} = e^{-x^2}(1-2x^2).
+$$
 
 Poiché $e^{-x^2}>0$ sempre, il segno di $f'$ coincide con quello di $1-2x^2$, positivo per $x\in\left(-\frac{1}{\sqrt2},\frac{1}{\sqrt2}\right)$ e negativo altrove. Dunque:
 - $f$ è strettamente decrescente su $\left(-\infty,-\frac{1}{\sqrt2}\right\rbrack $;
@@ -671,7 +690,10 @@ Completa il quadrato per individuare il vertice della parabola e usa {{formula:3
 
 :::solution
 Completiamo il quadrato:
-$$f(x) = x^2-4x+3 = (x-2)^2 - 1.$$
+
+$$
+f(x) = x^2-4x+3 = (x-2)^2 - 1.
+$$
 
 Il vertice della parabola è in $x=2$, dove $f$ assume il valore minimo $-1$. Essendo la concavità rivolta verso l'alto, l'immagine è
 
@@ -962,7 +984,10 @@ $$
 Entrambi gli estremi tendono a $0$ per $n\to\infty$, quindi per il teorema del confronto anche il limite centrale esiste e vale $0$.
 
 Per il secondo limite, riscriviamo
-$$\frac{n+(-1)^n\sqrt{n}}{n} = 1 + \frac{(-1)^n}{\sqrt{n}}.$$
+
+$$
+\frac{n+(-1)^n\sqrt{n}}{n} = 1 + \frac{(-1)^n}{\sqrt{n}}.
+$$
 
 Poiché $-\dfrac{1}{\sqrt{n}} \le \dfrac{(-1)^n}{\sqrt{n}} \le \dfrac{1}{\sqrt{n}}$ e entrambi gli estremi tendono a $0$, per il teorema del confronto si ha $\dfrac{(-1)^n}{\sqrt{n}}\to 0$, quindi il limite cercato vale $1+0=1$.
 :::

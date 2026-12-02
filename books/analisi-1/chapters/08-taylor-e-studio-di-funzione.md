@@ -37,23 +37,32 @@ L'idea si generalizza a un grado $n$ qualunque: più derivate successive di $f$ 
 
 ### Polinomio di Taylor e formula con resto di Peano
 
-**Definizione 8.1 (Polinomio di Taylor).** Sia $n \in \mathbb{N}$ e sia $f : A \to \mathbb{R}$, con $A \subseteq \mathbb{R}$, derivabile $n$ volte nel punto $x_0 \in A$. Si chiama **polinomio di Taylor di ordine $n$ centrato in $x_0$** il polinomio
+:::definition{id="8.1" title="Polinomio di Taylor"}
+Sia $n \in \mathbb{N}$ e sia $f : A \to \mathbb{R}$, con $A \subseteq \mathbb{R}$, derivabile $n$ volte nel punto $x_0 \in A$. Si chiama **polinomio di Taylor di ordine $n$ centrato in $x_0$** il polinomio
 
 :::formula{id="8.1" label="Polinomio di Taylor di ordine n"}
 $$T_{n,x_0}(x) = \sum_{k=0}^{n} \frac{f^{(k)}(x_0)}{k!}(x-x_0)^k = f(x_0) + f'(x_0)(x-x_0) + \frac{f''(x_0)}{2!}(x-x_0)^2 + \cdots + \frac{f^{(n)}(x_0)}{n!}(x-x_0)^n.$$
 :::
 
 dove i coefficienti sono dati dalle derivate successive di $f$ calcolate in $x_0$.
+:::
 
-**Osservazione 8.1.** Il polinomio $T_{n,x_0}$ è l'unico polinomio di grado al più $n$ tale che $T_{n,x_0}^{(k)}(x_0) = f^{(k)}(x_0)$ per ogni $k = 0, \dots, n$: condivide con $f$ il valore e le prime $n$ derivate nel punto $x_0$, e per questo ne è la migliore approssimazione polinomiale locale di quel grado.
+:::remark{id="8.1"}
+Il polinomio $T_{n,x_0}$ è l'unico polinomio di grado al più $n$ tale che $T_{n,x_0}^{(k)}(x_0) = f^{(k)}(x_0)$ per ogni $k = 0, \dots, n$: condivide con $f$ il valore e le prime $n$ derivate nel punto $x_0$, e per questo ne è la migliore approssimazione polinomiale locale di quel grado.
+:::
 
-**Teorema 8.1 (Formula di Taylor con resto di Peano).** Sia $n \in \mathbb{N}^+$. Sia $f : A \to \mathbb{R}$, con $A \subseteq \mathbb{R}$, derivabile $n$ volte in $x_0 \in A$. Allora
+:::theorem{id="8.1" title="Formula di Taylor con resto di Peano"}
+Sia $n \in \mathbb{N}^+$. Sia $f : A \to \mathbb{R}$, con $A \subseteq \mathbb{R}$, derivabile $n$ volte in $x_0 \in A$. Allora
 
 :::formula{id="8.2" label="Formula di Taylor con resto di Peano"}
 $$f(x) = T_{n,x_0}(x) + o\big((x-x_0)^n\big) \qquad x \to x_0.$$
 :::
 
-**Osservazione 8.2.** Per $n=1$ questa formula si riduce esattamente alla prima formula dell'incremento finito.
+:::
+
+:::remark{id="8.2"}
+Per $n=1$ questa formula si riduce esattamente alla prima formula dell'incremento finito.
+:::
 
 Quando $x_0 = 0$ la formula di Taylor si chiama anche **formula (o sviluppo) di Maclaurin**.
 
@@ -61,17 +70,22 @@ Quando $x_0 = 0$ la formula di Taylor si chiama anche **formula (o sviluppo) di 
 
 Il resto di Peano è utile per il calcolo dei limiti, perché ha solo carattere qualitativo (ci dice che l'errore è trascurabile, non quanto vale). Quando serve una stima quantitativa dell'errore si usa il resto di Lagrange.
 
-**Teorema 8.2 (Formula di Taylor con resto di Lagrange).** Sia $n \in \mathbb{N}^+$. Sia $f : A \to \mathbb{R}$, con $A \subseteq \mathbb{R}$, derivabile $n$ volte su un intervallo $I$, con $f^{(n)}$ continua su $I$; sia $x_0 \in I$ e sia $f$ derivabile $n+1$ volte su $I \setminus \{x_0\}$. Sia $T_{n,x_0}$ il polinomio di Taylor di $f$ centrato in $x_0$ di ordine $n$. Allora, per ogni $x \in I \setminus \{x_0\}$, esiste $c$ compreso tra $x_0$ e $x$ tale che
+:::theorem{id="8.2" title="Formula di Taylor con resto di Lagrange"}
+Sia $n \in \mathbb{N}^+$. Sia $f : A \to \mathbb{R}$, con $A \subseteq \mathbb{R}$, derivabile $n$ volte su un intervallo $I$, con $f^{(n)}$ continua su $I$; sia $x_0 \in I$ e sia $f$ derivabile $n+1$ volte su $I \setminus \{x_0\}$. Sia $T_{n,x_0}$ il polinomio di Taylor di $f$ centrato in $x_0$ di ordine $n$. Allora, per ogni $x \in I \setminus \{x_0\}$, esiste $c$ compreso tra $x_0$ e $x$ tale che
 
 :::formula{id="8.3" label="Formula di Taylor con resto di Lagrange"}
 $$f(x) = T_{n,x_0}(x) + \frac{f^{(n+1)}(c)}{(n+1)!}(x-x_0)^{n+1}.$$
+:::
+
 :::
 
 Per $x = x_0$ la formula è banalmente vera senza bisogno di alcuna ipotesi su $f^{(n+1)}$: entrambi i membri valgono $f(x_0)$, poiché $T_{n,x_0}(x_0) = f(x_0)$ e il termine di resto si annulla.
 
 Il resto di Lagrange generalizza il teorema di Lagrange ([teoremi di Fermat, Rolle e Lagrange](ref:chapter/7#p4)): si noti infatti che per $n=0$ la formula di Taylor con resto di Lagrange coincide esattamente con [(7.12)](ref:formula/7.12).
 
-**Errore tipico 8.1.** Le ipotesi dei due resti sono diverse: il resto di Peano richiede solo l'esistenza di $f^{(n)}(x_0)$ nel punto, mentre il resto di Lagrange richiede, su un intervallo $I$ che contiene $x_0$, che $f$ sia derivabile $n$ volte con $f^{(n)}$ continua e derivabile $n+1$ volte almeno in $I\setminus\{x_0\}$ (Teorema 8.2). Non si può usare il resto di Lagrange se la funzione non è sufficientemente regolare in un intorno di $x_0$, e non si deve confondere il punto $c$ (generico, non noto esplicitamente) con $x_0$.
+:::mistake{id="8.1"}
+Le ipotesi dei due resti sono diverse: il resto di Peano richiede solo l'esistenza di $f^{(n)}(x_0)$ nel punto, mentre il resto di Lagrange richiede, su un intervallo $I$ che contiene $x_0$, che $f$ sia derivabile $n$ volte con $f^{(n)}$ continua e derivabile $n+1$ volte almeno in $I\setminus\{x_0\}$ (Teorema 8.2). Non si può usare il resto di Lagrange se la funzione non è sufficientemente regolare in un intorno di $x_0$, e non si deve confondere il punto $c$ (generico, non noto esplicitamente) con $x_0$.
+:::
 
 ### Sviluppi di Maclaurin delle funzioni elementari
 
@@ -93,13 +107,16 @@ Notiamo che per $\sin x$ e $\cos x$ compaiono solo le potenze dispari e pari di 
 :::image{src="assets/8131eac5-taylor-seno.svg" alt="confronto tra sin(x) e i suoi polinomi di Taylor di grado 1 e 3 vicino a x=0" caption="Fig. 8.1 — Il polinomio di Taylor x meno x al cubo su 6 approssima sin(x) vicino a 0 meglio della sola retta tangente x"}
 :::
 
-**Errore tipico 8.2.** Molti studenti ricordano gli sviluppi solo "a memoria" senza controllare l'ordine del resto: se un esercizio richiede precisione all'ordine $x^4$ e si usa lo sviluppo del coseno troncato a $x^2$, si perde un termine che può essere decisivo nel limite. Conviene sempre determinare in anticipo l'ordine necessario guardando a che potenza i termini principali si cancellano.
+:::mistake{id="8.2"}
+Molti studenti ricordano gli sviluppi solo "a memoria" senza controllare l'ordine del resto: se un esercizio richiede precisione all'ordine $x^4$ e si usa lo sviluppo del coseno troncato a $x^2$, si perde un termine che può essere decisivo nel limite. Conviene sempre determinare in anticipo l'ordine necessario guardando a che potenza i termini principali si cancellano.
+:::
 
 ### Calcolo di limiti e ordini di infinitesimo con Taylor
 
 Lo strumento chiave per usare gli sviluppi nel calcolo dei limiti è il **principio di eliminazione dei termini trascurabili** (già incontrato in [Infiniti e infinitesimi](ref:chapter/6#p3)): se $f = o(g)$ per $x \to x_0$ [(6.9)](ref:formula/6.9), allora nelle somme i termini $o(\cdot)$ possono essere trascurati rispetto al termine dominante, purché si confrontino numeratore e denominatore in modo omogeneo.
 
-**Esempio 8.1.** Calcoliamo
+:::example{id="8.1"}
+Calcoliamo
 
 $$\lim_{x \to 0} \frac{\sin x - x}{x^3}.$$
 
@@ -116,8 +133,10 @@ quindi
 $$\lim_{x \to 0} \frac{\sin x - x}{x^3} = \lim_{x \to 0} \left(-\frac{1}{6} + \frac{o(x^3)}{x^3}\right) = -\frac{1}{6},$$
 
 perché $\dfrac{o(x^3)}{x^3} \to 0$ per definizione di $o$-piccolo. In questo modo abbiamo anche determinato che $\sin x - x$ è un infinitesimo di ordine $3$ rispetto al campione $x$, con parte principale $-\dfrac{x^3}{6}$ (si veda [(6.10)](ref:formula/6.10)).
+:::
 
-**Esempio 8.2.** Riprendiamo il limite
+:::example{id="8.2"}
+Riprendiamo il limite
 
 $$\lim_{x \to +\infty} \frac{e^x + x}{e^{2x} + \log x}.$$
 
@@ -125,9 +144,12 @@ Per $x \to +\infty$ confrontiamo i termini con la gerarchia degli infiniti [(6.1
 
 $$\lim_{x \to +\infty} \frac{e^x + o(e^x)}{e^{2x} + o(e^{2x})} = \lim_{x \to +\infty} \frac{e^x}{e^{2x}} = \lim_{x \to +\infty} \frac{1}{e^x} = 0.$$
 
+:::
+
 Questo esempio mostra che il principio di eliminazione dei termini trascurabili è anche il metodo naturale per trattare limiti all'infinito, non solo sviluppi locali in un punto finito: l'idea di "tenere solo il termine dominante e scartare l'$o$-piccolo" è la stessa.
 
-**Errore tipico 8.3.** Un errore frequente è sommare o moltiplicare sviluppi di ordini diversi senza controllare che il risultato finale sia coerente. Per esempio, consideriamo
+:::mistake{id="8.3"}
+Un errore frequente è sommare o moltiplicare sviluppi di ordini diversi senza controllare che il risultato finale sia coerente. Per esempio, consideriamo
 
 $$\lim_{x\to 0}\frac{e^x(1+x)-1-2x}{x^2}.$$
 
@@ -140,6 +162,7 @@ Sottraendo $1+2x$ e dividendo per $x^2$ si ottiene
 $$\lim_{x\to 0}\frac{e^x(1+x)-1-2x}{x^2}=\frac{3}{2}.$$
 
 Il resto resta $o(x^2)$ perché il fattore $1+x$ è limitato vicino a $0$; si troncano i prodotti oltre il secondo ordine solo dopo aver verificato che sono trascurabili rispetto a $x^2$. Un secondo errore tipico, segnalato come una delle cause più comuni di errore allo scritto, è sbagliare il calcolo di una derivata nell'ottenere i coefficienti del polinomio di Taylor, il che porta a sviluppi scorretti e quindi a conclusioni errate su limiti, massimi, minimi e convessità: conviene sempre ricontrollare le derivate successive prima di sostituire.
+:::
 
 ## p3 | Caratterizzazione dei punti critici
 
@@ -170,7 +193,8 @@ Questo criterio è il più generale perché si applica anche quando $f$ non è d
 
 Quando calcolare il segno di $f'$ vicino a $x_0$ è scomodo (per esempio perché il segno dipende da espressioni complicate), è spesso più comodo usare le derivate successive, appoggiandosi alla formula di Taylor con resto di Peano vista nella sezione precedente.
 
-**Proposizione 8.1 (classificazione dei punti critici).** Sia $n \in \mathbb{N}$, $n \ge 2$, e sia $f$ derivabile $n-1$ volte in un intorno di $x_0$, con $f^{(n)}(x_0)$ esistente. Supponiamo che
+:::theorem{id="8.3" kind="proposition" title="classificazione dei punti critici"}
+Sia $n \in \mathbb{N}$, $n \ge 2$, e sia $f$ derivabile $n-1$ volte in un intorno di $x_0$, con $f^{(n)}(x_0)$ esistente. Supponiamo che
 
 $$
 f'(x_0) = f''(x_0) = \cdots = f^{(n-1)}(x_0) = 0, \qquad f^{(n)}(x_0) \neq 0.
@@ -187,6 +211,8 @@ $$
 &n \text{ dispari}, \; f^{(n)}(x_0) < 0 &&\implies x_0 \text{ flesso discendente a tangente orizzontale}.
 \end{aligned}
 $$
+:::
+
 :::
 
 La formula di Taylor con resto di Peano centrata in $x_0$ dà
@@ -221,11 +247,14 @@ Il caso più familiare è $n = 2$: se $f'(x_0) = 0$ e $f''(x_0) \neq 0$, il segn
 
 La derivata seconda controlla non solo la classificazione dei punti stazionari, ma anche la forma globale del grafico.
 
-**Definizione 8.2.** Sia $f: A \to \mathbb{R}$ derivabile in un punto interno $x_0$ di $A$, e sia $E_{f,x_0}(x) = f(x_0) + f'(x_0)(x-x_0)$ l'equazione della retta tangente al grafico in $x_0$. Diciamo che $f$ è **convessa** in $x_0$ se e solo se esiste un intorno di $x_0$ in cui $f(x) \ge E_{f,x_0}(x)$, e che $f$ è **concava** in $x_0$ se e solo se $f(x) \le E_{f,x_0}(x)$ in tale intorno (per la convessità/concavità stretta si richiede la disuguaglianza stretta per ogni $x \neq x_0$ dell'intorno, dato che in $x_0$ vale sempre l'uguaglianza $f(x_0) = E_{f,x_0}(x_0)$). Diciamo che $x_0$ è un **punto di flesso** di $f$ se esiste un intorno di $x_0$ in cui $f$ cambia convessità, cioè è convessa da un lato e concava dall'altro.
+:::definition{id="8.2"}
+Sia $f: A \to \mathbb{R}$ derivabile in un punto interno $x_0$ di $A$, e sia $E_{f,x_0}(x) = f(x_0) + f'(x_0)(x-x_0)$ l'equazione della retta tangente al grafico in $x_0$. Diciamo che $f$ è **convessa** in $x_0$ se e solo se esiste un intorno di $x_0$ in cui $f(x) \ge E_{f,x_0}(x)$, e che $f$ è **concava** in $x_0$ se e solo se $f(x) \le E_{f,x_0}(x)$ in tale intorno (per la convessità/concavità stretta si richiede la disuguaglianza stretta per ogni $x \neq x_0$ dell'intorno, dato che in $x_0$ vale sempre l'uguaglianza $f(x_0) = E_{f,x_0}(x_0)$). Diciamo che $x_0$ è un **punto di flesso** di $f$ se esiste un intorno di $x_0$ in cui $f$ cambia convessità, cioè è convessa da un lato e concava dall'altro.
+:::
 
 In termini di derivate, per $f$ derivabile su un intervallo $I$ si ha che $f$ è convessa su $I$ se e solo se $f'$ è crescente su $I$, e se $f'$ è strettamente crescente su $I$ allora $f$ è strettamente convessa su $I$. Se inoltre $f$ è derivabile due volte su $I$, questo criterio si traduce nel segno della derivata seconda.
 
-**Corollario 8.1.** Sia $f$ derivabile due volte su un intervallo $I$. Allora:
+:::theorem{id="8.4" kind="corollary"}
+Sia $f$ derivabile due volte su un intervallo $I$. Allora:
 
 :::formula{id="8.6" label="Convessità e segno della derivata seconda"}
 $$
@@ -234,6 +263,8 @@ $$
 &f \text{ concava su } I \iff f''(x) \le 0 \;\; \forall x \in I, &&f''(x) < 0 \;\; \forall x \in I \implies f \text{ strettamente concava}.
 \end{aligned}
 $$
+:::
+
 :::
 
 Per la caratterizzazione puntuale di convessità/concavità in un singolo punto $x_0$ in cui $f$ è derivabile due volte: se $f''(x_0) > 0$ allora $f$ è convessa in $x_0$, se $f''(x_0) < 0$ allora $f$ è concava in $x_0$. Se invece $f''(x_0) = 0$ il test non decide da solo: può esserci un punto di flesso, ma anche un punto in cui la convessità non cambia (come accade in un minimo di ordine $4$, dove $f''$ si annulla ma non c'è cambio di concavità).
@@ -288,17 +319,22 @@ Negli esercizi d'esame compare spesso una variante: la funzione dipende da un pa
 
 ### Asintoti
 
-**Definizione 8.3 (asintoto verticale).** Sia $x_0\in\mathbb{R}$ un punto di accumulazione di $\operatorname{dom} f$, appartenente o no al dominio. La retta $x=x_0$ è un **asintoto verticale** per $f$ se almeno un limite unilaterale, calcolato lungo il dominio, è infinito:
+:::definition{id="8.3" title="asintoto verticale"}
+Sia $x_0\in\mathbb{R}$ un punto di accumulazione di $\operatorname{dom} f$, appartenente o no al dominio. La retta $x=x_0$ è un **asintoto verticale** per $f$ se almeno un limite unilaterale, calcolato lungo il dominio, è infinito:
 
 $$\lim_{x\to x_0^+}f(x)=\pm\infty\qquad\text{oppure}\qquad\lim_{x\to x_0^-}f(x)=\pm\infty.$$
 
+:::
+
 Per cercare gli asintoti verticali si esaminano le ascisse reali di accumulazione del dominio, comprese quelle in cui la funzione è definita. Gli asintoti per $x\to+\infty$ e $x\to-\infty$ si studiano separatamente.
 
-**Definizione 8.4 (asintoto orizzontale).** Se $\operatorname{dom} f$ è illimitato superiormente o inferiormente e il corrispondente limite è finito,
+:::definition{id="8.4" title="asintoto orizzontale"}
+Se $\operatorname{dom} f$ è illimitato superiormente o inferiormente e il corrispondente limite è finito,
 
 $$\lim_{x\to+\infty}f(x)=L\in\mathbb{R}\qquad\left(\text{oppure }\lim_{x\to-\infty}f(x)=L\in\mathbb{R}\right),$$
 
 la retta $y=L$ è un **asintoto orizzontale** nel verso considerato.
+:::
 
 Quando il limite a $+\infty$ (o a $-\infty$) è infinito, non c'è asintoto orizzontale, ma può esistere un asintoto obliquo.
 
@@ -308,9 +344,13 @@ $$f(x) = mx + q + o(1), \qquad x \to +\infty, \qquad \text{dove} \qquad m = \lim
 
 La retta $y = mx + q$ è l'**asintoto obliquo** di $f$ per $x \to +\infty$. Se $m = 0$ si ricade nel caso dell'asintoto orizzontale (quindi i due casi sono mutuamente esclusivi); se uno dei due limiti che definiscono $m$ o $q$ non esiste o è infinito, l'asintoto obliquo non esiste. Lo stesso procedimento si ripete, indipendentemente, per $x \to -\infty$: i coefficienti $m$ e $q$ possono essere diversi nei due versi.
 
-**Osservazione 8.3.** Il calcolo di $m$ e $q$ si riconduce spesso a uno sviluppo di Taylor nella variabile $t = 1/x$ attorno a $t = 0$: se $f(x) = mx + q + \frac{c}{x} + o\!\left(\frac{1}{x}\right)$ per $x \to \infty$, i coefficienti $m, q$ sono immediati dal confronto con lo sviluppo. Questa tecnica, basata sugli sviluppi di Maclaurin visti nella sezione sul [Polinomio e formula di Taylor](ref:chapter/8#p2), è particolarmente efficiente per funzioni contenenti radici, esponenziali o logaritmi all'infinito.
+:::remark{id="8.3"}
+Il calcolo di $m$ e $q$ si riconduce spesso a uno sviluppo di Taylor nella variabile $t = 1/x$ attorno a $t = 0$: se $f(x) = mx + q + \frac{c}{x} + o\!\left(\frac{1}{x}\right)$ per $x \to \infty$, i coefficienti $m, q$ sono immediati dal confronto con lo sviluppo. Questa tecnica, basata sugli sviluppi di Maclaurin visti nella sezione sul [Polinomio e formula di Taylor](ref:chapter/8#p2), è particolarmente efficiente per funzioni contenenti radici, esponenziali o logaritmi all'infinito.
+:::
 
-**Errore tipico 8.4.** Un errore frequente è calcolare $q$ come $\lim_{x\to+\infty} f(x) - mx$ usando per $m$ un valore approssimato o arrotondato: $m$ deve essere il valore esatto del limite, altrimenti il limite che definisce $q$ risulta artificiosamente infinito o nullo. Un secondo errore è dimenticare di controllare $x \to -\infty$ separatamente quando il dominio è illimitato in entrambe le direzioni: gli asintoti a $+\infty$ e a $-\infty$ possono coincidere, essere diversi, oppure esistere solo da un lato.
+:::mistake{id="8.4"}
+Un errore frequente è calcolare $q$ come $\lim_{x\to+\infty} f(x) - mx$ usando per $m$ un valore approssimato o arrotondato: $m$ deve essere il valore esatto del limite, altrimenti il limite che definisce $q$ risulta artificiosamente infinito o nullo. Un secondo errore è dimenticare di controllare $x \to -\infty$ separatamente quando il dominio è illimitato in entrambe le direzioni: gli asintoti a $+\infty$ e a $-\infty$ possono coincidere, essere diversi, oppure esistere solo da un lato.
+:::
 
 ### Dal segno delle derivate al grafico
 
@@ -326,7 +366,8 @@ Lo studio del segno di $f''$ fornisce in modo analogo la convessità: $f''(x) \g
 
 A questo punto si costruisce una tabella dei segni di $f'$ e $f''$ sull'intero dominio (con i punti critici, i punti di non derivabilità e i punti di discontinuità come separatori), da cui si leggono simultaneamente monotonia e convessità, e quindi la forma qualitativa del grafico in ciascun sottointervallo: crescente e convesso, crescente e concavo, decrescente e convesso, decrescente e concavo. Il grafico finale si ottiene disegnando gli asintoti come rette di riferimento, posizionando i punti critici e di flesso con il loro valore, e raccordando i vari tratti rispettando la forma indicata dalla tabella.
 
-**Esempio 8.3.** Si studi la funzione
+:::example{id="8.3"}
+Si studi la funzione
 
 $$f(x)=\frac{x^3}{x^2-1}.$$
 
@@ -357,11 +398,13 @@ $$f''(x)=\frac{2x(x^2+3)}{(x^2-1)^3}.$$
 La derivata seconda è negativa su $\rbrack -\infty,-1\lbrack $ e $\rbrack 0,1\lbrack $, positiva su $\rbrack -1,0\lbrack $ e $\rbrack 1,+\infty\lbrack $. La funzione è quindi concava nei primi due intervalli e convessa negli altri due. In $x=0$ la convessità cambia e $f'(0)=0$: l'origine è un flesso a tangente orizzontale. I punti $x=\pm1$ non sono flessi perché non appartengono al dominio.
 
 Mettendo insieme asintoti, monotonia e convessità si ottiene il grafico qualitativo seguente.
+:::
 
 :::image{src="assets/ab4a5b0e-grafico-x3-su-x2-meno-1-rb705d6.svg" alt="Grafico di x al cubo diviso x al quadrato meno uno, con asintoti verticali in x=1 e x=-1 e asintoto obliquo y=x" caption="Fig. 8.4 — Studio completo di f(x) = x³/(x²-1): asintoti verticali in x=±1, asintoto obliquo y=x, minimo relativo in x=√3, massimo relativo in x=−√3, flesso nell'origine"}
 :::
 
-**Esempio 8.4 (con parametro).** Per $k>0$ fissato, si studi la funzione
+:::example{id="8.4" title="con parametro"}
+Per $k>0$ fissato, si studi la funzione
 
 $$f_k(x)=\frac{x^3}{x^2-k}.$$
 
@@ -383,88 +426,113 @@ La tabella dei segni, suddivisa anche in corrispondenza degli asintoti, dà i se
 In $x=-\sqrt{3k}$ si trova un massimo relativo di valore $-3\sqrt{3k}/2$; in $x=\sqrt{3k}$ un minimo relativo di valore $3\sqrt{3k}/2$. L'origine è un flesso a tangente orizzontale. Il grafico qualitativo ha tre rami: quello a sinistra di $-\sqrt{k}$ sale dall'asintoto $y=x$ fino al massimo e poi scende verso $-\infty$; quello centrale scende da $+\infty$ a $-\infty$ passando per l'origine; quello a destra di $\sqrt{k}$ scende da $+\infty$ fino al minimo e poi risale verso l'asintoto $y=x$. I rami esterni sono simmetrici rispetto all'origine.
 
 Se si richiede che il minimo relativo valga $3$, si impone $3\sqrt{3k}/2=3$. Ne segue $\sqrt{3k}=2$, dunque $k=4/3$.
+:::
 
-**Errore tipico 8.5.** Nello studio di funzioni con parametro, un errore comune è sostituire subito un valore numerico al parametro (per "semplificare"), perdendo così la possibilità di rispondere alla domanda che chiede proprio di determinarlo; un secondo errore è dimenticare che il segno di espressioni contenenti il parametro (per esempio $x^2 - 3k$) dipende dal segno di $k$ stesso, per cui la discussione dei casi $k > 0$, $k = 0$, $k < 0$ va fatta esplicitamente quando il testo non specifica il segno di $k$. Infine, come ricordato più volte nel capitolo sul calcolo differenziale, la causa più frequente di errore nello studio di funzione resta un calcolo sbagliato della derivata prima o seconda: conviene sempre ricontrollare le derivate prima di dedurne monotonia e convessità.
+:::mistake{id="8.5"}
+Nello studio di funzioni con parametro, un errore comune è sostituire subito un valore numerico al parametro (per "semplificare"), perdendo così la possibilità di rispondere alla domanda che chiede proprio di determinarlo; un secondo errore è dimenticare che il segno di espressioni contenenti il parametro (per esempio $x^2 - 3k$) dipende dal segno di $k$ stesso, per cui la discussione dei casi $k > 0$, $k = 0$, $k < 0$ va fatta esplicitamente quando il testo non specifica il segno di $k$. Infine, come ricordato più volte nel capitolo sul calcolo differenziale, la causa più frequente di errore nello studio di funzione resta un calcolo sbagliato della derivata prima o seconda: conviene sempre ricontrollare le derivate prima di dedurne monotonia e convessità.
+:::
 
 ## p5 | Come viene chiesto all'esame
 
-Questo capitolo è comparso in 74 delle 83 sessioni d'esame passate. Il tipo di esercizio che ricorre di gran lunga più spesso è lo **studio di funzione** completo, quasi sempre l'Esercizio 1 della prova scritta, da 8 o 9 punti su 15. Al suo fianco compaiono domande più brevi di teoria applicata: estremi e punti stazionari, teoremi di Rolle e Lagrange, polinomio di Taylor.
+Questo capitolo è chiesto quasi sempre all'esame. Il tipo di esercizio più frequente è lo studio di funzione, che occupa di norma il primo esercizio dello scritto e vale 9 punti (nelle prove meno recenti 8). La formula di Taylor e i criteri sui punti critici compaiono anche nel secondo esercizio, più breve e più teorico, che vale circa 6 punti. Lì si trovano definizioni da enunciare, affermazioni da dire vere o false e piccoli problemi di estremi. Anche i quiz a risposta multipla del test al calcolatore toccano questi argomenti, soprattutto con domande su monotonia, flessi e sviluppi.
 
-### Studio di funzione con valore assoluto, radici o parametro
+### Studio di funzione completo
 
-Lo schema è quasi sempre lo stesso, con sottopunti ordinati: (a) dominio, simmetrie, limiti e asintoti; (b) continuità e derivabilità, con classificazione dei punti di non derivabilità e calcolo di $f'$; (c) intervalli di monotonia ed estremi, precisando se relativi o assoluti; (d) grafico qualitativo; talvolta (e) un'ulteriore domanda, per esempio il numero di soluzioni di $f(x)=k$ o l'immagine di $f$.
+**Cosa chiede l'esame.** Viene data una funzione, spesso con valore assoluto, radici, logaritmi, esponenziali o arcotangente. Si chiedono nell'ordine: dominio, simmetrie, limiti agli estremi e asintoti; continuità e derivabilità con classificazione dei punti problematici e calcolo della derivata; intervalli di monotonia ed estremi relativi e assoluti; convessità e flessi (a volte); grafico qualitativo. In coda può esserci un punto di raccordo con altri capitoli: immagine della funzione, numero di soluzioni di un'equazione, un integrale improprio o una funzione integrale che la contiene.
 
-Esempi, con funzioni molto diverse ma metodo identico:
-- Esame del 31 gennaio 2024 - turno 1, esercizio 1: $f(x)=x^3/\sqrt{|x^4-1|}$. Il valore assoluto obbliga a spezzare il calcolo di $f'$ nei due casi, e i punti $x=\pm1$ sono esclusi dal dominio con asintoti verticali.
-- Esame dell'11 febbraio 2020 - IIo turno, esercizio 1: $f(x)=\sqrt{|4x^2-1|}$. I punti $x=\pm1/2$, dove l'argomento si annulla, sono cuspidi: le derivate laterali divergono con segni opposti. Per distinguere una cuspide da un punto angoloso si confrontano i due limiti laterali di $f'$.
-- Esame del 30 gennaio 2019 - IIo turno, esercizio 1: funzione con un parametro $k$ in $x=0$. Si fissa $k$ imponendo la continuità e poi si prosegue con quel valore.
+**Metodo.**
 
-Metodo, passo per passo (si veda [Studio di funzione completo](ref:chapter/8#p4)):
+1. Determinare il dominio imponendo le condizioni di esistenza di ogni funzione elementare coinvolta, e cercare simmetrie: [dominio](ref:chapter/3#p2), [simmetrie e periodicità](ref:chapter/3#p4). Se la funzione è pari o dispari, si studia solo per $x \ge 0$.
+2. Calcolare i limiti agli estremi del dominio e ai punti di esclusione, usando [l'algebra dei limiti](ref:chapter/4#p6), i [limiti notevoli](ref:chapter/6#p2) e il confronto tra [infiniti e infinitesimi](ref:chapter/6#p3). Ricavare asintoti verticali, orizzontali e obliqui come in [studio di funzione completo](ref:chapter/8#p4).
+3. Studiare continuità e derivabilità: [funzioni continue](ref:chapter/5#p2), [punti di discontinuità](ref:chapter/5#p3). Con un valore assoluto si spezza la funzione nei rami in cui l'argomento ha segno fisso. Poi si calcola la derivata in ogni ramo e si studiano separatamente i punti di raccordo con i limiti della derivata e le derivate unilatere ([punti di non derivabilità](ref:chapter/7#p3)).
+4. Studiare il segno di $f'$ e classificare i punti critici, compresi quelli in cui $f'$ non esiste, con il criterio del segno della derivata prima o con le derivate successive: [caratterizzazione dei punti critici](ref:chapter/8#p3). Distinguere massimi e minimi relativi da assoluti confrontando con i limiti agli estremi ([funzioni limitate e monotone](ref:chapter/3#p5)).
+5. Se richiesto, studiare il segno di $f''$ per convessità e flessi, poi disegnare il grafico mettendo insieme asintoti, punti critici, eventuali cuspidi o punti angolosi e le tangenti verticali ([studio di funzione](ref:chapter/8#p4)).
+6. Per i punti finali di raccordo, usare la tabella di variazione già costruita: l'immagine si legge dai massimi, dai minimi e dai limiti, mentre per il numero di zeri servono monotonia e [teorema degli zeri](ref:chapter/5#p4).
 
-1. Scrivi le condizioni di esistenza di ogni pezzo (radici, logaritmi, denominatori, argomenti di arcotangente) e ricava il dominio. Cerca le simmetrie ([Simmetrie, periodicità e funzioni particolari](ref:chapter/3#p4)): una parità dimezza il lavoro.
-2. Calcola i limiti agli estremi del dominio e nei punti esclusi. Per l'asintoto obliquo usa {{formula:8.7}}, separatamente per $+\infty$ e $-\infty$ ([Limiti notevoli](ref:chapter/6#p2)).
-3. Riscrivi $f$ senza valore assoluto, spezzando sui casi, e calcola $f'$ in ciascun caso. Nei punti di raccordo e nei punti dove la derivata non esiste calcola i limiti di $f'$ e le derivate unilatere ([Punti di non derivabilità](ref:chapter/7#p3)).
-4. Studia il segno di $f'$ con [(7.13)](ref:formula/7.13) e classifica i punti critici con {{formula:8.4}} ([Caratterizzazione dei punti critici](ref:chapter/8#p3)). Distingui massimi e minimi relativi da quelli assoluti confrontando i valori con i limiti agli estremi.
-5. Se richiesto, studia $f''$ per convessità e flessi con {{formula:8.6}}; poi disegna il grafico coerente con tutti i dati.
+**Errori tipici.**
 
-Errori tipici:
-- Dimenticare di escludere dal dominio un punto che annulla il denominatore, o di controllare che un punto di non derivabilità appartenga davvero al dominio.
-- Dichiarare «punto angoloso» o «cuspide» senza calcolare i limiti di $f'$ o del rapporto incrementale: serve la distinzione di [(7.5)](ref:formula/7.5) e [(7.6)](ref:formula/7.6).
-- Considerare massimo assoluto un massimo relativo senza confrontarlo con il comportamento della funzione agli estremi del dominio.
-- Derivare ignorando il valore assoluto: $f'$ va scritta caso per caso.
+- Scrivere il dominio senza intersecare tutte le condizioni, per esempio dimenticare che l'argomento del logaritmo deve essere positivo dopo la composizione con il valore assoluto.
+- Calcolare la derivata di $|g(x)|$ senza distinguere i rami, o dichiarare la funzione derivabile nei punti in cui $g$ si annulla.
+- Concludere che un punto è angoloso o cuspidale senza calcolare i limiti della derivata (o le derivate unilatere) da destra e da sinistra.
+- Dichiarare massimo assoluto un massimo relativo senza confrontarlo con i limiti agli estremi del dominio.
+- Dimenticare di cercare l'asintoto obliquo quando la funzione cresce linearmente, oppure cercarlo solo a $+\infty$ e non a $-\infty$.
+- Studiare il segno di $f'$ sull'intero dominio come se fosse connesso, ignorando i punti esclusi.
 
-### Funzioni definite a tratti e prolungamento per continuità
+**Esempi.**
 
-Una variante frequente assegna $f$ con due espressioni, oppure chiede di prolungare per continuità una funzione non definita in un punto.
+- Esame del 13 giugno 2025 - turno U - versione 1, esercizio 1: la funzione è $x\sqrt[3]{(\log|x|)^2}$. Si usano la simmetria dispari per ridurre lo studio, i limiti agli estremi e in $0$, e la derivata per classificare il punto di non derivabilità in cui il logaritmo si annulla.
+- Esame del 31 gennaio 2024 - turno 1, esercizio 1: $f(x)=x^3/\sqrt{|x^4-1|}$. Dominio con esclusione degli zeri del radicando, simmetria, asintoti verticali nei punti esclusi, derivata e tabella di monotonia; l'esercizio prosegue con un integrale improprio che coinvolge la funzione.
+- Esame del 9 febbraio 2021, esercizio 1: $f(x)=\frac{x+2}{x+3}+\ln|x+1|$. Il metodo è lo stesso, con due punti esclusi dal dominio e la discussione di massimi e minimi relativi o assoluti a partire dai limiti.
+- Esame del 7 febbraio 2025 - turno 1 - versione 3, esercizio 1: per la funzione con $\arctan\frac{1}{x|x|}$ e $\log(1+x^4)$, il punto $0$ è escluso dal dominio e non è un punto di discontinuità. Il limite destro è $\frac{\pi}{2}$ e il limite sinistro è $-\frac{\pi}{2}$, quindi non esiste un prolungamento continuo in $0$. Si classificano i punti di non derivabilità nel dominio e si usa de l'Hôpital dove serve.
 
-Esempi:
-- Esame del 21 giugno 2024 - turno U - versione 1, esercizio 1: $f(x)=x\,e^{-1/x}$ per $x>0$ e $f(x)=0$ per $x\le 0$. Il nodo è il punto $x=0$, dove si calcolano limite destro e derivata destra.
-- Esame del 18 settembre 2018, esercizio 1: $f(x)=\frac{1}{(x-1)^2}e^{-1/(x-1)^2}$. Il limite in $x=1$ vale $0$, dunque esiste un prolungamento continuo da studiare poi come funzione su $\mathbb{R}$.
+### Continuità, prolungamento e parametro
 
-Metodo:
+**Cosa chiede l'esame.** Alcuni esercizi riguardano funzioni definite a tratti, oppure con un punto escluso che si vuole sistemare. Si chiede di determinare un parametro $k$ perché la funzione sia continua, o di mostrare che esiste un prolungamento continuo e di studiarne la derivabilità nel punto aggiunto.
 
-1. Per ciascun tratto studia la funzione nel suo intervallo aperto, come nel tipo precedente.
-2. Nel punto di raccordo calcola limite sinistro, limite destro e valore, e confrontali ([Punti di discontinuità](ref:chapter/5#p3)).
-3. Se la funzione è continua, calcola $f'_-(x_0)$ e $f'_+(x_0)$ come limiti del rapporto incrementale oppure, con cautela, come limiti di $f'$ ([Derivata e retta tangente](ref:chapter/7#p2)). Se il limite di $f'$ esiste, per il teorema tappabuchi [(7.8)](ref:formula/7.8) coincide con la derivata unilatera (se $f$ è continua).
-4. Per le forme indeterminate con esponenziali e logaritmi scegli una variabile che tenda all'infinito nel caso concreto e usa la formula [(6.11)](ref:formula/6.11) ([Infiniti e infinitesimi](ref:chapter/6#p3)): per l'esempio in $x=0$ poni $t=1/x$, mentre per quello in $x=1$ poni $t=1/(x-1)^2$.
+**Metodo.**
 
-Errori tipici: dedurre la derivabilità dalla sola continuità; calcolare $f'$ solo dove la formula è «comoda» e non nel punto di raccordo; confondere il limite di $f'$ con la derivata nel punto senza verificare la continuità di $f$.
+1. Calcolare il limite nel punto problematico con i [limiti notevoli](ref:chapter/6#p2) e il [principio di sostituzione](ref:chapter/6#p4); il valore del limite fissa il valore da assegnare alla funzione o al parametro.
+2. Definire il prolungamento e studiarne la derivabilità nel punto aggiunto con il rapporto incrementale o con il [teorema tappabuchi](ref:chapter/7#p3) applicato alla derivata: [derivata e retta tangente](ref:chapter/7#p2).
+3. Fissare il parametro come indicato e proseguire con monotonia, estremi e grafico come nello studio completo: [studio di funzione](ref:chapter/8#p4).
 
-### Estremi, punti stazionari e teoremi di Fermat, Rolle, Lagrange
+**Errori tipici.**
 
-Domande brevi, spesso nell'Esercizio 2, con parte di teoria («enunciare», «dare la definizione») seguita da una verifica concreta.
+- Imporre la continuità cercando di eguagliare i valori invece di calcolare il limite.
+- Dire che la funzione prolungata è derivabile perché lo è fuori dal punto, senza studiare il punto stesso.
+- Per $e^{-1/x}$ il limite in $0$ dipende dal lato: vale $0$ da destra e $+\infty$ da sinistra. Invece $e^{-1/(x-1)^2}$ tende a $0$ da entrambi i lati in $1$.
 
-Esempi:
-- Esame del 16 febbraio 2024, esercizio 2: enunciare il teorema di Rolle, cercare i punti stazionari di $g(x)=\sqrt{\cosh x-1}$ su $\lbrack -2,2\rbrack $ e verificare le ipotesi. La derivata non esiste in $x=0$, punto di minimo non stazionario: le ipotesi non sono soddisfatte in tutto l'intervallo.
-- Esame del 25 gennaio 2023 - turno 2, esercizio 2: dire se una $f\in C^2(\mathbb{R})$ con $f(0)=5$, $f(2)=9$, $f'(0)=1$, $f''<0$ per $x\ge0$ può esistere. Si usa il teorema di Lagrange: $f''<0$ rende $f'$ strettamente decrescente, quindi $f'<1$ su $\rbrack 0,2\rbrack $ e l'incremento $f(2)-f(0)$ sarebbe minore di $2$, non $4$.
-- Esame del 13 settembre 2024 - turno U - versione 2, esercizio 2: massimi e minimi di $|x^2+2x|$ su un intervallo chiuso senza usare la derivata prima, ragionando sul grafico di una parabola ribaltata, poi un'affermazione su una funzione $C^\infty$ da discutere con Taylor.
+**Esempi.**
 
-Metodo ([Teoremi di Fermat, Rolle e Lagrange](ref:chapter/7#p4)):
+- Esame del 30 gennaio 2019 - IIo turno, esercizio 1: la funzione vale $2+e(x\ln|x|-x)$ per $x\ne 0$ e $k$ in $0$. Si calcola il limite in $0$, si fissa $k$ e poi si studiano derivata, monotonia ed estremi.
+- Esame del 18 settembre 2018, esercizio 1: $f(x)=\frac{1}{(x-1)^2}e^{-1/(x-1)^2}$. Si mostra che esiste un prolungamento continuo su $\mathbb{R}$, se ne calcola la derivata e si studiano monotonia ed estremi.
+- Esame del 21 giugno 2024 - turno U - versione 1, esercizio 1: funzione definita a tratti con $e^{-1/x}x$ per $x>0$ e $0$ altrove. Si studiano continuità e derivabilità nel punto di raccordo, in cui entrambi i rami hanno un comportamento delicato.
 
-1. Enuncia il teorema con tutte le ipotesi: continuità su $\lbrack a,b\rbrack $, derivabilità su $\rbrack a,b\lbrack $, e per Rolle $f(a)=f(b)$ ([(7.11)](ref:formula/7.11), [(7.12)](ref:formula/7.12)).
-2. Verifica le ipotesi sul caso concreto, punto per punto, prima di concludere.
-3. Per una domanda del tipo «è possibile che…» traduci i dati in pendenze: il teorema di Lagrange confronta la pendenza media con i valori di $f'$, e il segno di $f''$ dà la monotonia di $f'$.
-4. Per estremi su un intervallo chiuso usa il teorema di Weierstrass [(5.6)](ref:formula/5.6) e confronta valori in estremi, punti stazionari e punti di non derivabilità.
+### Estremi, Rolle e Lagrange in domande più brevi
 
-Errori tipici: dire che un punto di estremo è stazionario senza controllare che $f$ sia derivabile ([(7.10)](ref:formula/7.10) lo richiede); concludere che Rolle non vale perché non ci sono punti stazionari, quando semplicemente non è soddisfatta un'ipotesi; dimenticare i punti di bordo.
+**Cosa chiede l'esame.** Nel secondo esercizio si trovano definizioni da dare (massimo assoluto e relativo, funzione crescente, derivabilità in un punto) e enunciati da riportare (Rolle, Lagrange). Seguono piccoli problemi: trovare i massimi e minimi di un valore assoluto su un intervallo senza derivata prima, decidere se un punto è di estremo locale, dire se esiste una funzione con certe condizioni su $f$, $f'$, $f''$.
 
-### Formula di Taylor, limiti e ordini di infinitesimo
+**Metodo.**
 
-Il tema compare meno spesso, ma con regolarità, sia come teoria sia come calcolo.
+1. Scrivere la definizione o l'enunciato con tutte le ipotesi, ricordando che l'esame premia la precisione: [teoremi di Fermat, Rolle e Lagrange](ref:chapter/7#p4).
+2. Per un massimo o un minimo «senza derivata prima», ragionare sul grafico: un valore assoluto di un polinomio si disegna ribaltando le parti negative, e i punti di estremo si leggono dal grafico e dagli estremi dell'intervallo ([funzioni limitate e monotone](ref:chapter/3#p5), [valore assoluto](ref:chapter/1#p4)).
+3. Per un punto stazionario o un estremo locale in un punto dove la funzione ha un fattore con modulo, studiare il segno di $f$ vicino al punto o usare il [criterio della prima derivata non nulla](ref:chapter/8#p3).
+4. Per i problemi del tipo «è possibile che...», applicare Lagrange all'intervallo dato e confrontare il valore ottenuto con le informazioni su $f'$ e sul segno di $f''$ (monotonia di $f'$).
 
-Esempi:
-- Esame del 12 febbraio 2019 - IIo turno, esercizio 2: scrivere la formula di Taylor con resto di Peano con le relative ipotesi; dato $Q_2(x)=1-x+2x^2$ per $f$, ricavare il polinomio di Maclaurin di secondo grado di $g(x)=x+\log f(x)$ sostituendo lo sviluppo di $f$ in quello del logaritmo.
-- Esame del 7 febbraio 2025 - turno 1 - versione 1, esercizio 1: uno studio di funzione in cui compare $\frac14\log(1+x^4)$ e un'arcotangente, dove lo sviluppo di Maclaurin serve per determinare il comportamento vicino a $0$.
+**Errori tipici.**
 
-Metodo ([Polinomio e formula di Taylor](ref:chapter/8#p2)):
+- Enunciare Rolle senza richiedere la continuità sull'intervallo chiuso e la derivabilità nell'aperto, oppure senza la condizione $f(a)=f(b)$.
+- Cercare i punti di estremo di $|g|$ solo tra gli zeri di $g'$, dimenticando gli zeri di $g$.
+- Concludere che non ci sono punti di estremo relativo perché la derivata non si annulla, senza controllare i punti in cui $f'$ non esiste.
+- Usare Fermat al contrario, ossia dedurre un estremo dall'annullarsi della derivata.
 
-1. Scrivi la formula {{formula:8.2}} e ricorda l'ipotesi: $f$ derivabile $n$ volte in $x_0$.
-2. Riconosci le funzioni elementari e scrivi gli sviluppi noti, fermandoti all'ordine necessario.
-3. Per le composte sostituisci lo sviluppo interno in quello esterno, tenendo solo i termini fino all'ordine richiesto e raccogliendo i resti in un unico $o(\cdot)$.
-4. Per concludere (limite, ordine, tipo di punto critico) leggi il primo termine non nullo dello sviluppo con {{formula:8.5}}.
+**Esempi.**
 
-Errori tipici: fermarsi a un ordine troppo basso, ottenendo un'indeterminazione che compare di nuovo; sommare resti di ordini diversi senza tenere il più grande; confondere il polinomio di Maclaurin di $f$ con quello di $g$ quando si compone.
+- Esame del 13 settembre 2024 - turno U - versione 1, esercizio 2: definizioni di minimo assoluto e relativo, poi estremi di $|x^2-2x|$ su $\lbrack -1,5\rbrack $ ragionando sul grafico, senza derivare.
+- Esame del 16 febbraio 2024, esercizio 2: si enuncia Rolle, si cercano i punti stazionari di $\sqrt{\cosh x-1}$ su $\lbrack -2,2\rbrack $ e si verifica se valgono le ipotesi, osservando cosa accade in $x=0$.
+- Esame del 25 gennaio 2023 - turno 2, esercizio 2: definizione di funzione crescente, enunciato di Lagrange e verifica che le condizioni date su $f(0)$, $f(2)$, $f'(0)$ e $f''<0$ sono compatibili o no.
+- Esame del 7 febbraio 2025 - turno 1 - versione 1, esercizio 2: derivabilità in $\pi$ di $(e^x\tan x)|x-\pi|$ e natura del punto come estremo locale.
 
-### Come usare questa sezione
+### Taylor e Maclaurin
 
-Nelle sessioni più recenti lo studio di funzione si presenta in quattro versioni quasi identiche, che cambiano segni e costanti (per esempio $x\sqrt[3]{\log^2|x|}$ nel giugno 2025): conviene quindi allenarsi sul metodo, non sulla singola funzione. Il formulario è disponibile, ma non sostituisce i passi del metodo.
+**Cosa chiede l'esame.** Più raramente la formula di Taylor viene chiesta come teoria o come calcolo: si deve scrivere la formula con il resto di Peano precisando le ipotesi, oppure ricavare il polinomio di Maclaurin di una funzione composta a partire da quello di una funzione data, o dedurre il comportamento locale di una funzione dal suo sviluppo.
+
+**Metodo.**
+
+1. Scrivere la formula di Taylor con resto di Peano e le ipotesi di derivabilità richieste: [polinomio e formula di Taylor](ref:chapter/8#p2).
+2. Sostituire gli sviluppi noti nelle composizioni e nelle somme, fermandosi all'ordine richiesto e scartando i termini di ordine superiore con il principio di eliminazione.
+3. Leggere dal polinomio i valori $f(0)$, $f'(0)$, $f''(0)$ e usarli per segno, monotonia o convessità locale: [punti critici](ref:chapter/8#p3).
+
+**Errori tipici.**
+
+- Dimenticare che il polinomio di Maclaurin di $\log f(x)$ si ottiene sostituendo $f(x)-1$ nello sviluppo del logaritmo quando $f(0)=1$. Se $f(0)=a>0$, si usa $\log f(x)=\log a+\log\left(1+\frac{f(x)-a}{a}\right)$.
+- Fermarsi all'ordine sbagliato dopo una moltiplicazione o una composizione, perdendo termini che contribuiscono.
+- Confondere coefficienti del polinomio di Taylor con le derivate: il coefficiente di grado $n$ è $f^{(n)}(0)/n!$.
+
+**Esempi.**
+
+- Esame del 12 febbraio 2019 - IIo turno, esercizio 2: formula di Taylor con resto di Peano e sue ipotesi, polinomio di Maclaurin di secondo grado di $x+\log f(x)$ a partire da quello di $f$, e conseguenze sul comportamento di $g$ vicino a $0$.
+- Esame del 13 settembre 2024 - turno U - versione 2, esercizio 2: oltre agli estremi di $|x^2+2x|$, un'affermazione su una funzione di classe $C^\infty$ si valuta con lo sviluppo di Taylor e il criterio delle derivate successive.
+
+### Consigli per la preparazione
+
+Funzioni valore assoluto, radici e logaritmi ricorrono con frequenza. Le prove si ripetono in più varianti che cambiano solo segni e costanti, quindi conta più padroneggiare il metodo che memorizzare la singola funzione. Conviene esercitarsi a svolgere lo studio completo di una funzione con due o più rami, ricordando sempre di controllare i punti in cui l'argomento di un modulo o di una radice si annulla. Per il secondo esercizio, ripassate enunciati e definizioni con tutte le ipotesi: spesso decidono da soli buona parte del punteggio.

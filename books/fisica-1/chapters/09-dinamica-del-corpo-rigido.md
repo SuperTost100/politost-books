@@ -23,7 +23,8 @@ $$L_z = \sum_i L_{i,z} = \sum_i \big(m_i R_i^2\big)\,\omega = I_z\,\omega ,$$
 
 dove $I_z = \sum_i m_i R_i^2$ è il momento d'inerzia già introdotto nella sezione su [Momento d'inerzia](ref:chapter/8#p3). Il momento d'inerzia gioca, nella dinamica rotazionale, il ruolo che la massa gioca nella dinamica traslazionale: a parità di momento delle forze, un $I_z$ maggiore produce una variazione più lenta di $\omega$.
 
-**Teorema 9.1** (equazione del moto di rotazione, caso assialsimmetrico). Se l'asse di rotazione coincide con un asse di simmetria del corpo, la componente del momento angolare ortogonale all'asse può annullarsi per simmetria. Più in generale, se l'asse coincide con un asse principale d'inerzia, tale componente si annulla perché il tensore d'inerzia applicato alla velocità angolare parallela a quell'asse restituisce un momento angolare parallelo all'asse. In entrambi i casi il momento angolare totale è parallelo a $\vec{\omega}$,
+:::theorem{id="9.1" title="equazione del moto di rotazione, caso assialsimmetrico"}
+Se l'asse di rotazione coincide con un asse di simmetria del corpo, la componente del momento angolare ortogonale all'asse può annullarsi per simmetria. Più in generale, se l'asse coincide con un asse principale d'inerzia, tale componente si annulla perché il tensore d'inerzia applicato alla velocità angolare parallela a quell'asse restituisce un momento angolare parallelo all'asse. In entrambi i casi il momento angolare totale è parallelo a $\vec{\omega}$,
 
 $$\vec{L} = \vec{L}_z = I_z\,\vec{\omega} ,$$
 
@@ -32,6 +33,7 @@ e derivando rispetto al tempo, con $I_z$ costante nel tempo per un corpo rigido 
 $$\vec{M} = \frac{d\vec{L}}{dt} = \frac{d(I_z\vec{\omega})}{dt} = I_z\,\vec{\alpha} \quad\Longrightarrow\quad \vec{M} = I_z\,\vec{\alpha} .$$
 
 Qui $\vec{M}$ è il momento risultante delle forze esterne rispetto al polo scelto sull'asse.
+:::
 
 Anche quando l'asse di rotazione non è un asse di simmetria, e quindi $\vec{L}$ non è parallelo a $\vec{\omega}$, resta comunque valida l'equazione scalare per la sola componente assiale: partendo da $L_z = I_z\omega$ e derivando,
 
@@ -45,11 +47,12 @@ $$M_z = I_z\,\alpha$$
 
 Questa è l'analogo rotazionale di $\vec{R} = m\vec{a}$: il momento assiale risultante delle forze esterne produce un'accelerazione angolare proporzionale al momento d'inerzia rispetto all'asse. Dalla conoscenza delle forze esterne, del loro punto di applicazione e di $I_z$ si ricava $\alpha(t)$ e, per integrazione, $\omega(t)$ e $\theta(t)$, con le stesse tecniche già viste nel [moto circolare](ref:chapter/2#p6): se $M_z = 0$ il corpo ruota di moto circolare uniforme (o resta in quiete), se $M_z$ è costante il moto è uniformemente accelerato, se $M_z$ varia nel tempo il moto è vario.
 
-**Dimostrazione richiesta all'esame.**
+:::theorem{id="9.2"}
+Sia dato un corpo rigido che ruota con velocità angolare $\omega$ attorno a un asse fisso $z$, di versore $\hat{k}$, e sia $O$ un polo fisso sull'asse. Allora la componente lungo $z$ del momento risultante delle forze esterne rispetto a $O$ vale $M_z = I_z\alpha$, con $I_z = \sum_i m_i R_i^2$ e $\alpha = d\omega/dt$.
+:::
 
-**Teorema 9.2.** Sia dato un corpo rigido che ruota con velocità angolare $\omega$ attorno a un asse fisso $z$, di versore $\hat{k}$, e sia $O$ un polo fisso sull'asse. Allora la componente lungo $z$ del momento risultante delle forze esterne rispetto a $O$ vale $M_z = I_z\alpha$, con $I_z = \sum_i m_i R_i^2$ e $\alpha = d\omega/dt$.
-
-*Dimostrazione.* Per un polo fisso la seconda equazione cardinale [(7.14)](ref:formula/7.14) afferma che $d\vec{L}/dt = \vec{M}$, dove $\vec{M}$ è il momento risultante delle sole forze esterne, perché il momento delle forze interne è nullo. Poiché $\hat{k}$ è costante nel tempo, proiettando l'equazione su $z$ si ottiene
+:::proof{title="richiesta all'esame"}
+Per un polo fisso la seconda equazione cardinale [(7.14)](ref:formula/7.14) afferma che $d\vec{L}/dt = \vec{M}$, dove $\vec{M}$ è il momento risultante delle sole forze esterne, perché il momento delle forze interne è nullo. Poiché $\hat{k}$ è costante nel tempo, proiettando l'equazione su $z$ si ottiene
 
 $$\frac{dL_z}{dt} = M_z , \qquad L_z = \vec{L}\cdot\hat{k} .$$
 
@@ -65,9 +68,13 @@ Per un corpo rigido le distanze $R_i$ dall'asse fisso non cambiano nel tempo, qu
 
 $$M_z = \frac{dL_z}{dt} = I_z\,\frac{d\omega}{dt} = I_z\,\alpha . \qquad\blacksquare$$
 
+:::
+
 La dimostrazione non richiede che $\vec{L}$ sia parallelo a $\vec{\omega}$: se lo è, per esempio quando l'asse è di simmetria, la stessa relazione vale anche in forma vettoriale, $\vec{M} = I_z\vec{\alpha}$.
 
-**Errore tipico 9.1.** Scrivere $M_z = I\alpha$ usando il momento d'inerzia rispetto a un asse diverso da quello di rotazione (per esempio rispetto al centro di massa anziché all'asse del perno), oppure trascurare che $I_z$ va calcolato sommando i contributi di tutti i corpi rigidi coinvolti rispetto allo stesso asse comune, come già segnalato nella sezione sul [momento d'inerzia](ref:chapter/8#p3).
+:::mistake{id="9.1"}
+Scrivere $M_z = I\alpha$ usando il momento d'inerzia rispetto a un asse diverso da quello di rotazione (per esempio rispetto al centro di massa anziché all'asse del perno), oppure trascurare che $I_z$ va calcolato sommando i contributi di tutti i corpi rigidi coinvolti rispetto allo stesso asse comune, come già segnalato nella sezione sul [momento d'inerzia](ref:chapter/8#p3).
+:::
 
 ### Pendolo composto
 
@@ -107,7 +114,8 @@ $$l = \frac{I_z}{mh}$$
 
 Questo risultato mostra che ogni pendolo composto si comporta, ai fini del periodo, come un pendolo semplice di lunghezza equivalente $l$, concentrata idealmente a distanza $l$ dall'asse.
 
-**Esempio svolto 9.1.** Un'asta omogenea di massa $m$ e lunghezza $L$ oscilla attorno a un asse orizzontale passante per un suo estremo. Si vuole il periodo delle piccole oscillazioni.
+:::example{id="9.1"}
+Un'asta omogenea di massa $m$ e lunghezza $L$ oscilla attorno a un asse orizzontale passante per un suo estremo. Si vuole il periodo delle piccole oscillazioni.
 
 Dati: asta omogenea, massa $m$, lunghezza $L$, asse per un estremo.
 
@@ -124,6 +132,7 @@ $$T = 2\pi\sqrt{\frac{I_z}{mgh}} = 2\pi\sqrt{\frac{\frac{1}{3}mL^2}{mg\frac{L}{2
 Numeri: per $L = 1,00$ m e $g = 9,81$ m/s², $T = 2\pi\sqrt{\dfrac{2(1,00\ \text{m})}{3(9,81\ \text{m/s}^2)}} \approx 2\pi\sqrt{0,0680\ \text{s}^2} \approx 1,64$ s.
 
 Controllo: il risultato ha le dimensioni corrette di un tempo e l'ordine di grandezza è ragionevole per un'asta di circa un metro; per confronto, un pendolo semplice della stessa lunghezza $L$ avrebbe periodo $2\pi\sqrt{L/g} \approx 2,01$ s, maggiore, perché la sua lunghezza ridotta $l = 2L/3$ è minore di $L$.
+:::
 
 :::image{src="assets/6fe3911d-periodo-pendolo-composto-vs-semplice.svg" alt="Grafico del periodo T in funzione di L per il pendolo composto (asta) e per il pendolo semplice" caption="Fig. 9.1 — Periodo delle piccole oscillazioni in funzione della lunghezza L: il pendolo composto dato dall'asta oscillante attorno a un estremo ha sempre periodo minore del pendolo semplice di pari lunghezza, perché la sua lunghezza ridotta è 2L/3."}
 :::
@@ -132,7 +141,8 @@ Controllo: il risultato ha le dimensioni corrette di un tempo e l'ordine di gran
 
 Molti problemi coinvolgono punti materiali collegati da fili inestensibili a una carrucola di massa non trascurabile e momento d'inerzia $I$ rispetto al proprio asse, con il filo che non slitta sulla carrucola (puro rotolamento filo-carrucola) e un perno privo di attrito. In questi sistemi occorre scrivere un'equazione per ciascun corpo materiale e, per la carrucola, due equazioni distinte: una per il moto traslatorio del centro di massa (che, se l'asse è fisso, resta fermo) e una per il moto rotatorio attorno al centro di massa, perché la carrucola è un corpo rigido esteso e non un punto materiale.
 
-**Esempio svolto 9.2.** Una carrucola di raggio $R$, massa $m$ e momento d'inerzia $I$ rispetto al proprio asse sostiene due masse $m_1 > m_2$ appese ai due capi di un filo ideale che non slitta sulla puleggia; l'asse è privo di attrito. Si vogliono determinare le accelerazioni delle masse, le tensioni del filo e la reazione del perno.
+:::example{id="9.2"}
+Una carrucola di raggio $R$, massa $m$ e momento d'inerzia $I$ rispetto al proprio asse sostiene due masse $m_1 > m_2$ appese ai due capi di un filo ideale che non slitta sulla puleggia; l'asse è privo di attrito. Si vogliono determinare le accelerazioni delle masse, le tensioni del filo e la reazione del perno.
 
 Dati: $R$, $m$, $I$, $m_1 > m_2$, filo ideale inestensibile che non slitta, perno senza attrito.
 
@@ -165,10 +175,13 @@ $$T_1 = m_1 g\,\frac{2m_2 + \frac{I}{R^2}}{m_1 + m_2 + \frac{I}{R^2}} , \qquad T
 $$N = T_1 + T_2 + mg = g\,\frac{4m_1 m_2 + m(m_1+m_2) + \frac{I}{R^2}(m+m_1+m_2)}{m_1 + m_2 + \frac{I}{R^2}} \quad\text{} .$$
 
 Controllo: nel limite $I \to 0$, in cui la carrucola ha inerzia trascurabile, si ritrova $T_1 = T_2 = \dfrac{2m_1 m_2}{m_1+m_2}g$ e $N = mg + 2T_1$. Per una carrucola senza massa occorre porre anche $m \to 0$, ottenendo $N = 2T_1$. Questo è coerente con il caso di carrucola ideale già incontrato con le [reazioni vincolari ed equilibrio](ref:chapter/3#p5), in cui l'uguaglianza delle tensioni ai due lati era un'ipotesi; quando la carrucola ha inerzia, invece, $T_1 \ne T_2$ perché serve un momento netto per accelerarla angolarmente.
+:::
 
 Lo stesso schema si applica a un filo avvolto attorno al bordo di un disco (o di un sistema di dischi coassiali) che sostiene una massa appesa: se il disco di raggio $R_1$ ha momento d'inerzia totale $I_{DD}$ rispetto al proprio asse, la seconda equazione cardinale per il disco dà $I_{DD}\,\alpha = R_1 T$, mentre l'inestensibilità del filo impone $a = \alpha R_1$ fra l'accelerazione di discesa della massa appesa e l'accelerazione angolare del disco.
 
-**Errore tipico 9.2.** Nei sistemi con carrucole di massa non trascurabile è sbagliato assumere $T_1 = T_2$: questa uguaglianza vale solo per la carrucola ideale priva di massa (e quindi di momento d'inerzia), già vista in [Reazioni vincolari ed equilibrio](ref:chapter/3#p5); qui la differenza $T_1 - T_2$ è proprio la causa dell'accelerazione angolare della carrucola. È altrettanto sbagliato dimenticare l'equazione del moto traslatorio del centro di massa della carrucola per calcolare la reazione vincolare $N$: anche se l'asse è fisso e il centro di massa non si sposta, questa equazione resta necessaria perché contiene l'incognita $N$, che non compare nell'equazione rotazionale.
+:::mistake{id="9.2"}
+Nei sistemi con carrucole di massa non trascurabile è sbagliato assumere $T_1 = T_2$: questa uguaglianza vale solo per la carrucola ideale priva di massa (e quindi di momento d'inerzia), già vista in [Reazioni vincolari ed equilibrio](ref:chapter/3#p5); qui la differenza $T_1 - T_2$ è proprio la causa dell'accelerazione angolare della carrucola. È altrettanto sbagliato dimenticare l'equazione del moto traslatorio del centro di massa della carrucola per calcolare la reazione vincolare $N$: anche se l'asse è fisso e il centro di massa non si sposta, questa equazione resta necessaria perché contiene l'incognita $N$, che non compare nell'equazione rotazionale.
+:::
 
 ## p3 | Energia nel moto del corpo rigido
 
@@ -294,10 +307,13 @@ Per collegare questa descrizione geometrica alla velocità del centro di massa s
 
 $$\vec{v}_C = \vec{v}_{CM} + \vec{\omega}\times\vec{r} .$$
 
-**Definizione 9.1** (condizione di puro rotolamento). Un corpo rigido circolare di raggio $R$ che si muove su un piano è in moto di puro rotolamento se la velocità del punto di contatto istantaneo è nulla, $\vec{v}_C = \vec{0}$. In tal caso dalla relazione precedente si ottiene $\vec{v}_{CM} = -\vec{\omega}\times\vec{r}$, da cui, in modulo,
+:::definition{id="9.1" title="condizione di puro rotolamento"}
+Un corpo rigido circolare di raggio $R$ che si muove su un piano è in moto di puro rotolamento se la velocità del punto di contatto istantaneo è nulla, $\vec{v}_C = \vec{0}$. In tal caso dalla relazione precedente si ottiene $\vec{v}_{CM} = -\vec{\omega}\times\vec{r}$, da cui, in modulo,
 
 :::formula{id="9.8" label="Condizione di puro rotolamento"}
 $$v_{CM} = \omega R \qquad \Longrightarrow \qquad a_{CM} = \alpha R$$
+:::
+
 :::
 
 La seconda relazione si ottiene derivando la prima nel tempo, essendo $R$ costante. Equivalentemente, si può osservare che la velocità del punto di contatto, vista dal sistema del laboratorio, è la somma della velocità traslatoria $\vec{v}_{CM}$ e della velocità $\vec{v}'_{cont} = \vec{\omega}\times\vec{r}'_{cont}$ vista dal sistema del centro di massa: nel puro rotolamento questi due termini sono uguali e opposti, e si cancellano esattamente, lasciando il punto di contatto istantaneamente fermo nel laboratorio, pur essendo il corpo in moto. È importante notare che questo non è contraddittorio: il punto di contatto fisico sul piano cambia istante per istante, man mano che il disco rotola.
@@ -309,11 +325,13 @@ La condizione {{formula:9.8}} fornisce il legame cinematico tra traslazione e ro
 
 Entrambe le scelte sono legittime e portano allo stesso risultato per $\alpha$; conviene scegliere $C$ quando si vuole eliminare subito l'incognita $F_{att}$ dall'equazione dei momenti, e il CM quando si deve comunque scrivere l'equazione di traslazione (nella quale $F_{att}$ compare sempre).
 
-**Errore tipico 9.3.** Nel moto di puro rotolamento la forza di attrito è di tipo statico, perché agisce su un punto istantaneamente fermo rispetto al piano; è quindi un'incognita del problema, non un dato noto. Sono entrambi scorretti gli errori
+:::mistake{id="9.3"}
+Nel moto di puro rotolamento la forza di attrito è di tipo statico, perché agisce su un punto istantaneamente fermo rispetto al piano; è quindi un'incognita del problema, non un dato noto. Sono entrambi scorretti gli errori
 
 $$F_{att} = \mu_d N = \mu_d mg\cos\theta \quad \text{SBAGLIATO}, \qquad F_{att} = \mu_s N = \mu_s mg\cos\theta \quad \text{SBAGLIATO} :$$
 
 il primo perché l'attrito non è dinamico (non c'è strisciamento), il secondo perché $\mu_s N$ è solo il valore massimo che l'attrito statico può raggiungere, non il suo valore effettivo, che vale $0 \le |F_{att}| \le \mu_s N$. Il valore corretto di $F_{att}$ deve essere ricavato come incognita, risolvendo insieme l'equazione di traslazione del CM (prima equazione cardinale) e la seconda equazione cardinale dei momenti rispetto al CM, che nel moto piano vale $M_{CM,z}=I_{CM}\alpha$, insieme alla condizione di puro rotolamento {{formula:9.8}}.
+:::
 
 Una volta determinato $F_{att}$, bisogna sempre verificare che il moto di puro rotolamento sia effettivamente possibile, cioè che
 
@@ -337,17 +355,20 @@ $$F \le \mu_s mg\left(\frac{R^2}{I}m+1\right) = F_{lim} .$$
 
 Se $F$ supera $F_{lim}$, il corpo rotola e striscia simultaneamente.
 
-**Esempio 9.3.** Un disco omogeneo di massa $M$ e raggio $R$, momento d'inerzia $I=\tfrac{1}{2}MR^2$, è appoggiato su un piano scabro inclinato di un angolo $\theta$ rispetto all'orizzontale; all'asse del disco è fissato un filo ideale e inestensibile che, passando per una carrucola ideale posta in cima al piano, sostiene una massa $m$ che pende verticalmente. Il disco rotola senza strisciare mentre $m$ scende.
+:::example{id="9.3"}
+Un disco omogeneo di massa $M$ e raggio $R$, momento d'inerzia $I=\tfrac{1}{2}MR^2$, è appoggiato su un piano scabro inclinato di un angolo $\theta$ rispetto all'orizzontale; all'asse del disco è fissato un filo ideale e inestensibile che, passando per una carrucola ideale posta in cima al piano, sostiene una massa $m$ che pende verticalmente. Il disco rotola senza strisciare mentre $m$ scende.
 
 *Schema delle forze.* Sul disco agiscono il peso $M\vec{g}$, la reazione normale $\vec{N}$, la tensione $\vec{T}$ (diretta lungo il piano) e l'attrito statico $\vec{F}_{att}$ (incognito) nel punto di contatto. Su $m$ agiscono il peso $m\vec{g}$ e la stessa tensione $\vec{T}$ (in modulo, filo ideale).
 
 *Equazioni.* Scegliendo l'asse $\hat{u}_\parallel$ lungo il piano (verso la salita) per il disco, e il verso positivo verso il basso per $m$, con il CM come polo per la rotazione del disco si ottiene il sistema
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 mg - T &= ma && \text{(traslazione di } m\text{)}\\
 -Mg\sin\theta - F_{att} + T &= Ma && \text{(traslazione del CM del disco)}\\
 \frac{I}{R^2}\,a &= F_{att} && \text{(rotazione del disco attorno al CM)}
-\end{aligned}$$
+\end{aligned}
+$$
 
 dove si è già usata la condizione di filo inestensibile $a_{CM}=a$ e la condizione di puro rotolamento {{formula:9.8}} per scrivere $\alpha=a/R$ e sostituire $I\alpha/R = (I/R^2)a = F_{att}$ nella terza equazione.
 
@@ -366,8 +387,11 @@ Di conseguenza $F_{att} = \tfrac12 M a$ e $T = m(g-a)$.
 $$\tfrac12 M |a| \le \mu_s Mg\cos\theta \quad\Longrightarrow\quad \mu_s \ge \frac{|m-M\sin\theta|}{(2m+3M)\cos\theta} .$$
 
 Se i dati numerici del problema non soddisfano questa disuguaglianza, il disco non può rotolare senza strisciare e il problema deve essere rifatto con attrito dinamico $F_{att}=\mu_d Mg\cos\theta$ noto a priori, al posto dell'incognita $F_{att}$.
+:::
 
-**Errore tipico 9.4.** Si noti che $F_{att} \neq \mu_s Mg\cos\theta$ nell'esempio precedente: quel valore è il massimo ammissibile, non il valore effettivo, che dipende anche dalla massa $m$ e dall'angolo $\theta$ secondo la formula trovata sopra.
+:::mistake{id="9.4"}
+Si noti che $F_{att} \neq \mu_s Mg\cos\theta$ nell'esempio precedente: quel valore è il massimo ammissibile, non il valore effettivo, che dipende anche dalla massa $m$ e dall'angolo $\theta$ secondo la formula trovata sopra.
+:::
 
 Infine, è utile ricordare che nel moto di puro rotolamento sotto l'azione di forze conservative (ad esempio il peso) si può applicare la [conservazione dell'energia meccanica](ref:chapter/4#p4): la forza di attrito statico, agendo in un punto istantaneamente fermo, ha spostamento nullo e dunque non compie lavoro.
 
@@ -375,7 +399,8 @@ Infine, è utile ricordare che nel moto di puro rotolamento sotto l'azione di fo
 
 Quando le condizioni iniziali di velocità del centro di massa $v_{CM,0}$ e di velocità angolare $\omega_0$ non soddisfano la relazione {{formula:9.8}}, il punto di contatto ha velocità relativa non nulla rispetto al piano: il corpo striscia, e la forza di attrito è di tipo dinamico, con modulo noto $F_{att}=\mu_d N$ (si veda la sezione sulle [forze di attrito](ref:chapter/3#p6)), diretta in modo da opporsi allo strisciamento relativo nel punto di contatto. In questa fase le equazioni del moto sono completamente determinate e permettono di seguire l'evoluzione di $v_{CM}(t)$ e $\omega(t)$. Nell'esempio seguente, in cui l'unica forza orizzontale agente è l'attrito dinamico, si può mostrare che esiste un istante $t^*$ in cui le due grandezze soddisfano la condizione di puro rotolamento. In generale, però, questa transizione non è garantita: occorre verificare, risolvendo le equazioni del moto proprie del problema considerato, sia l'esistenza effettiva di un istante $t^*$ in cui $v_{CM}(t^*)=\omega(t^*)R$, sia, una volta raggiunta tale condizione cinematica, che l'attrito statico disponibile sia sufficiente a soddisfare la condizione di aderenza $|F_{att}|\le \mu_s N$; solo se entrambe le verifiche sono positive il corpo prosegue effettivamente rotolando senza più strisciare, altrimenti il moto può continuare a strisciare anche dopo $t^*$.
 
-**Esempio 9.4.** Un disco omogeneo di massa $m=2,0$ kg e raggio $R=0,10$ m, con $I_{CM}=\tfrac12 mR^2$, viene lanciato su un piano orizzontale scabro con velocità iniziale del centro di massa $v_0=4,0$ m/s e velocità angolare iniziale nulla, $\omega_0=0$ (il disco inizialmente striscia senza ruotare). Il coefficiente di attrito dinamico tra disco e piano è $\mu_d=0,20$. Si vuole determinare dopo quanto tempo il disco inizia a rotolare senza strisciare, e la velocità del centro di massa in quell'istante.
+:::example{id="9.4"}
+Un disco omogeneo di massa $m=2,0$ kg e raggio $R=0,10$ m, con $I_{CM}=\tfrac12 mR^2$, viene lanciato su un piano orizzontale scabro con velocità iniziale del centro di massa $v_0=4,0$ m/s e velocità angolare iniziale nulla, $\omega_0=0$ (il disco inizialmente striscia senza ruotare). Il coefficiente di attrito dinamico tra disco e piano è $\mu_d=0,20$. Si vuole determinare dopo quanto tempo il disco inizia a rotolare senza strisciare, e la velocità del centro di massa in quell'istante.
 
 *Schema e riferimento.* Poiché il punto di contatto si muove in avanti rispetto al piano (il disco trasla senza ancora ruotare), la forza di attrito dinamico è diretta all'indietro, con modulo $F_{att}=\mu_d mg$ (la reazione normale vale $N=mg$ su piano orizzontale).
 
@@ -404,6 +429,7 @@ $$v_{CM}(t^*) = v_0 - \mu_d g\,t^* = v_0\left(1-\frac{1}{3}\right) = \frac{2}{3}
 e la corrispondente velocità angolare $\omega(t^*) = v_{CM}(t^*)/R = 27$ rad/s.
 
 *Controllo.* Le unità sono corrette (tempo in secondi, velocità in m/s) e il risultato $v_{CM}(t^*) < v_0$ è dimensionalmente e fisicamente ragionevole, poiché l'attrito dinamico ha solo decelerato la traslazione e accelerato la rotazione fino a eguagliarle; da $t^*$ in avanti, se non intervengono altre forze esterne, il disco prosegue di puro rotolamento a velocità costante.
+:::
 
 :::image{src="assets/5eaa0825-transizione-rotolamento-strisciamento.svg" alt="Due rette, una decrescente che rappresenta v_CM(t) e una crescente che rappresenta ωR(t), che si incontrano nel punto t* = 0,68 s, v = 2,7 m/s" caption="Fig. 9.2 — Velocità del centro di massa v_CM(t) e velocità del bordo ωR(t) durante la fase di strisciamento del disco lanciato con v0 = 4,0 m/s e ω0 = 0: le due curve si incontrano all'istante t* = 0,68 s, quando inizia il puro rotolamento."}
 :::
@@ -536,91 +562,90 @@ $$I_D\,\omega = (I_D+md^2)\,\omega' \quad\Rightarrow\quad \omega' = \omega\,\fra
 
 Il risultato mostra, in modo del tutto analogo al caso del disco libero visto nella sezione sul [rotolamento](ref:chapter/9#p4) e nei [teoremi di König](ref:chapter/8#p4), che l'aumento del momento d'inerzia dovuto alla massa aggiunta rallenta la rotazione, proprio come previsto dalla conservazione del momento angolare assiale introdotta nella sezione sulla [rotazione attorno a un asse fisso](ref:chapter/9#p2).
 
-**Errore tipico 9.5**
-
+:::mistake{id="9.5"}
 Un errore frequente consiste nell'applicare automaticamente la conservazione della quantità di moto totale a un urto che coinvolge un corpo vincolato, come se il perno non esistesse: la reazione vincolare è una forza esterna impulsiva, e salvo casi particolari $\vec{p}$ non si conserva. Un secondo errore è imporre la conservazione dell'intero vettore momento angolare quando il vincolo fissa solo un asse (non un punto isolato): anche ammettendo che la componente assiale $L_z$ si conservi, le altre componenti subiscono comunque una variazione impulsiva dovuta al momento vincolare incognito. Va inoltre ricordato che la conservazione di $L_z$ non è automatica: essa richiede che non vi siano momenti impulsivi esterni lungo l'asse, compresi eventuali momenti impulsivi trasmessi dal vincolo stesso (per esempio per attrito nel perno); se il vincolo fissa l'asse trasmettendo anche una coppia impulsiva assiale, nemmeno $L_z$ si conserva. Un terzo errore è assumere che l'urto sia elastico senza che il testo lo specifichi esplicitamente, usando la conservazione dell'energia cinetica al posto, o in aggiunta, alla sola conservazione del momento angolare: se non è detto altrimenti, l'unica grandezza di cui si ha certezza è la conservazione del momento angolare rispetto al polo opportuno.
+:::
 
 ## p6 | Come viene chiesto all'esame
 
-Il capitolo è comparso in tutte e 6 le sessioni d'esame passate, quindi non c'è stata una sessione senza almeno una domanda sul corpo rigido. L'esercizio più frequente è il **rotolamento di un cilindro o di un disco** (4 sessioni su 6). Seguono gli **urti tra un punto materiale e un'asta o un disco** (3 sessioni).
+Questo capitolo è chiesto quasi sempre all'esame. Compare soprattutto nel secondo problema strutturato della prova scritta, dove il corpo rigido è il tema centrale. A volte entra anche nel primo problema, come parte finale di un esercizio che parte da un punto materiale. Può poi tornare nelle domande aperte di teoria, per esempio con la dimostrazione dell'equazione del pendolo composto o del teorema dell'impulso angolare. Gli esercizi più frequenti sono quelli di rotolamento con fili, carrucole e molle, seguiti dagli urti contro aste e dischi.
 
-Gli esercizi sono problemi strutturati a più domande. Un problema spesso mette in sequenza fasi diverse: un tratto con attrito o energia, poi un urto, poi una rotazione. Nelle sessioni elencate non compare una domanda sul solo pendolo composto, ma le equazioni di rotazione attorno a un asse fisso servono quasi ovunque.
+### Rotolamento con fili, carrucole, molle e piani inclinati
 
-### Tipo 1: rotolamento di cilindri e dischi
-
-**Che cosa chiede l'esame.** Un cilindro o un disco rotola senza strisciare su un piano inclinato, su una superficie curva o su un piano orizzontale. È collegato a un altro corpo, a una molla o a una carrucola con massa. Si chiedono accelerazioni, forze di attrito, la verifica dell'aderenza, tempi e velocità.
+**Cosa chiede l'esame.** Uno o più corpi rigidi (cilindri, dischi) rotolano senza strisciare su un piano inclinato o orizzontale. Sono collegati a fili che passano su carrucole dotate di massa, a barrette o a molle. Si chiedono accelerazione, tensioni, forza d'attrito e, quasi sempre, la verifica che l'aderenza basti, cioè il valore minimo di $\mu_s$ per il quale il rotolamento puro è possibile. A volte si chiede anche il periodo o la pulsazione delle oscillazioni, se è presente una molla.
 
 **Metodo.**
 
-1. Disegna le forze su ciascun corpo e dichiara le incognite. Nel puro rotolamento l'attrito statico $f_s$ è un'incognita, non vale $\mu_s N$.
-2. Scrivi la traslazione del centro di massa lungo e perpendicolarmente al piano. Scrivi poi la rotazione $M_{CM} = I_{CM}\,\alpha$ rispetto al CM (vedi [Rotazione attorno a un asse fisso](ref:chapter/9#p2)), scegliendo con cura i segni dei momenti.
-3. Aggiungi la condizione di rotolamento {{formula:9.8}}, cioè $a_{CM,t} = \alpha R$; per una traiettoria curva, includi separatamente l'accelerazione normale $v_{CM}^2/\rho$. Se c'è un filo su una carrucola con massa, aggiungi anche la sua condizione di inestensibilità, con tensioni diverse sui due lati.
-4. Risolvi in forma letterale per $a_{CM}$, per le tensioni e per $f_s$.
-5. Verifica a posteriori l'aderenza, $|f_s| \le \mu_s N$, come in {{formula:9.9}}. Se la condizione cade, il rotolamento puro non è possibile e si passa allo strisciamento con $f_d = \mu_d N$.
-6. Se la domanda riguarda velocità dopo uno spostamento, puoi usare l'energia: nel puro rotolamento l'attrito non compie lavoro (vedi [Energia nel moto del corpo rigido](ref:chapter/9#p3) e [Rotolamento](ref:chapter/9#p4)).
+1. Si disegnano tutte le forze su ogni corpo e si scelgono versi positivi coerenti per traslazione e rotazione, seguendo il filo ([Reazioni vincolari ed equilibrio](ref:chapter/3#p5), [Forze di attrito](ref:chapter/3#p6)).
+2. Si scrive la prima equazione cardinale per il centro di massa di ogni corpo, lasciando l'attrito statico come incognita ([Rotolamento](ref:chapter/9#p4)).
+3. Si scrive l'equazione di rotazione $M_z = I_z\alpha$ per ogni corpo rigido, scegliendo un polo dichiarato e il momento d'inerzia giusto, eventualmente con Huygens-Steiner ([Momento d'inerzia](ref:chapter/8#p3), [Rotazione attorno a un asse fisso](ref:chapter/9#p2)). Sulla carrucola con massa le tensioni dei due lati sono diverse.
+4. Si impongono i legami cinematici: puro rotolamento $a_{CM}=\alpha R$ secondo {{formula:9.8}} e inestensibilità del filo $a=\alpha r$ sulla carrucola.
+5. Si risolve il sistema in forma letterale, poi si inseriscono i numeri con le unità.
+6. Si verifica $|f_s|\le\mu_s N$ a posteriori. Se il limite è violato, il rotolamento puro non è possibile e occorre ripartire dallo strisciamento ([Rotolamento](ref:chapter/9#p4)). Se è presente una molla, il [moto armonico](ref:chapter/2#p4) si ottiene dalla forza di richiamo $-kx$ ([Forza elastica](ref:chapter/3#p7)).
 
 **Errori tipici.**
 
-- Scrivere $f_s = \mu_s N$ senza averla ricavata, oppure usare $\mu_d N$ in un rotolamento puro.
-- Dimenticare il termine rotazionale nell'energia cinetica, che è $\tfrac{1}{2}m v_{CM}^2 + \tfrac{1}{2} I_{CM}\omega^2$.
-- Usare per la carrucola $T_1 = T_2$ quando la sua massa non è trascurabile.
-- Sbagliare il verso dell'attrito: va scelto, e il segno del risultato lo corregge.
+- Scrivere $f = \mu_s N$ o $f=\mu_d N$ nel rotolamento puro, invece di trattare l'attrito come incognita.
+- Trattare la carrucola come ideale, imponendo la stessa tensione sui due lati del filo.
+- Usare per il cilindro pieno un momento d'inerzia sbagliato, oppure dimenticare Huygens-Steiner quando il polo è sul punto di contatto.
+- Omettere il verso dell'attrito o scegliere versi incoerenti tra traslazione e rotazione.
+- Dimenticare la verifica finale di aderenza.
 
 **Esempi.**
 
-- Prova scritta del 25 giugno 2026, esercizio 2A (e la variante 2B con altri dati): due corpi rigidi su piani inclinati simmetrici, uniti da un filo che passa su una carrucola non ideale a disco. Si applica il metodo scrivendo traslazione e rotazione del cilindro, rotazione della carrucola e inestensibilità del filo. Il testo mette insieme rotolamento, momento d'inerzia, attrito e forza elastica, quindi tutte le equazioni vanno risolte insieme.
-- Prova scritta del 23 giugno 2022, esercizio 2A: un cubo che scivola con attrito dinamico è unito da una barretta all'asse di un cilindro che rotola senza strisciare. Il metodo richiede due gruppi di equazioni, uno per il cubo con $f_d = \mu N$ e uno per il cilindro con attrito statico incognito. Li collega la forza trasmessa dalla barretta, con la stessa accelerazione per i due corpi.
-- Prova scritta - TEMA ESAME 2025 - 1, esercizio 2: un cilindro parte dalla sommità di una superficie cilindrica fissa e rotola senza strisciare, con $\mu_s = 0{,}6$. Si usano la conservazione dell'energia per la velocità in funzione dell'angolo, e poi le equazioni cardinali per $N$ e $f_s$. Il coefficiente $\mu_s$ dato dal testo serve alla verifica di aderenza del punto 5.
-- Prova scritta - TEMA ESAME 1 - 2024, esercizio 2A: un disco è attaccato a una molla orizzontale e poggia su un piano scabro con $\mu_s = 0{,}27$. La forza elastica entra nelle equazioni come forza sull'asse e l'aderenza va verificata dove la forza è più grande.
+- Esame del 25 giugno 2026, esercizio 2A (e la variante 2B): due corpi rigidi su piani inclinati simmetrici sono uniti da un filo che passa su una carrucola a disco con massa. Si scrivono traslazione e rotazione per ciascun corpo e per la carrucola, si lega il tutto con rotolamento e inestensibilità, e si ricavano accelerazione, tensioni e attrito.
+- Esame del 23 giugno 2022, esercizio 2A: un cubo che striscia con attrito dinamico è unito da una barretta rigida a un cilindro che rotola. Il cubo ha equazione traslazionale con attrito dinamico noto, il cilindro ha attrito statico incognito, e la barretta trasmette la stessa forza a entrambi.
+- Esame TEMA 1 2024, esercizio 2: un disco legato a una molla orizzontale rotola su un piano scabro. La molla fornisce la forza, l'attrito statico resta incognito, e il moto del centro di massa è armonico con una massa efficace che include il contributo rotazionale.
 
-### Tipo 2: urti con aste e dischi
+### Urti tra punti materiali e corpi rigidi vincolati
 
-**Che cosa chiede l'esame.** Un punto materiale colpisce un'asta o un disco, incernierati oppure liberi su un piano liscio. Si chiedono la velocità angolare subito dopo l'urto e la velocità del punto dopo l'urto, ed eventualmente l'energia dissipata.
+**Cosa chiede l'esame.** Un punto materiale o un proiettile urta un'asta o un disco incernierati, oppure rimane conficcato in essi. Si chiede la velocità angolare subito dopo l'urto, spesso l'energia dissipata, a volte la velocità del punto dopo l'urto, e poi l'angolo massimo raggiunto dall'asta o la reazione del vincolo. Questi esercizi sono spesso la parte finale di una catena: prima si calcola con l'energia la velocità con cui il punto arriva all'urto, poi si applica la conservazione del momento angolare.
 
 **Metodo.**
 
-1. Individua il vincolo: perno, cerniera, asse fisso. Questo decide che cosa si conserva, come spiegato in [Urti con corpi rigidi](ref:chapter/9#p5).
-2. Scegli come polo il punto del vincolo. La reazione vincolare ha momento nullo rispetto a quel polo, quindi vale {{formula:9.11}}. Se il vincolo blocca solo un asse, si conserva la sola componente assiale $L_z$.
-3. Scrivi $L_z$ prima dell'urto come $m\,v\,b$ (con $b$ il braccio del punto rispetto al polo) e dopo come $I_z\,\omega$ più il contributo del punto. Calcola $I_z$ con Huygens-Steiner, se il perno non passa per il CM.
-4. Se l'urto è completamente anelastico e il punto resta attaccato al corpo, includi la sua massa nel momento d'inerzia dopo l'urto e usa $v=\omega d$, dove $d$ è la distanza dal perno. Negli altri urti anelastici, la velocità finale del punto resta distinta da quella del corpo. Se l'urto è elastico, aggiungi la conservazione dell'energia cinetica. Se il testo dà la velocità del punto dopo l'urto, il solo momento angolare basta.
-5. Per le domande successive all'urto, passa all'energia o alla dinamica rotazionale con $\omega$ come condizione iniziale.
+1. Si calcola la velocità prima dell'urto con energia e lavoro dell'attrito, se c'è una discesa su un piano scabro ([Energia nel moto del corpo rigido](ref:chapter/9#p3)).
+2. Si stabilisce se il corpo è vincolato. Con un perno la quantità di moto non si conserva, perché la reazione vincolare è impulsiva. Su un piano liscio, senza vincoli, si conservano $\vec p$ e il momento angolare rispetto al CM ([Urti](ref:chapter/7#p7)).
+3. Si sceglie come polo il punto del vincolo e si impone la conservazione di $L$, oppure della sola componente assiale $L_z$ se il vincolo fissa soltanto un asse, come in {{formula:9.11}} ([Urti con corpi rigidi](ref:chapter/9#p5)).
+4. Si scrivono i momenti angolari prima e dopo l'urto: per il punto si usa $m v b$; per il corpo rigido vincolato si usa $I_z\omega$, con $I_z$ comprensivo del punto se questo rimane attaccato. Nel caso del disco libero, rispetto al CM iniziale del sistema, si includono il momento angolare interno del disco, $I_{z,CM}\omega$, e il contributo orbitale del suo centro di massa, $\vec r_{CM}\times M\vec v_{CM}$ ([Momento d'inerzia](ref:chapter/8#p3)).
+5. Si aggiunge, solo se l'urto è dichiarato elastico, la conservazione dell'energia cinetica. Altrimenti l'energia dissipata si calcola come differenza.
+6. Dopo l'urto si usa di nuovo l'energia per trovare altezza o angolo raggiunti, ricordando il termine $\tfrac12 I_z\omega^2$.
 
 **Errori tipici.**
 
-- Conservare la quantità di moto $\vec{p}$ quando c'è un perno: la reazione impulsiva la cambia.
-- Conservare l'energia cinetica senza che il testo dica «elastico».
-- Dimenticare il contributo del punto materiale (o del corpo che resta attaccato) in $I_z$ dopo l'urto.
-- Trascurare il segno di $L_z$ quando il punto rimbalza: la velocità dopo l'urto cambia verso.
+- Imporre la conservazione di $\vec p$ in un urto con un perno.
+- Conservare l'energia cinetica in un urto che non è dichiarato elastico.
+- Calcolare $L$ rispetto a un polo diverso dal vincolo, o sbagliare il braccio.
+- Dimenticare la massa del punto nel momento d'inerzia finale quando rimane conficcato.
+- Perdere il segno della velocità del punto quando rimbalza.
 
 **Esempi.**
 
-- Prova scritta - TEMA ESAME 2 - 2024, esercizio 2A: un'asta vincolata nel centro è colpita a un estremo da un punto materiale che rimbalza. Il momento angolare rispetto al centro si conserva, con $I = \tfrac{1}{12} M L^2$ e velocità finale del punto data dal testo, da cui si ricava $\omega$.
-- Prova scritta dell'11 luglio 2022, esercizio 2A: un disco, fermo su un piano orizzontale liscio, è colpito da due corpi puntiformi. Il disco non ha vincoli, quindi il metodo cambia: valgono sia la quantità di moto sia il momento angolare (con $I_{CM} = \tfrac{1}{2}mR^2$), e c'è un'incognita in più per il moto del CM.
+- Esame TEMA 2 2024, esercizio 2A: un punto urta l'estremo di un'asta vincolata nel centro e rimbalza. Si conserva $L_z$ rispetto all'asse, e dalla velocità di rimbalzo si ricava la velocità angolare dell'asta.
+- Esame TEMA ESAME 2025, esercizio 1: un punto scende su un piano inclinato scabro, percorre un tratto liscio e si conficca nell'estremo inferiore di un'asta. Si usano il lavoro d'attrito per la velocità di arrivo e la conservazione del momento angolare per la velocità angolare finale.
+- Esame del 11 luglio 2022, esercizio 2A: su un disco libero di muoversi su un piano liscio urtano due punti. Qui non c'è vincolo, quindi si conservano quantità di moto e momento angolare rispetto al CM.
 
-### Tipo 3: problemi a più fasi con energia e urto
+### Conservazione dell'energia con rotolamento
 
-**Che cosa chiede l'esame.** Prima una fase di discesa su un piano scabro, poi un urto con un corpo rigido, poi la rotazione che ne segue. Ogni domanda dipende dalla precedente: sbagliare la velocità del primo tratto compromette tutte le altre.
+**Cosa chiede l'esame.** Un cilindro o una sfera rotola su una superficie curva o inclinata. Si chiedono velocità in una posizione data, velocità angolare e le forze di contatto, normale e attrito, in quel punto. Spesso si domanda anche in quale punto il rotolamento puro cessa, perché l'attrito richiesto supera $\mu_s N$.
 
 **Metodo.**
 
-1. Dividi il problema in fasi e scrivi per ciascuna il principio da usare: teorema dell'energia con $W_{att}$ nel tratto scabro, momento angolare nell'urto, energia meccanica dopo l'urto se non ci sono forze dissipative.
-2. Nel tratto scabro ricorda che $W_{att} = -\mu_d\,N\,s$ (vedi [Forze di attrito](ref:chapter/3#p6)).
-3. Passa alla fase dell'urto con il valore di $v$ appena calcolato, come nel tipo 2.
-4. Per la rotazione successiva usa $E_k = \tfrac{1}{2} I_z \omega^2$ e l'energia potenziale del CM del corpo rigido, come in {{formula:9.5}}.
+1. Si verifica che il rotolamento sia puro, così che l'attrito statico non compia lavoro e l'energia meccanica si conservi ([Energia nel moto del corpo rigido](ref:chapter/9#p3)).
+2. Si scrive l'energia cinetica con König, [(8.15)](ref:formula/8.15), usando $v_{CM}=\omega R$ da {{formula:9.8}}.
+3. Si impone la conservazione tra la posizione iniziale e quella cercata, tenendo conto della quota del centro di massa ([Energia nel moto del corpo rigido](ref:chapter/9#p3)).
+4. Per le forze si scrivono le equazioni cardinali nel punto cercato: la componente radiale dà $N$ (nel moto circolare del CM compare l'accelerazione centripeta), quella tangenziale l'attrito, insieme alla rotazione ([Rotolamento](ref:chapter/9#p4)).
+5. Si confronta $|f_s|$ con $\mu_s N$ e si determina l'angolo a cui l'aderenza viene meno.
 
 **Errori tipici.**
 
-- Applicare la conservazione dell'energia attraverso l'urto, che di norma è anelastico.
-- Calcolare $E_p$ dell'asta con la quota dell'estremo invece di quella del CM.
-- Ricalcolare $I_z$ senza includere la massa che si è conficcata nell'asta.
+- Dimenticare il termine rotazionale dell'energia cinetica.
+- Prendere come quota quella del punto di contatto anziché quella del centro di massa, o usare il raggio sbagliato per la traiettoria del CM (somma o differenza dei raggi).
+- Attribuire lavoro all'attrito statico nel puro rotolamento.
 
 **Esempi.**
 
-- Prova scritta - TEMA ESAME 2025 - 1, esercizio 1: un punto scende da una quota $h = 50$ cm su un piano inclinato scabro con $\mu = 0{,}3$, percorre un tratto liscio e si conficca nell'estremo inferiore di un'asta. Si calcola la velocità con il teorema dell'energia, poi si conserva $L_z$ rispetto al perno dell'asta e infine si usa l'energia per il moto successivo.
-- Prova scritta dell'11 luglio 2022, esercizio 2A1: un punto materiale percorre una guida scabra, con tratto inclinato e tratto orizzontale. Il testo associa a questo esercizio momento angolare, momento d'inerzia e urti. L'attrito dinamico della guida porta alla velocità prima dell'urto, come nel tipo precedente.
+- Esame TEMA ESAME 2025, esercizio 2: un cilindro parte dalla sommità di una superficie cilindrica fissa e rotola con attrito statico dato. L'energia fornisce la velocità lungo la discesa, le equazioni cardinali danno normale e attrito, e il confronto con $\mu_s N$ chiude l'esercizio.
 
-### Altri tipi, in breve
+Gli esercizi che riguardano soltanto punti materiali su piani scabri o pendoli appaiono più raramente, e di solito come anticipo di un urto con corpo rigido: si risolvono con i metodi dei capitoli precedenti.
 
-Alcune domande su urti riguardano solo punti materiali: pendoli che urtano un punto, proiettili che attraversano un corpo appeso a un filo (Prova scritta dell'11 luglio 2022, esercizio 1A; Prova scritta - TEMA ESAME 2 - 2024, esercizio 1A; Prova scritta del 23 giugno 2022, esercizio 1A). Queste si risolvono con la teoria di [Urti](ref:chapter/7#p7) e non richiedono il momento d'inerzia.
-
-Per lo scritto restano poi le domande aperte di teoria, che possono includere le dimostrazioni del corso. Per questo capitolo conviene saper ricavare $M_z = I_z\,\alpha$, il periodo del pendolo composto e la conservazione del momento angolare in un urto vincolato.
+Le versioni di uno stesso tema differiscono spesso solo per angoli, masse e raggi, quindi conta più il metodo della singola formula. Conviene allenarsi a risolvere in forma letterale, a dichiarare sempre il polo e a verificare l'aderenza alla fine. Si consiglia di rifare ogni esercizio cambiando il tipo di corpo (disco, anello, sfera) e osservando come cambiano $I$ e il risultato.

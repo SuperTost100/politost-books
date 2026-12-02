@@ -138,11 +138,13 @@ A temperatura e pressione uguali, i volumi dei gas sono proporzionali alle rispe
 
 La quantità totale finale di gas corrisponde quindi a $300{,}0\,\mathrm{ml}$ nelle condizioni iniziali. Applicando la legge dei gas ideali, con $T_1 = 273{,}15\,\mathrm{K}$ e $T_2 = 498{,}15\,\mathrm{K}$, si ottiene
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 P_2 &= P_1\frac{V_1}{V_2}\frac{T_2}{T_1} \\
 &= (1\,\mathrm{atm})\frac{300{,}0\,\mathrm{ml}}{700\,\mathrm{ml}}\frac{498{,}15\,\mathrm{K}}{273{,}15\,\mathrm{K}} \\
 &\approx 0{,}782\,\mathrm{atm}
-\end{aligned}$$
+\end{aligned}
+$$
 
 La pressione esercitata dalla miscela gassosa è dunque $0{,}782\,\mathrm{atm}$.
 
@@ -288,17 +290,21 @@ Il rame si ossida da $0$ a $+2$, cedendo complessivamente sei elettroni. Gli ato
 
 La massa molare del solfato rameico è $159{,}60\ \mathrm{g\ mol^{-1}}$. Le moli di solfato rameico e la concentrazione risultano:
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 n(\mathrm{CuSO_4}) &= \frac{0{,}780\ \mathrm{g}}{159{,}60\ \mathrm{g\ mol^{-1}}} = 4{,}89\cdot 10^{-3}\ \mathrm{mol}\\
 \lbrack \mathrm{Cu^{2+}}\rbrack  &= \frac{4{,}89\cdot 10^{-3}\ \mathrm{mol}}{0{,}980\ \mathrm{L}} = 4{,}99\cdot 10^{-3}\ \mathrm{mol\ L^{-1}}
-\end{aligned}$$
+\end{aligned}
+$$
 
 Il prelievo di $100\ \mathrm{mL}$ non modifica la concentrazione. In base all’approssimazione di soluzione ideale e dissociazione completa, si usa tale concentrazione per l’attività di $\mathrm{Cu^{2+}}$ nell’equazione di Nernst. A $25\ ^\circ\mathrm{C}$:
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 E_{\mathrm{Cu^{2+}/Cu}} &= 0{,}337 - \frac{0{,}0592}{2}\log\left(\frac{1}{4{,}99\cdot 10^{-3}}\right)\\
 &= 0{,}269\ \mathrm{V}
-\end{aligned}$$
+\end{aligned}
+$$
 
 L’elettrodo standard a idrogeno ha potenziale $0{,}000\ \mathrm{V}$. Il rame è il catodo e l’elettrodo a idrogeno è l’anodo; pertanto:
 
@@ -742,11 +748,13 @@ c) Determinare la temperatura alla quale $\Delta G^\circ=0$ e stabilire se la re
 :::solution
 a) Si converte l’entropia in kilojoule: $\Delta S^\circ=-0{,}1981\ \mathrm{kJ\,mol^{-1}\,K^{-1}}$. Si applica {{formula:14.4}}:
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \Delta G^\circ(298\ \mathrm{K})&=\Delta H^\circ-T\Delta S^\circ\\
 &=-92{,}2-(298)(-0{,}1981)\\
 &=-33{,}1662\ \mathrm{kJ\,mol^{-1}}\approx -33{,}2\ \mathrm{kJ\,mol^{-1}}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Poiché $\Delta G^\circ<0$, la reazione è spontanea nel verso scritto in condizioni standard a $298\ \mathrm{K}$.
 

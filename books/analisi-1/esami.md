@@ -624,8 +624,10 @@ $$\lim_{x\to+\infty} f(x)M(x)=0.$$
 
 (c) Calcolare, se esistono, i limiti
 
-$$\lim_{x\to-\infty}\frac{4^{-x}+1}{M(4^{-x})+1},\qquad
-\lim_{x\to+\infty}\frac{4^{-x}+1}{M(4^{-x})+1}$$
+$$
+\lim_{x\to-\infty}\frac{4^{-x}+1}{M(4^{-x})+1},\qquad
+\lim_{x\to+\infty}\frac{4^{-x}+1}{M(4^{-x})+1}
+$$
 
 dove $M(x)$ è la funzione mantissa.
 
@@ -3091,6 +3093,7 @@ $$
 $$
 \int_{-1}^{1}f(x)(1-x^2)^\alpha\,dx
 $$
+
 converge, giustificando la risposta.
 
 :::solution

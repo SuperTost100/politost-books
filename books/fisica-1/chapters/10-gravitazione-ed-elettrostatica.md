@@ -41,7 +41,8 @@ Le tre leggi di Keplero forniscono una descrizione puramente cinematica del moto
 
 ### La legge di gravitazione universale
 
-**Definizione 10.1** (forza gravitazionale). Date due masse puntiformi, di dimensioni trascurabili rispetto alla loro distanza mutua, tra esse agisce una forza attrattiva diretta lungo la retta congiungente le due masse, il cui modulo è direttamente proporzionale al prodotto delle masse e inversamente proporzionale al quadrato della distanza.
+:::definition{id="10.1" title="forza gravitazionale"}
+Date due masse puntiformi, di dimensioni trascurabili rispetto alla loro distanza mutua, tra esse agisce una forza attrattiva diretta lungo la retta congiungente le due masse, il cui modulo è direttamente proporzionale al prodotto delle masse e inversamente proporzionale al quadrato della distanza.
 
 In forma vettoriale, indicando con $\hat{u}_{12}$ il versore che va dalla massa $m_1$ alla massa $m_2$ e con $r_{12}$ la loro distanza,
 
@@ -50,6 +51,7 @@ $$\vec{F}_{12} = -G\,\frac{m_1 m_2}{r_{12}^2}\,\hat{u}_{12}$$
 :::
 
 dove $G = 6{,}67\cdot 10^{-11}\ \mathrm{N\cdot m^2/kg^2}$ è la costante di gravitazione universale. Per il terzo principio della dinamica, $\vec{F}_{21} = -\vec{F}_{12}$.
+:::
 
 Il fatto stesso che questa forza sia centrale (diretta lungo la congiungente, con modulo funzione della sola distanza) basta a garantire la seconda legge di Keplero, come osservato sopra.
 
@@ -80,7 +82,8 @@ Vicino alla superficie terrestre la gravità si riduce alla forza peso $\vec{P} 
 $$g = G\frac{M_T}{R_T^2}$$
 :::
 
-**Dimostrazione richiesta all'esame.** Un punto di massa $m$ a quota $h$ sopra la superficie, con $R_T$ raggio terrestre, risente della forza di modulo
+:::proof{title="richiesta all'esame"}
+Un punto di massa $m$ a quota $h$ sopra la superficie, con $R_T$ raggio terrestre, risente della forza di modulo
 
 $$F_G = G\frac{m M_T}{(R_T+h)^2} = G\frac{m M_T}{R_T^2\left(1+\frac{h}{R_T}\right)^2}.$$
 
@@ -89,6 +92,7 @@ Per $h \ll R_T$ il rapporto $h/R_T$ è trascurabile rispetto a 1, quindi $\left(
 $$\vec{F}_G = -G\frac{m M_T}{R_T^2}\,\hat{u}_y = -m g\,\hat{u}_y, \qquad g = G\frac{M_T}{R_T^2}.$$
 
 Il fattore $g$ non dipende da $m$. $\square$
+:::
 
 Con i valori $M_T = 5{,}97\cdot10^{24}\ \mathrm{kg}$ e $R_T = 6{,}37\cdot10^{6}\ \mathrm{m}$ si ha
 
@@ -149,10 +153,8 @@ $$v_F = \sqrt{\frac{2GM}{R}}$$
 
 La velocità di fuga non dipende dalla massa del corpo lanciato, ma solo dalla massa e dal raggio del corpo celeste da cui si vuole fuggire.
 
-**Esempio 10.1.** Un satellite viene posto in orbita circolare a $300\ \mathrm{km}$ di altezza sopra la superficie terrestre. Si vuole calcolare la sua velocità orbitale e il periodo, e confrontarli con la velocità di fuga dalla superficie terrestre.
-
-:::image{src="assets/0a630f03-satellite-orbita-bassa.jpg" alt="Satellite artificiale in orbita attorno alla Terra vista dallo spazio" caption="Fig. 10.2 — Un satellite artificiale in orbita bassa attorno alla Terra, come quello dell'esempio a 300 km di altezza. Foto: NASA Johnson Space Center / Wikimedia Commons, Public domain"}
-:::
+:::example{id="10.1"}
+Un satellite viene posto in orbita circolare a $300\ \mathrm{km}$ di altezza sopra la superficie terrestre. Si vuole calcolare la sua velocità orbitale e il periodo, e confrontarli con la velocità di fuga dalla superficie terrestre.
 
 Dati: raggio terrestre $R_T = 6{,}37\cdot 10^6\ \mathrm{m}$, massa terrestre $M_T = 5{,}98\cdot 10^{24}\ \mathrm{kg}$, altitudine $h = 300\ \mathrm{km} = 3{,}00\cdot 10^5\ \mathrm{m}$, $G = 6{,}67\cdot 10^{-11}\ \mathrm{N\cdot m^2/kg^2}$.
 
@@ -179,11 +181,20 @@ T = \frac{2\pi r}{v} = \frac{2\pi\cdot 6{,}67\cdot 10^6\ \mathrm{m}}{7{,}73\cdot
 $$
 
 Per confronto, la velocità di fuga dalla superficie terrestre è
-$$v_F = \sqrt{\frac{2GM_T}{R_T}} = \sqrt{\frac{2\cdot 3{,}99\cdot 10^{14}}{6{,}37\cdot 10^6}}\ \mathrm{m/s} \approx 1{,}12\cdot 10^4\ \mathrm{m/s} = 11{,}2\ \mathrm{km/s} . $$
+
+$$
+v_F = \sqrt{\frac{2GM_T}{R_T}} = \sqrt{\frac{2\cdot 3{,}99\cdot 10^{14}}{6{,}37\cdot 10^6}}\ \mathrm{m/s} \approx 1{,}12\cdot 10^4\ \mathrm{m/s} = 11{,}2\ \mathrm{km/s} .
+$$
 
 Controllo: dimensionalmente $\lbrack GM/r\rbrack  = \mathrm{m^3\,s^{-2}/m} = \mathrm{m^2/s^2}$, coerente con una velocità al quadrato. Numericamente $v < v_F$ come deve essere: il satellite è legato, mentre $v_F$ rappresenta la soglia per sfuggire del tutto al campo gravitazionale; l'ordine di grandezza (pochi $\mathrm{km/s}$) è quello tipico dei satelliti in orbita bassa.
+:::
 
-**Errore tipico 10.1.** Un errore frequente è usare il raggio della Terra $R_T$ al posto del raggio dell'orbita $r = R_T + h$ nelle formule di velocità orbitale e periodo: le formule {{formula:10.3}} e {{formula:10.4}} vanno sempre applicate con la distanza dal centro del corpo attrattore, non con la quota sopra la sua superficie. Un secondo errore è confondere massa inerziale e massa gravitazionale trattandole come concettualmente identiche per definizione, invece di riconoscere che la loro uguaglianza è un risultato sperimentale (il principio di equivalenza) e non un'ovvietà logica.
+:::image{src="assets/0a630f03-satellite-orbita-bassa.jpg" alt="Satellite artificiale in orbita attorno alla Terra vista dallo spazio" caption="Fig. 10.2 — Un satellite artificiale in orbita bassa attorno alla Terra, come quello dell'esempio a 300 km di altezza. Foto: NASA Johnson Space Center / Wikimedia Commons, Public domain"}
+:::
+
+:::mistake{id="10.1"}
+Un errore frequente è usare il raggio della Terra $R_T$ al posto del raggio dell'orbita $r = R_T + h$ nelle formule di velocità orbitale e periodo: le formule {{formula:10.3}} e {{formula:10.4}} vanno sempre applicate con la distanza dal centro del corpo attrattore, non con la quota sopra la sua superficie. Un secondo errore è confondere massa inerziale e massa gravitazionale trattandole come concettualmente identiche per definizione, invece di riconoscere che la loro uguaglianza è un risultato sperimentale (il principio di equivalenza) e non un'ovvietà logica.
+:::
 
 ## p3 | Campo gravitazionale
 
@@ -195,11 +206,13 @@ Questa nozione era già stata anticipata quando si è parlato dell'accelerazione
 
 ### Campo generato da una massa puntiforme
 
-**Definizione 10.2** (Campo gravitazionale). Si consideri una massa sorgente $M$ posta in un punto $O$. Il campo gravitazionale $\vec{G}$ generato da $M$ in un punto $P$ a distanza $r$ da $O$ è definito come la forza per unità di massa che $M$ esercita su una massa di prova $m_0$ posta in $P$
+:::definition{id="10.2" title="Campo gravitazionale"}
+Si consideri una massa sorgente $M$ posta in un punto $O$. Il campo gravitazionale $\vec{G}$ generato da $M$ in un punto $P$ a distanza $r$ da $O$ è definito come la forza per unità di massa che $M$ esercita su una massa di prova $m_0$ posta in $P$
 
 $$\vec{G}(P) = \frac{\vec{F}}{m_0}$$
 
 dove $m_0$ deve essere sufficientemente piccola da non perturbare la distribuzione della massa sorgente, così che $\vec{F}$ sia effettivamente la sola forza dovuta a $M$.
+:::
 
 Usando la legge di gravitazione universale, il campo generato da una massa puntiforme $M$ (o, nei punti esterni, da una distribuzione a simmetria sferica, come si vedrà nella sezione successiva) vale
 
@@ -233,14 +246,12 @@ Le linee di forza offrono una rappresentazione grafica del campo: il vettore cam
 
 ### Esempio svolto
 
-**Esempio 10.2.** Due masse puntiformi identiche $m_1 = m_2 = 2{,}0\cdot10^{3}$ kg sono poste nel piano $xy$ nei punti $A=(-1{,}0;\,0)$ m e $B=(1{,}0;\,0)$ m. Si calcoli il campo gravitazionale nel punto $P=(0;\,2{,}0)$ m.
+:::example{id="10.2"}
+Due masse puntiformi identiche $m_1 = m_2 = 2{,}0\cdot10^{3}$ kg sono poste nel piano $xy$ nei punti $A=(-1{,}0;\,0)$ m e $B=(1{,}0;\,0)$ m. Si calcoli il campo gravitazionale nel punto $P=(0;\,2{,}0)$ m.
 
 *Dati.* $m_1=m_2=2{,}0\cdot10^3$ kg, coordinate di $A$, $B$, $P$ come sopra, $G = 6{,}67\cdot10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$.
 
 *Schema.* Per simmetria rispetto all'asse $y$, i due vettori campo $\vec{G}_1$ e $\vec{G}_2$ hanno uguale modulo e sono simmetrici rispetto a tale asse: le componenti orizzontali si elidono, quelle verticali si sommano.
-
-:::image{src="assets/c1ffc0ec-esempio-campo-due-masse-geometria.svg" alt="Punti A, B e P nel piano xy con le distanze dell'esempio" caption="Fig. 10.3 — Geometria dell'esempio: le masse identiche in A e B sono simmetriche rispetto all'asse y, mentre P si trova sull'asse y a quota 2,0 m."}
-:::
 
 *Riferimento.* Assi cartesiani $x,y$ con origine nel punto medio di $AB$, versori $\hat{u}_x$, $\hat{u}_y$.
 
@@ -263,12 +274,20 @@ $$G_y(P) = -\frac{(4{,}0\ \text{m}) \cdot (6{,}67\cdot10^{-11}\ \text{N}\cdot\te
 Quindi $\vec{G}(P) \approx -4{,}8\cdot10^{-8}\,\hat{u}_y$ m/s².
 
 *Controllo.* Le unità del risultato sono N/kg $=$ m/s², coerenti con la definizione di campo come forza per unità di massa; il verso negativo (verso il basso, cioè verso le masse) è quello aspettato per un campo attrattivo, e la cancellazione delle componenti orizzontali è imposta dalla simmetria del problema, come previsto allo schema iniziale.
+:::
+
+:::image{src="assets/c1ffc0ec-esempio-campo-due-masse-geometria.svg" alt="Punti A, B e P nel piano xy con le distanze dell'esempio" caption="Fig. 10.3 — Geometria dell'esempio: le masse identiche in A e B sono simmetriche rispetto all'asse y, mentre P si trova sull'asse y a quota 2,0 m."}
+:::
 
 ### Errori tipici
 
-**Errore tipico 10.2** (somma scalare invece che vettoriale). Un errore frequente consiste nel sommare i moduli dei singoli campi $G_i$ invece delle loro componenti vettoriali, ottenendo nell'esempio precedente un valore eccessivo rispetto a quello corretto, perché si ignora la cancellazione delle componenti orizzontali imposta dalla simmetria del problema. Il principio di sovrapposizione richiede sempre di decomporre ciascun $\vec{G}_i$ nelle sue componenti cartesiane e di sommare componente per componente, come indicato dalla formula {{formula:10.7}}.
+:::mistake{id="10.2" title="somma scalare invece che vettoriale"}
+Un errore frequente consiste nel sommare i moduli dei singoli campi $G_i$ invece delle loro componenti vettoriali, ottenendo nell'esempio precedente un valore eccessivo rispetto a quello corretto, perché si ignora la cancellazione delle componenti orizzontali imposta dalla simmetria del problema. Il principio di sovrapposizione richiede sempre di decomporre ciascun $\vec{G}_i$ nelle sue componenti cartesiane e di sommare componente per componente, come indicato dalla formula {{formula:10.7}}.
+:::
 
-**Errore tipico 10.3** (dipendenza errata dalla distanza). Un secondo errore tipico è confondere la dipendenza del campo dalla distanza, scrivendo $G \propto 1/r$ invece di $G \propto 1/r^2$. Il controllo dimensionale smaschera immediatamente l'errore: con $\lbrack G_{\text{cost}}\rbrack  = \text{m}^3/(\text{kg}\cdot\text{s}^2)$, la formula $a = G_{\text{cost}}\,M/r^2$ dà $\lbrack a\rbrack =\text{m/s}^2$ (corretta), mentre $a = G_{\text{cost}}\,M/r$ darebbe $\lbrack a\rbrack  = \text{m}^2/\text{s}^2$, privo di senso per un'accelerazione. Più in generale, un risultato numericamente sbagliato resta comunque un risultato, mentre una scrittura dimensionalmente inconsistente è priva di significato fisico e costituisce un errore ben più grave; per questo ogni passaggio intermedio del calcolo di un campo va sempre accompagnato dalle unità di misura.
+:::mistake{id="10.3" title="dipendenza errata dalla distanza"}
+Un secondo errore tipico è confondere la dipendenza del campo dalla distanza, scrivendo $G \propto 1/r$ invece di $G \propto 1/r^2$. Il controllo dimensionale smaschera immediatamente l'errore: con $\lbrack G_{\text{cost}}\rbrack  = \text{m}^3/(\text{kg}\cdot\text{s}^2)$, la formula $a = G_{\text{cost}}\,M/r^2$ dà $\lbrack a\rbrack =\text{m/s}^2$ (corretta), mentre $a = G_{\text{cost}}\,M/r$ darebbe $\lbrack a\rbrack  = \text{m}^2/\text{s}^2$, privo di senso per un'accelerazione. Più in generale, un risultato numericamente sbagliato resta comunque un risultato, mentre una scrittura dimensionalmente inconsistente è priva di significato fisico e costituisce un errore ben più grave; per questo ogni passaggio intermedio del calcolo di un campo va sempre accompagnato dalle unità di misura.
+:::
 
 :::image{src="assets/c1ffc0ec-campo-gravitazionale-dipendenza-r.svg" alt="Confronto tra l'andamento 1/r² del campo gravitazionale e l'errato 1/r" caption="Fig. 10.4 — Il campo gravitazionale di una massa puntiforme decresce come l'inverso del quadrato della distanza, non come l'inverso della distanza: la differenza tra le due dipendenze diventa evidente già a distanze moderate."}
 :::
@@ -277,7 +296,9 @@ Quindi $\vec{G}(P) \approx -4{,}8\cdot10^{-8}\,\hat{u}_y$ m/s².
 
 ### Definizione di angolo solido
 
-**Definizione 10.3** (angolo solido). Dati nello spazio tridimensionale un punto $O$ e una linea chiusa $C$, si definisce angolo solido la parte di spazio delimitata dalla superficie laterale formata da tutte le semirette che hanno origine in $O$ e passano per i punti di $C$. Un angolo solido è dunque un cono infinito generalizzato, con vertice in $O$.
+:::definition{id="10.3" title="angolo solido"}
+Dati nello spazio tridimensionale un punto $O$ e una linea chiusa $C$, si definisce angolo solido la parte di spazio delimitata dalla superficie laterale formata da tutte le semirette che hanno origine in $O$ e passano per i punti di $C$. Un angolo solido è dunque un cono infinito generalizzato, con vertice in $O$.
+:::
 
 La misura dell'angolo solido è costruita per analogia con quella dell'angolo piano in radianti: nel piano si traccia una circonferenza di raggio $r$ centrata nel vertice dell'angolo e si divide per $r$ la lunghezza dell'arco tagliato dall'angolo.
 
@@ -336,7 +357,9 @@ $$\Omega = 2\pi (1-\cos\alpha).$$
 :::image{src="assets/9e3c7d96-angolo-solido-cono.svg" alt="Grafico dell'angolo solido Ω in funzione della semiapertura angolare α del cono, con asintoto orizzontale a 4π sr." caption="Fig. 10.5 — Angolo solido Ω sotteso da un cono di semiapertura α, secondo Ω = 2π(1−cos α): parte da 0 per α→0 e tende a 4π sr per α→π, come l'angolo solido totale attorno a un punto."}
 :::
 
-**Errore tipico 10.4.** Nella formula per l'angolo solido infinitesimo, il numeratore è un prodotto scalare tra vettori. Il suo valore assoluto dà l'angolo solido non orientato, mentre il prodotto con segno dà quello orientato, usato negli integrali di flusso. Scrivere $\hat{u}_r dS/r^2$ senza il punto del prodotto scalare o confondere $\hat{u}_r \cdot \hat{u}_n$ con il modulo di $dS$ porta a risultati dimensionalmente corretti ma concettualmente sbagliati, perché si perde la dipendenza dall'inclinazione della superficie rispetto alla direzione di osservazione.
+:::mistake{id="10.4"}
+Nella formula per l'angolo solido infinitesimo, il numeratore è un prodotto scalare tra vettori. Il suo valore assoluto dà l'angolo solido non orientato, mentre il prodotto con segno dà quello orientato, usato negli integrali di flusso. Scrivere $\hat{u}_r dS/r^2$ senza il punto del prodotto scalare o confondere $\hat{u}_r \cdot \hat{u}_n$ con il modulo di $dS$ porta a risultati dimensionalmente corretti ma concettualmente sbagliati, perché si perde la dipendenza dall'inclinazione della superficie rispetto alla direzione di osservazione.
+:::
 
 ## p5 | Potenziale gravitazionale e teorema di Gauss
 
@@ -391,21 +414,26 @@ $$d\Phi = \vec{G}\cdot \hat{u}_n\, dS$$
 
 dove $\hat{u}_n$ è il versore normale uscente alla superficie $S$ (la stessa convenzione adottata nella sezione sull'[angolo solido](ref:chapter/10#p4)) e $dS$ è l'elemento di superficie, e il flusso totale attraverso $S$ è $\Phi = \oint_S \vec{G}\cdot\hat{u}_n\,dS$.
 
-**Teorema 10.1** (di Gauss per la gravitazione). Se la superficie chiusa non passa per alcuna massa puntiforme (una massa posta esattamente sulla superficie renderebbe il campo singolare nell'integrale di flusso), il flusso del campo gravitazionale attraverso di essa è proporzionale alla somma delle masse interne alla superficie:
+:::theorem{id="10.1" title="di Gauss per la gravitazione"}
+Se la superficie chiusa non passa per alcuna massa puntiforme (una massa posta esattamente sulla superficie renderebbe il campo singolare nell'integrale di flusso), il flusso del campo gravitazionale attraverso di essa è proporzionale alla somma delle masse interne alla superficie:
 
 :::formula{id="10.15" label="Teorema di Gauss per il campo gravitazionale"}
 $$\Phi = -4\pi G \sum_i m_i$$
 :::
 
+:::
+
 L'ipotesi essenziale alla base del teorema è che il campo dipenda dall'inverso del quadrato della distanza: il risultato vale esclusivamente per campi di questo tipo.
 
-**Dimostrazione.** Per una singola massa puntiforme $M$ posta all'interno di $S$, il campo in un punto generico a distanza $r$ da $M$ è $\vec{G} = -GM \hat{u}_r / r^2$. Il contributo al flusso di un elemento $dS$ con normale uscente $\hat{u}_n$ è
+:::proof
+Per una singola massa puntiforme $M$ posta all'interno di $S$, il campo in un punto generico a distanza $r$ da $M$ è $\vec{G} = -GM \hat{u}_r / r^2$. Il contributo al flusso di un elemento $dS$ con normale uscente $\hat{u}_n$ è
 
 $$d\Phi = \vec{G}\cdot\hat{u}_n\,dS = -GM\,\frac{\hat{u}_r\cdot\hat{u}_n\,dS}{r^2} = -GM\, d\Omega_{\mathrm{or}},$$
 
 dove $d\Omega_{\mathrm{or}} = (\hat{u}_r\cdot\hat{u}_n)\,dS/r^2$ è l'angolo solido orientato sotteso da $dS$ visto dal punto dove si trova $M$. A differenza dell'angolo solido infinitesimo definito con valore assoluto nella sezione sull'[angolo solido](ref:chapter/10#p4) {{formula:10.10}}, qui il segno di $d\Omega_{\mathrm{or}}$ dipende dall'orientazione relativa di $\hat{u}_r$ e $\hat{u}_n$: per una superficie non convessa alcuni contributi risultano negativi, ed è proprio integrando questa versione orientata, e non il suo valore assoluto, che la dimostrazione dà come risultato $4\pi$ anche in presenza di concavità.
 
 Integrando l'angolo solido orientato su tutta la superficie chiusa, il suo valore totale è $4\pi$ sr {{formula:10.9}}, da cui $\Phi = -4\pi GM$. Se la massa $M$ è invece esterna a $S$, la superficie chiusa sottende, vista da $M$, un angolo solido orientato netto nullo, quindi il suo contributo al flusso totale è nullo. Sommando su tutte le masse presenti, interne ed esterne, e applicando la sovrapposizione dei campi, si ottiene {{formula:10.15}}: il campo che compare nell'integrale è quello totale generato da tutte le masse, ma il flusso attraverso l'intera superficie chiusa dipende soltanto dalle masse interne. $\blacksquare$
+:::
 
 La superficie chiusa usata per applicare il teorema (detta superficie gaussiana) è in generale una superficie geometrica immaginaria, scelta per comodità di calcolo, e non deve coincidere con il contorno fisico di un oggetto.
 
@@ -446,7 +474,8 @@ All'interno di una sfera omogenea il campo cresce quindi linearmente con la dist
 :::image{src="assets/3c70884c-campo-sfera-omogenea.svg" alt="Grafico di G(r): crescita lineare per r minore di R, decrescenza come 1 su r al quadrato per r maggiore di R, con massimo in r = R" caption="Fig. 10.7 — Andamento del campo gravitazionale G(r) di una sfera omogenea di raggio R e massa M, in funzione della distanza r dal centro"}
 :::
 
-**Esempio 10.3.** Modelliamo la Terra come una sfera omogenea di massa $M_T = 5,98\cdot10^{24}\ \text{kg}$ e raggio $R_T = 6,37\cdot10^{6}\ \text{m}$. Calcoliamo il campo gravitazionale sulla superficie e a metà del raggio.
+:::example{id="10.3"}
+Modelliamo la Terra come una sfera omogenea di massa $M_T = 5,98\cdot10^{24}\ \text{kg}$ e raggio $R_T = 6,37\cdot10^{6}\ \text{m}$. Calcoliamo il campo gravitazionale sulla superficie e a metà del raggio.
 
 Dati: $G$ (costante gravitazionale) $=6,67\cdot10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$, $M_T$, $R_T$ come sopra.
 
@@ -461,5 +490,8 @@ A metà del raggio ($r = R_T/2$, modello di densità uniforme) applichiamo {{for
 $$G\!\left(\frac{R_T}{2}\right) = G(R_T)\cdot\frac{1}{2} \approx 9,82 \cdot 0,5\ \text{m/s}^2 = 4,91\ \text{m/s}^2.$$
 
 Controllo: il risultato è positivo, ha le dimensioni di un'accelerazione, e dimezza correttamente il valore superficiale, coerentemente con l'andamento lineare previsto da {{formula:10.18}}; nella realtà la densità terrestre non è uniforme (il nucleo è molto più denso del mantello), quindi questo è solo un modello approssimato.
+:::
 
-**Errore tipico 10.5.** Un errore frequente è assumere che il campo all'interno di una qualunque distribuzione sferica sia nullo, confondendo il caso del guscio cavo {{formula:10.17}} con quello della sfera piena, dove invece il campo cresce linearmente con $r$ {{formula:10.18}}. Un secondo errore tipico è applicare il teorema di Gauss a forze che non seguono la legge dell'inverso del quadrato, oppure dimenticare che, sebbene il campo nell'integrale di flusso sia generato da tutte le masse presenti, solo quelle interne alla superficie gaussiana contribuiscono al flusso totale.
+:::mistake{id="10.5"}
+Un errore frequente è assumere che il campo all'interno di una qualunque distribuzione sferica sia nullo, confondendo il caso del guscio cavo {{formula:10.17}} con quello della sfera piena, dove invece il campo cresce linearmente con $r$ {{formula:10.18}}. Un secondo errore tipico è applicare il teorema di Gauss a forze che non seguono la legge dell'inverso del quadrato, oppure dimenticare che, sebbene il campo nell'integrale di flusso sia generato da tutte le masse presenti, solo quelle interne alla superficie gaussiana contribuiscono al flusso totale.
+:::

@@ -56,7 +56,9 @@ $$E = h\nu$$
 
 dove $h$ è la costante di Planck, $h = 6,626 \times 10^{-34}\ \text{J·s}$. In modo equivalente, l'energia totale scambiata da un oscillatore è un multiplo intero del quanto, $E = nh\nu$ con $n$ intero. La conseguenza concettuale è che l'energia di un atomo (o di un oscillatore atomico) non varia con continuità, ma è **quantizzata**: sono permessi solo certi valori discreti di energia, non un continuo di valori come prevedeva la fisica classica. Questa idea, apparentemente un semplice artificio matematico per Planck, si rivelerà il fondamento di tutta la descrizione quantomeccanica dell'atomo discussa nelle sezioni successive.
 
-**Errore tipico 8.1.** Scrivere la relazione di Planck come $E = h/\nu$ invece di $E = h\nu$: poiché l'energia del quanto cresce con la frequenza (non diminuisce), la radiazione ultravioletta, più frequente, è più energetica della radiazione infrarossa, meno frequente, non il contrario.
+:::mistake{id="8.1"}
+Scrivere la relazione di Planck come $E = h/\nu$ invece di $E = h\nu$: poiché l'energia del quanto cresce con la frequenza (non diminuisce), la radiazione ultravioletta, più frequente, è più energetica della radiazione infrarossa, meno frequente, non il contrario.
+:::
 
 ### L'effetto fotoelettrico
 
@@ -83,7 +85,8 @@ $$\nu = \frac{c}{\lambda} \qquad \Longrightarrow \qquad E = h\nu = h\,\frac{c}{\
 :::image{src="assets/307a8edc-effetto-fotoelettrico-energia-cinetica.svg" alt="Grafico dell'energia cinetica dell'elettrone fotoemesso in funzione della frequenza della radiazione incidente, con frequenza di soglia e crescita lineare" caption="Fig. 8.2 — Energia cinetica massima dell'elettrone emesso in funzione della frequenza della radiazione: nessuna emissione sotto la frequenza di soglia, poi crescita lineare con pendenza h"}
 :::
 
-**Esempio svolto 8.1.** Una superficie di sodio viene illuminata con luce di lunghezza d'onda $\lambda = 400\ \text{nm}$. Si vuole calcolare l'energia di un fotone di questa radiazione, in joule e in kJ/mol di fotoni.
+:::example{id="8.1"}
+Una superficie di sodio viene illuminata con luce di lunghezza d'onda $\lambda = 400\ \text{nm}$. Si vuole calcolare l'energia di un fotone di questa radiazione, in joule e in kJ/mol di fotoni.
 
 1. *Dati.* $\lambda = 400\ \text{nm} = 4,00 \times 10^{-7}\ \text{m}$; $h = 6,626 \times 10^{-34}\ \text{J·s}$; $c = 2,998 \times 10^{8}\ \text{m/s}$; $N_A = 6,022 \times 10^{23}\ \text{mol}^{-1}$.
 
@@ -98,8 +101,11 @@ $$E_{\text{fotone}} = h\nu = (6,626 \times 10^{-34}\ \text{J·s})(7,495 \times 1
 $$E_{\text{mole}} = E_{\text{fotone}} \cdot N_A = (4,968 \times 10^{-19}\ \text{J})(6,022 \times 10^{23}\ \text{mol}^{-1}) = 2,992 \times 10^{5}\ \text{J/mol} = 299,2\ \text{kJ/mol}$$
 
 4. *Verifica.* L'ordine di grandezza è quello tipico dei fotoni di luce visibile ($10^{-19}\ \text{J}$ per fotone, poche centinaia di kJ/mol su scala molare), confrontabile con le energie di legame chimico: non a caso la luce visibile e ultravioletta può indurre reazioni fotochimiche, mentre le onde radio, molto meno energetiche, non lo possono.
+:::
 
-**Errore tipico 8.2.** Dimenticare di convertire $\lambda$ in metri prima di applicare $\nu = c/\lambda$ (un valore in nanometri lasciato tale nel calcolo produce un errore di nove ordini di grandezza), oppure confondere l'energia di un singolo fotone con l'energia riferita a una mole di fotoni, che va moltiplicata per $N_A$ secondo quanto fissato nella sezione su [massa, mole e massa molare](ref:chapter/2#p4).
+:::mistake{id="8.2"}
+Dimenticare di convertire $\lambda$ in metri prima di applicare $\nu = c/\lambda$ (un valore in nanometri lasciato tale nel calcolo produce un errore di nove ordini di grandezza), oppure confondere l'energia di un singolo fotone con l'energia riferita a una mole di fotoni, che va moltiplicata per $N_A$ secondo quanto fissato nella sezione su [massa, mole e massa molare](ref:chapter/2#p4).
+:::
 
 La quantizzazione dell'energia, introdotta qui per la radiazione del corpo nero e per l'effetto fotoelettrico, sarà il filo conduttore della sezione successiva, dove si applicherà agli spettri a righe degli atomi e al modello di Bohr dell'atomo di idrogeno.
 
@@ -132,8 +138,7 @@ Fissando il valore di $n_1$ si ottengono le diverse serie spettrali dell'idrogen
 - serie di Balmer, nel visibile, con $n_1 = 2$;
 - serie di Paschen, nell'infrarosso, con $n_1 = 3$.
 
-**Esempio svolto 8.2** (riga della serie di Balmer)
-
+:::example{id="8.2" title="riga della serie di Balmer"}
 Si vuole calcolare la lunghezza d'onda della riga emessa dalla transizione $n_2 = 4 \to n_1 = 2$ nell'atomo di idrogeno.
 
 1. Dati: $n_1 = 2$, $n_2 = 4$, $R_{\mathrm H} = 1,097 \times 10^{7}\ \text{m}^{-1}$ (costante di Rydberg espressa come numero d'onda).
@@ -149,6 +154,7 @@ $\displaystyle \frac{1}{\lambda} = 1,097 \times 10^{7}\ \text{m}^{-1} \times 0,1
 $\displaystyle \lambda = \frac{1}{2,057 \times 10^{6}\ \text{m}^{-1}} = 4,86 \times 10^{-7}\ \text{m} = 486\ \text{nm}$
 
 4. Verifica: il valore ottenuto, 486 nm, cade nella regione del visibile (azzurro-verde) e appartiene alla serie di Balmer poiché $n_1 = 2$, coerentemente con la riga sperimentale della serie riportata nelle tabelle spettroscopiche.
+:::
 
 ### Il modello atomico di Bohr
 
@@ -175,8 +181,7 @@ espressione che, per $E_1 < 0$ ed $E_2$ più vicino a zero (ossia $n_2 > n_1$), 
 :::image{src="assets/7951e11d-livelli-energetici-bohr.svg" alt="Livelli energetici dell'atomo di idrogeno secondo il modello di Bohr" caption="Fig. 8.4 — Livelli energetici Eₙ = -Rₕ/n² per n = 1, 2, 3, 4, 5: l'energia è negativa, cresce (si avvicina a zero) con n e i livelli si addensano verso lo zero, limite per n che tende a infinito."}
 :::
 
-**Esempio svolto 8.3** (transizione $n = 3 \to n = 2$)
-
+:::example{id="8.3" title="transizione $n = 3 \to n = 2$"}
 Si vuole trovare la lunghezza d'onda del fotone emesso quando l'elettrone dell'atomo di idrogeno passa dal livello $n = 3$ al livello $n = 2$.
 
 1. Dati: $R_h = 2,18 \times 10^{-18}\ \text{J}$; $h = 6,626 \times 10^{-34}\ \text{J·s}$; $c = 2,998 \times 10^{8}\ \text{m/s}$.
@@ -192,10 +197,11 @@ $\displaystyle \nu = \frac{\Delta E}{h} = \frac{3,028 \times 10^{-19}}{6,626 \ti
 $\displaystyle \lambda = \frac{c}{\nu} = \frac{2,998 \times 10^{8}}{4,570 \times 10^{14}} = 6,560 \times 10^{-7}\ \text{m} = 656,0\ \text{nm}$
 
 4. Verifica: 656 nm è nel rosso, in accordo con l'osservazione sperimentale che la transizione $n=3 \to n=2$ produce la riga rossa della serie di Balmer (656 nm), mentre un salto più ampio come $n=5 \to n=2$ produce un fotone di energia maggiore e lunghezza d'onda minore (luce blu-violetto, $\lambda = 434\ \text{nm}$).
+:::
 
-**Errore tipico 8.3**
-
+:::mistake{id="8.3"}
 Uno sbaglio frequente è confondere il segno dell'energia: poiché $E_n$ è negativo, l'elettrone che passa da $n$ più alto a $n$ più basso perde energia (emissione, $\Delta E > 0$ come energia del fotone), mentre il passaggio verso $n$ più alto richiede l'assorbimento di un fotone, non la sua emissione. È bene sempre controllare il verso della transizione prima di interpretare il segno del risultato.
+:::
 
 ### Successi e limiti del modello di Bohr
 
@@ -225,7 +231,8 @@ $$\lambda = \frac{h}{p} = \frac{h}{mv}$$
 
 dove $h$ è la costante di Planck. Questa relazione fu verificata sperimentalmente nel 1927 da Davisson e Germer, che osservarono la diffrazione di un fascio di elettroni da parte di un cristallo di nichel, un fenomeno tipicamente ondulatorio.
 
-**Esempio svolto 8.4.** Calcolare la lunghezza d'onda di de Broglie di un elettrone ($m_e = 9,109 \times 10^{-31}$ kg) che si muove alla velocità $v = 2,2 \times 10^6$ m/s, tipica di un elettrone nell'atomo di idrogeno.
+:::example{id="8.4"}
+Calcolare la lunghezza d'onda di de Broglie di un elettrone ($m_e = 9,109 \times 10^{-31}$ kg) che si muove alla velocità $v = 2,2 \times 10^6$ m/s, tipica di un elettrone nell'atomo di idrogeno.
 
 1. *Dati*: $m = 9,109 \times 10^{-31}$ kg, $v = 2,2 \times 10^6$ m/s, $h = 6,626 \times 10^{-34}$ J·s.
 2. *Strategia*: si applica {{formula:8.7}} con $p = mv$.
@@ -239,6 +246,7 @@ p &= (9,109 \times 10^{-31}\ \text{kg})(2,2 \times 10^6\ \text{m/s}) = 2,0 \time
 $$
 
 4. *Verifica*: questo valore, dell'ordine di $10^{-10}$ m, è confrontabile con le distanze interatomiche in un cristallo, motivo per cui un fascio di elettroni viene diffratto da un reticolo cristallino esattamente come i raggi X.
+:::
 
 Per un oggetto macroscopico la stessa formula fornisce lunghezze d'onda infinitesime e non osservabili: è per questo che il comportamento ondulatorio della materia è rilevante solo su scala atomica.
 
@@ -246,10 +254,13 @@ Per un oggetto macroscopico la stessa formula fornisce lunghezze d'onda infinite
 
 In meccanica classica una particella segue una traiettoria definita, con posizione e quantità di moto note in ogni istante. Se però l'elettrone si comporta anche come un'onda, il concetto stesso di posizione perde significato, perché un'onda si distribuisce nello spazio senza occupare un punto preciso. Da questa osservazione, nel 1927 Werner Heisenberg dimostrò che è impossibile conoscere simultaneamente, con precisione arbitraria, la posizione e la quantità di moto di una particella subatomica.
 
-**Teorema 8.1** (principio di indeterminazione di Heisenberg). Se la posizione di una particella lungo un asse è nota con incertezza $\Delta x$ e la componente della quantità di moto lungo lo stesso asse è nota con incertezza $\Delta p$, allora
+:::theorem{id="8.1" title="principio di indeterminazione di Heisenberg"}
+Se la posizione di una particella lungo un asse è nota con incertezza $\Delta x$ e la componente della quantità di moto lungo lo stesso asse è nota con incertezza $\Delta p$, allora
 
 :::formula{id="8.8" label="Principio di indeterminazione di Heisenberg"}
 $$\Delta p \cdot \Delta x \geq \frac{1}{2}\hbar, \qquad \hbar = \frac{h}{2\pi}$$
+:::
+
 :::
 
 Se $\Delta x$ è molto piccolo, $\Delta p$ deve essere molto grande, e viceversa. Una formulazione equivalente, spesso usata nei testi introduttivi in termini di velocità, scrive l'incertezza come
@@ -260,7 +271,9 @@ dove $\Delta u$ è l'incertezza sulla velocità. La seconda forma si ottiene dal
 
 Il principio non è un limite degli strumenti di misura, ma una proprietà intrinseca dei sistemi quantistici: per un corpo macroscopico, data la sua massa enorme rispetto a quella di un elettrone, il prodotto $\Delta p \cdot \Delta x$ minimo è talmente piccolo da risultare del tutto trascurabile, e la fisica classica resta una descrizione eccellente. Per un elettrone, invece, l'indeterminazione è significativa e impedisce di parlare di orbite nel senso di Bohr: se non si può conoscere la quantità di moto con certezza, non si può definire una traiettoria.
 
-**Errore tipico 8.4.** Molti studenti interpretano il principio di indeterminazione come un limite tecnologico, da superare con strumenti più precisi. In realtà è un limite concettuale: posizione e quantità di moto non possiedono simultaneamente valori definiti con precisione arbitraria, indipendentemente dallo strumento usato.
+:::mistake{id="8.4"}
+Molti studenti interpretano il principio di indeterminazione come un limite tecnologico, da superare con strumenti più precisi. In realtà è un limite concettuale: posizione e quantità di moto non possiedono simultaneamente valori definiti con precisione arbitraria, indipendentemente dallo strumento usato.
+:::
 
 ### L'equazione di Schrödinger e il concetto di orbitale
 
@@ -287,14 +300,18 @@ Per un dato $n$, il numero totale di orbitali è $n^2$ e il numero massimo di el
 $$\text{numero di orbitali} = n^2, \qquad \text{numero massimo di elettroni} = 2n^2$$
 :::
 
-**Esempio svolto 8.5.** Specificare tutti i valori possibili di $l$ e $m_l$ per $n = 4$, e determinare quanti orbitali e quanti elettroni al massimo può contenere il livello.
+:::example{id="8.5"}
+Specificare tutti i valori possibili di $l$ e $m_l$ per $n = 4$, e determinare quanti orbitali e quanti elettroni al massimo può contenere il livello.
 
 1. *Dati*: $n = 4$.
 2. *Strategia*: $l$ va da $0$ a $n-1$; per ciascun $l$, $m_l$ va da $-l$ a $+l$.
 3. *Calcolo*: per $n=4$ si ha $l = 0, 1, 2, 3$, ossia i sottolivelli $4s, 4p, 4d, 4f$. I rispettivi valori di $m_l$ sono: per $l=0$, $m_l=0$ (1 orbitale); per $l=1$, $m_l=-1,0,+1$ (3 orbitali); per $l=2$, $m_l=-2,-1,0,+1,+2$ (5 orbitali); per $l=3$, $m_l=-3,-2,-1,0,+1,+2,+3$ (7 orbitali).
 4. *Verifica*: il totale degli orbitali è $1+3+5+7=16=4^2=n^2$, e il numero massimo di elettroni è $2 \times 16 = 32 = 2n^2$, in accordo con {{formula:8.9}}.
+:::
 
-**Errore tipico 8.5.** Uno sbaglio frequente è assegnare a $l$ un valore uguale o maggiore di $n$ (per esempio $l=2$ con $n=2$): per definizione $l$ può arrivare solo a $n-1$, quindi il sottolivello $2d$ non esiste. Un secondo errore comune è dimenticare che i valori di $m_l$ sono $2l+1$ e non $l+1$, perché si deve contare anche la metà negativa dell'intervallo.
+:::mistake{id="8.5"}
+Uno sbaglio frequente è assegnare a $l$ un valore uguale o maggiore di $n$ (per esempio $l=2$ con $n=2$): per definizione $l$ può arrivare solo a $n-1$, quindi il sottolivello $2d$ non esiste. Un secondo errore comune è dimenticare che i valori di $m_l$ sono $2l+1$ e non $l+1$, perché si deve contare anche la metà negativa dell'intervallo.
+:::
 
 ### Forma e nodi degli orbitali s, p, d
 
@@ -314,7 +331,9 @@ Gli orbitali d ($l=2$) hanno cinque possibili orientamenti, corrispondenti ai ci
 
 Gli orbitali f ($l=3$), con sette possibili orientamenti e forme multilobate più complesse, non vengono occupati fino al livello $n=4$ e saranno richiamati solo per la posizione degli elementi di transizione interna nella tavola periodica.
 
-**Errore tipico 8.6.** È sbagliato pensare che una maggiore densità di probabilità vicino al nucleo significhi che l'elettrone "orbita" a distanza fissa: la distribuzione radiale descrive solo la probabilità media di trovare l'elettrone a una certa distanza, non una traiettoria; inoltre non bisogna confondere il numero di superfici nodali (legato a $n$ e $l$) con il numero di lobi dell'orbitale (legato alla forma imposta da $l$).
+:::mistake{id="8.6"}
+È sbagliato pensare che una maggiore densità di probabilità vicino al nucleo significhi che l'elettrone "orbita" a distanza fissa: la distribuzione radiale descrive solo la probabilità media di trovare l'elettrone a una certa distanza, non una traiettoria; inoltre non bisogna confondere il numero di superfici nodali (legato a $n$ e $l$) con il numero di lobi dell'orbitale (legato alla forma imposta da $l$).
+:::
 
 ## p5 | Configurazione elettronica di atomi e ioni
 
@@ -347,12 +366,14 @@ In pratica questo ordine si legge direttamente percorrendo la tavola periodica p
 
 La configurazione elettronica si scrive elencando, in ordine di riempimento, i sottolivelli occupati nella forma $n l^{\#}$, dove $n$ è il livello energetico principale, $l$ la lettera del sottolivello ($s, p, d, f$) e l'apice $\#$ il numero di elettroni che lo occupano. In alternativa, il diagramma degli orbitali rappresenta ogni orbitale con una casella e ogni elettrone con una freccia orientata secondo lo spin ($\uparrow$ per $m_s = +1/2$, $\downarrow$ per $m_s = -1/2$). Per gli elementi con molti elettroni si usa la configurazione condensata, in cui la configurazione del gas nobile che precede l'elemento è sostituita dal suo simbolo tra parentesi quadre, seguito solo dai sottolivelli riempiti successivamente.
 
-**Esempio svolto 8.6.** Si scriva la configurazione elettronica completa e condensata del ferro ($Z = 26$).
+:::example{id="8.6"}
+Si scriva la configurazione elettronica completa e condensata del ferro ($Z = 26$).
 
 1. *Dati.* $Z = 26$ elettroni da distribuire, ordine di riempimento {{formula:8.10}}.
 2. *Strategia.* Si riempiono i sottolivelli in ordine di energia crescente rispettando le capacità massime, fino a esaurire i 26 elettroni.
 3. *Calcolo.* $1s^2\,2s^2\,2p^6\,3s^2\,3p^6\,4s^2\,3d^6$. Verifica: $2+2+6+2+6+2+6 = 26$.
 4. *Configurazione condensata.* Il gas nobile che precede il ferro è l'argon ($\lbrack Ar\rbrack  = 1s^2 2s^2 2p^6 3s^2 3p^6$), quindi $\mathrm{Fe}: \lbrack Ar\rbrack \,4s^2 3d^6$.
+:::
 
 :::image{src="assets/2a2b5e1b-orbitali-ferro.svg" alt="Caselle orbitaliche del ferro con core [Ar], sottolivelli 4s2 e 3d6" caption="Fig. 8.7 — Diagramma degli orbitali del ferro (Z=26) in configurazione condensata: si notino i sei elettroni nel sottolivello 3d distribuiti secondo la regola di Hund."}
 :::
@@ -378,7 +399,9 @@ Eccezioni analoghe, dovute allo stesso meccanismo o a differenze energetiche tra
 - metalli del blocco d: si rimuovono prima gli elettroni $ns$, poi gli $(n-1)d$;
 - non metalli (anioni): si aggiungono elettroni agli orbitali $np$ con il valore più alto di $n$, secondo l'Aufbau.
 
-**Errore tipico 8.7.** Molti studenti, per scrivere il catione di un metallo di transizione, tolgono elettroni dal sottolivello $3d$ perché è l'ultimo scritto nella notazione condensata; occorre invece ricordare che gli elettroni $4s$ (più esterni nell'atomo neutro) sono i primi a essere ceduti.
+:::mistake{id="8.7"}
+Molti studenti, per scrivere il catione di un metallo di transizione, tolgono elettroni dal sottolivello $3d$ perché è l'ultimo scritto nella notazione condensata; occorre invece ricordare che gli elettroni $4s$ (più esterni nell'atomo neutro) sono i primi a essere ceduti.
+:::
 
 Alcuni ioni raggiungono così una configurazione particolarmente stabile. Gli ioni dei gruppi 1, 2, 16 e 17 tendono a cedere o acquistare elettroni fino a raggiungere la configurazione del gas nobile più vicino, e si dicono isoelettronici con esso: per esempio $\mathrm{Na}$ ($1s^2 2s^2 2p^6 3s^1$) cede l'elettrone di valenza formando $\mathrm{Na^+}$ ($1s^2 2s^2 2p^6$), isoelettronico con il neon. In alcuni elementi più pesanti dei gruppi 13, 14 e 15, la perdita di tutti gli elettroni esterni fino al gas nobile precedente è energeticamente troppo costosa; questi elementi possono raggiungere una configurazione pseudonobile $(n-1)d^{10}$ oppure, in alcuni casi, una configurazione altrettanto (o più) stabile $ns^2(n-1)d^{10}$. Per esempio, lo stagno dà sia $\mathrm{Sn^{4+}}$ ($\lbrack Kr\rbrack \,4d^{10}$, pseudonobile) sia $\mathrm{Sn^{2+}}$ ($\lbrack Kr\rbrack \,5s^2 4d^{10}$); invece, $\mathrm{Al^{3+}}$ raggiunge la configurazione del gas nobile precedente, $\lbrack Ne\rbrack $. Per gli anioni monoatomici, invece, si procede semplicemente aggiungendo elettroni secondo l'Aufbau, come per un atomo neutro.
 
@@ -386,14 +409,18 @@ Alcuni ioni raggiungono così una configurazione particolarmente stabile. Gli io
 
 Il moto di spin di un elettrone genera un piccolo campo magnetico; gli elettroni spaiati contribuiscono al paramagnetismo, mentre le specie prive di elettroni spaiati presentano diamagnetismo. Da questo segue la classificazione magnetica delle sostanze.
 
-**Definizione 8.1.** Una specie con uno o più elettroni spaiati presenta **paramagnetismo**: è attratta da un campo magnetico esterno. Una specie con tutti gli elettroni appaiati presenta **diamagnetismo**: non è attratta (anzi, è debolmente respinta) da un campo magnetico esterno.
+:::definition{id="8.1"}
+Una specie con uno o più elettroni spaiati presenta **paramagnetismo**: è attratta da un campo magnetico esterno. Una specie con tutti gli elettroni appaiati presenta **diamagnetismo**: non è attratta (anzi, è debolmente respinta) da un campo magnetico esterno.
+:::
 
 Per stabilire il comportamento magnetico di un atomo o di uno ione è quindi sufficiente scrivere la sua configurazione elettronica (condensata, se conviene) e contare gli elettroni spaiati negli ultimi sottolivelli parzialmente occupati, applicando la regola di Hund.
 
-**Esempio svolto 8.7.** Si preveda il comportamento magnetico dello ione manganoso $\mathrm{Mn^{2+}}$ e dello ione $\mathrm{Hg^{2+}}$.
+:::example{id="8.7"}
+Si preveda il comportamento magnetico dello ione manganoso $\mathrm{Mn^{2+}}$ e dello ione $\mathrm{Hg^{2+}}$.
 
 1. *Mn.* Configurazione del manganese neutro ($Z=25$): $\lbrack Ar\rbrack \,4s^2 3d^5$. Per formare $\mathrm{Mn^{2+}}$ si tolgono i due elettroni $4s$ (regola del blocco d): $\mathrm{Mn^{2+}}: \lbrack Ar\rbrack \,3d^5$. I cinque elettroni occupano i cinque orbitali $3d$ degeneri, uno per orbitale con spin parallelo (regola di Hund): tutti e cinque sono spaiati, quindi $\mathrm{Mn^{2+}}$ è paramagnetico.
 2. *Hg.* Configurazione condensata di $\mathrm{Hg^{2+}}$: $\lbrack Xe\rbrack \,4f^{14} 5d^{10}$. I sottolivelli $4f$ e $5d$ sono entrambi completamente pieni, dunque tutti gli elettroni sono appaiati: $\mathrm{Hg^{2+}}$ è diamagnetico.
+:::
 
 :::image{src="assets/2a2b5e1b-orbitali-mn2.svg" alt="Caselle orbitaliche di Mn2+ con core [Ar] e sottolivello 3d5 con cinque elettroni spaiati" caption="Fig. 8.9 — Configurazione dello ione Mn2+: i cinque elettroni 3d occupano ciascuno un orbitale diverso con spin parallelo, tutti spaiati, da cui il paramagnetismo dello ione."}
 :::
@@ -428,8 +455,9 @@ Lungo un periodo (da sinistra a destra) il raggio atomico diminuisce: gli elettr
 
 Queste due regole valgono rigorosamente per gli elementi dei gruppi principali. Negli elementi di transizione il riempimento progressivo degli orbitali $d$ interni fa sì che l'aumento di carica nucleare e l'aumento di schermatura si bilancino parzialmente lungo un periodo, per cui la variazione del raggio è molto meno marcata.
 
-**Errore tipico 8.8**
+:::mistake{id="8.8"}
 Molti studenti ricordano la regola "il raggio diminuisce verso destra, aumenta verso il basso" senza collegarla alla causa fisica, e di conseguenza la applicano senza eccezioni anche ai metalli di transizione, dove l'andamento è molto più appiattito a causa della schermatura da parte degli elettroni $d$ interni.
+:::
 
 ### Energia di ionizzazione
 
@@ -447,13 +475,14 @@ Lungo un periodo l'energia di ionizzazione tende ad aumentare da sinistra a dest
 
 Per uno stesso elemento si possono definire energie di ionizzazione successive ($I_1$, $I_2$, $I_3$, ...), ciascuna sempre maggiore della precedente perché ogni elettrone viene rimosso da uno ione con carica positiva via via più elevata. L'aumento non è però regolare: si osserva un salto enorme non appena si inizia a rimuovere un elettrone interno, cioè un elettrone appartenente a un livello energetico pieno e più vicino al nucleo, molto più difficile da estrarre. Questo comportamento è una delle conferme sperimentali della struttura a livelli dell'atomo.
 
-**Esempio svolto 8.8**
+:::example{id="8.8"}
 Si confrontino le prime due energie di ionizzazione del magnesio ($Z=12$), con configurazione $1s^2\,2s^2\,2p^6\,3s^2$.
 
 1. Dati: $I_1$ rimuove un elettrone $3s$ dal livello esterno; $I_2$ rimuove il secondo elettrone $3s$, lasciando la configurazione di gas nobile $1s^2\,2s^2\,2p^6$ (isoelettronica del neon).
 2. Strategia: confrontare la carica nucleare effettiva percepita dall'elettrone rimosso e il livello energetico di provenienza.
 3. Analisi: $I_2 > I_1$ perché, dopo la prima ionizzazione, lo ione $\text{Mg}^+$ ha carica positiva netta maggiore e quindi $Z_{eff}$ più alto sul secondo elettrone $3s$; inoltre questo secondo elettrone è ancora un elettrone esterno, per cui l'aumento rispetto a $I_1$ è consistente ma non enorme.
 4. Verifica: se si volesse calcolare $I_3$, si starebbe estraendo un elettrone $2p$ interno da uno strato completo: ci si aspetta un salto molto più grande rispetto a quello tra $I_1$ e $I_2$, coerentemente con la regola generale appena enunciata.
+:::
 
 ### Affinità elettronica
 
@@ -483,19 +512,21 @@ Lungo un gruppo il raggio ionico aumenta dall'alto verso il basso, per lo stesso
 
 Un confronto particolarmente istruttivo è quello tra ioni isoelettronici, cioè ioni con lo stesso numero di elettroni (e quindi, di norma, la stessa configurazione di un gas nobile). A parità di numero di elettroni, infatti, la carica nucleare $Z$ diventa l'unica variabile che determina l'attrazione sugli elettroni esterni: per i cationi isoelettronici, a carica positiva più alta corrisponde $Z_{eff}$ maggiore e quindi raggio ionico minore; per gli anioni isoelettronici, a carica negativa più alta (quindi minore $Z$ rispetto al numero di elettroni) corrisponde raggio ionico maggiore.
 
-**Esempio svolto 8.9**
+:::example{id="8.9"}
 Si ordinino in ordine di raggio crescente gli ioni $\text{Ca}^{2+}$, $\text{Cl}^-$, $\text{K}^+$, $\text{S}^{2-}$, tutti isoelettronici con l'argon ($18$ elettroni, configurazione $1s^2\,2s^2\,2p^6\,3s^2\,3p^6$).
 
 1. Dati: i numeri atomici sono $Z(\text{S}) = 16$, $Z(\text{Cl}) = 17$, $Z(\text{K}) = 19$, $Z(\text{Ca}) = 20$; tutti gli ioni hanno 18 elettroni.
 2. Strategia: a parità di numero di elettroni, il raggio ionico diminuisce al crescere di $Z$, perché aumenta la carica nucleare che attrae gli stessi 18 elettroni.
 3. Calcolo: si ordinano gli ioni per $Z$ crescente, cioè $\text{S}^{2-} < \text{Cl}^- < \text{K}^+ < \text{Ca}^{2+}$ in ordine di $Z$, e dunque in ordine di raggio decrescente.
 4. Verifica: il risultato è coerente con la regola generale, perché $\text{S}^{2-}$ è un anione (atteso il raggio più grande della serie) e $\text{Ca}^{2+}$ è il catione con carica più alta (atteso il raggio più piccolo): l'ordine di raggio crescente è quindi $\text{Ca}^{2+} < \text{K}^+ < \text{Cl}^- < \text{S}^{2-}$.
+:::
 
 :::image{src="assets/ac1e8204-raggio-ionico-serie-isoelettronica.svg" alt="Grafico a punti del raggio ionico in funzione del numero atomico per S2-, Cl-, K+, Ca2+" caption="Fig. 8.10 — Raggio ionico di una serie isoelettronica (18 elettroni, configurazione dell'argon): a parità di elettroni, il raggio diminuisce al crescere del numero atomico Z, cioè della carica nucleare."}
 :::
 
-**Errore tipico 8.9**
+:::mistake{id="8.9"}
 Un errore frequente è confrontare il raggio di uno ione direttamente con quello dell'atomo neutro di un elemento diverso, oppure dimenticare che il confronto per serie isoelettroniche vale solo a parità di numero di elettroni: se gli ioni non sono isoelettronici, bisogna prima applicare separatamente le regole di gruppo e periodo valide per gli atomi neutri e poi correggere per la carica.
+:::
 
 ### Connessione tra struttura atomica e reattività
 

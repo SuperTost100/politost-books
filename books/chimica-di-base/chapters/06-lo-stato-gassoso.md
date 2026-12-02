@@ -17,9 +17,12 @@ Lo stato gassoso è il più semplice da descrivere quantitativamente perché le 
 
 ### Pressione e sua misura
 
-**Definizione 6.1** (Pressione). La pressione $P$ di un fluido su una superficie è il rapporto tra la forza $F$ che agisce ortogonalmente su quella superficie e l'area $A$ della superficie stessa
+:::definition{id="6.1" title="Pressione"}
+La pressione $P$ di un fluido su una superficie è il rapporto tra la forza $F$ che agisce ortogonalmente su quella superficie e l'area $A$ della superficie stessa
 
 $$P = \frac{F}{A}$$
+
+:::
 
 Nel Sistema Internazionale l'unità di pressione è il pascal, definito come $1\ \text{Pa} = 1\ \text{N}/\text{m}^2$; trattandosi di un'unità molto piccola, in chimica si usano più spesso l'atmosfera, il millimetro di mercurio (o torr) e il bar. Le relazioni di conversione sono
 
@@ -35,7 +38,9 @@ $$T(\text{K}) = t(^\circ\text{C}) + 273{,}15$$
 
 già introdotta come [(1.1)](ref:formula/1.1): lo zero assoluto, $0\ \text{K}$, corrisponde a $-273{,}15\ ^\circ\text{C}$ ed è la temperatura a cui, idealmente, il volume di un gas si annullerebbe.
 
-**Errore tipico 6.1**. Dimenticare la conversione in kelvin è l'errore più frequente nei problemi sui gas: tutte le leggi che seguono usano la temperatura assoluta, non quella in gradi Celsius, perché solo $T$ in kelvin è direttamente proporzionale all'energia cinetica media delle particelle.
+:::mistake{id="6.1"}
+Dimenticare la conversione in kelvin è l'errore più frequente nei problemi sui gas: tutte le leggi che seguono usano la temperatura assoluta, non quella in gradi Celsius, perché solo $T$ in kelvin è direttamente proporzionale all'energia cinetica media delle particelle.
+:::
 
 ### Leggi empiriche ed equazione di stato
 
@@ -82,7 +87,8 @@ I problemi sui gas si presentano in due forme tipiche. Nel primo caso una variab
 :::image{src="assets/72b86fdb-isoterme-boyle.svg" alt="Grafico di pressione contro volume per isoterme a diverse temperature" caption="Fig. 6.1 — Isoterme di Boyle: a temperatura costante P e V sono inversamente proporzionali; isoterme a T più alta si trovano più in alto nel piano P-V"}
 :::
 
-**Esempio svolto 6.1**. Un volume d'aria occupa $24{,}8\ \text{cm}^3$ alla pressione di $1{,}12\ \text{atm}$; se la pressione aumenta a $2{,}64\ \text{atm}$, calcolare il nuovo volume.
+:::example{id="6.1"}
+Un volume d'aria occupa $24{,}8\ \text{cm}^3$ alla pressione di $1{,}12\ \text{atm}$; se la pressione aumenta a $2{,}64\ \text{atm}$, calcolare il nuovo volume.
 
 *Dati*: $P_1 = 1{,}12\ \text{atm}$, $V_1 = 24{,}8\ \text{cm}^3$, $P_2 = 2{,}64\ \text{atm}$; $T$ e $n$ costanti.
 
@@ -93,6 +99,7 @@ I problemi sui gas si presentano in due forme tipiche. Nel primo caso una variab
 $$P_1 V_1 = P_2 V_2 \quad \Longrightarrow \quad V_2 = \frac{P_1 V_1}{P_2} = \frac{1{,}12 \times 24{,}8}{2{,}64} = 10{,}5\ \text{cm}^3 = 1{,}05 \times 10^{-2}\ \text{L}$$
 
 *Verifica*: la pressione è aumentata di un fattore circa $2{,}4$ e il volume si è ridotto di un fattore circa $2{,}4$, come richiesto dalla proporzionalità inversa.
+:::
 
 Un secondo esempio mostra l'uso diretto dell'equazione di stato. Un recipiente di volume $438\ \text{L}$ contiene $0{,}885\ \text{kg}$ di ossigeno a $21\ ^\circ\text{C}$; si vuole la pressione.
 
@@ -108,7 +115,8 @@ $$n = \frac{885}{32{,}00} = 27{,}65625\ \text{mol}, \qquad P = \frac{n R T}{V} =
 
 Quando un gas compare come reagente o prodotto in una reazione chimica, l'equazione di stato permette di convertire il suo volume in moli (e viceversa) esattamente come si farebbe con la massa, inserendosi nella procedura in quattro passi già introdotta per i [calcoli stechiometrici](ref:chapter/4#p4): bilanciare la reazione, convertire in moli la quantità nota (usando $n = PV/(RT)$ se il dato è in volume, pressione e temperatura), applicare il rapporto molare [(4.2)](ref:formula/4.2), riconvertire nell'unità richiesta.
 
-**Esempio svolto 6.2**. Il potassio reagisce con il cloro secondo $2\ \text{K}_{(s)} + \text{Cl}_{2(g)} \rightarrow 2\ \text{KCl}_{(s)}$. Calcolare la massa di KCl prodotta quando $5{,}25\ \text{L}$ di cloro, mantenuti a $293\ \text{K}$ e $0{,}950\ \text{atm}$, reagiscono con $17{,}0\ \text{g}$ di potassio.
+:::example{id="6.2"}
+Il potassio reagisce con il cloro secondo $2\ \text{K}_{(s)} + \text{Cl}_{2(g)} \rightarrow 2\ \text{KCl}_{(s)}$. Calcolare la massa di KCl prodotta quando $5{,}25\ \text{L}$ di cloro, mantenuti a $293\ \text{K}$ e $0{,}950\ \text{atm}$, reagiscono con $17{,}0\ \text{g}$ di potassio.
 
 *Dati*: $V(\text{Cl}_2) = 5{,}25\ \text{L}$, $T = 293\ \text{K}$, $P = 0{,}950\ \text{atm}$, $m(\text{K}) = 17{,}0\ \text{g}$, $M(\text{K}) = 39{,}10\ \text{g/mol}$, $M(\text{KCl}) = 74{,}55\ \text{g/mol}$.
 
@@ -125,8 +133,11 @@ $$n(\text{KCl}) = 2 \times n(\text{Cl}_2) = 2 \times 0{,}2075 = 0{,}4150\ \text{
 $$m(\text{KCl}) = n(\text{KCl}) \times M(\text{KCl}) = 0{,}4150 \times 74{,}55 = 30{,}9\ \text{g}$$
 
 *Verifica*: il risultato coincide con il valore riportato dalla fonte, $30{,}9\ \text{g}$.
+:::
 
-**Errore tipico 6.2**. In questi problemi un errore ricorrente è usare direttamente il volume del gas come se fosse proporzionale alle moli senza prima verificare che temperatura e pressione siano effettivamente quelle note: il volume di un gas da solo non determina le moli, serve sempre l'equazione di stato completa (a meno che non ci si trovi esattamente in condizioni normali, dove si può usare l'equazione di stato dei gas ideali {{formula:6.5}} con il volume molare di $22{,}4\ \text{L/mol}$). Un secondo errore tipico, quando compaiono due reagenti gassosi o un reagente gassoso e uno solido, è dimenticare di verificare il reagente limitante prima di calcolare il prodotto, procedimento già discusso nella sezione sui [calcoli stechiometrici](ref:chapter/4#p4).
+:::mistake{id="6.2"}
+In questi problemi un errore ricorrente è usare direttamente il volume di un gas per determinare le moli senza conoscere anche temperatura e pressione: per ricavare le moli assolute serve l'equazione di stato completa. Nei rapporti stechiometrici tra gas, invece, se tutti sono alle stesse condizioni di temperatura e pressione, i rapporti tra i volumi coincidono con quelli tra le moli e si possono usare direttamente. Un secondo errore tipico, quando compaiono due reagenti gassosi o un reagente gassoso e uno solido, è dimenticare di verificare il reagente limitante prima di calcolare il prodotto, procedimento già discusso nella sezione sui [calcoli stechiometrici](ref:chapter/4#p4).
+:::
 
 ## p3 | Densità, massa molare e miscele gassose
 
@@ -157,8 +168,7 @@ $$M = \frac{\rho \cdot R \cdot T}{P}$$
 
 Questa è una delle procedure sperimentali più comuni per determinare la massa molare di una sostanza gassosa o facilmente vaporizzabile: si misura la massa di un volume noto di gas a $T$ e $P$ note, si calcola $\rho = m/V$ e si applica la formula precedente.
 
-**Esempio svolto 6.3** (massa molare da una misura di densità)
-
+:::example{id="6.3" title="massa molare da una misura di densità"}
 Un campione gassoso occupa un volume di 2,00 L a 1,50 atm e 27 °C; la sua massa è 4,20 g. Si vuole determinare la massa molare del gas.
 
 1. Dati: $V = 2,00\ \text{L}$, $P = 1,50\ \text{atm}$, $t = 27\ \text{°C}$, $m = 4,20\ \text{g}$.
@@ -170,25 +180,31 @@ $$\rho = \frac{4,20\ \text{g}}{2,00\ \text{L}} = 2,10\ \text{g/L}$$
 $$M = \frac{\rho \cdot R \cdot T}{P} = \frac{2,10 \cdot 0,08206 \cdot 300,15}{1,50} = 34,5\ \text{g/mol}$$
 
 4. Verifica: il valore è ragionevole per un gas leggero (confrontabile con $\text{H}_2\text{S}$, $M = 34,08\ \text{g/mol}$); sostituendo $M$, $P$, $T$ nella formula della densità si ritrova $\rho = 2,10\ \text{g/L}$, coerente con il dato di partenza.
+:::
 
-**Errore tipico 6.3**
-
+:::mistake{id="6.3"}
 Un errore frequente è usare la temperatura in gradi Celsius al posto della temperatura assoluta in kelvin: poiché la dipendenza del volume (e quindi della densità) da $T$ è lineare solo in kelvin, dimenticare la conversione introduce un errore sistematico nel risultato finale.
+:::
 
 ### Miscele gassose e legge di Dalton
 
 Tutti i gas si mescolano spontaneamente in qualsiasi proporzione, grazie al moto casuale delle loro particelle, dando quasi sempre luogo a miscele omogenee. L'equazione di stato resta valida anche per una miscela gassosa, per due motivi: i gas si mescolano in modo omogeneo in qualunque rapporto, e ciascun gas della miscela si comporta come se fosse l'unico presente nel recipiente, a meno che i gas non reagiscano chimicamente tra loro.
 
-**Definizione 6.2** (pressione parziale). In una miscela di gas, la pressione parziale $p_i$ di un componente $i$ è la pressione che quel gas eserciterebbe se occupasse da solo l'intero volume del recipiente, alla stessa temperatura della miscela. Per un gas ideale essa si calcola con l'equazione di stato applicata al solo componente $i$:
+:::definition{id="6.2" title="pressione parziale"}
+In una miscela di gas, la pressione parziale $p_i$ di un componente $i$ è la pressione che quel gas eserciterebbe se occupasse da solo l'intero volume del recipiente, alla stessa temperatura della miscela. Per un gas ideale essa si calcola con l'equazione di stato applicata al solo componente $i$:
 
 $$p_i = \frac{n_i \cdot R \cdot T}{V}$$
 
 dove $n_i$ sono le moli del componente $i$ e $V$ è il volume totale occupato dalla miscela.
+:::
 
-**Teorema 6.1** (legge di Dalton delle pressioni parziali). In una miscela di gas ideali non reagenti tra loro, mantenuta a volume e temperatura costanti, la pressione totale $P$ è la somma delle pressioni parziali dei singoli componenti:
+:::theorem{id="6.1" title="legge di Dalton delle pressioni parziali"}
+In una miscela di gas ideali non reagenti tra loro, mantenuta a volume e temperatura costanti, la pressione totale $P$ è la somma delle pressioni parziali dei singoli componenti:
 
 :::formula{id="6.8" label="Legge di Dalton delle pressioni parziali"}
 $$P = \sum_i p_i$$
+:::
+
 :::
 
 Le ipotesi richieste sono quindi due: i gas devono essere assimilabili a gas ideali, e non devono reagire chimicamente tra loro (se avviene una reazione, o una dissociazione gassosa, il numero di moli di ciascuna specie cambia nel tempo e la legge va applicata separatamente a ogni istante, non tra stato iniziale e finale complessivi).
@@ -209,8 +225,7 @@ $$p_i = x_i \cdot P$$
 
 Questa seconda forma è spesso più rapida da usare quando sono note la composizione percentuale (o le frazioni molari) e la pressione totale della miscela, mentre la forma $p_i = n_i R T / V$ è preferibile quando sono note le moli di ciascun gas e il volume del recipiente.
 
-**Esempio svolto 6.4** (pressione parziale in una miscela gassosa)
-
+:::example{id="6.4" title="pressione parziale in una miscela gassosa"}
 Una miscela gassosa in un recipiente da 5,0 L, mantenuto a 45 °C, contiene 11,7 g di idrogeno, 0,39 mol di anidride carbonica e 7,28 g di azoto. Si vuole calcolare la pressione parziale dell'azoto.
 
 1. Dati: $m_{\text{N}_2} = 7,28\ \text{g}$, $V = 5,0\ \text{L}$, $t = 45\ \text{°C}$.
@@ -224,10 +239,11 @@ la temperatura assoluta è $T = 45 + 273,15 = 318,15\ \text{K}$, quindi
 $$p_{\text{N}_2} = \frac{n_{\text{N}_2} \cdot R \cdot T}{V} = \frac{0,260 \cdot 0,08206 \cdot 318,15}{5,0} = 1,4\ \text{atm}$$
 
 4. Verifica: le unità sono coerenti ($\text{mol} \cdot \text{L·atm/(mol·K)} \cdot \text{K} / \text{L} = \text{atm}$); il valore ottenuto è una frazione plausibile della pressione totale della miscela, che risulterebbe più alta includendo anche idrogeno e anidride carbonica.
+:::
 
-**Errore tipico 6.4**
-
+:::mistake{id="6.4"}
 Uno sbaglio comune è confondere la frazione molare con la frazione in massa: $x_i = n_i/n_{tot}$ richiede sempre di lavorare con le moli, non con le masse dei singoli componenti; un secondo errore è applicare la legge di Dalton a miscele in cui i gas reagiscono tra loro (per esempio in presenza di dissociazione gassosa), dove il numero di moli totale non è costante e l'equazione di stato va applicata con cautela istante per istante.
+:::
 
 ## p4 | Teoria cinetica dei gas
 
@@ -235,13 +251,14 @@ La termodinamica dei gas descritta nelle sezioni precedenti tratta pressione, vo
 
 ### Postulati della teoria cinetica
 
-**Definizione 6.3** (postulati del gas ideale secondo la teoria cinetica).
+:::definition{id="6.3" title="postulati del gas ideale secondo la teoria cinetica"}
 Il modello del gas ideale, già usato nella trattazione delle leggi dei gas (vedi [Pressione e leggi dei gas ideali](ref:chapter/6#p2)), si fonda su quattro ipotesi sul comportamento microscopico delle particelle.
 
 1. **Volume delle particelle.** Un gas è costituito da un numero enorme di particelle (atomi o molecole); il volume di ciascuna particella è trascurabile rispetto al volume del recipiente, cioè le particelle hanno massa ma volume nullo. La distanza media tra due urti successivi (cammino libero medio) è molto maggiore delle dimensioni delle particelle stesse.
 2. **Moto delle particelle.** Le particelle sono in moto rettilineo, caotico e continuo, interrotto solo dagli urti contro le pareti del recipiente o contro altre particelle. L'energia cinetica media è proporzionale alla temperatura assoluta del gas.
 3. **Urti elastici.** Gli urti tra le particelle, e tra le particelle e le pareti, sono perfettamente elastici: le particelle collidenti si scambiano energia, ma non ne perdono per attrito, cosicché l'energia cinetica totale del sistema resta costante.
 4. **Assenza di interazioni.** Tra le particelle non si instaura alcuna forza di attrazione o repulsione.
+:::
 
 Da questi postulati discende un risultato centrale della teoria: a una data temperatura, tutti i gas possiedono la stessa energia cinetica media, indipendentemente dalla loro massa molare. La pressione misurata macroscopicamente è l'effetto, somma su un numero enorme di urti, della forza che ciascuna particella esercita sulla parete al momento dell'urto; dipende quindi dall'energia cinetica media delle particelle e dalla loro concentrazione (numero di particelle per unità di volume). In questo modo la teoria cinetica fornisce un'interpretazione molecolare della legge di Boyle: a temperatura costante, comprimere il gas aumenta la frequenza degli urti sulla parete a parità di energia cinetica media, e quindi la pressione.
 
@@ -272,16 +289,21 @@ La distribuzione delle velocità delle particelle in un gas non è un singolo nu
 :::image{src="assets/c4c35b59-distribuzione-maxwell-boltzmann.svg" alt="Due curve a campana asimmetrica che rappresentano la frazione di molecole in funzione della velocità, per una temperatura bassa e una temperatura alta" caption="Fig. 6.3 — Distribuzione di Maxwell-Boltzmann: al crescere di T la curva si allarga e il massimo si sposta verso velocità più alte"}
 :::
 
-**Esempio svolto 6.5.** Calcolare la velocità quadratica media delle molecole di $\text{N}_2$ (gas ideale) contenute in un recipiente a $20\ \text{°C}$.
+:::example{id="6.5"}
+Calcolare la velocità quadratica media delle molecole di $\text{N}_2$ (gas ideale) contenute in un recipiente a $20\ \text{°C}$.
 
 *Dati.* $T = 20\ \text{°C} = 293{,}15\ \text{K}$; $M(\text{N}_2) = 28{,}0\ \text{g/mol} = 0{,}0280\ \text{kg/mol}$; $R = 8{,}314\ \text{J/(mol·K)}$.
 
 *Strategia.* Si applica {{formula:6.12}}, ricordando che $R$ in J/(mol·K) richiede $M$ in kg/mol per ottenere $\bar{u}$ in m/s.
 
 *Calcolo.*
-$$\bar{u} = \sqrt{\frac{3\times 8{,}314\ \text{J/(mol·K)}\times 293{,}15\ \text{K}}{0{,}0280\ \text{kg/mol}}} = \sqrt{2{,}611\times 10^{5}\ \text{m}^2/\text{s}^2} \approx 511\ \text{m/s}$$
+
+$$
+\bar{u} = \sqrt{\frac{3\times 8{,}314\ \text{J/(mol·K)}\times 293{,}15\ \text{K}}{0{,}0280\ \text{kg/mol}}} = \sqrt{2{,}611\times 10^{5}\ \text{m}^2/\text{s}^2} \approx 511\ \text{m/s}
+$$
 
 *Verifica.* Il valore è coerente con quello riportato per $\text{N}_2$ a $20\ \text{°C}$ e $1\ \text{atm}$, dove la velocità media è circa $470\ \text{m/s}$ e $\bar{u}$ circa $510\ \text{m/s}$: le due velocità (media semplice e quadratica media) sono vicine ma non identiche, perché mediano in modo diverso la distribuzione delle velocità. Dividendo la velocità media per il cammino libero medio (circa $6{,}6\times10^{-8}\ \text{m}$ per $\text{N}_2$ in queste condizioni) si ottiene la frequenza degli urti, dell'ordine di $7{,}1\times10^{9}$ urti al secondo per ciascuna molecola.
+:::
 
 ## p5 | Distribuzione delle velocità e delle energie molecolari (Maxwell-Boltzmann)
 
@@ -315,7 +337,8 @@ $$f = e^{-E_a/(RT)}$$
 
 Questo fattore compare nell'equazione di Arrhenius [(15.6)](ref:formula/15.6), $k=A\,e^{-E_a/(RT)}$, dove $A$ tiene conto della frequenza degli urti e dell'orientazione. Non coincide in generale con la frazione esatta di molecole o di urti sopra la soglia, che si calcola integrando la distribuzione di energia appropriata. Una temperatura più alta aumenta il fattore di Boltzmann associato alla soglia. Si vedano [Temperatura ed energia di attivazione](ref:chapter/15#p4) per l'uso quantitativo.
 
-**Esempio svolto 6.6.** Una reazione ha $E_a = 50{,}0$ kJ/mol. Di quanto cambia il fattore di Boltzmann associato alla soglia passando da 300 K a 310 K? Si usa $R = 8{,}314$ J/(mol·K).
+:::example{id="6.6"}
+Una reazione ha $E_a = 50{,}0$ kJ/mol. Di quanto cambia il fattore di Boltzmann associato alla soglia passando da 300 K a 310 K? Si usa $R = 8{,}314$ J/(mol·K).
 
 1. Dati: $E_a=50\,000$ J/mol, $T_1=300$ K, $T_2=310$ K.
 2. Strategia: si calcola il fattore di Boltzmann $f$ alle due temperature e si fa il rapporto.
@@ -324,12 +347,19 @@ $\displaystyle \frac{E_a}{RT_1}=\frac{50\,000}{8{,}314\cdot 300}=20{,}046\ \Righ
 $\displaystyle \frac{E_a}{RT_2}=\frac{50\,000}{8{,}314\cdot 310}=19{,}400\ \Rightarrow\ f_2=e^{-19{,}400}=3{,}76\times10^{-9}$
 $\displaystyle \frac{f_2}{f_1}=e^{0{,}646}\approx 1{,}91$
 4. Verifica: il fattore di Boltzmann associato alla soglia quasi raddoppia.
+:::
 
-**Errore tipico 6.5.** Pensare che, riscaldando, tutte le molecole diventino più veloci della stessa quantità, oppure che la reattività cresca perché aumenta la velocità media. L'energia cinetica media aumenta in proporzione a $T$, ma ciò che conta è la frazione di molecole nella coda, che cresce molto più rapidamente.
+:::mistake{id="6.5"}
+Pensare che, riscaldando, tutte le molecole diventino più veloci della stessa quantità, oppure che la reattività cresca perché aumenta la velocità media. L'energia cinetica media aumenta in proporzione a $T$, ma ciò che conta è la frazione di molecole nella coda, che cresce molto più rapidamente.
+:::
 
-**Errore tipico 6.6.** Dedurre dalla curva che a $T$ maggiore ci siano più molecole in totale. L'area sottesa resta uguale: il picco si abbassa e la curva si allarga.
+:::mistake{id="6.6"}
+Dedurre dalla curva che a $T$ maggiore ci siano più molecole in totale. L'area sottesa resta uguale: il picco si abbassa e la curva si allarga.
+:::
 
-**Errore tipico 6.7.** Confondere velocità più probabile, media e quadratica media. Sono tre valori diversi: sulla curva la più probabile è la più bassa, poi viene la media e infine la quadratica media. Tutte e tre aumentano con $T$.
+:::mistake{id="6.7"}
+Confondere velocità più probabile, media e quadratica media. Sono tre valori diversi: sulla curva la più probabile è la più bassa, poi viene la media e infine la quadratica media. Tutte e tre aumentano con $T$.
+:::
 
 ## p6 | Gas reali
 
@@ -380,7 +410,8 @@ Per un gas ideale $a = b = 0$, perché le particelle non si attraggono e occupan
 
 L'importanza relativa dei due termini correttivi dipende dalla pressione. A pressioni basse il covolume $b$ è trascurabile rispetto a $V$ e le molecole sono così distanziate che anche il termine $a/V^2$ è praticamente nullo: l'equazione si riduce a quella dei gas ideali. A pressioni medie (dell'ordine di 50-150 atm) il volume diminuisce abbastanza da far sentire il peso del termine $a/V^2$. A pressioni molto alte (oltre 150 atm) il covolume $b$ non è più trascurabile rispetto a $V$, e $V - nb$ diventa significativamente minore di $V$. L'equazione di van der Waals, proprio per questo, permette di descrivere anche il processo di liquefazione dei gas: ogni gas possiede una temperatura critica, la massima temperatura alla quale può ancora esistere in fase liquida (per il $\text{CO}_2$, ad esempio, $T_c = 31\ ^\circ\text{C}$).
 
-**Esempio svolto 6.7.** Si vogliono confrontare la pressione prevista dal modello ideale e quella prevista dal modello di van der Waals per $1,00\ \text{mol}$ di $\text{CO}_2$ racchiusa in un volume di $1,00\ \text{L}$ a $T = 273,15\ \text{K}$, note le costanti $a = 3,59\ \text{L}^2\cdot\text{atm/mol}^2$ e $b = 0,0427\ \text{L/mol}$.
+:::example{id="6.7"}
+Si vogliono confrontare la pressione prevista dal modello ideale e quella prevista dal modello di van der Waals per $1,00\ \text{mol}$ di $\text{CO}_2$ racchiusa in un volume di $1,00\ \text{L}$ a $T = 273,15\ \text{K}$, note le costanti $a = 3,59\ \text{L}^2\cdot\text{atm/mol}^2$ e $b = 0,0427\ \text{L/mol}$.
 
 1. Dati: $n = 1,00\ \text{mol}$, $V = 1,00\ \text{L}$, $T = 273,15\ \text{K}$, $R = 0,08206\ \text{L}\cdot\text{atm/(mol}\cdot\text{K)}$.
 2. Strategia: si calcola $P$ con $PV = nRT$ e, separatamente, con {{formula:6.16}} risolta per $P$.
@@ -391,8 +422,11 @@ $\displaystyle P_{\text{ideale}} = \frac{nRT}{V} = \frac{(1{,}00)(0{,}08206)(273
 
 $\displaystyle P_{\text{reale}} = \frac{nRT}{V - nb} - \frac{n^2 a}{V^2} = \frac{22,41}{1,00 - 0,0427} - \frac{3,59}{(1,00)^2} = 23,41 - 3,59 = 19,8\ \text{atm}$
 5. Verifica: il valore reale è circa il $12\%$ inferiore a quello ideale, in accordo con il fatto che, a questa densità elevata ($1\ \text{mol}$ in $1\ \text{L}$), le attrazioni intermolecolari del $\text{CO}_2$ pesano più del covolume e fanno sì che $Z < 1$, come previsto dal grafico del fattore di comprimibilità.
+:::
 
-**Errore tipico 6.8.** Uno sbaglio frequente è dimenticare che le costanti $a$ e $b$ dipendono dal gas considerato: non esiste un'unica coppia di valori valida per tutte le sostanze, e vanno sempre ricavate dalle tabelle o fornite nei dati dell'esercizio. Un secondo errore comune è confondere il segno delle correzioni, scrivendo $P - a n^2/V^2$ al posto di $P + a n^2/V^2$ dentro la parentesi, oppure $V + nb$ al posto di $V - nb$: conviene ricordare che il termine attrattivo abbassa la pressione reale, mentre il volume escluso la aumenta; il volume disponibile al moto è sempre minore del volume del recipiente. Infine, l'equazione di van der Waals corregge l'idealità dovuta a volume finito e interazioni molecolari, e non va confusa con la correzione dell'equazione di stato mediante il coefficiente di van't Hoff, che si applica invece quando una sostanza gassosa si dissocia parzialmente per effetto del riscaldamento e il numero di moli presenti cambia nel tempo.
+:::mistake{id="6.8"}
+Uno sbaglio frequente è dimenticare che le costanti $a$ e $b$ dipendono dal gas considerato: non esiste un'unica coppia di valori valida per tutte le sostanze, e vanno sempre ricavate dalle tabelle o fornite nei dati dell'esercizio. Un secondo errore comune è confondere il segno delle correzioni, scrivendo $P - a n^2/V^2$ al posto di $P + a n^2/V^2$ dentro la parentesi, oppure $V + nb$ al posto di $V - nb$: conviene ricordare che il termine attrattivo abbassa la pressione reale, mentre il volume escluso la aumenta; il volume disponibile al moto è sempre minore del volume del recipiente. Infine, l'equazione di van der Waals corregge l'idealità dovuta a volume finito e interazioni molecolari, e non va confusa con la correzione dell'equazione di stato mediante il coefficiente di van't Hoff, che si applica invece quando una sostanza gassosa si dissocia parzialmente per effetto del riscaldamento e il numero di moli presenti cambia nel tempo.
+:::
 
 ## p7 | Liquefazione dei gas e punto critico
 
@@ -418,7 +452,9 @@ L'equazione di van der Waals, a $T$ bassa, prevede una curva con un'oscillazione
 
 Aumentando la temperatura il tratto orizzontale si accorcia, finché si riduce a un solo punto. Quel punto è il **punto critico**. La campana di Andrews è tangente alla isoterma corrispondente.
 
-**Definizione 6.4.** La **temperatura critica** $T_c$ è la massima temperatura alla quale la sostanza può esistere in fase liquida. La **pressione critica** $P_c$ è la pressione corrispondente al punto critico, cioè la pressione di vapore alla temperatura $T_c$.
+:::definition{id="6.4"}
+La **temperatura critica** $T_c$ è la massima temperatura alla quale la sostanza può esistere in fase liquida. La **pressione critica** $P_c$ è la pressione corrispondente al punto critico, cioè la pressione di vapore alla temperatura $T_c$.
+:::
 
 Avvicinandosi al punto critico la densità del liquido diminuisce e quella del vapore aumenta. Alla $T_c$ le due densità coincidono, la tensione superficiale va a zero, il menisco scompare e non c'è più separazione di fase. Oltre il punto critico la sostanza è un **fluido supercritico**: ha densità simile a quella di un liquido e viscosità simile a quella di un gas.
 
@@ -432,96 +468,124 @@ Il gas può essere liquefatto solo se $T<T_c$, applicando una pressione opportun
 
 Il raffreddamento agisce sull'altro fattore: a $T$ bassa le attrazioni intermolecolari prevalgono sull'energia cinetica e il gas condensa.
 
-**Esempio svolto 6.8.** Si vuole liquefare CO$_2$ a $25\ °\text{C}$ e poi a $40\ °\text{C}$, con $T_c=31\ °\text{C}$ e $P_c=73\ \text{atm}$.
+:::example{id="6.8"}
+Si vuole liquefare CO$_2$ a $25\ °\text{C}$ e poi a $40\ °\text{C}$, con $T_c=31\ °\text{C}$ e $P_c=73\ \text{atm}$.
 
 1. Dati: $t_1=25\ °\text{C}$, $t_2=40\ °\text{C}$, $t_c=31\ °\text{C}$.
 2. Strategia: si confronta ciascuna temperatura con $T_c$, usando la stessa scala. Qui i confronti sono tra temperature in °C, quindi non serve convertire in kelvin. La conversione serve invece per le formule.
 3. A $25\ °\text{C}$ si ha $t_1<t_c$: comprimendo si raggiunge la tensione di vapore, il gas condensa e si forma liquido. La pressione necessaria è inferiore a $P_c$ (nell'intervallo di coesistenza).
 4. A $40\ °\text{C}$ si ha $t_2>t_c$: anche a pressioni molto superiori a $73\ \text{atm}$ non compare alcun liquido, e si ottiene un fluido supercritico.
 5. Verifica: per liquefare a $40\ °\text{C}$ bisogna prima raffreddare sotto $31\ °\text{C}$ e poi comprimere.
+:::
 
 ### Errori tipici
 
-**Errore tipico 6.9.** Credere che qualsiasi gas si possa liquefare comprimendolo abbastanza, a qualsiasi temperatura. Sopra $T_c$ nessuna pressione basta.
+:::mistake{id="6.9"}
+Credere che qualsiasi gas si possa liquefare comprimendolo abbastanza, a qualsiasi temperatura. Sopra $T_c$ nessuna pressione basta.
+:::
 
-**Errore tipico 6.10.** Pensare che $P_c$ sia la pressione minima per liquefare. La pressione necessaria dipende da $T$ (ed è minore di $P_c$ sotto $T_c$): $P_c$ è la pressione di vapore alla temperatura critica.
+:::mistake{id="6.10"}
+Pensare che $P_c$ sia la pressione minima per liquefare. La pressione necessaria dipende da $T$ (ed è minore di $P_c$ sotto $T_c$): $P_c$ è la pressione di vapore alla temperatura critica.
+:::
 
-**Errore tipico 6.11.** Usare $PV=nRT$ vicino alla liquefazione. In quella zona il gas è reale ($Z\neq1$) e serve l'equazione di van der Waals.
+:::mistake{id="6.11"}
+Usare $PV=nRT$ vicino alla liquefazione. In quella zona il gas è reale ($Z\neq1$) e serve l'equazione di van der Waals.
+:::
 
 ## p8 | Come viene chiesto all'esame
 
-Nelle 4 sessioni d'esame passate su cui si basa questo libro, 4 contenevano domande sugli argomenti di questo capitolo: i gas compaiono in ogni sessione. Il tipo di esercizio più frequente è quello in cui un gas entra in un calcolo stechiometrico e va convertito in moli con {{formula:6.5}}; la teoria cinetica, la distribuzione di Maxwell-Boltzmann, i gas reali e il punto critico, nelle domande che abbiamo a disposizione, non compaiono come esercizi autonomi.
+Questo capitolo è chiesto quasi sempre all'esame. Il caso più comune è il gas che compare come passaggio dentro un esercizio più lungo della prova scritta (70 minuti, massimo 22 punti): un volume o una pressione da convertire in moli, o il contrario. Le domande puramente teoriche sul capitolo sono più rare. Anche nel test informatizzato iniziale si incontrano quesiti brevi su leggi dei gas e proprietà dei gas ideali. Poiché non è consentito alcun materiale didattico, il valore di $R$ e le conversioni di unità vanno ricordati a memoria.
 
-Una precisazione utile: quasi mai il gas è l'unico argomento dell'esercizio. Nelle domande elencate il gas si combina con la stechiometria, l'equilibrio chimico, l'elettrolisi o la termochimica. Chi sa usare bene $PV = nRT$ si assicura quindi punti anche in esercizi che a prima vista sembrano di altri capitoli. Le sessioni sono indicate qui con il nome con cui compaiono nell'elenco delle domande.
+### Gas ideali in problemi stechiometrici
 
-### Gas in una reazione: dal volume alle moli e ritorno
+**Cosa chiede l'esame.** Una reazione coinvolge uno o più gas dati come volume, pressione e temperatura, oppure come massa di un solido. Si chiede di bilanciare la reazione, trovare il reagente limitante e calcolare la pressione finale in un recipiente, o la quantità di prodotto, spesso a una temperatura diversa da quella iniziale.
 
-È il tipo più ricorrente: compare in tutte e quattro le sessioni. L'esame fornisce volumi, pressioni e temperature di uno o più gas, chiede di scrivere e bilanciare la reazione, di individuare il reagente limitante e di calcolare una pressione, un volume o una massa finali.
+**Metodo.**
 
-Metodo:
+1. Scrivere e bilanciare la reazione, con gli stati fisici: [equazioni chimiche e bilanciamento](ref:chapter/4#p3).
+2. Convertire ogni dato in unità coerenti con $R = 0{,}08206\,\mathrm{L\cdot atm/(mol\cdot K)}$: litri, atmosfere, kelvin con $T = t + 273{,}15$ ([pressione e leggi dei gas ideali](ref:chapter/6#p2)).
+3. Ricavare le moli di ogni gas da {{formula:6.5}}, e quelle dei solidi dalla massa e dalla massa molare ([masse atomiche, mole e massa molare](ref:chapter/2#p4)). Se i gas sono misurati alle stesse condizioni, il rapporto tra i volumi è il rapporto tra le moli (principio di Avogadro).
+4. Confrontare le moli con i coefficienti stechiometrici per individuare il reagente limitante e calcolare le moli di ogni specie a reazione completata ([calcoli stechiometrici e reagente limitante](ref:chapter/4#p4)).
+5. Sommare le moli dei gas presenti alla fine, compresi i reagenti in eccesso, e ricavare $P = nRT/V$ alla temperatura e nel volume finali. I solidi non contribuiscono alla pressione.
+6. Controllare le cifre significative e l'ordine di grandezza del risultato ([grandezze, unità e cifre significative](ref:chapter/1#p2)).
 
-1. Scrivi e bilancia l'equazione, indicando gli stati fisici ([equazioni chimiche e bilanciamento](ref:chapter/4#p3)).
-2. Converti ogni dato in unità coerenti con $R = 0{,}08206$ L·atm/(mol·K): volumi in L, pressioni in atm, temperature in kelvin con [(1.1)](ref:formula/1.1).
-3. Ricava le moli di ogni gas con $n = PV/(RT)$, usando la temperatura e la pressione in cui il gas è stato misurato. Le moli dei solidi si ottengono dalla massa e dalla massa molare.
-4. Dividi le moli per i coefficienti stechiometrici e individua il reagente limitante ([calcoli stechiometrici e reagente limitante](ref:chapter/4#p4)).
-5. Costruisci il bilancio "iniziale / variazione / finale" e somma le moli di tutti i gas presenti alla fine, compreso l'eccesso del reagente non limitante.
-6. Applica di nuovo $PV = nRT$ con il volume del recipiente e la temperatura finale richiesti. Controlla che l'ordine di grandezza sia plausibile ([pressione e leggi dei gas ideali](ref:chapter/6#p2)).
+**Errori tipici.**
 
-Errori tipici:
+- Usare i gradi Celsius al posto dei kelvin, o dimenticare di convertire mmHg e litri.
+- Calcolare la pressione finale con le sole moli del prodotto, trascurando il reagente in eccesso rimasto.
+- Contare nella pressione anche i solidi, o usare il volume iniziale delle miscele invece di quello del recipiente finale.
+- Prendere per limitante il reagente presente in minore quantità, senza dividere per il coefficiente stechiometrico.
 
-- usare i °C al posto dei kelvin, oppure la temperatura iniziale per il calcolo della pressione finale;
-- dimenticare nella miscela finale il gas in eccesso, o contare un solido come se contribuisse alla pressione;
-- confondere il volume del recipiente con il volume del gas misurato in condizioni diverse (per esempio 50 L di gas a 3 atm in un recipiente da 1 m³);
-- non convertire cm³, mL o m³ in litri.
+**Esempi.**
 
-Esempi dalle prove:
+- Tema d'esame 3, esercizio 1: miscela di azoto e idrogeno a $0\,^{\circ}\mathrm{C}$ e $1\,\mathrm{atm}$, da trasferire in un recipiente da $0{,}700\,\mathrm{L}$ a $225\,^{\circ}\mathrm{C}$ dopo la sintesi dell'ammoniaca. Si legge il rapporto tra i volumi come rapporto tra le moli, si trova il reagente in difetto, si contano le moli di gas finali (ammoniaca più idrogeno in eccesso) e si applica $P = nRT/V$ a $498\,\mathrm{K}$. La stessa prova contiene anche una domanda teorica sulla definizione di acido e base secondo Brønsted-Lowry.
+- Tema d'esame 16 (Savorani), esercizio 2: solfuro di zinco solido e ossigeno gassoso, dato come volume a $10\,^{\circ}\mathrm{C}$ e $3\,\mathrm{atm}$, scaldati in un recipiente da $1\,\mathrm{m^3}$ fino a $900\,^{\circ}\mathrm{C}$. Si bilancia la reazione che dà ossido di zinco e anidride solforosa, si passa a moli per entrambi i reagenti e si prosegue con il metodo sopra.
 
-- Tema d_esame 3 + soluzione, n. 1: chiede la pressione di una miscela di 100,0 mL di azoto e 400,0 mL di idrogeno a 0 °C e 1 atm, dopo la sintesi dell'ammoniaca, portata in un recipiente da 0,700 L a 225 °C. A STP 100,0 mL sono circa $4{,}46 \times 10^{-3}$ mol di N₂, che sono il reagente limitante (servirebbero 300 mL di H₂, ne restano 100 mL); si formano 200 mL di NH₃, quindi la miscela finale vale 300 mL a STP, cioè circa $1{,}34 \times 10^{-2}$ mol. Con $T = 498$ K si ottiene $P \approx 0{,}781$ atm.
-- Tema d_esame 16 + soluzione (Savorani), n. 2: parte da 40 g di solfuro di zinco e da una quantità di ossigeno data come volume, pressione e temperatura (50 L, 3 atm, 10 °C) in un recipiente da 1 m³; la reazione dà ossido di zinco e anidride solforosa. Il metodo converte l'ossigeno in moli a 10 °C, lo confronta con le moli di ZnS tramite i coefficienti e solo alla fine passa a 900 °C per i calcoli di pressione.
+### Miscele gassose e pressioni parziali
 
-### Miscele gassose, frazioni molari e pressioni parziali
+**Cosa chiede l'esame.** Di una miscela di gas si danno la massa totale e la composizione in massa, oppure le moli dei componenti. Si chiedono frazioni molari e pressioni parziali, a volte seguite da una reazione tra i componenti.
 
-Compare in una sola sessione, ma con una struttura tipica: Tema d_esame 15 + soluzione, n. 2 dà un recipiente chiuso da 2 500 cm³ con ossigeno e azoto a 25 °C, la massa della miscela (0,012 kg) e la percentuale in peso dell'ossigeno (20 %), e chiede frazioni molari e pressioni parziali. Nella stessa domanda i due gas reagiscono poi stechiometricamente: il tipo si ricollega quindi al precedente.
+**Metodo.**
 
-Metodo:
+1. Passare dalle masse alle moli di ogni componente con le rispettive masse molari ([masse atomiche, mole e massa molare](ref:chapter/2#p4)).
+2. Calcolare le frazioni molari $x_i = n_i/n_{\mathrm{tot}}$ ({{formula:6.9}}; vedi [densità, massa molare e miscele gassose](ref:chapter/6#p3)).
+3. Ricavare la pressione totale da {{formula:6.5}} con $n_{\mathrm{tot}}$, $T$ in kelvin e $V$ del recipiente, poi le pressioni parziali con {{formula:6.10}}. La somma delle $p_i$ deve restituire $P$ {{formula:6.8}}.
+4. Se segue una reazione, proseguire con bilancio e reagente limitante come nel caso precedente, ricalcolando la pressione con le moli finali.
 
-1. Trasforma le percentuali in peso in masse, e le masse in moli con la massa molare di ciascun componente. Qui 20 % di 12 g sono 2,4 g di O₂ (0,075 mol) e 9,6 g di N₂ (circa 0,343 mol).
-2. Calcola le frazioni molari con {{formula:6.9}}: si ottengono circa 0,18 per O₂ e 0,82 per N₂.
-3. Ricava la pressione totale con {{formula:6.5}} usando le moli totali ($T = 298$ K, $V = 2{,}5$ L), poi le pressioni parziali con {{formula:6.10}}. Verifica che la somma delle $p_i$ dia la pressione totale {{formula:6.8}}.
+**Errori tipici.**
 
-L'errore tipico è scambiare la frazione in massa con la frazione molare: 20 % in peso di ossigeno non significa $x_{\mathrm{O_2}} = 0{,}20$. Teoria in [densità, massa molare e miscele gassose](ref:chapter/6#p3).
+- Scambiare la percentuale in massa con la frazione molare: il $20\%$ in massa di ossigeno non è il $20\%$ in moli.
+- Convertire male $\mathrm{cm^3}$ in litri ($2\,500\,\mathrm{cm^3} = 2{,}500\,\mathrm{L}$).
+- Dimenticare che i gas sono biatomici ($\mathrm{O_2}$, $\mathrm{N_2}$) nel calcolare le masse molari.
 
-### Gas all'equilibrio: $K_p$ e pressioni parziali
+**Esempi.**
 
-Compare in due sessioni, sempre con una reazione tutta in fase gassosa o con un solo solido a parte. Tema d_esame 3 + soluzione, n. 3 propone la decomposizione di SbCl₅(g) in SbCl₃(g) e Cl₂(g), con $K_p = 0{,}338$ a 485 K, partendo da $2{,}75 \times 10^{-2}$ mol in 1,00 L. Tema d_esame 14 + soluzione, n. 2 fa reagire un eccesso di ZnO(s) con 2 mol di H₂ a 1180 °C e 3,20 atm, con $K_p = 1{,}12$ atm, e chiede le moli di zinco prodotte.
+- Tema d'esame 15, esercizio 2: recipiente da $2\,500\,\mathrm{cm^3}$ a $25\,^{\circ}\mathrm{C}$ con ossigeno e azoto, massa totale e percentuale in massa nota. Si chiedono frazioni molari e pressioni parziali; poi i gas reagiscono stechiometricamente per dare ossido di diazoto e l'esercizio prosegue con un aspetto termochimico (vedi [entalpia ed equazioni termochimiche](ref:chapter/7#p3)).
 
-Metodo:
+### Equilibri tra gas e costante $K_p$
 
-1. Scrivi la reazione bilanciata e l'espressione di $K_p$ [(12.2)](ref:formula/12.2), lasciando fuori i solidi.
-2. Imposta la tabella "iniziale / variazione / equilibrio" in moli, con l'incognita $x$ ([quoziente di reazione e calcoli di equilibrio](ref:chapter/12#p3)).
-3. Esprimi le pressioni parziali in uno dei due modi, a seconda dei dati: $p_i = n_i RT/V$ se è noto il volume (caso dell'antimonio), oppure $p_i = x_i P$ se è nota la pressione totale (caso dello zinco), con $x_i$ calcolata sulle sole moli gassose.
-4. Sostituisci in $K_p$, risolvi per $x$ e scarta la radice non fisica (negativa o maggiore delle moli disponibili).
-5. Se i dati sono in concentrazione, puoi passare da $K_p$ a $K_c$ con [(12.3)](ref:formula/12.3), ricordando che $\Delta n$ conta solo i gas.
+**Cosa chiede l'esame.** Una reazione in fase gassosa, con eventuali solidi, raggiunge l'equilibrio a data temperatura. Si dà $K_p$ e si chiedono le moli di una specie all'equilibrio, o la pressione o il grado di decomposizione.
 
-Errori tipici: inserire nella frazione molare le moli del solido; usare T in °C; dimenticare che le unità di $K_p$ dipendono da $\Delta n$ (atm quando $\Delta n = 1$, adimensionale quando $\Delta n = 0$). Nella reazione ZnO + H₂ le moli totali di gas cambiano con $x$, quindi il denominatore di $x_i$ non è costante.
+**Metodo.**
 
-### Gas sviluppati in un'elettrolisi
+1. Scrivere la reazione bilanciata e l'espressione di $K_p$ con le sole specie gassose ([(12.2)](ref:formula/12.2); vedi [equilibrio dinamico e costante di equilibrio](ref:chapter/12#p2)).
+2. Costruire la tabella «iniziale / variazione / equilibrio» in moli, con l'incognita $x$ ([quoziente di reazione e calcoli di equilibrio](ref:chapter/12#p3)).
+3. Collegare le moli alle pressioni. Se è nota $P$ totale all'equilibrio, si usa $p_i = x_i P$ {{formula:6.10}}; se sono noti $V$ e $T$, si usa $p_i = n_iRT/V$ con $R = 0{,}08206\,\mathrm{L\cdot atm/(mol\cdot K)}$ ([pressione e leggi dei gas ideali](ref:chapter/6#p2)).
+4. Sostituire in $K_p$, risolvere per $x$ e verificare che tutte le moli all'equilibrio siano non negative e che l'avanzamento rispetti i vincoli stechiometrici imposti dalle quantità iniziali; le moli delle specie consumate diminuiscono, mentre quelle dei prodotti possono aumentare.
 
-Compare in due sessioni: il gas è il ponte tra la carica passata e il volume misurato. Tema d_esame 3 + soluzione, n. 4 elettrolizza una soluzione acquosa di KOH per 40 minuti e raccoglie 8,00 L di ossigeno secco a 20,0 °C e 745 mmHg; chiede lo schema della cella, le reazioni agli elettrodi e la corrente. Tema d_esame 14 + soluzione, n. 1 prevede invece l'elettrolisi del cloruro di sodio con resa faradica unitaria e gas che si sviluppano agli elettrodi, dopo una redox da bilanciare.
+**Errori tipici.**
 
-Metodo:
+- Inserire nell'espressione di $K_p$ il solido (per esempio $\mathrm{ZnO}$).
+- Usare $K_p$ con concentrazioni, o $K_c$ con pressioni, senza convertire con [(12.3)](ref:formula/12.3).
+- Calcolare le pressioni parziali con le moli iniziali invece di quelle all'equilibrio.
 
-1. Scrivi le semireazioni agli elettrodi, con gli elettroni scambiati per ciascun gas (per l'ossigeno in ambiente basico: 4 e⁻ per mole di O₂); in questo modo fissi il rapporto tra moli di gas e moli di elettroni ([elettrolisi e leggi di Faraday](ref:chapter/16#p5)).
-2. Converti la pressione da mmHg ad atm (divisione per 760) e la temperatura in kelvin: la temperatura è quella del gas misurato, non quella della cella.
-3. Calcola le moli di gas con $PV = nRT$. Se il gas è "secco" la pressione indicata è già quella del solo gas.
-4. Ricava le moli di elettroni dal rapporto del punto 1, poi la carica con [(16.4)](ref:formula/16.4) (usa $F = 96\,485$ C/mol) e, con il tempo in secondi, la corrente $I = Q/t$. Tieni conto della resa se diversa da 1.
+**Esempi.**
 
-Errori tipici: lasciare il tempo in minuti; dimenticare il fattore di elettroni per mole di gas; usare il volume a 25 °C invece che a 20,0 °C.
+- Tema d'esame 3, esercizio 3: decomposizione del pentacloruro di antimonio in tricloruro e cloro, con $K_p = 0{,}338$ a $485\,\mathrm{K}$, partendo da $2{,}75\times10^{-2}\,\mathrm{mol}$ in un reattore da $1{,}00\,\mathrm{L}$. Le pressioni parziali si esprimono con $nRT/V$, si imposta la tabella con l'incognita $x$ e si risolve l'equazione per $K_p$.
+- Tema d'esame 14, esercizio 2: ossido di zinco solido in eccesso con $2\,\mathrm{mol}$ di idrogeno, equilibrio a $1180\,^{\circ}\mathrm{C}$ e $3{,}20\,\mathrm{atm}$ con $K_p = 1{,}12\,\mathrm{atm}$. Dopo aver bilanciato la reazione si scrive $K_p$ con le frazioni molari dei soli gas e si trovano le moli di zinco prodotte.
 
-### Altri tipi, citati una volta sola
+### Elettrolisi con gas sviluppati
 
-Le domande teoriche abbinate, come la definizione di acido e di base secondo Brønsted-Lowry in Tema d_esame 3 + soluzione, n. 1 (D1), non riguardano i gas e si preparano nel capitolo sugli acidi e le basi. Una richiesta termochimica sulla formazione di N₂O compare nella stessa Tema d_esame 15, n. 2, e si studia nei capitoli sull'energia e sull'entalpia.
+**Cosa chiede l'esame.** Un gas prodotto a un elettrodo è misurato come volume a data temperatura e pressione. Da esso si ricava la quantità di carica o l'intensità di corrente (oppure il contrario).
 
-### Come prepararsi
+**Metodo.**
 
-Nelle domande viste dall'esame, quindi, la teoria dei gas serve soprattutto come calcolo: conversioni di unità, $PV = nRT$, frazioni molari e pressioni parziali. Esercitati a svolgere ogni problema scrivendo per prima cosa la tabella delle unità, perché da lì nascono la maggior parte degli errori, e ricontrolla sempre che la temperatura sia in kelvin prima di premere i tasti della calcolatrice.
+1. Scrivere le semireazioni agli elettrodi e il numero di elettroni scambiati per mole di gas ([reazioni di ossidoriduzione](ref:chapter/5#p5) e [elettrolisi e leggi di Faraday](ref:chapter/16#p5)).
+2. Convertire la pressione in atmosfere (per i dati in mmHg si divide per $760$) e la temperatura in kelvin.
+3. Ricavare le moli di gas da {{formula:6.5}}. Se il gas è «secco», non si sottrae alcuna tensione di vapore.
+4. Calcolare la carica con [(16.4)](ref:formula/16.4), tenendo conto degli elettroni per mole e del rendimento, e infine $I = Q/t$ con $t$ in secondi.
+
+**Errori tipici.**
+
+- Dimenticare di convertire i minuti in secondi.
+- Sbagliare il numero di elettroni per mole di gas (per esempio $4$ per $\mathrm{O_2}$ contro $2$ per $\mathrm{H_2}$).
+- Usare $R = 8{,}314$ con litri e atmosfere senza coerenza di unità.
+
+**Esempi.**
+
+- Tema d'esame 3, esercizio 4: elettrolisi di una soluzione di idrossido di potassio per $40$ minuti, con $8{,}00\,\mathrm{L}$ di ossigeno secco a $20{,}0\,^{\circ}\mathrm{C}$ e $745\,\mathrm{mmHg}$. Si scrivono le reazioni agli elettrodi, si trovano le moli di $\mathrm{O_2}$, si moltiplicano per quattro elettroni e per $F$ e si divide per il tempo per ottenere l'intensità.
+- Tema d'esame 14, esercizio 1: dopo il bilanciamento della reazione tra cloro e idrossido di sodio, l'elettrolisi del cloruro di sodio produce gas agli elettrodi; le quantità di gas si collegano alla carica trasferita con lo stesso metodo.
+
+### Consigli per la preparazione
+
+I testi d'esame cambiano spesso solo i dati numerici e le sostanze: conta il metodo, più che il singolo risultato. Vale la pena esercitarsi nel percorso completo dal dato di laboratorio (volume, massa, mmHg, minuti) alle moli, perché la maggior parte degli errori nasce nelle conversioni iniziali. Conviene inoltre imparare a memoria $R = 0{,}08206\,\mathrm{L\cdot atm/(mol\cdot K)}$, la relazione $T = t + 273{,}15$ e le conversioni di pressione, dato che durante la prova non si può consultare nulla.

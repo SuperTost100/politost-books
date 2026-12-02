@@ -115,7 +115,8 @@ Questi due cicli non sono né reversibili nella pratica né percorsi con sorgent
 
 ### Esempio svolto: rendimento di un ciclo reversibile a quattro trasformazioni
 
-**Esempio 14.1.** Un gas ideale biatomico ($n=0{,}42\ \text{mol}$, $\gamma=7/5$) compie il ciclo reversibile: $A\to B$ compressione isoterma, con $V_A=10^{-2}\ \text{m}^3$, $p_A=1\cdot10^5\ \text{Pa}$, $V_B=2\cdot10^{-3}\ \text{m}^3$; $B\to C$ riscaldamento isocoro fino a $p_C=1\cdot10^6\ \text{Pa}$; $C\to D$ espansione adiabatica; $D\to A$ raffreddamento isocoro fino a $V_D=V_A$.
+:::example{id="14.1"}
+Un gas ideale biatomico ($n=0{,}42\ \text{mol}$, $\gamma=7/5$) compie il ciclo reversibile: $A\to B$ compressione isoterma, con $V_A=10^{-2}\ \text{m}^3$, $p_A=1\cdot10^5\ \text{Pa}$, $V_B=2\cdot10^{-3}\ \text{m}^3$; $B\to C$ riscaldamento isocoro fino a $p_C=1\cdot10^6\ \text{Pa}$; $C\to D$ espansione adiabatica; $D\to A$ raffreddamento isocoro fino a $V_D=V_A$.
 
 *Dati e stati termodinamici.* Dall'equazione di stato $pV=nRT$ si ottiene $T_A = \dfrac{p_AV_A}{nR} = 286\ \text{K}$, e poiché $A\to B$ è isoterma $T_B=T_A=286\ \text{K}$, con $p_B = nRT_B/V_B = 5\cdot10^5\ \text{Pa}$. Poiché $B\to C$ è isocora, $V_C=V_B=2\cdot10^{-3}\ \text{m}^3$, e da $p_CV_C=nRT_C$ si trova $T_C = 573\ \text{K}$. Lungo l'adiabatica $C\to D$ vale $p_CV_C^\gamma = p_DV_D^\gamma$, da cui $p_D = p_C(V_C/V_D)^{7/5} = 1{,}05\cdot10^5\ \text{Pa}$ e, dall'equazione di stato, $T_D = 301\ \text{K}$.
 
@@ -126,14 +127,21 @@ Questi due cicli non sono né reversibili nella pratica né percorsi con sorgent
 $$\eta = 1-\frac{|Q_{AB}|+|Q_{DA}|}{Q_{BC}} = 1-\frac{|-1{,}61\ \text{kJ}|+|-0{,}131\ \text{kJ}|}{2{,}5\ \text{kJ}} = 0{,}304.$$
 
 *Controllo.* $\eta\approx 0{,}30$ è compreso tra 0 e 1 come richiesto dal secondo principio, ed è inferiore al rendimento di Carnot calcolabile tra le temperature estreme del ciclo ($T_A=T_B=286\ \text{K}$, $T_C=573\ \text{K}$), $\eta_{\text{Carnot}}=1-286/573\approx0{,}50$: coerente, perché il ciclo proposto non è un ciclo di Carnot (ha due isocore invece di due adiabatiche separate dalle isoterme).
+:::
 
 ### Errori tipici
 
-**Errore tipico 14.1** (confondere $Q$ e $W$ con funzioni di stato). Scrivere $\Delta Q_{A\to B}$ o $\Delta W_{A\to B}$ al posto di $Q_{A\to B}$, $W_{A\to B}$ presuppone che calore e lavoro siano definiti punto per punto nello spazio degli stati e che se ne possa calcolare una variazione; questo è concettualmente sbagliato, perché l'energia interna (come l'entropia) è funzione di stato, mentre $\delta Q$ e $\delta W$ sono quantità infinitesime non associate a un differenziale esatto, già segnalato in [Primo principio ed energia interna](ref:chapter/13#p2).
+:::mistake{id="14.1" title="confondere $Q$ e $W$ con funzioni di stato"}
+Scrivere $\Delta Q_{A\to B}$ o $\Delta W_{A\to B}$ al posto di $Q_{A\to B}$, $W_{A\to B}$ presuppone che calore e lavoro siano definiti punto per punto nello spazio degli stati e che se ne possa calcolare una variazione; questo è concettualmente sbagliato, perché l'energia interna (come l'entropia) è funzione di stato, mentre $\delta Q$ e $\delta W$ sono quantità infinitesime non associate a un differenziale esatto, già segnalato in [Primo principio ed energia interna](ref:chapter/13#p2).
+:::
 
-**Errore tipico 14.2** (dimenticare il segno del lavoro dato dal verso di percorrenza). Calcolare l'area racchiusa da un ciclo senza controllare se è percorso in senso orario o antiorario porta a sbagliare il segno di $W$ e quindi a confondere una macchina termica con una macchina frigorifera.
+:::mistake{id="14.2" title="dimenticare il segno del lavoro dato dal verso di percorrenza"}
+Calcolare l'area racchiusa da un ciclo senza controllare se è percorso in senso orario o antiorario porta a sbagliare il segno di $W$ e quindi a confondere una macchina termica con una macchina frigorifera.
+:::
 
-**Errore tipico 14.3** (applicare $\eta=1-T_1/T_2$ a cicli che non sono di Carnot). La formula {{formula:14.3}} vale solo per il ciclo di Carnot (e per il ciclo di Stirling con rigeneratore perfetto, che ha lo stesso rendimento); per qualunque altro ciclo, incluso Otto e Diesel, il rendimento va calcolato dalla definizione generale {{formula:14.1}} a partire dai calori scambiati in ciascuna trasformazione.
+:::mistake{id="14.3" title="applicare $\eta=1-T_1/T_2$ a cicli che non sono di Carnot"}
+La formula {{formula:14.3}} vale solo per il ciclo di Carnot (e per il ciclo di Stirling con rigeneratore perfetto, che ha lo stesso rendimento); per qualunque altro ciclo, incluso Otto e Diesel, il rendimento va calcolato dalla definizione generale {{formula:14.1}} a partire dai calori scambiati in ciascuna trasformazione.
+:::
 
 ## p3 | Secondo principio
 
@@ -169,7 +177,9 @@ L'aggettivo *unico* è essenziale in entrambi gli enunciati. Se non ci fosse, l'
 
 ### Equivalenza degli enunciati
 
-**Teorema 14.1**. Gli enunciati di Kelvin-Planck e di Clausius sono equivalenti: se è possibile realizzare un processo che viola uno dei due, allora è possibile realizzarne uno che viola anche l'altro.
+:::theorem{id="14.1"}
+Gli enunciati di Kelvin-Planck e di Clausius sono equivalenti: se è possibile realizzare un processo che viola uno dei due, allora è possibile realizzarne uno che viola anche l'altro.
+:::
 
 La dimostrazione procede in due direzioni.
 
@@ -187,9 +197,12 @@ Le due implicazioni mostrano che negare uno dei due enunciati permette di negare
 
 Una volta stabilito che il rendimento di una macchina termica non può mai essere $1$, resta da determinare quale sia il massimo rendimento ottenibile tra due sorgenti date a temperature $T_1$ e $T_2$ (con $T_1<T_2$). La risposta è data dal teorema di Carnot.
 
-**Teorema 14.2** (di Carnot). Tutte le macchine termiche reversibili che operano tra le stesse due sorgenti a temperature $T_1$ e $T_2$ hanno il medesimo rendimento; qualsiasi altra macchina (irreversibile) che lavori tra le stesse sorgenti ha rendimento minore o uguale. Il risultato non dipende dalla sostanza che descrive il ciclo.
+:::theorem{id="14.2" title="di Carnot"}
+Tutte le macchine termiche reversibili che operano tra le stesse due sorgenti a temperature $T_1$ e $T_2$ hanno il medesimo rendimento; qualsiasi altra macchina (irreversibile) che lavori tra le stesse sorgenti ha rendimento minore o uguale. Il risultato non dipende dalla sostanza che descrive il ciclo.
+:::
 
-**Dimostrazione.** Si considerino due macchine termiche a due sorgenti che forniscono lo stesso lavoro $W$: una macchina $R$, reversibile, e una macchina $X$, su cui non si fa alcuna ipotesi di reversibilità. Indichiamo con $Q_1, Q_2$ i calori scambiati da $X$ con le sorgenti a $T_1$ e $T_2$, e con $Q_1', Q_2'$ quelli scambiati da $R$. Dal primo principio applicato a ciascun ciclo si ha
+:::proof
+Si considerino due macchine termiche a due sorgenti che forniscono lo stesso lavoro $W$: una macchina $R$, reversibile, e una macchina $X$, su cui non si fa alcuna ipotesi di reversibilità. Indichiamo con $Q_1, Q_2$ i calori scambiati da $X$ con le sorgenti a $T_1$ e $T_2$, e con $Q_1', Q_2'$ quelli scambiati da $R$. Dal primo principio applicato a ciascun ciclo si ha
 
 $$Q_2 + Q_1 = W = Q_1' + Q_2' \quad \Longrightarrow \quad Q_1 - Q_1' = -(Q_2 - Q_2').$$
 
@@ -206,6 +219,7 @@ L'unico effetto netto del sistema $X+R$ è dunque il passaggio di calore dalla s
 $$\eta_X \le \eta_R.$$
 
 Se anche $X$ fosse reversibile, si potrebbe ripetere l'argomento scambiando i ruoli (facendo funzionare $R$ come macchina termica e $X$ come frigorifero), ottenendo $\eta_X \ge \eta_R$. L'unica possibilità compatibile con entrambe le disuguaglianze è $\eta_X = \eta_R$ quando entrambe le macchine sono reversibili. $\blacksquare$
+:::
 
 Il teorema di Carnot stabilisce dunque che il rendimento delle macchine reversibili tra due sorgenti costituisce il limite superiore invalicabile per qualunque macchina, reversibile o no, che operi tra le stesse temperature. Il valore di questo rendimento massimo si determina studiando un ciclo reversibile particolare, il ciclo di Carnot percorso da un gas ideale (già introdotto nella sezione precedente), e il risultato si estende a tutte le macchine reversibili indipendentemente dalla sostanza
 
@@ -223,7 +237,8 @@ con il segno di uguaglianza valido se e solo se la macchina è reversibile. Ques
 
 ### Esempio svolto
 
-**Esempio 14.2.** Due macchine termiche operano tra le stesse due sorgenti, una fredda a $T_1 = 300\ \mathrm{K}$ e una calda a $T_2 = 600\ \mathrm{K}$. La prima, reversibile, assorbe un calore $Q_{ass,R} = 2$ kJ dalla sorgente calda e produce un lavoro $W$. La seconda, irreversibile, ha rendimento $\eta_I = 0{,}3$ e produce lo stesso lavoro $W$. Si vogliono il lavoro $W$ e il confronto con il limite di Carnot.
+:::example{id="14.2"}
+Due macchine termiche operano tra le stesse due sorgenti, una fredda a $T_1 = 300\ \mathrm{K}$ e una calda a $T_2 = 600\ \mathrm{K}$. La prima, reversibile, assorbe un calore $Q_{ass,R} = 2$ kJ dalla sorgente calda e produce un lavoro $W$. La seconda, irreversibile, ha rendimento $\eta_I = 0{,}3$ e produce lo stesso lavoro $W$. Si vogliono il lavoro $W$ e il confronto con il limite di Carnot.
 
 *Schema.* Entrambe le macchine scambiano calore con le stesse due sorgenti a $T_1$ (fredda) e $T_2$ (calda); la macchina $R$ è reversibile, la macchina $I$ non lo è.
 
@@ -244,6 +259,7 @@ e il calore ceduto alla sorgente fredda, per il primo principio applicato al cic
 $$|Q_{ced,I}| = Q_{ass,I}(1-\eta_I) = 3{,}33\ \text{kJ} \cdot (1-0{,}3) \approx 2{,}33\ \text{kJ}.$$
 
 *Controllo.* Si verifica immediatamente che $\eta_I = 0{,}3 < \eta_R = 0{,}50 = \eta_{max}$: la macchina irreversibile, come impone il teorema di Carnot, resta sempre sotto il limite fissato dalla macchina reversibile che opera tra le stesse sorgenti. Il controllo dimensionale è immediato: tutte le grandezze sono espresse in kJ o in rapporti adimensionali.
+:::
 
 :::image{src="assets/4c723236-rendimento-carnot-vs-t2.svg" alt="Grafico del rendimento massimo di Carnot in funzione di T2, con T1 = 300 K, e confronto con il rendimento di una macchina irreversibile" caption="Fig. 14.4 — Rendimento massimo di Carnot ηₘₐₓ = 1 − T1/T2 in funzione della temperatura della sorgente calda T2, con T1 = 300 K fissato come nell'esempio: al punto T2 = 600 K si legge η_R = ηₘₐₓ = 0,50, ben al di sopra del rendimento η_I = 0,30 della macchina irreversibile dell'esempio, che resta sempre sotto il limite di Carnot."}
 :::
@@ -262,13 +278,15 @@ La temperatura empirica dipende dal termometro: termometri diversi, calibrati su
 
 Per una macchina reversibile a due sorgenti il rendimento dipende solo dalle sorgenti. Il rapporto $|Q_1|/Q_2$ tra il calore ceduto e quello assorbito dipende quindi solo dalle sorgenti, e non dal fluido di lavoro. Possiamo allora usare questo rapporto per misurare le temperature. Si fissa una sorgente di riferimento, il punto triplo dell'acqua, a $T_{pt}=273{,}16\ \mathrm{K}$ (il valore che ha definito il kelvin fino al 2019). Una sorgente a temperatura $T$ si confronta con questa mediante una macchina reversibile che scambia il calore $Q$ con la sorgente e $Q_{pt}$ con il punto triplo.
 
-**Definizione 14.1** (temperatura termodinamica). La temperatura di una sorgente è
+:::definition{id="14.1" title="temperatura termodinamica"}
+La temperatura di una sorgente è
 
 :::formula{id="14.8" label="Temperatura termodinamica"}
 $$T = 273{,}16\,\frac{|Q|}{|Q_{pt}|}\ \mathrm{K}$$
 :::
 
 dove $Q$ e $Q_{pt}$ sono i calori scambiati in un ciclo da una macchina reversibile che opera tra la sorgente e il punto triplo.
+:::
 
 La definizione ha la stessa struttura della formula [(12.1)](ref:formula/12.1), con il rapporto dei calori al posto del rapporto $X/X_{pt}$. La differenza è che qui il risultato non dipende dalla sostanza. Per due sorgenti qualsiasi, mettendo in serie le macchine reversibili, si ottiene
 
@@ -280,10 +298,11 @@ cioè la relazione {{formula:14.7}} con l'uguale. Il rendimento reversibile è d
 
 Resta da mostrare che questa scala coincide con quella del termometro a gas ideale, di cui finora abbiamo usato $T$ nell'equazione [(13.3)](ref:formula/13.3).
 
-**Teorema 14.3.** Sia $T_g$ la temperatura del gas ideale e sia $T$ la temperatura termodinamica. Allora, per ogni coppia di sorgenti, il rapporto dei calori scambiati da una macchina reversibile è uguale al rapporto delle temperature del gas: $|Q_1|/Q_2=T_{g,1}/T_{g,2}$. Perciò le due scale coincidono, una volta fissato in entrambe il valore $273{,}16\ \mathrm{K}$ al punto triplo.
+:::theorem{id="14.3"}
+Sia $T_g$ la temperatura del gas ideale e sia $T$ la temperatura termodinamica. Allora, per ogni coppia di sorgenti, il rapporto dei calori scambiati da una macchina reversibile è uguale al rapporto delle temperature del gas: $|Q_1|/Q_2=T_{g,1}/T_{g,2}$. Perciò le due scale coincidono, una volta fissato in entrambe il valore $273{,}16\ \mathrm{K}$ al punto triplo.
+:::
 
-**Dimostrazione richiesta all'esame.**
-
+:::proof{title="richiesta all'esame"}
 Per il teorema di Carnot basta calcolare il rapporto dei calori per una sola macchina reversibile tra le due sorgenti, perché tutte le altre danno lo stesso valore. Scegliamo un ciclo di Carnot con $n$ moli di gas ideale. Le trasformazioni sono: isoterma $A\to B$ a $T_{g,2}$, adiabatica $B\to C$, isoterma $C\to D$ a $T_{g,1}$, adiabatica $D\to A$, con $T_{g,1}<T_{g,2}$.
 
 Sulle isoterme reversibili la formula [(13.8)](ref:formula/13.8) dà il calore scambiato:
@@ -299,16 +318,19 @@ Dividendo membro a membro le due relazioni si ottiene $V_B/V_A=V_C/V_D$, cioè $
 $$\frac{Q_1}{Q_2}=\frac{T_{g,1}\ln(V_D/V_C)}{T_{g,2}\ln(V_B/V_A)}=-\frac{T_{g,1}}{T_{g,2}}.$$
 
 Ne segue $|Q_1|/Q_2=T_{g,1}/T_{g,2}$. Confrontando con $|Q_1|/Q_2=T_1/T_2$, si ha $T_1/T_2=T_{g,1}/T_{g,2}$ per ogni coppia di sorgenti. Poiché le due scale assegnano lo stesso valore al punto triplo, risulta $T=T_g$. $\square$
+:::
 
 Il rendimento $\eta=1-T_1/T_2$ ricavato col gas ideale non dipende dal fluido. Questa è la conferma che il gas ideale realizza la scala termodinamica.
 
-**Esempio 14.3.** Una macchina reversibile lavora tra $T_2=600\ \mathrm{K}$ e $T_1=300\ \mathrm{K}$ e assorbe $Q_{ass}=2\ \mathrm{kJ}$. Si vuole il calore ceduto.
+:::example{id="14.3"}
+Una macchina reversibile lavora tra $T_2=600\ \mathrm{K}$ e $T_1=300\ \mathrm{K}$ e assorbe $Q_{ass}=2\ \mathrm{kJ}$. Si vuole il calore ceduto.
 
 Il rendimento reversibile dipende solo dalle temperature, quindi $\eta=1-\dfrac{300\ \mathrm{K}}{600\ \mathrm{K}}=0{,}5$. Dal rapporto dei calori si ricava
 
 $$|Q_{ced}|=Q_{ass}\,\frac{T_1}{T_2}=2\ \mathrm{kJ}\cdot\frac{300\ \mathrm{K}}{600\ \mathrm{K}}=1\ \mathrm{kJ}$$
 
 . Il lavoro è $W=Q_{ass}-|Q_{ced}|=1\ \mathrm{kJ}$. Controllo: $W/Q_{ass}=0{,}5=\eta$. Il rapporto dei calori è adimensionale, come il rapporto delle temperature.
+:::
 
 ### Lo zero assoluto
 
@@ -318,11 +340,17 @@ Lo zero assoluto è un limite della scala termodinamica e non è mai stato raggi
 
 ### Errori tipici
 
-**Errore tipico 14.4.** Calcolare la temperatura dall'equazione di stato senza convertire le unità: con $p=1\cdot 10^5\ \mathrm{Pa}$, $V=10\ \mathrm{L}$ non convertiti in $\mathrm{m}^3$ si ottengono temperature sbagliate di ordini di grandezza.
+:::mistake{id="14.4"}
+Calcolare la temperatura dall'equazione di stato senza convertire le unità: con $p=1\cdot 10^5\ \mathrm{Pa}$, $V=10\ \mathrm{L}$ non convertiti in $\mathrm{m}^3$ si ottengono temperature sbagliate di ordini di grandezza.
+:::
 
-**Errore tipico 14.5.** Usare le temperature in °C nei rapporti $T_1/T_2$ o $Q_1/T_1$. La scala termodinamica è assoluta, quindi nei rendimenti e nei rapporti dei calori si usano sempre i kelvin (vedi [(12.2)](ref:formula/12.2)).
+:::mistake{id="14.5"}
+Usare le temperature in °C nei rapporti $T_1/T_2$ o $Q_1/T_1$. La scala termodinamica è assoluta, quindi nei rendimenti e nei rapporti dei calori si usano sempre i kelvin (vedi [(12.2)](ref:formula/12.2)).
+:::
 
-**Errore tipico 14.6.** Pensare che $\eta=1-T_1/T_2$ valga per qualsiasi macchina a due sorgenti. È il valore massimo ed è raggiunto solo dalle macchine reversibili. Le macchine irreversibili hanno rendimento minore.
+:::mistake{id="14.6"}
+Pensare che $\eta=1-T_1/T_2$ valga per qualsiasi macchina a due sorgenti. È il valore massimo ed è raggiunto solo dalle macchine reversibili. Le macchine irreversibili hanno rendimento minore.
+:::
 
 ## p5 | Teorema di Clausius ed entropia
 
@@ -330,15 +358,18 @@ Il teorema di Carnot, dimostrato nella sezione precedente, confronta i rendiment
 
 ### Disuguaglianza di Clausius
 
-**Teorema 14.4** (di Clausius). Sia M una macchina termica (reversibile o irreversibile) che compie un ciclo scambiando calore $Q_i$ con $n$ sorgenti a temperature $T_i$ ($i=1,\dots,n$, tutte con $T_i>0$). Allora
+:::theorem{id="14.4" title="di Clausius"}
+Sia M una macchina termica (reversibile o irreversibile) che compie un ciclo scambiando calore $Q_i$ con $n$ sorgenti a temperature $T_i$ ($i=1,\dots,n$, tutte con $T_i>0$). Allora
 
 :::formula{id="14.9" label="Disuguaglianza di Clausius (sorgenti discrete)"}
 $$\sum_{i=1}^{n} \frac{Q_i}{T_i} \le 0$$
 :::
 
 dove l'uguaglianza vale se e solo se M è reversibile.
+:::
 
-**Dimostrazione.** Si introduce una sorgente ausiliaria a temperatura $T_0>0$ e, per ciascuna sorgente $T_i$, una macchina reversibile $R_i$ che opera fra $T_0$ e $T_i$ in modo da scambiare con $T_i$ il calore $-Q_i$, ossia il calore opposto a quello scambiato da M con la medesima sorgente. Per ciascuna macchina ausiliaria reversibile, essendo valida la relazione di Carnot fra due sole sorgenti, si ha
+:::proof
+Si introduce una sorgente ausiliaria a temperatura $T_0>0$ e, per ciascuna sorgente $T_i$, una macchina reversibile $R_i$ che opera fra $T_0$ e $T_i$ in modo da scambiare con $T_i$ il calore $-Q_i$, ossia il calore opposto a quello scambiato da M con la medesima sorgente. Per ciascuna macchina ausiliaria reversibile, essendo valida la relazione di Carnot fra due sole sorgenti, si ha
 
 $$R_i:\ -\frac{Q_i}{T_i} + \frac{Q_{0i}}{T_0} = 0 \quad\Longrightarrow\quad \frac{Q_{0i}}{T_0} = \frac{Q_i}{T_i}$$
 
@@ -351,6 +382,7 @@ Al termine di un ciclo completo di M e delle $n$ macchine $R_i$, ciascuna sorgen
 $$\sum_{i=1}^n Q_{0i} \le 0 \quad\Longrightarrow\quad \sum_{i=1}^n \frac{Q_i}{T_i} \le 0$$
 
 poiché $T_0>0$. Se M è reversibile, si può invertire il verso di percorrenza del ciclo (scambiando i segni di tutti i calori), e la disuguaglianza vale anche nel verso opposto; questo è possibile solo se vale l'uguaglianza.
+:::
 
 Quando la macchina scambia calore con un continuo di sorgenti (ad esempio restando a contatto termico istante per istante con l'ambiente a temperatura variabile), la somma discreta diventa un integrale di linea chiuso lungo il ciclo: indicando con $\delta Q$ il calore infinitesimo scambiato quando la sorgente è a temperatura $T$,
 
@@ -368,7 +400,8 @@ $$\oint \frac{\delta Q}{T} = \int_A^B\!\left(\frac{\delta Q}{T}\right)_{\!1} + \
 
 da cui $\int_A^B(\delta Q/T)_1 = \int_A^B(\delta Q/T)_2$: l'integrale non dipende dalla particolare trasformazione reversibile scelta tra $A$ e $B$, ma solo dagli stati estremi. Questo risultato giustifica la
 
-**Definizione 14.2** (entropia). Si definisce entropia la funzione di stato $S$ tale che, per ogni trasformazione reversibile che collega $A$ a $B$,
+:::definition{id="14.2" title="entropia"}
+Si definisce entropia la funzione di stato $S$ tale che, per ogni trasformazione reversibile che collega $A$ a $B$,
 
 :::formula{id="14.11" label="Variazione di entropia"}
 $$\int_A^B \left(\frac{\delta Q}{T}\right)_{rev} = S(B) - S(A) = \Delta S$$
@@ -380,6 +413,8 @@ o, in forma infinitesima,
 $$dS = \left(\frac{\delta Q}{T}\right)_{rev}$$
 :::
 
+:::
+
 L'unità di misura di $S$ nel SI è J/K.
 
 Il punto cruciale è che $\delta Q$ non è un differenziale esatto (il calore scambiato dipende dal cammino, come già visto a proposito del primo principio), ma il rapporto $\delta Q/T$, calcolato lungo una trasformazione reversibile, lo è: la sua integrazione fra due stati dà sempre lo stesso risultato, indipendentemente dal cammino reversibile scelto.
@@ -388,7 +423,9 @@ L'entropia è inoltre una grandezza **additiva** ed **estensiva**: dati due sist
 
 Una conseguenza pratica fondamentale è la seguente regola di calcolo, valida anche quando la trasformazione realmente seguita è irreversibile.
 
-**Definizione operativa.** Per calcolare la variazione di entropia $\Delta S$ di un sistema tra uno stato $A$ e uno stato $B$ collegati da una trasformazione irreversibile, è sufficiente scegliere una qualunque trasformazione reversibile che collega gli stessi stati $A$ e $B$ e applicare a questa la formula {{formula:14.11}}: poiché $S$ è funzione di stato, il risultato ottenuto è valido indipendentemente dalla trasformazione reale percorsa.
+:::definition{id="14.3" title="operativa"}
+Per calcolare la variazione di entropia $\Delta S$ di un sistema tra uno stato $A$ e uno stato $B$ collegati da una trasformazione irreversibile, è sufficiente scegliere una qualunque trasformazione reversibile che collega gli stessi stati $A$ e $B$ e applicare a questa la formula {{formula:14.11}}: poiché $S$ è funzione di stato, il risultato ottenuto è valido indipendentemente dalla trasformazione reale percorsa.
+:::
 
 ### Principio di aumento dell'entropia
 
@@ -415,10 +452,13 @@ $$S_B - S_A \ge 0 \quad\Longrightarrow\quad S_B \ge S_A$$
 
 da cui il
 
-**Teorema 14.5** (principio di aumento dell'entropia). L'entropia di un sistema chiuso, privo di scambio di materia con l'esterno e termicamente isolato, non può mai diminuire: aumenta se la trasformazione è irreversibile, resta costante se e solo se la trasformazione è reversibile. In forma infinitesima, formulazione matematica del secondo principio della termodinamica:
+:::theorem{id="14.5" title="principio di aumento dell'entropia"}
+L'entropia di un sistema chiuso, privo di scambio di materia con l'esterno e termicamente isolato, non può mai diminuire: aumenta se la trasformazione è irreversibile, resta costante se e solo se la trasformazione è reversibile. In forma infinitesima, formulazione matematica del secondo principio della termodinamica:
 
 :::formula{id="14.13" label="Principio di aumento dell'entropia"}
 $$dS \ge 0$$
+:::
+
 :::
 
 Questo enunciato richiede non solo l'isolamento termico, ma anche che il sistema sia **chiuso**, cioè privo di scambio di materia con l'esterno: se il sistema scambia materia, può diminuire la propria entropia anche restando termicamente isolato ($\delta Q=0$), poiché la materia in uscita (o in entrata) porta con sé una propria entropia. Poiché l'**universo termodinamico** (sistema più ambiente) è per definizione un sistema isolato, chiuso e termicamente, il principio si applica sempre a esso:
@@ -435,7 +475,8 @@ Da questa relazione discendono tre casi notevoli:
 
 Poiché ogni processo naturale reale comporta qualche grado di irreversibilità (attrito, scambi termici a differenza finita di temperatura, espansioni libere, eccetera), si conclude che ogni processo naturale si svolge necessariamente nel verso che fa aumentare l'entropia complessiva del sistema e del suo ambiente. È bene sottolineare che il principio non vieta affatto che l'entropia di un sottosistema diminuisca (ad esempio un corpo che si raffredda), purché l'aumento di entropia dell'ambiente compensi e superi tale diminuzione.
 
-**Esempio 14.4** (scambio di calore fra due sorgenti). Due sorgenti ideali, a temperature costanti $T_1$ e $T_2$ con $T_2 > T_1$, sono poste in contatto termico: la sorgente calda cede il calore $Q>0$ e la sorgente fredda lo assorbe. Si vuole calcolare la variazione di entropia dell'universo in questo processo, chiaramente irreversibile poiché avviene con una differenza finita di temperatura.
+:::example{id="14.4" title="scambio di calore fra due sorgenti"}
+Due sorgenti ideali, a temperature costanti $T_1$ e $T_2$ con $T_2 > T_1$, sono poste in contatto termico: la sorgente calda cede il calore $Q>0$ e la sorgente fredda lo assorbe. Si vuole calcolare la variazione di entropia dell'universo in questo processo, chiaramente irreversibile poiché avviene con una differenza finita di temperatura.
 
 Il processo è isotermo per ciascuna sorgente, quindi per calcolare la variazione di entropia di ognuna si può applicare direttamente la formula {{formula:14.11}} con $T$ costante, immaginando una trasformazione reversibile fra gli stessi stati iniziale e finale di ciascuna sorgente. La sorgente fredda (a $T_1$) assorbe $Q$:
 
@@ -449,26 +490,31 @@ La variazione di entropia dell'universo (sistema isolato costituito dalle due so
 
 $$\Delta S_U = \Delta S_1 + \Delta S_2 = Q\left(\frac{1}{T_1} - \frac{1}{T_2}\right) = Q\,\frac{T_2 - T_1}{T_1 T_2}$$
 
+Poiché $T_2 > T_1 > 0$, il numeratore $T_2-T_1$ e il denominatore $T_1T_2$ sono entrambi positivi, dunque $\Delta S_U > 0$, in accordo con il principio di aumento dell'entropia applicato a un processo irreversibile. Si osservi che il processo inverso (calore che fluisce spontaneamente dal corpo freddo al corpo caldo) darebbe $\Delta S_U < 0$: per questo motivo è vietato dal secondo principio, coerentemente con l'enunciato di Clausius già visto nella sezione [Secondo principio](ref:chapter/14#p3).
+:::
+
 :::image{src="assets/caf70116-entropia-scambio-due-sorgenti.svg" alt="Diagramma di entropia con due colonne, sorgente fredda e sorgente calda, e freccie che mostrano l'aumento e la diminuzione di entropia" caption="Fig. 14.6 — Variazione di entropia delle due sorgenti nello scambio di calore Q da T₂ (calda) a T₁ (fredda), con T₂ > T₁: la sorgente fredda guadagna ΔS₁ = Q/T₁, maggiore in valore assoluto della perdita ΔS₂ = −Q/T₂ della sorgente calda, cosicché ΔS_U = ΔS₁ + ΔS₂ > 0."}
 :::
 
-Poiché $T_2 > T_1 > 0$, il numeratore $T_2-T_1$ e il denominatore $T_1T_2$ sono entrambi positivi, dunque $\Delta S_U > 0$, in accordo con il principio di aumento dell'entropia applicato a un processo irreversibile. Si osservi che il processo inverso (calore che fluisce spontaneamente dal corpo freddo al corpo caldo) darebbe $\Delta S_U < 0$: per questo motivo è vietato dal secondo principio, coerentemente con l'enunciato di Clausius già visto nella sezione [Secondo principio](ref:chapter/14#p3).
-
-**Errore tipico 14.7.** Un errore frequente è calcolare la variazione di entropia integrando $\delta Q/T$ lungo la trasformazione realmente seguita, quando questa è irreversibile: se il sistema scambia calore con una sorgente a temperatura $T$ diversa dalla propria temperatura istantanea, l'integrale $\int(\delta Q/T)_{irrev}$ non coincide con $\Delta S$, ma è strettamente minore (per i sistemi che scambiano calore con l'esterno questo integrale può anche risultare negativo pur essendo $\Delta S>0$). Per i sistemi isolati, invece, $\delta Q=0$ lungo tutta la trasformazione reale, per cui l'integrale $\int(\delta Q/T)_{irrev}$ è sempre nullo, anche quando $\Delta S>0$. Occorre sempre costruire una trasformazione reversibile fittizia fra gli stessi stati estremi e integrare lungo quella.
+:::mistake{id="14.7"}
+Un errore frequente è calcolare la variazione di entropia integrando $\delta Q/T$ lungo la trasformazione realmente seguita, quando questa è irreversibile: se il sistema scambia calore con una sorgente a temperatura $T$ diversa dalla propria temperatura istantanea, l'integrale $\int(\delta Q/T)_{irrev}$ non coincide con $\Delta S$, ma è strettamente minore (per i sistemi che scambiano calore con l'esterno questo integrale può anche risultare negativo pur essendo $\Delta S>0$). Per i sistemi isolati, invece, $\delta Q=0$ lungo tutta la trasformazione reale, per cui l'integrale $\int(\delta Q/T)_{irrev}$ è sempre nullo, anche quando $\Delta S>0$. Occorre sempre costruire una trasformazione reversibile fittizia fra gli stessi stati estremi e integrare lungo quella.
 
 Un secondo errore tipico è applicare $dS\ge0$ al sistema isolato quando in realtà il sistema scambia calore con l'ambiente: in tal caso il principio vale per l'insieme sistema $+$ ambiente (l'universo termodinamico), non per il sistema da solo, che può benissimo vedere diminuire la propria entropia.
 
 Infine, va evitato di confondere la disuguaglianza di Clausius $\oint \delta Q/T \le 0$, relativa a un **ciclo** (qualunque trasformazione periodica, reversibile o no), con la definizione di entropia $dS=(\delta Q/T)_{rev}$, che vale lungo una trasformazione **non ciclica** reversibile: sono due enunciati distinti, il secondo ottenuto dal primo applicato a un ciclo costruito appositamente con due cammini fra gli stessi estremi. Il calcolo esplicito di $\Delta S$ per gas ideali, cambiamenti di fase e scambi termici tra corpi di capacità termica finita, con numerosi esempi completi, è svolto nella sezione [Calcolo delle variazioni di entropia](ref:chapter/14#p6).
+:::
 
 ## p6 | Calcolo delle variazioni di entropia
 
 La definizione di entropia introdotta nella sezione precedente, $dS = (\delta Q/T)_{rev}$, permette di calcolare $\Delta S$ per qualunque trasformazione, anche irreversibile, purché si scelga, tra gli stati iniziale e finale, una qualunque trasformazione reversibile che li collega: l'entropia è infatti una funzione di stato, e il suo valore dipende solo dalle coordinate termodinamiche degli estremi, non dal cammino seguito.
 
-**Definizione 14.3** (metodo generale di calcolo di $\Delta S$). Dati due stati $A$ e $B$ di un sistema, collegati da una trasformazione qualsiasi (reversibile o irreversibile), si ha
+:::definition{id="14.4" title="metodo generale di calcolo di $\Delta S$"}
+Dati due stati $A$ e $B$ di un sistema, collegati da una trasformazione qualsiasi (reversibile o irreversibile), si ha
 
 $$S(B) - S(A) = \int_{A}^{B} \left(\frac{\delta Q}{T}\right)_{rev}$$
 
 dove l'integrale va calcolato lungo una qualsiasi trasformazione reversibile che congiunga $A$ a $B$, anche se la trasformazione fisicamente realizzata è irreversibile.
+:::
 
 L'entropia è inoltre una grandezza additiva ed estensiva: l'entropia di un sistema composto da più parti è la somma delle entropie delle singole parti, e raddoppiando la massa di un sistema la sua entropia raddoppia.
 
@@ -502,7 +548,8 @@ $$\Delta S = n c_p \ln\left(\frac{T_B}{T_A}\right)$$
 
 Nella trasformazione adiabatica reversibile il calore scambiato è nullo in ogni istante, quindi $\Delta S = 0$: una tale trasformazione è detta anche isoentropica. Questo risultato vale solo se l'adiabatica è reversibile; un'adiabatica irreversibile (per esempio un'espansione libera) ha in generale $\Delta S \ne 0$, come mostra l'esempio seguente.
 
-**Esempio 14.5.** Cinque moli di gas ideale biatomico ($c_V = \frac{5}{2}R$, $\gamma = 7/5$) si trovano alla temperatura $T_1 = 250\ ^\circ\mathrm{C} = 523{,}15\ \mathrm{K}$ in un cilindro di volume $V_1$, collegato tramite un rubinetto chiuso a un secondo cilindro vuoto di volume $V_2$. Il gas compie prima un'espansione adiabatica reversibile fino al volume $V_1' = 4V_1$; poi si apre il rubinetto e il gas fluisce liberamente nel secondo cilindro, di volume $V_2 = V_1'$, con l'intero sistema termicamente isolato e a pareti rigide.
+:::example{id="14.5"}
+Cinque moli di gas ideale biatomico ($c_V = \frac{5}{2}R$, $\gamma = 7/5$) si trovano alla temperatura $T_1 = 250\ ^\circ\mathrm{C} = 523{,}15\ \mathrm{K}$ in un cilindro di volume $V_1$, collegato tramite un rubinetto chiuso a un secondo cilindro vuoto di volume $V_2$. Il gas compie prima un'espansione adiabatica reversibile fino al volume $V_1' = 4V_1$; poi si apre il rubinetto e il gas fluisce liberamente nel secondo cilindro, di volume $V_2 = V_1'$, con l'intero sistema termicamente isolato e a pareti rigide.
 
 Nella prima fase la trasformazione è adiabatica reversibile, quindi $\Delta S_1 = 0$ per quanto appena visto. La temperatura al termine di questa fase si ricava dall'equazione delle adiabatiche [(13.9)](ref:formula/13.9):
 
@@ -517,6 +564,7 @@ poiché il volume finale $V_f = V_1' + V_2 = 2V_1'$ e il termine logaritmico in 
 $$\Delta S_2 = 5\ \mathrm{mol} \times 8{,}314\ \mathrm{J/(mol\cdot K)} \times \ln 2 \approx 28{,}8\ \mathrm{J/K}$$
 
 La variazione di entropia totale del gas è $\Delta S = \Delta S_1 + \Delta S_2 \approx 28{,}8\ \mathrm{J/K} > 0$. Poiché il sistema è isolato termicamente e meccanicamente (pareti rigide, nessun contatto con sorgenti), questa è anche la variazione di entropia dell'universo: il risultato positivo è coerente con l'irreversibilità dell'espansione libera.
+:::
 
 ### Sorgenti e corpi
 
@@ -568,7 +616,8 @@ dove $\lambda>0$ è il consueto calore latente della sostanza, e dove entrambe l
 
 Per applicare il principio di aumento dell'entropia, consideriamo la miscelazione irreversibile di due corpi in un recipiente adiabatico. La variazione complessiva si ottiene sommando le variazioni di entropia dei due corpi.
 
-**Esempio 14.6.** Un corpo di massa $m_1 = 1\,\mathrm{kg}$ di acqua (calore specifico $c=4186\,\mathrm{J/(kg\cdot K)}$) a temperatura $T_1=283\,\mathrm{K}$ viene mescolato, in un recipiente adiabatico, con un corpo di massa $m_2=2\,\mathrm{kg}$ di acqua alla temperatura $T_2=353\,\mathrm{K}$.
+:::example{id="14.6"}
+Un corpo di massa $m_1 = 1\,\mathrm{kg}$ di acqua (calore specifico $c=4186\,\mathrm{J/(kg\cdot K)}$) a temperatura $T_1=283\,\mathrm{K}$ viene mescolato, in un recipiente adiabatico, con un corpo di massa $m_2=2\,\mathrm{kg}$ di acqua alla temperatura $T_2=353\,\mathrm{K}$.
 
 La temperatura di equilibrio, data da [(12.15)](ref:formula/12.15), vale
 
@@ -585,6 +634,7 @@ La variazione complessiva è quindi
 $$\Delta S_U = \Delta S_1 + \Delta S_2 \approx 66{,}4\,\mathrm{J/K} > 0$$
 
 Il segno positivo conferma che la miscelazione è irreversibile.
+:::
 
 La temperatura finale comune è compresa tra quelle iniziali. Il corpo freddo aumenta la propria entropia, mentre quello caldo la diminuisce; per stabilire il verso spontaneo del processo, si sommano le due variazioni:
 
@@ -601,71 +651,70 @@ e in un ciclo reversibile l'area racchiusa è la somma algebrica dei calori scam
 :::image{src="assets/b7b57303-diagramma-s-t-isoterma-isocora.svg" alt="Diagramma entropia-temperatura con una retta orizzontale (isoterma) e una curva crescente (isocora) che partono dallo stesso punto" caption="Fig. 14.7 — Andamento qualitativo di un'isoterma reversibile e di una trasformazione isocora reversibile nel piano (S, T), a partire dallo stesso stato iniziale."}
 :::
 
-**Errore tipico 14.8.** Un errore frequente è applicare direttamente la formula $\Delta S = n c_V \ln(T_B/T_A) + nR\ln(V_B/V_A)$ (o le analoghe per sorgenti e corpi) a una trasformazione irreversibile usando il calore effettivamente scambiato lungo quella trasformazione, invece di ragionare sempre in termini degli stati iniziale e finale e di una trasformazione reversibile fittizia che li collega: nell'espansione libera, per esempio, il calore scambiato è nullo ma $\Delta S \ne 0$, perché il calore nullo si riferisce alla trasformazione reale (irreversibile), non a quella reversibile usata per calcolare $\Delta S$. Un secondo errore tipico è scrivere $\Delta Q$ o $\Delta W$ come se fossero variazioni di una funzione di stato: calore e lavoro non sono funzioni di stato (vedi [Primo principio ed energia interna](ref:chapter/13#p2)), mentre l'entropia lo è, e per essa ha senso scrivere $\Delta S = S(B)-S(A)$. Un terzo errore è confondere $\Delta S_{\text{sist}}$ con $\Delta S_U$: in un ciclo il sistema torna allo stato di partenza e quindi $\Delta S_{\text{sist}} = 0$ sempre, ma questo non implica affatto che il ciclo sia reversibile, poiché l'irreversibilità si manifesta nell'aumento di entropia dell'ambiente, $\Delta S_{\text{amb}} > 0$.
+:::mistake{id="14.8"}
+Un errore frequente è calcolare la variazione di entropia in una trasformazione irreversibile con $\Delta S = \int_A^B \delta Q_{\text{reale}}/T$, dove $\delta Q_{\text{reale}}$ è il calore effettivamente scambiato lungo la trasformazione. La formula $\Delta S = n c_V \ln(T_B/T_A) + nR\ln(V_B/V_A)$, invece, dipende solo dagli stati estremi e si applica direttamente anche a una trasformazione irreversibile: nell'espansione libera di un gas ideale, per esempio, dà $\Delta S = nR\ln(V_B/V_A)$. Un secondo errore tipico è scrivere $\Delta Q$ o $\Delta W$ come se fossero variazioni di una funzione di stato: calore e lavoro non sono funzioni di stato (vedi [Primo principio ed energia interna](ref:chapter/13#p2)), mentre l'entropia lo è, e per essa ha senso scrivere $\Delta S = S(B)-S(A)$. Un terzo errore è confondere $\Delta S_{\text{sist}}$ con $\Delta S_U$: in un ciclo il sistema torna allo stato di partenza e quindi $\Delta S_{\text{sist}} = 0$ sempre, ma questo non implica affatto che il ciclo sia reversibile, poiché l'irreversibilità si manifesta nell'aumento di entropia dell'ambiente, $\Delta S_{\text{amb}} > 0$.
+:::
 
 ## p7 | Come viene chiesto all'esame
 
-Il capitolo è comparso in 5 delle 6 sessioni d'esame passate. Il tipo più frequente è il **gas ideale che passa per più stati a contatto con sorgenti, con calcolo di calori, lavori e variazioni di entropia**. Compare quasi sempre come esercizio 3 dello scritto.
+Questo capitolo è chiesto quasi sempre all'esame. Il caso più comune è un problema strutturato della prova scritta, di solito l'esercizio 3, in cui un gas ideale percorre una sequenza di trasformazioni a contatto con sorgenti e si chiedono calori, lavori, rendimento e variazioni di entropia. Il secondo e il terzo principio compaiono anche nella parte di teoria della scritta e all'orale, dove si chiedono le dimostrazioni. Al test informatizzato a risposta chiusa servono invece le formule di rendimento e di $\Delta S$ applicate con rapidità.
 
-Il secondo principio non compare quasi mai da solo: nei testi è sempre intrecciato con i gas ideali, il primo principio e talvolta la calorimetria. Prima di ogni domanda sull'entropia servono quindi gli stati del gas e il bilancio energetico di ogni trasformazione.
+### Sequenza di trasformazioni di un gas ideale con sorgenti
 
-### Tipo 1: gas ideale tra sorgenti, con $\Delta S$ del gas, delle sorgenti e dell'universo
-
-**Cosa chiede l'esame.** Il gas (monoatomico o biatomico, 2 o 6 moli) parte da uno stato A a temperatura nota e subisce una sequenza di trasformazioni. Una è un'isoterma reversibile a contatto con una sorgente. Un'altra è un riscaldamento a volume costante messo a contatto con una sorgente a temperatura diversa, che è quindi irreversibile. Si chiedono temperature e volumi degli stati, calore e lavoro scambiati, $\Delta S$ del gas e delle sorgenti, e $\Delta S$ dell'universo.
+**Cosa chiede l'esame.** Una o due moli di gas ideale, monoatomico o biatomico, partono da uno stato $A$ con volume e temperatura noti. Subiscono una serie di trasformazioni: isoterme reversibili a contatto con una sorgente, isocore portate a contatto con una sorgente a temperatura diversa, adiabatiche, oppure trasformazioni con legge assegnata, per esempio $pV^2$ costante. Si chiedono gli stati intermedi, $Q$, $W$ e $\Delta U$ per ogni tratto, le variazioni di entropia del gas e delle sorgenti, spesso anche il rendimento del ciclo e il suo confronto con quello di Carnot.
 
 **Metodo.**
 
-1. Scrivere i dati e ricavare gli stati con l'equazione di stato [(13.3)](ref:formula/13.3), usando i rapporti di volume e di temperatura dati. Per i gas ideali si veda [Trasformazioni dei gas ideali](ref:chapter/13#p4).
-2. Per ogni tratto applicare il primo principio $\Delta U = Q - W$ [(13.1)](ref:formula/13.1), con $\Delta U = n\,c_V\,\Delta T$. Il lavoro si calcola secondo il tipo di trasformazione (isoterma, isocora, adiabatica reversibile), come in [Primo principio ed energia interna](ref:chapter/13#p2).
-3. Per $\Delta S$ del gas scegliere una trasformazione reversibile fittizia tra gli stessi stati e usare la formula generale {{formula:14.15}}, oppure i casi particolari isoterma e isocora. Ad esempio, per un'isoterma $\Delta S = nR\ln(V_f/V_i)$. Anche nel tratto irreversibile $\Delta S$ del gas dipende solo dagli stati iniziale e finale. Il metodo è in [Calcolo delle variazioni di entropia](ref:chapter/14#p6).
-4. Per ogni sorgente, che resta a temperatura $T_s$ costante, calcolare $\Delta S_s = Q_s/T_s$ con $Q_s = -Q_{gas}$.
-5. Sommare: $\Delta S_U = \Delta S_{sist} + \Delta S_{amb}$. Il segno dice se il processo è reversibile ($=0$) o irreversibile ($>0$) {{formula:14.23}}. Un risultato negativo indica un errore.
-6. Controllare unità (J/K) e ordine di grandezza.
+1. Riportare i dati con le unità SI e scrivere l'equazione di stato di ciascun punto del ciclo: pressione, volume e temperatura di ogni stato. Per ogni trasformazione si ricava la legge che lega le variabili ([Gas ideali](ref:chapter/13#p3), [Trasformazioni dei gas ideali](ref:chapter/13#p4)). Per una politropica come $pV^2=\text{cost}$, usando $pV=nRT$ si ottiene $TV=\text{cost}$.
+2. Per ogni tratto calcolare $W$, $Q$ e $\Delta U$ con il primo principio $\Delta U=Q-W$, rispettando i segni della convenzione: $Q>0$ se assorbito, $W>0$ se compiuto dal gas ([Primo principio ed energia interna](ref:chapter/13#p2)). Si controlla che $\Delta U$ sul ciclo chiuso sia nullo.
+3. Calcolare $\Delta S$ del gas con {{formula:14.15}}, o con le forme particolari per isoterma, isocora e isobara. Si usa sempre una trasformazione reversibile fittizia tra gli stessi stati, anche quando il processo reale è irreversibile ([Calcolo delle variazioni di entropia](ref:chapter/14#p6)).
+4. Calcolare $\Delta S$ di ogni sorgente come $Q_{sorg}/T_{sorg}$, con $Q_{sorg}=-Q_{gas}$ e la temperatura della sorgente, non quella del gas. Sommare per ottenere $\Delta S_U=\Delta S_{sist}+\Delta S_{amb}$ e verificare che sia $\ge 0$, con uguaglianza solo per tratti reversibili ([Teorema di Clausius ed entropia](ref:chapter/14#p5)).
+5. Se il ciclo è chiuso, calcolare $\eta=W_{tot}/Q_{ass}$ sommando solo i calori assorbiti, e confrontarlo con $1-T_{min}/T_{max}$ ([Macchine termiche e frigoriferi](ref:chapter/14#p2), [Secondo principio](ref:chapter/14#p3)). Un rendimento maggiore di quello di Carnot segnala un errore di calcolo.
 
 **Errori tipici.**
 
-- Usare per $\Delta S$ di una sorgente la temperatura del gas invece della propria.
-- Dimenticare il segno: il calore della sorgente è l'opposto di quello del gas.
-- Calcolare $\Delta S$ del gas nel tratto irreversibile con $Q/T_s$. Quella è l'entropia della sorgente, non del gas.
-- Usare $c_p$ al posto di $c_V$ in un'isocora, o dimenticare se il gas è monoatomico ($c_V = 3R/2$) o biatomico ($c_V = 5R/2$).
-- Lasciare la temperatura in gradi Celsius.
+- Scambiare la temperatura del gas con quella della sorgente nel calcolo di $\Delta S$ della sorgente, in una isocora o in un contatto termico irreversibile.
+- Usare la formula dell'adiabatica reversibile su una trasformazione che non lo è, oppure porre $\Delta S=0$ per il gas in un'adiabatica irreversibile.
+- Sbagliare il segno di $Q$ e di $W$ nelle compressioni: in una compressione isoterma il gas cede calore e $W<0$.
+- Inserire nel denominatore del rendimento anche i calori ceduti, invece del solo calore assorbito.
+- Dimenticare che $\Delta S$ del gas dipende solo dagli stati estremi e ricalcolarla seguendo il cammino reale.
+- Usare $c_V=\frac{3}{2}R$ per un gas biatomico o $c_V=\frac{5}{2}R$ per un monoatomico.
 
 **Esempi.**
 
-- Esame del 25 giugno 2026, esercizio 3A: due moli di gas monoatomico passano da A a B con una compressione isoterma reversibile, poi a C con un riscaldamento a volume costante contro una sorgente a $T_C = 400$ K, e il testo prosegue con altre trasformazioni. Si risolve costruendo gli stati uno per uno e sommando le variazioni di entropia di gas e sorgenti.
-- Esame del 25 giugno 2026, esercizio 3B: stessa struttura con sei moli di gas biatomico e un'espansione isoterma ($V_B = 1{,}5\,V_A$). Cambiano $c_V$ e il segno del lavoro nel primo tratto, non il metodo.
-- Prova scritta - TEMA ESAME 2025 - 1, esercizio 3, e Prova scritta - TEMA ESAME 2 - 2024, esercizio 3A: gas monoatomico a $T_A = 273{,}2$ K che passa dal volume $5\cdot10^{-3}$ m³ a $2\cdot10^{-3}$ m³ a contatto con una miscela di acqua e ghiaccio, poi viene messo a contatto con un'altra sorgente. Qui la miscela fa da sorgente a temperatura costante; per il suo scambio di calore serve la [Calorimetria](ref:chapter/12#p5).
+- Esame del 25 giugno 2026, esercizio 3A: due moli di gas monoatomico passano da $A$ a $B$ con una compressione isoterma reversibile a $300\,\mathrm{K}$, poi a $C$ con un'isocora a contatto con una sorgente a $400\,\mathrm{K}$, poi proseguono con altre trasformazioni. Il metodo costruisce gli stati uno dopo l'altro e calcola per ogni tratto calore, lavoro e $\Delta S$ del gas e delle sorgenti.
+- Esame del 25 giugno 2026, esercizio 3B: stessa struttura con sei moli di gas biatomico, un'espansione isoterma da $A$ a $B$ con $V_B=1{,}5\,V_A$ e la successiva isocora verso $400\,\mathrm{K}$. Cambiano $c_V$ e il verso dell'isoterma, non i passaggi.
+- Esame dell'11 luglio 2022, esercizio 3A1: due moli di gas monoatomico percorrono una trasformazione reversibile con $pV^2$ costante, di cui è noto il rapporto fra le temperature. Dalla legge $TV=\text{cost}$ si ricavano gli stati finali, poi lavoro, calore e variazione di entropia.
+- Esame del tema 1 del 2025, esercizio 3: due moli di gas monoatomico fanno un'isoterma reversibile a contatto con acqua e ghiaccio a $273{,}2\,\mathrm{K}$ da $V_A=5\cdot10^{-3}\,\mathrm{m^3}$ a $V_B=2\cdot10^{-3}\,\mathrm{m^3}$, poi proseguono con il contatto con un'altra sorgente. Si usano [(13.8)](ref:formula/13.8) per il primo tratto e il metodo generale per i seguenti.
+- Esame del tema 2 del 2024, esercizio 3A: stessa isoterma di compressione, a contatto con la miscela acqua-ghiaccio, seguita dal contatto con un'altra sorgente. Il calore scambiato con la miscela si collega ai cambiamenti di stato dell'acqua, e per il gas valgono i passi del metodo.
 
-### Tipo 2: ciclo con tratto irreversibile, rendimento e confronto con Carnot
+### Ciclo con una trasformazione irreversibile
 
-**Cosa chiede l'esame.** Una mole di gas descrive un ciclo in cui alcuni tratti sono isoterme e adiabatiche reversibili e uno è irreversibile, di cui è noto solo il calore ceduto a una sorgente. Si chiedono lavoro e calore del ciclo, il rendimento e la variazione di entropia dell'universo; di solito si confronta il rendimento con quello di Carnot tra le temperature estreme.
+**Cosa chiede l'esame.** Un ciclo di un gas ideale contiene un tratto reversibile e uno irreversibile, di cui è noto il calore scambiato con una sorgente e non l'equazione della trasformazione. Si chiedono gli stati mancanti, il lavoro del ciclo, il rendimento e l'entropia prodotta, cioè $\Delta S_U$.
 
 **Metodo.**
 
-1. Elencare per ogni tratto le grandezze note e quelle incognite, tracciando il ciclo nel piano $(V,p)$ ([Macchine termiche e frigoriferi](ref:chapter/14#p2)).
-2. Sui tratti reversibili calcolare calore e lavoro con le formule dell'isoterma [(13.8)](ref:formula/13.8) e dell'adiabatica [(13.11)](ref:formula/13.11). Le adiabatiche reversibili legano temperature e volumi tramite [(13.9)](ref:formula/13.9).
-3. Sul tratto irreversibile usare il calore dato. Essendo il ciclo chiuso, $\Delta U_{ciclo} = 0$ e quindi $W_{ciclo} = Q_{ciclo}$: il lavoro totale si ricava dalla somma dei calori.
-4. Calcolare $\eta = W/Q_{ass}$ {{formula:14.1}}, contando in $Q_{ass}$ solo i calori positivi, e confrontarlo con $\eta_C = 1 - T_1/T_2$ {{formula:14.3}}. Il teorema di Carnot ([Secondo principio](ref:chapter/14#p3)) impone $\eta \le \eta_C$: se il risultato lo supera, c'è un errore.
-5. Per l'entropia dell'universo, $\Delta S_{gas} = 0$ sul ciclo chiuso (funzione di stato). Resta la somma delle variazioni delle sorgenti, $\Delta S_U = -\sum Q_i/T_i$ con $Q_i$ calore scambiato dal gas con la sorgente $i$, che per il teorema di Clausius ([Teorema di Clausius ed entropia](ref:chapter/14#p5)) deve risultare $\ge 0$.
+1. Individuare i tratti reversibili, dove valgono le leggi del gas ideale, e quello irreversibile, dove si conoscono solo gli stati estremi e il calore scambiato con la sorgente ([Trasformazioni dei gas ideali](ref:chapter/13#p4)).
+2. Ricostruire le grandezze di stato mancanti sfruttando che adiabatica reversibile e isoterme chiudono il ciclo. Dalla relazione tra temperature e volumi [(13.9)](ref:formula/13.9) si ricava il rapporto dei volumi, e dalla chiusura del ciclo quelli rimanenti ([Primo principio ed energia interna](ref:chapter/13#p2)).
+3. Nel tratto irreversibile ricavare $W$ da $\Delta U=Q-W$, con $Q$ dato dal testo e $\Delta U$ dagli stati estremi. Il calore scambiato dal gas cambia segno rispetto a quello della sorgente.
+4. Sommare lavori e calori assorbiti per ottenere $\eta$ {{formula:14.1}} e confrontare con {{formula:14.3}}.
+5. Calcolare $\Delta S$ del gas per ogni tratto con un cammino reversibile fittizio, $\Delta S$ delle sorgenti con $-Q_{gas}/T_{sorg}$, e concludere con $\Delta S_U$ ([Calcolo delle variazioni di entropia](ref:chapter/14#p6)). Il ciclo del gas ha $\Delta S_{gas}=0$, quindi $\Delta S_U$ coincide con la somma delle variazioni delle sorgenti.
 
 **Errori tipici.**
 
-- Includere nel denominatore del rendimento anche i calori ceduti.
-- Credere che la formula di Carnot dia il rendimento di qualunque ciclo: è un limite superiore, non il rendimento del ciclo.
-- Calcolare $\Delta S$ del gas sul ciclo come somma dei $Q/T$ del gas, invece di ricordare che il ciclo chiuso dà $\Delta S_{gas} = 0$.
-- Usare la temperatura del gas, e non quella della sorgente, per il tratto irreversibile.
+- Calcolare $\Delta S$ del tratto irreversibile come $Q/T$ del gas: vale solo per il cammino reversibile.
+- Credere che $\Delta S_{gas}\neq 0$ su un ciclo completo, o che $\Delta S_U=0$ per il solo fatto che il ciclo è chiuso.
+- Dimenticare che le sorgenti su cui il gas scambia calore possono avere la stessa temperatura del gas senza che il processo sia reversibile.
+- Trattare un calore ceduto come positivo nel rendimento.
 
-**Esempio 14.7.** Esame dell'11 luglio 2022, esercizio 3A: una mole di gas biatomico percorre un ciclo con espansione isoterma a $T_1 = 500$ K, un'espansione irreversibile BC in cui cede $Q_{BC} = -750$ J a una sorgente a $T_3 = 500$ K, una compressione isoterma a $T_2 = 200$ K e una compressione adiabatica reversibile. Il metodo si applica scrivendo i calori di ogni tratto, ricavando il lavoro dal bilancio del ciclo e valutando la variazione di entropia dell'universo con le sorgenti.
+**Esempi.**
 
-### Altri tipi, in breve
+- Esame dell'11 luglio 2022, esercizio 3: una mole di gas biatomico percorre un ciclo con isoterma reversibile a $500\,\mathrm{K}$, espansione irreversibile $BC$ che cede $750\,\mathrm{J}$ a una sorgente a $500\,\mathrm{K}$, isoterma a $200\,\mathrm{K}$ e adiabatica reversibile di chiusura. Seguendo il metodo si trovano gli stati con l'adiabatica, il lavoro e il rendimento, e $\Delta S_U$ dalla sola sorgente del tratto $BC$ più le altre sorgenti.
 
-Due altri tipi compaiono in una sola sessione.
+### Macchina reversibile fra due corpi finiti
 
-- **Trasformazione politropica.** Nell'esame dell'11 luglio 2022, esercizio 3A1, due moli di gas monoatomico compiono una trasformazione reversibile con $pV^2$ costante, con un rapporto di temperature assegnato. Si usa lo stesso schema del primo tipo: stati dall'equazione di stato, poi lavoro, calore e $\Delta S$ tramite la formula generale per il gas ideale.
-- **Macchina reversibile tra due corpi finiti.** Nella Prova scritta - TEMA ESAME 1 - 2024, esercizio 3A, una macchina reversibile preleva calore da una massa d'acqua a 40 °C e lo cede a ghiaccio a 0 °C, finché non può più produrre lavoro. Qui la temperatura dell'acqua cambia durante il funzionamento. Il punto da ricordare è che per una macchina reversibile $\Delta S_U = 0$, quindi la somma delle variazioni di entropia dei due corpi è nulla ([Temperatura termodinamica](ref:chapter/14#p4) e [Calcolo delle variazioni di entropia](ref:chapter/14#p6)). Se resta ghiaccio, la temperatura finale è $0\ ^\circ\mathrm{C}$ e la condizione $\Delta S_U = 0$ determina la massa fusa; se il ghiaccio fonde interamente, si ricava invece la temperatura finale includendo nel bilancio il calore di fusione e quello necessario a riscaldare l'acqua ottenuta. Il lavoro è la differenza tra il calore ceduto dall'acqua e quello assorbito dal ghiaccio.
+Più di rado compare una macchina reversibile che lavora fra due corpi di capacità termica finita, le cui temperature cambiano nel tempo. Nell'esame del tema 1 del 2024, esercizio 3A, una macchina assorbe calore da una massa d'acqua inizialmente a $40\,^\circ\mathrm{C}$ e lo cede a ghiaccio a $0\,^\circ\mathrm{C}$, finché l'acqua non scende a $0\,^\circ\mathrm{C}$. Si risolve imponendo $\Delta S_U=0$ per la macchina reversibile, con $\Delta S$ dell'acqua dato da {{formula:14.20}} e $\Delta S$ del ghiaccio dal calore latente a temperatura costante {{formula:14.22}}, e poi ricavando il lavoro come differenza dei calori scambiati ([Calorimetria](ref:chapter/12#p5)).
 
-### Domande di teoria
+Nella parte di teoria della scritta e all'orale si chiedono gli enunciati di Kelvin-Planck e di Clausius con la dimostrazione della loro equivalenza, il teorema di Carnot, la disuguaglianza di Clausius e la definizione di entropia. Si imparano come catene di passaggi, ciascuna con la propria costruzione di macchine composte, non come formule da ricordare ([Secondo principio](ref:chapter/14#p3), [Teorema di Clausius ed entropia](ref:chapter/14#p5)).
 
-Oltre ai problemi, lo scritto contiene domande aperte di teoria che possono richiedere le dimostrazioni svolte nel corso. Per questo capitolo sono quelle dell'equivalenza tra gli enunciati di Kelvin-Planck e di Clausius e del teorema di Carnot ([Secondo principio](ref:chapter/14#p3)), oltre al teorema di Clausius e alla definizione di entropia ([Teorema di Clausius ed entropia](ref:chapter/14#p5)). Gli esercizi passati riportati qui non includono domande di teoria, quindi questa indicazione viene dal formato dell'esame, non da questi testi.
-
-Il test informatizzato iniziale, a risposta chiusa, richiede invece di riconoscere rapidamente enunciati e segni, ad esempio il segno di $\Delta S_U$ nei processi reversibili e irreversibili.
+I testi dell'esercizio 3 cambiano numero di moli, tipo di gas, temperature, volumi e ordine delle trasformazioni, ma la struttura resta la stessa. Conviene quindi esercitarsi sul procedimento completo, dagli stati a $\Delta S_U$, con i numeri in forma letterale fino alla fine, più che memorizzare i risultati di un singolo compito.

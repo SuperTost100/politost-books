@@ -37,10 +37,13 @@ Il modello nucleare di Rutherford, benché corretto nelle sue linee generali, la
 
 ### Protoni, neutroni ed elettroni: numero atomico, numero di massa e carica
 
-**Definizione 2.1** (numero atomico e numero di massa). Il numero di protoni presenti nel nucleo di un atomo si chiama numero atomico e si indica con $Z$: esso identifica l'elemento chimico e ne determina le proprietà. Protoni e neutroni sono detti complessivamente nucleoni; il loro numero totale si chiama numero di massa e si indica con $A$. Di conseguenza il numero di neutroni $N$ si ottiene per differenza.
+:::definition{id="2.1" title="numero atomico e numero di massa"}
+Il numero di protoni presenti nel nucleo di un atomo si chiama numero atomico e si indica con $Z$: esso identifica l'elemento chimico e ne determina le proprietà. Protoni e neutroni sono detti complessivamente nucleoni; il loro numero totale si chiama numero di massa e si indica con $A$. Di conseguenza il numero di neutroni $N$ si ottiene per differenza.
 
 :::formula{id="2.1" label="Relazioni tra numero atomico, numero di massa e neutroni"}
 $$A = Z + N \qquad\Longleftrightarrow\qquad N = A - Z$$
+:::
+
 :::
 
 Un atomo neutro contiene lo stesso numero di protoni e di elettroni, poiché la carica positiva del nucleo deve essere bilanciata esattamente dalla carica negativa degli elettroni. Quando un atomo guadagna o perde elettroni formando uno ione, il numero $Z$ di protoni resta invariato: a cambiare è soltanto il numero di elettroni. Se $q$ è la carica dello ione (con il proprio segno, espressa come numero di cariche elementari), il numero di elettroni si ottiene come segue.
@@ -51,19 +54,25 @@ $$e^- = Z \quad \text{(atomo neutro)}, \qquad e^- = Z - q \quad \text{(ione di c
 
 Un atomo o uno ione viene indicato con il simbolo $^{A}_{Z}X$, dove $X$ è il simbolo chimico dell'elemento, $A$ compare in alto a sinistra e $Z$ in basso a sinistra.
 
-**Esempio svolto 2.1.** Determinare numero di protoni, neutroni ed elettroni dell'isotopo $^{29}_{14}\text{Si}$ e numero di protoni ed elettroni dello ione $\text{Al}^{3+}$ ($Z_{\text{Al}} = 13$).
+:::example{id="2.1"}
+Determinare numero di protoni, neutroni ed elettroni dell'isotopo $^{29}_{14}\text{Si}$ e numero di protoni ed elettroni dello ione $\text{Al}^{3+}$ ($Z_{\text{Al}} = 13$).
 
 1. Dati: per il silicio, $Z = 14$, $A = 29$; per lo ione alluminio, $Z = 13$, $q = +3$.
 2. Strategia: si usano le relazioni {{formula:2.1}} per i neutroni e {{formula:2.2}} per gli elettroni, ricordando che l'atomo di silicio è neutro mentre l'alluminio è uno ione.
 3. Calcolo per il silicio: $p^+ = Z = 14$; $n^0 = A - Z = 29 - 14 = 15$; essendo l'atomo neutro, $e^- = Z = 14$.
 4. Calcolo per lo ione: $p^+ = Z = 13$ (il numero di protoni non cambia quando si forma lo ione); $e^- = Z - q = 13 - 3 = 10$.
 5. Verifica: per il silicio, $p^+ + n^0 = 14 + 15 = 29 = A$, coerente con il dato di partenza; per l'alluminio, la carica netta risulta $+13 -10 = +3$, come richiesto. L'atomo di silicio ha quindi 14 protoni, 15 neutroni e 14 elettroni.
+:::
 
-**Errore tipico 2.1.** Il numero di massa $A$ è un numero intero adimensionale pari alla somma di protoni e neutroni; anche la massa atomica relativa è adimensionale, perché è il rapporto tra la massa atomica media e l'unità di massa atomica. La massa atomica media si esprime in u o Da; le due grandezze hanno lo stesso valore numerico, ma unità diverse. Il calcolo della media pesata delle masse isotopiche e il suo uso nei bilanci di massa sono trattati nella sezione dedicata a [masse atomiche, mole e massa molare](ref:chapter/2#p4).
+:::mistake{id="2.1"}
+Il numero di massa $A$ è un numero intero adimensionale pari alla somma di protoni e neutroni; anche la massa atomica relativa è adimensionale, perché è il rapporto tra la massa atomica media e l'unità di massa atomica. La massa atomica media si esprime in u o Da; le due grandezze hanno lo stesso valore numerico, ma unità diverse. Il calcolo della media pesata delle masse isotopiche e il suo uso nei bilanci di massa sono trattati nella sezione dedicata a [masse atomiche, mole e massa molare](ref:chapter/2#p4).
+:::
 
 ### Isotopi
 
-**Definizione 2.2** (isotopi). Gli atomi di uno stesso elemento, che hanno quindi lo stesso numero atomico $Z$, ma numero di massa $A$ diverso, si dicono isotopi dell'elemento. Equivalentemente, due isotopi hanno lo stesso numero di protoni ma un numero diverso di neutroni.
+:::definition{id="2.2" title="isotopi"}
+Gli atomi di uno stesso elemento, che hanno quindi lo stesso numero atomico $Z$, ma numero di massa $A$ diverso, si dicono isotopi dell'elemento. Equivalentemente, due isotopi hanno lo stesso numero di protoni ma un numero diverso di neutroni.
+:::
 
 Poiché gli isotopi di un elemento hanno lo stesso numero di protoni e di elettroni, le loro proprietà chimiche sono essenzialmente uguali, perché queste dipendono dalla configurazione degli elettroni; le differenze di massa portano invece a differenze apprezzabili nelle proprietà fisiche, tanto più marcate quanto più leggero è l'elemento. Tutti gli atomi di un medesimo isotopo sono invece perfettamente identici e indistinguibili tra loro.
 
@@ -84,13 +93,15 @@ La tavola periodica è un reticolato di **periodi**, le righe orizzontali, e **g
 
 Il numero del periodo e il numero del gruppo hanno un significato preciso in termini di configurazione elettronica, che verrà definita in dettaglio in [Configurazione elettronica di atomi e ioni](ref:chapter/8#p5):
 
-- il numero del periodo indica il livello energetico principale $n$ più alto occupato dagli elettroni esterni di quell'elemento;
+- in generale, il numero del periodo indica il livello energetico principale $n$ più alto occupato dagli elettroni esterni; esistono eccezioni, come il palladio, che appartiene al periodo 5 ma ha configurazione elettronica fondamentale $\lbrack \mathrm{Kr}\rbrack \,4d^{10}$, senza elettroni con $n=5$;
 - per gli elementi dei gruppi principali 1 e 2, il numero del gruppo coincide con il numero di elettroni esterni (di valenza) dell'elemento; per quelli dei gruppi 13-18 il numero di elettroni esterni si ottiene invece sottraendo 10 al numero del gruppo (fa eccezione l'elio, che ha due elettroni esterni pur appartenendo al gruppo 18);
 - elementi dello stesso gruppo hanno configurazioni elettroniche esterne simili, e per questo mostrano proprietà chimiche e fisiche simili; tra gli elementi dei gruppi principali, il numero di elettroni esterni cambia lungo un periodo e contribuisce alle differenze di proprietà chimiche. Negli elementi di transizione si riempiono progressivamente gli orbitali $d$, perciò il numero di elettroni nel livello più esterno non varia necessariamente da una casella alla successiva.
 
 La tavola si divide in tre grandi blocchi. I **gruppi 1, 2 e 13–18** contengono gli elementi dei **gruppi principali**; i **gruppi 3–12** contengono gli **elementi di transizione**; al di sotto del corpo principale della tavola si collocano due serie di **elementi di transizione interna** (i lantanidi e gli attinidi), che si inseriscono, nell'ordine di numero atomico, tra gli elementi del gruppo 3 e quelli del gruppo 4.
 
-**Errore tipico 2.2**: collocare l'idrogeno tra i metalli alcalini solo perché occupa la prima casella del gruppo 1. L'idrogeno ha configurazione elettronica $1s^1$ e condivide con i metalli alcalini il numero di elettroni esterni, ma il suo comportamento chimico è molto diverso: non è un metallo e va considerato un caso a parte.
+:::mistake{id="2.2"}
+Collocare l'idrogeno tra i metalli alcalini solo perché occupa la prima casella del gruppo 1. L'idrogeno ha configurazione elettronica $1s^1$ e condivide con i metalli alcalini il numero di elettroni esterni, ma il suo comportamento chimico è molto diverso: non è un metallo e va considerato un caso a parte.
+:::
 
 ### Nomi dei principali gruppi
 
@@ -125,7 +136,8 @@ In generale il comportamento metallico diminuisce lungo un periodo (andando da s
 - lo iodio è un non metallo, ma si presenta come un solido lucente;
 - gallio e cesio sono metalli che fondono già a basse temperature, e il mercurio è addirittura liquido a temperatura ambiente.
 
-**Esempio svolto 2.2.** Classificare gli elementi cloro ($Cl$, $Z=17$), silicio ($Si$, $Z=14$) e bario ($Ba$, $Z=56$), indicando gruppo, periodo e categoria.
+:::example{id="2.2"}
+Classificare gli elementi cloro ($Cl$, $Z=17$), silicio ($Si$, $Z=14$) e bario ($Ba$, $Z=56$), indicando gruppo, periodo e categoria.
 
 1. **Dati**: posizioni nella tavola periodica di $Cl$, $Si$, $Ba$.
 2. **Strategia**: individuare periodo e gruppo dalla posizione nella tavola, poi classificare in base alla posizione rispetto alla linea a scalinata metalli/non metalli/semimetalli.
@@ -134,6 +146,7 @@ In generale il comportamento metallico diminuisce lungo un periodo (andando da s
    - $Si$: periodo 3, gruppo 14; giace sulla linea a scalinata, quindi è un semimetallo.
    - $Ba$: periodo 6, gruppo 2 (metalli alcalino-terrosi); si trova a sinistra, quindi è un metallo.
 4. **Verifica**: le proprietà chimiche attese sono coerenti con la classificazione: il cloro tende ad acquistare un elettrone (anione $Cl^-$), il bario tende a cederne due (catione $Ba^{2+}$), mentre il silicio, da semimetallo, ha comportamento intermedio.
+:::
 
 La carica tipica degli ioni monoatomici che un elemento forma è legata alla sua posizione nella tavola: gli elementi del gruppo 1 cedono un elettrone, quelli del gruppo 2 ne cedono due. Per i non metalli dei gruppi principali 15-17, applicando la regola dell'ottetto agli ioni monoatomici, la carica dell'anione è pari al numero del gruppo meno 18: per esempio gli elementi del gruppo 17 acquistano un elettrone, formando ioni con carica $-1$. Questa regola riguarda solo questi gruppi principali e non si estende ai gas nobili né ai gruppi di transizione. Questi aspetti saranno ripresi e motivati con la configurazione elettronica in [Proprietà periodiche e reattività](ref:chapter/8#p6) e in [Legame ionico ed energia reticolare](ref:chapter/9#p2).
 
@@ -143,11 +156,14 @@ Per confrontare quantitativamente le sostanze a livello macroscopico occorre uno
 
 ### Unità di massa atomica e massa atomica media
 
-**Definizione 2.3** (unità di massa atomica). Si definisce unità di massa atomica, indicata con $u$ (o uma, o dalton, $\mathrm{Da}$), un dodicesimo della massa dell'atomo dell'isotopo carbonio-12:
+:::definition{id="2.3" title="unità di massa atomica"}
+Si definisce unità di massa atomica, indicata con $u$ (o uma, o dalton, $\mathrm{Da}$), un dodicesimo della massa dell'atomo dell'isotopo carbonio-12:
 
 $$
 1\ u = \frac{1}{12}\, m(^{12}\mathrm{C}) = 1{,}66059\times 10^{-27}\ \mathrm{kg} = 1{,}66\times 10^{-24}\ \mathrm{g}.
 $$
+
+:::
 
 Il carbonio-12 è stato scelto come riferimento perché, con questa convenzione, protoni e neutroni hanno massa praticamente unitaria, il che semplifica il confronto tra atomi diversi.
 
@@ -161,21 +177,28 @@ dove la somma è estesa a tutti gli isotopi naturali dell'elemento e le abbondan
 
 Questa nozione collega direttamente la definizione di isotopo già introdotta: atomi dello stesso elemento (stesso numero atomico $Z$, quindi stesso comportamento chimico) ma con diverso numero di massa $A$ e quindi diversa massa, come discusso in [Struttura dell'atomo e isotopi](ref:chapter/2#p2).
 
-**Esempio svolto 2.3.** L'argento naturale è costituito da due isotopi, $^{107}\mathrm{Ag}$ e $^{109}\mathrm{Ag}$, con massa isotopica rispettivamente $106{,}90509\ u$ e $108{,}90476\ u$, e abbondanza relativa del $51{,}84\%$ e del $48{,}16\%$. Si vuole calcolare la massa atomica media dell'argento con cinque cifre significative.
+:::example{id="2.3"}
+L'argento naturale è costituito da due isotopi, $^{107}\mathrm{Ag}$ e $^{109}\mathrm{Ag}$, con massa isotopica rispettivamente $106{,}90509\ u$ e $108{,}90476\ u$, e abbondanza relativa del $51{,}84\%$ e del $48{,}16\%$. Si vuole calcolare la massa atomica media dell'argento con cinque cifre significative.
 
 Dati: $m_1 = 106{,}90509\ u$, $x_1 = 0{,}5184$; $m_2 = 108{,}90476\ u$, $x_2 = 0{,}4816$.
 
 Strategia: applicare la media pesata della formula {{formula:2.3}}, verificando che $x_1+x_2=1$.
 
 Calcolo:
-$$\mathrm{MA}(\mathrm{Ag}) = 106{,}90509 \times 0{,}5184 + 108{,}90476 \times 0{,}4816 = 55{,}42\ u + 52{,}45\ u = 107{,}87\ u.$$
+
+$$
+\mathrm{MA}(\mathrm{Ag}) = 106{,}90509 \times 0{,}5184 + 108{,}90476 \times 0{,}4816 = 55{,}42\ u + 52{,}45\ u = 107{,}87\ u.
+$$
 
 Verifica: il risultato è compreso tra le due masse isotopiche, come deve essere per qualunque media pesata, ed è più vicino a $106{,}91\ u$ perché quell'isotopo ha abbondanza leggermente maggiore. Il valore $107{,}87\ u$ coincide con quello tabulato per l'argento.
+:::
 
 :::image{src="assets/c25feb95-spettro-massa-argento.svg" alt="Grafico a punti con due picchi: massa 106,90509 u con abbondanza 51,84% e massa 108,90476 u con abbondanza 48,16%" caption="Fig. 2.5 — Spettro di massa semplificato dell'argento naturale: ciascun picco corrisponde a un isotopo, con la sua massa isotopica e la sua abbondanza relativa percentuale."}
 :::
 
-**Errore tipico 2.3.** Un errore frequente è mediare le masse isotopiche con peso uguale (semplice media aritmetica) invece che pesarle con le abbondanze relative; questo dà un risultato sbagliato ogni volta che le abbondanze non sono uguali tra loro, come nell'esempio precedente, dove la media aritmetica $\frac{106{,}90509+108{,}90476}{2}=107{,}905\ u$ differisce in modo apprezzabile dal valore corretto $107{,}87\ u$.
+:::mistake{id="2.3"}
+Un errore frequente è mediare le masse isotopiche con peso uguale (semplice media aritmetica) invece che pesarle con le abbondanze relative; questo dà un risultato sbagliato ogni volta che le abbondanze non sono uguali tra loro, come nell'esempio precedente, dove la media aritmetica $\frac{106{,}90509+108{,}90476}{2}=107{,}905\ u$ differisce in modo apprezzabile dal valore corretto $107{,}87\ u$.
+:::
 
 A partire dalla massa atomica degli elementi si definisce la massa molecolare (o peso molecolare, $\mathrm{MM}$ o $\mathrm{PM}$) di una sostanza formata da molecole, come somma delle masse atomiche di tutti gli atomi che compaiono nella formula della molecola, ciascuna moltiplicata per il numero di atomi presenti di quell'elemento. Per l'anidride carbonica:
 
@@ -185,13 +208,17 @@ $$
 
 Per i composti ionici non esiste una molecola isolabile da pesare, perché tali composti sono disposizioni ordinate di cationi e anioni, non unità molecolari separate: si parla allora di massa della formula (o peso formula), calcolata come somma delle masse degli atomi che compaiono nella formula minima, o unità formula, del composto. Ad esempio per $\mathrm{Fe_2O_3}$ la massa formula, con quattro cifre significative, è $159{,}7\ u$; $\mathrm{NaCl}$ è un'unità formula, non esiste la molecola $\mathrm{NaCl}$. I polimeri, invece, sono costituiti da vere macromolecole covalenti le cui catene possono avere lunghezze, e quindi masse, diverse tra loro, per cui la loro massa va trattata separatamente in termini di massa molare media o di grado di polimerizzazione, e non con il concetto di unità formula.
 
-**Errore tipico 2.4.** Usare il termine "massa molecolare" per un composto ionico come $\mathrm{NaCl}$ o $\mathrm{CaCl_2}$ è scorretto dal punto di vista concettuale, perché tali composti non hanno molecole discrete; il termine corretto è massa della formula.
+:::mistake{id="2.4"}
+Usare il termine "massa molecolare" per un composto ionico come $\mathrm{NaCl}$ o $\mathrm{CaCl_2}$ è scorretto dal punto di vista concettuale, perché tali composti non hanno molecole discrete; il termine corretto è massa della formula.
+:::
 
 ### La mole e il numero di Avogadro
 
 Per contare entità tanto piccole quanto gli atomi conviene definire un'unità di quantità di sostanza che raggruppi un numero enorme ma fisso di particelle elementari.
 
-**Definizione 2.4** (mole, convenzione storica). Storicamente, la mole era definita come la quantità di sostanza che contiene un numero di particelle elementari (atomi, ioni, molecole o altre entità specificate) uguale al numero di atomi contenuti in esattamente $12\ \mathrm{g}$ di $^{12}\mathrm{C}$.
+:::definition{id="2.4" title="mole, convenzione storica"}
+Storicamente, la mole era definita come la quantità di sostanza che contiene un numero di particelle elementari (atomi, ioni, molecole o altre entità specificate) uguale al numero di atomi contenuti in esattamente $12\ \mathrm{g}$ di $^{12}\mathrm{C}$.
+:::
 
 Il numero di entità per mole è la costante di Avogadro, $N_A = 6{,}022 \times 10^{23}\ \mathrm{mol^{-1}}$; il suo valore numerico, senza unità, si chiama numero di Avogadro. Dal 2019 il Sistema Internazionale ha scelto di ridefinire la mole senza fare riferimento alla massa di un campione di carbonio-12: la mole è la quantità di sostanza che contiene esattamente $6{,}02214076\times 10^{23}$ entità elementari, valore fissato per definizione. Negli esercizi di questo corso si usa il valore arrotondato $N_A = 6{,}022\times 10^{23}\ \mathrm{mol^{-1}}$. La ridefinizione è stata possibile perché oggi si sa misurare il valore numerico della costante di Avogadro con un'incertezza accettabile.
 
@@ -200,11 +227,15 @@ Il numero di entità per mole è la costante di Avogadro, $N_A = 6{,}022 \times 
 - la costante di Avogadro, $N_A$, è il numero di particelle contenute in una mole e ha unità $\mathrm{mol^{-1}}$;
 - il numero di Avogadro è il valore numerico adimensionale della costante di Avogadro, cioè $6{,}02214076\times 10^{23}$.
 
-**Errore tipico 2.5.** Trattare la costante di Avogadro come un numero puro, senza l'unità $\mathrm{mol^{-1}}$, porta a errori di analisi dimensionale nei calcoli che la usano come fattore di conversione.
+:::mistake{id="2.5"}
+Trattare la costante di Avogadro come un numero puro, senza l'unità $\mathrm{mol^{-1}}$, porta a errori di analisi dimensionale nei calcoli che la usano come fattore di conversione.
+:::
 
 La relazione fondamentale che lega la scala atomica a quella macroscopica è che la massa atomica di un elemento, espressa in $u$ (o $\mathrm{Da}$), è numericamente uguale alla massa di una mole di atomi di quell'elemento, espressa in grammi: $32{,}07\ \mathrm{Da}$ è la massa atomica media dello zolfo naturale, mentre un singolo atomo appartiene a un isotopo particolare e ha la massa isotopica corrispondente; una mole di atomi di zolfo naturale ha massa circa $32{,}07\ \mathrm{g}$. Si definisce quindi la massa molare.
 
-**Definizione 2.5** (massa molare). La massa molare $M$ di una sostanza è la massa di una mole delle sue entità, espressa in $\mathrm{g/mol}$.
+:::definition{id="2.5" title="massa molare"}
+La massa molare $M$ di una sostanza è la massa di una mole delle sue entità, espressa in $\mathrm{g/mol}$.
+:::
 
 Il calcolo di $M$ dipende dal tipo di sostanza:
 
@@ -228,90 +259,96 @@ $$n^{\circ}_{\text{entità}} = a \cdot n \cdot N_A$$
 
 dove $n$ è la quantità di sostanza in moli e $a$ indica quante volte l'entità in esame compare nella formula della sostanza considerata (ad esempio $a=2$ per gli atomi di H in una mole di $\mathrm{H_2O}$, oppure $a=1$ se si contano direttamente le molecole o le unità formula).
 
-**Esempio svolto 2.4.** Si vuole calcolare la massa di argento contenuta in $0{,}0342\ \mathrm{mol}$ di questo elemento.
+:::example{id="2.4"}
+Si vuole calcolare la massa di argento contenuta in $0{,}0342\ \mathrm{mol}$ di questo elemento.
 
 Dati: $n_{\mathrm{Ag}} = 0{,}0342\ \mathrm{mol}$; $M_{\mathrm{Ag}} = 107{,}87\ \mathrm{g/mol}$ (valore ricavato nell'esempio precedente).
 
 Strategia: isolare $m$ dalla formula {{formula:2.4}}, ottenendo $m = n \cdot M$.
 
 Calcolo:
-$$m_{\mathrm{Ag}} = n_{\mathrm{Ag}} \cdot M_{\mathrm{Ag}} = 0{,}0342\ \mathrm{mol} \times 107{,}87\ \mathrm{g/mol} = 3{,}69\ \mathrm{g}.$$
+
+$$
+m_{\mathrm{Ag}} = n_{\mathrm{Ag}} \cdot M_{\mathrm{Ag}} = 0{,}0342\ \mathrm{mol} \times 107{,}87\ \mathrm{g/mol} = 3{,}69\ \mathrm{g}.
+$$
 
 Verifica: l'ordine di grandezza è ragionevole, perché $0{,}0342\ \mathrm{mol}$ è una piccola frazione di mole, e $3{,}69\ \mathrm{g}$ è una massa piccola ma misurabile con una bilancia da laboratorio.
+:::
 
-**Esempio svolto 2.5.** Si vuole calcolare il numero di atomi di idrogeno presenti in $2{,}33\ \mathrm{mol}$ di acqua.
+:::example{id="2.5"}
+Si vuole calcolare il numero di atomi di idrogeno presenti in $2{,}33\ \mathrm{mol}$ di acqua.
 
 Dati: $n_{\mathrm{H_2O}} = 2{,}33\ \mathrm{mol}$; in ogni molecola di $\mathrm{H_2O}$ sono presenti $a=2$ atomi di H.
 
 Strategia: applicare la formula {{formula:2.5}} con $a=2$.
 
 Calcolo:
-$$n^{\circ}_{\text{atomi di H}} = a \cdot n_{\mathrm{H_2O}} \cdot N_A = 2 \times 2{,}33 \times 6{,}022\times 10^{23} = 2{,}81 \times 10^{24}.$$
+
+$$
+n^{\circ}_{\text{atomi di H}} = a \cdot n_{\mathrm{H_2O}} \cdot N_A = 2 \times 2{,}33 \times 6{,}022\times 10^{23} = 2{,}81 \times 10^{24}.
+$$
 
 Verifica: il risultato è circa il doppio di $n_{\mathrm{H_2O}} \cdot N_A \approx 1{,}40\times10^{24}$, coerentemente con i due atomi di idrogeno per molecola.
+:::
 
 Combinando le due relazioni si può passare direttamente dalla massa di un campione al numero di particelle che contiene, e viceversa: dalla massa si ricavano le moli con {{formula:2.4}}, e dalle moli si ricava il numero di entità con {{formula:2.5}} (o il percorso inverso). Questo doppio passaggio, massa $\to$ moli $\to$ particelle, è lo schema di conversione più usato nei calcoli stechiometrici che verranno trattati in [Calcoli stechiometrici e reagente limitante](ref:chapter/4#p4).
 
-**Errore tipico 2.6.** Confondere la mole, che è una misura di numerosità di particelle, con la massa molare, che è una misura di peso: la mole indica "quante" entità sono presenti, la massa molare indica quanto pesa una mole di quella sostanza. Un errore collegato, tipico nei bilanciamenti affrontati senza passare per le moli, è pensare che le masse dei reagenti si combinino negli stessi rapporti numerici dei coefficienti stechiometrici: ad esempio $2\ \mathrm{g}$ di $\mathrm{Mg}$ più $1\ \mathrm{g}$ di $\mathrm{O_2}$ non danno $2\ \mathrm{g}$ di $\mathrm{MgO}$, perché i coefficienti di un'equazione bilanciata si riferiscono al numero di atomi o di moli che reagiscono, non direttamente alle masse in grammi; la relazione in massa si ottiene solo passando attraverso le masse molari. Questo aspetto sarà ripreso nella sezione sul [bilanciamento delle equazioni chimiche](ref:chapter/4#p3).
+:::mistake{id="2.6"}
+Confondere la mole, che è una misura di numerosità di particelle, con la massa molare, che è una misura di peso: la mole indica "quante" entità sono presenti, la massa molare indica quanto pesa una mole di quella sostanza. Un errore collegato, tipico nei bilanciamenti affrontati senza passare per le moli, è pensare che le masse dei reagenti si combinino negli stessi rapporti numerici dei coefficienti stechiometrici: ad esempio $2\ \mathrm{g}$ di $\mathrm{Mg}$ più $1\ \mathrm{g}$ di $\mathrm{O_2}$ non danno $2\ \mathrm{g}$ di $\mathrm{MgO}$, perché i coefficienti di un'equazione bilanciata si riferiscono al numero di atomi o di moli che reagiscono, non direttamente alle masse in grammi; la relazione in massa si ottiene solo passando attraverso le masse molari. Questo aspetto sarà ripreso nella sezione sul [bilanciamento delle equazioni chimiche](ref:chapter/4#p3).
+:::
 
 ## p5 | Come viene chiesto all'esame
 
-In 2 delle 4 sessioni d'esame passate compaiono domande che toccano gli argomenti di questo capitolo. Il tipo di esercizio più frequente è il calcolo stechiometrico: massa di un prodotto che si ottiene da quantità date di reagenti, in cui la conversione tra massa, moli e massa molare è un passaggio obbligato.
+Questo capitolo è chiesto spesso all'esame. Di solito non compare come esercizio a sé, ma come passaggio di un esercizio più lungo, il primo della prova scritta: dopo aver scritto e bilanciato una reazione, bisogna passare da masse e volumi a moli, e dalle moli a una massa o a una concentrazione. Le competenze del capitolo (massa molare, conversione massa-moli-particelle) servono quindi a ogni calcolo stechiometrico. Le conversioni più semplici possono comparire anche tra le domande a risposta multipla del test.
 
-Le domande a disposizione sono esercizi della prova scritta, e in entrambe le sessioni sono il primo esercizio del tema. Non sono esercizi sul capitolo "puro": la massa molare e la mole compaiono dentro problemi più ampi, che richiedono anche il bilanciamento di una reazione redox e il calcolo di una concentrazione. Le domande consultate non contengono quesiti isolati su leggi di Lavoisier, Proust e Dalton, su isotopi o sulla tavola periodica. Questi argomenti restano però la base del programma, e non si può escludere che compaiano nel test a risposta multipla o nell'eventuale orale. Qui descriviamo solo ciò che le domande mostrano.
+### Dalla massa dei reagenti alla massa di un prodotto
 
-### Dalla massa dei reagenti alla massa del prodotto
-
-**Che cosa chiede l'esame.** Viene descritta una reazione a parole (per esempio dicromato di potassio, cloruro di stagno(II) e acido cloridrico che danno cloruro di cromo(III), cloruro di stagno(IV), cloruro di potassio e acqua). Bisogna scriverla e bilanciarla, poi calcolare quanti grammi di un prodotto si ottengono da quantità note di reagenti. Se i reagenti sono due, si deve individuare il reagente limitante; nel tema d'esame 16 il dicromato di potassio è specificato in eccesso.
+**Cosa chiede l'esame.** Una reazione descritta a parole, spesso una redox con nomi di composti da tradurre in formule, e poi la massa in grammi di uno dei prodotti ottenuti da quantità date dei reagenti. I dati sono misti: una massa per un reagente, un volume e una percentuale in massa per un altro. Per ciascun dato bisogna trovare le moli, individuare il reagente limitante e solo allora calcolare la massa del prodotto.
 
 **Metodo.**
 
-1. Dai nomi ricava le formule e scrivi la reazione, poi bilanciala; se è una redox, usa le semireazioni ([Reazioni di ossidoriduzione](ref:chapter/5#p5) e [Equazioni chimiche e bilanciamento](ref:chapter/4#p3)).
-2. Calcola la massa molare $M$ di ogni specie coinvolta sommando le masse atomiche medie, tenendo conto degli indici ([Masse atomiche, mole e massa molare](ref:chapter/2#p4)).
-3. Converti ogni quantità di reagente in moli con {{formula:2.4}}. Se un reagente è dato come volume di soluzione e percentuale in massa, ricava prima la massa della soluzione dalla densità e poi la massa del soluto, secondo il metodo della sezione successiva.
-4. Dividi le moli di ciascun reagente per il suo coefficiente stechiometrico: il valore più piccolo indica il reagente limitante [(4.3)](ref:formula/4.3).
-5. Con il rapporto molare dell'equazione bilanciata [(4.2)](ref:formula/4.2) ricava le moli di prodotto a partire dal solo reagente limitante.
-6. Riconverti in grammi moltiplicando per la massa molare del prodotto e arrotonda solo alla fine, rispettando le cifre significative ([Grandezze, unità e cifre significative](ref:chapter/1#p2)).
-
-Per illustrare il passo 3: $565{,}0\ \mathrm{g}$ di $\mathrm{SnCl_2}$, con $M \approx 189{,}6\ \mathrm{g/mol}$, corrispondono a circa $2{,}98\ \mathrm{mol}$. Per il calcolo completo serve il resto dei dati del tema.
+1. Traduci i nomi in formule, controllando le cariche degli ioni e i numeri di ossidazione indicati nel testo, come «cloruro di stagno (II)»: [Simboli, formule e ioni](ref:chapter/3#p2).
+2. Scrivi la reazione e bilanciala, con il metodo ionico-elettronico se è una redox: [Reazioni di ossidoriduzione](ref:chapter/5#p5) e [Equazioni chimiche e bilanciamento](ref:chapter/4#p3).
+3. Calcola la massa molare di ogni specie coinvolta sommando le masse atomiche medie, ciascuna moltiplicata per il numero di atomi nella formula: [Masse atomiche, mole e massa molare](ref:chapter/2#p4).
+4. Converti ogni dato in moli con {{formula:2.4}}. Per una soluzione commerciale al $37{,}0\,\%$ in massa serve prima la massa di soluzione (volume per densità) e poi la massa di soluto: [Espressioni della concentrazione](ref:chapter/11#p3).
+5. Dividi le moli di ciascun reagente per il suo coefficiente stechiometrico: il rapporto minore indica il reagente limitante: [Calcoli stechiometrici e reagente limitante](ref:chapter/4#p4).
+6. Dalle moli del limitante ricava quelle del prodotto con il rapporto dei coefficienti e riconvertile in grammi. Arrotonda solo alla fine, rispettando le cifre significative dei dati: [Grandezze, unità e cifre significative](ref:chapter/1#p2).
 
 **Errori tipici.**
 
-- Usare le moli o i grammi del reagente in eccesso per calcolare il prodotto.
-- Confrontare direttamente le moli dei reagenti senza dividerle per i coefficienti.
-- Calcolare $M$ senza moltiplicare per gli indici (per esempio in $\mathrm{CrCl_3}$ il cloro conta tre volte).
-- Applicare il rapporto molare di una reazione non bilanciata: un coefficiente sbagliato falsa tutto il risultato.
-- Arrotondare le masse molari troppo presto.
+- Usare i grammi o i litri della soluzione come se fossero le moli o i grammi del soluto, dimenticando la percentuale in massa e la densità.
+- Calcolare la massa molare con formule sbagliate, per esempio $\mathrm{Cr_2O_7^{2-}}$ con un solo atomo di cromo, o dimenticando un indice.
+- Scegliere il limitante confrontando le moli senza dividerle per i coefficienti.
+- Usare i coefficienti di una reazione non bilanciata o bilanciata male.
+- Arrotondare i risultati intermedi e perdere cifre significative nel risultato finale.
 
 **Esempi.**
 
-- Tema d'esame 16 (Savorani), esercizio 1: chiede i grammi di cloruro di cromo(III) ottenuti da $565{,}0\ \mathrm{g}$ di cloruro di stagno(II) e $2{,}0\ \mathrm{L}$ di acido cloridrico al $37{,}0\,\%$; il dicromato di potassio è in eccesso. Il metodo porta le quantità di cloruro di stagno(II) e acido cloridrico in moli, individua il limitante e passa dal rapporto molare ai grammi.
-- Tema d'esame 15, esercizio 1: parte dalla reazione tra nitrato di piombo(II), rame e acido solforico, e il metodo si applica in modo analogo dopo il bilanciamento, per la parte che richiede quantità di sostanza.
+- Esame Tema d'esame 16 (Savorani), esercizio 1: dopo aver bilanciato la redox tra dicromato di potassio, cloruro di stagno (II) e acido cloridrico, si chiedono i grammi di cloruro di cromo (III) ottenuti da $565{,}0\,\mathrm{g}$ di cloruro di stagno (II) e $2{,}0\,\mathrm{L}$ di acido cloridrico al $37{,}0\,\%$, con dicromato di potassio in eccesso. Si convertono i due dati in moli (per l'acido passando dalla massa di soluzione), si individua il limitante e si converte in grammi il prodotto.
 
-### Da massa o percentuale a moli e concentrazione
+### Moli e concentrazione di un sale disciolto
 
-**Che cosa chiede l'esame.** Una sostanza è fornita come massa sciolta in un certo volume, oppure come soluzione concentrata data in percentuale. Bisogna trasformare il dato in moli o in molarità, e talvolta considerare solo una parte della soluzione.
+**Cosa chiede l'esame.** Una massa piccola, spesso in milligrammi, di un composto prodotto da una reazione viene sciolta in acqua fino a un volume dato, e si chiedono la concentrazione molare e le moli presenti in un'aliquota prelevata. Il risultato serve poi per una parte successiva dell'esercizio, per esempio una cella voltaica.
 
 **Metodo.**
 
-1. Individua se il dato è una massa di soluto (per esempio in mg), un volume di soluzione o una percentuale in massa ([Espressioni della concentrazione](ref:chapter/11#p3)).
-2. Porta tutte le unità a quelle coerenti: mg in g, cm$^3$ e mL in L (con $1\ \mathrm{cm^3} = 1\ \mathrm{mL}$).
-3. Per una massa di soluto, calcola le moli con {{formula:2.4}} e poi la molarità con [(11.3)](ref:formula/11.3).
-4. Per una percentuale in massa [(11.6)](ref:formula/11.6) la massa di soluto si ricava dalla massa della soluzione; per passare da un volume a una massa serve la densità.
-5. Se si preleva solo una parte della soluzione, la concentrazione resta uguale e cambiano le moli, che sono proporzionali al volume prelevato.
+1. Ricava la formula del sale dal testo e la sua massa molare: [Masse atomiche, mole e massa molare](ref:chapter/2#p4).
+2. Converti la massa in grammi e poi in moli con {{formula:2.4}}.
+3. Converti il volume finale in litri ($980\,\mathrm{cm^3} = 0{,}980\,\mathrm{L}$) e calcola la molarità con [(11.3)](ref:formula/11.3): [Espressioni della concentrazione](ref:chapter/11#p3).
+4. Per un'aliquota, la concentrazione resta la stessa e cambiano le moli: moltiplica la molarità per il volume prelevato in litri.
+5. Se il sale è ionico, la molarità moltiplicata per il numero di ioni per formula dà la concentrazione analitica di ciascuno ione; la concentrazione all'equilibrio può differire se lo ione reagisce ulteriormente in acqua: [Simboli, formule e ioni](ref:chapter/3#p2).
 
 **Errori tipici.**
 
-- Dimenticare di convertire mg in g o cm$^3$ in L, sbagliando di un fattore $10^3$.
-- Usare il volume di solvente al posto del volume finale della soluzione.
-- Trattare la percentuale in massa come se fosse una molarità, o moltiplicare il volume per la percentuale senza passare dalla densità.
-- Credere che la concentrazione cambi quando si preleva un'aliquota.
+- Dimenticare di convertire mg in g o $\mathrm{cm^3}$ in L, con errori di un fattore 1 000.
+- Dividere le moli per il volume dell'aliquota invece che per quello della soluzione completa.
+- Pensare che prelevando una parte della soluzione cambi la concentrazione.
+- Confondere la concentrazione del sale con quella dei suoi ioni.
 
 **Esempi.**
 
-- Tema d'esame 15, esercizio 1: $780\ \mathrm{mg}$ di solfato rameico sciolti in una soluzione di volume finale $980\ \mathrm{cm^3}$, di cui si prelevano $100\ \mathrm{mL}$; si convertono i milligrammi in moli, si ottiene la molarità e si scala all'aliquota prelevata.
-- Tema d'esame 16 (Savorani), esercizio 1: il volume di acido cloridrico al $37{,}0\,\%$ va tradotto in moli di HCl prima di confrontarlo con le moli dell'altro reagente.
+- Esame Tema d'esame 15, esercizio 1: dopo aver bilanciato la reazione tra nitrato di piombo (II), rame e acido solforico, $780\,\mathrm{mg}$ di solfato rameico prodotto sono disciolti in un volume finale di $980\,\mathrm{cm^3}$ e si prelevano $100\,\mathrm{mL}$ di soluzione. Si calcolano le moli di sale con la sua massa molare, la molarità sul volume totale e le moli contenute nell'aliquota.
 
-### Altri tipi presenti
+Quando l'esercizio chiede solo di riconoscere protoni, neutroni ed elettroni di un atomo o di uno ione, o di individuare gli isotopi, bastano le relazioni di [Struttura dell'atomo e isotopi](ref:chapter/2#p2) e la lettura della [tavola periodica](ref:chapter/2#p3). Il calcolo della massa atomica media dalle abbondanze isotopiche usa {{formula:2.3}}.
 
-Il bilanciamento di reazioni redox e il calcolo del potenziale di una cella, che compaiono negli stessi due esercizi, appartengono ad altri capitoli. Per la prova scritta il consiglio che ne deriva è questo: nei problemi di stechiometria la parte di questo capitolo (massa molare, moli, numero di particelle con {{formula:2.5}}) è il ponte tra i dati in grammi e le equazioni, quindi va svolta con precisione. Per rivedere il metodo completo sui reagenti, vedi [Calcoli stechiometrici e reagente limitante](ref:chapter/4#p4).
+Per prepararsi conviene esercitarsi sull'intera catena, dal nome del composto alle moli, ai grammi o alla concentrazione, e non sulle singole conversioni. I testi cambiano composti e numeri, ma la sequenza resta la stessa. Vale la pena scrivere sempre le unità in ogni passaggio, perché l'esame si svolge senza materiale didattico e gli errori di conversione si individuano soprattutto controllando le unità.

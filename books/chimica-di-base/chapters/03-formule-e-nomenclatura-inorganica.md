@@ -46,8 +46,7 @@ $$f = \frac{M_{\text{sperimentale}}}{M_{\text{formula minima}}}$$
 :::image{src="assets/18bdce18-perossido-idrogeno-struttura.svg" alt="Struttura di Lewis del perossido di idrogeno H2O2" caption="Fig. 3.1 — Formula di struttura del perossido di idrogeno: due atomi di ossigeno legati tra loro, ciascuno legato a un atomo di idrogeno"}
 :::
 
-**Esempio svolto 3.1** (dalla formula minima alla formula molecolare)
-
+:::example{id="3.1" title="dalla formula minima alla formula molecolare"}
 Un composto puro contiene, in massa, il 5,9 % di H e il 94,0 % di O; la sua massa molare sperimentale è $34{,}10\ \mathrm{g/mol}$. Si determini la formula molecolare.
 
 1. *Dati*: in 100 g di composto ci sono 5,9 g di H e 94,0 g di O; $M_{\text{sperimentale}} = 34{,}10\ \mathrm{g/mol}$.
@@ -59,10 +58,11 @@ f = \frac{34{,}10}{17{,}01} \approx 2
 $$
 
 4. *Verifica*: moltiplicando per 2 gli indici della formula minima si ottiene la formula molecolare $\mathrm{H_2O_2}$, coerente con la massa molare data.
+:::
 
-**Errore tipico 3.1**
-
+:::mistake{id="3.1"}
 Uno sbaglio frequente è confondere formula minima e formula molecolare, trattandole come sinonimi o scrivendo la formula minima quando l'esercizio chiede la composizione reale della molecola. È bene ricordare che la formula minima è sempre un sottomultiplo (o uguale) della formula molecolare, mai il contrario, e che senza il dato della massa molare sperimentale non è possibile risalire dalla formula minima a quella molecolare.
+:::
 
 ### La formula dei composti ionici
 
@@ -72,9 +72,9 @@ Un **composto ionico** si forma generalmente quando un metallo reagisce con un n
 
 Diversamente dai composti covalenti molecolari, nei composti ionici non esistono molecole discrete: gli ioni si dispongono in un reticolo cristallino tridimensionale in cui ogni ione è circondato da più ioni di carica opposta. Per questo motivo la formula di un composto ionico, come $\mathrm{NaCl}$, non è una formula molecolare ma un'**unità formula**, che di solito coincide con la **formula minima**: essa indica semplicemente il rapporto minimo tra cationi e anioni nel reticolo, e non corrisponde a nessuna molecola $\mathrm{NaCl}$ realmente esistente.
 
-**Teorema 3.1** (elettroneutralità dei composti ionici)
-
+:::theorem{id="3.1" title="elettroneutralità dei composti ionici"}
 Un composto ionico è sempre elettricamente neutro: la somma delle cariche positive dei cationi è uguale, in valore assoluto, alla somma delle cariche negative degli anioni presenti nell'unità formula.
+:::
 
 Questo principio fornisce la regola operativa per scrivere la formula di un composto ionico a partire dai suoi ioni:
 
@@ -89,18 +89,18 @@ Molti composti ionici contengono anche ioni poliatomici, cioè gruppi di atomi l
 :::image{src="assets/18bdce18-ione-solfato-lewis.svg" alt="Struttura di Lewis dello ione solfato SO4 2- (SO4^2-)" caption="Fig. 3.2 — Lo ione poliatomico solfato: un atomo di zolfo centrale legato a quattro atomi di ossigeno, con carica complessiva -2"}
 :::
 
-**Esempio svolto 3.2** (formula di un composto ionico)
-
+:::example{id="3.2" title="formula di un composto ionico"}
 Si scriva la formula del composto ionico formato da ioni alluminio e ioni solfato.
 
 1. *Dati*: il catione è $\mathrm{Al^{3+}}$ (carica $+3$, prevista dal gruppo 13); l'anione è $\mathrm{SO_4^{2-}}$ (carica $-2$).
 2. *Strategia*: si applica la regola dell'elettroneutralità scambiando le cariche come indici.
 3. *Calcolo*: il numero di cationi $\mathrm{Al^{3+}}$ ($3+$ ciascuno) e di anioni $\mathrm{SO_4^{2-}}$ ($2-$ ciascuno) che si bilanciano si trova cercando il minimo comune multiplo tra 3 e 2, che è 6: servono 2 ioni $\mathrm{Al^{3+}}$ (carica totale $+6$) e 3 ioni $\mathrm{SO_4^{2-}}$ (carica totale $-6$). Poiché l'indice dello ione poliatomico è maggiore di 1, lo si racchiude tra parentesi: $\mathrm{Al_2(SO_4)_3}$.
 4. *Verifica*: la carica totale è $2(+3) + 3(-2) = 0$, come richiesto dall'elettroneutralità.
+:::
 
-**Errore tipico 3.2**
-
+:::mistake{id="3.2"}
 Uno sbaglio comune è chiamare "molecola" un composto ionico, per esempio parlando della "molecola di cloruro di sodio": $\mathrm{NaCl}$ è un composto, ma non è una molecola, perché nel reticolo cristallino non esiste alcuna unità isolata $\mathrm{NaCl}$, soltanto ioni $\mathrm{Na^+}$ e $\mathrm{Cl^-}$ disposti in un reticolo ordinato.
+:::
 
 ## p3 | Numero di ossidazione
 
@@ -108,13 +108,17 @@ Uno sbaglio comune è chiamare "molecola" un composto ionico, per esempio parlan
 
 In un composto gli atomi non mantengono lo stesso intorno elettronico che avrebbero come atomi isolati: condividendo o trasferendo elettroni, ciascuno acquista una carica convenzionale che è utile conoscere per descrivere e bilanciare le reazioni chimiche, in particolare quelle di ossidoriduzione (trattate in [Reazioni di ossidoriduzione](ref:chapter/5#p5)).
 
-**Definizione 3.1** (numero di ossidazione). Il numero di ossidazione (N.O.) di un atomo in un composto è la carica elettrica che l'atomo assumerebbe se tutti gli elettroni di ciascun legame fossero assegnati per intero all'atomo più elettronegativo dei due. Non è una carica reale, ma una carica convenzionale: in molti casi non coincide con la carica effettiva che l'atomo porta davvero, ma permette comunque di seguire in modo sistematico il trasferimento (parziale o totale) di elettroni tra atomi diversi.
+:::definition{id="3.1" title="numero di ossidazione"}
+Il numero di ossidazione (N.O.) di un atomo in un composto è la carica elettrica che l'atomo assumerebbe se tutti gli elettroni di ciascun legame fossero assegnati per intero all'atomo più elettronegativo dei due. Non è una carica reale, ma una carica convenzionale: in molti casi non coincide con la carica effettiva che l'atomo porta davvero, ma permette comunque di seguire in modo sistematico il trasferimento (parziale o totale) di elettroni tra atomi diversi.
+:::
 
 Il numero di ossidazione può essere positivo, se nell'attribuzione convenzionale all'atomo sono assegnati meno elettroni di valenza rispetto all'atomo isolato, oppure negativo, se gliene sono assegnati di più. Di solito è un numero intero. In Fe₃O₄ il valore medio del ferro ricavato dalla formula è frazionario, $+\frac{8}{3}$, ma i singoli atomi di ferro hanno N.O. $+2$ o $+3$.
 
 Il segno dipende dall'assegnazione degli elettroni nei legami della specie: gli elettroni condivisi sono attribuiti per intero all'atomo più elettronegativo. Un atomo può quindi avere N.O. positivo quando è legato a un atomo più elettronegativo, come l'ossigeno in $\text{OF}_2$, oppure negativo quando gli sono assegnati più elettroni di valenza rispetto all'atomo isolato.
 
-**Errore tipico 3.3.** Il numero di ossidazione va sempre scritto con il segno esplicito, tranne quando è uguale a zero: scrivere "2" al posto di "+2" per un atomo che cede elettroni è un errore, perché il segno è parte integrante dell'informazione (un N.O. di $-2$ e uno di $+2$ descrivono comportamenti chimici opposti).
+:::mistake{id="3.3"}
+Il numero di ossidazione va sempre scritto con il segno esplicito, tranne quando è uguale a zero: scrivere "2" al posto di "+2" per un atomo che cede elettroni è un errore, perché il segno è parte integrante dell'informazione (un N.O. di $-2$ e uno di $+2$ descrivono comportamenti chimici opposti).
+:::
 
 ### Calcolo del numero di ossidazione dagli elettroni di valenza
 
@@ -128,13 +132,15 @@ $$
 
 È importante non confondere questo calcolo con quello della carica formale, usata per scegliere tra più formule di struttura equivalenti: la carica formale divide gli elettroni di legame a metà tra i due atomi ($\frac{1}{2}e^-_{\text{legame}}$), mentre il numero di ossidazione li assegna per intero all'atomo più elettronegativo. Di conseguenza, a differenza della carica formale, il numero di ossidazione di un atomo non cambia passando da una formula di risonanza a un'altra della stessa specie, perché l'assegnazione totale degli elettroni di legame all'atomo più elettronegativo resta sempre la stessa.
 
-**Esempio svolto 3.3.** Si determini il numero di ossidazione di H e Cl nella molecola di acido cloridrico, $\text{HCl}$.
+:::example{id="3.3"}
+Si determini il numero di ossidazione di H e Cl nella molecola di acido cloridrico, $\text{HCl}$.
 
 1. Dati: l'elettronegatività del cloro è maggiore di quella dell'idrogeno; il legame H–Cl è covalente singolo, con una coppia di legame e tre coppie solitarie sul cloro.
 2. Strategia: si assegnano al cloro, atomo più elettronegativo, tutti i suoi elettroni di non legame più gli elettroni della coppia di legame; all'idrogeno non si assegna alcun elettrone condiviso.
 3. Calcolo per il cloro: il cloro ha 7 elettroni di valenza; gli vengono assegnati gli 8 elettroni che lo circondano nella struttura di Lewis (2 di legame con H più 6 di non legame), per cui $\text{N.O.(Cl)} = 7 - 8 = -1$.
 4. Calcolo per l'idrogeno: l'idrogeno ha 1 elettrone di valenza e non riceve alcun elettrone condiviso, per cui $\text{N.O.(H)} = 1 - 0 = +1$.
 5. Verifica: la somma dei numeri di ossidazione in una molecola neutra deve essere zero, e infatti $(+1) + (-1) = 0$.
+:::
 
 :::image{src="assets/bd4b2b3c-hcl-lewis.svg" alt="Struttura di Lewis dell'acido cloridrico HCl" caption="Fig. 3.3 — Struttura di Lewis di HCl: le coppie solitarie sul cloro e la coppia di legame, assegnata per intero al cloro nel calcolo del numero di ossidazione."}
 :::
@@ -163,7 +169,8 @@ dove $q = 0$ per una molecola neutra e $q$ è la carica dello ione per uno ione 
 
 Questa regola si usa in pratica applicando prima i valori fissi delle regole precedenti (idrogeno, ossigeno, alogeni, metalli dei gruppi principali) e poi ricavando per differenza il numero di ossidazione dell'atomo rimanente, di solito quello centrale o meno comune.
 
-**Esempio svolto 3.4.** Si assegnino i numeri di ossidazione in $\text{CsNO}_2$ e in $\text{HPO}_4^{2-}$.
+:::example{id="3.4"}
+Si assegnino i numeri di ossidazione in $\text{CsNO}_2$ e in $\text{HPO}_4^{2-}$.
 
 Per $\text{CsNO}_2$ (nitrito di cesio): il cesio è un metallo alcalino, quindi $\text{N.O.(Cs)} = +1$; l'ossigeno ha il suo valore tipico $\text{N.O.(O)} = -2$ per ciascuno dei due atomi. Il composto è elettricamente neutro, quindi la somma deve essere zero.
 
@@ -178,6 +185,7 @@ $$
 $$
 
 I risultati, $+1/+3/-2$ per $\text{CsNO}_2$ e $+1/+5/-2$ per $\text{HPO}_4^{2-}$, coincidono con i valori riportati nelle soluzioni del corso.
+:::
 
 ### Numeri di ossidazione comuni secondo la posizione nella tavola periodica
 
@@ -253,7 +261,8 @@ Il punto delicato di ogni sistema di nomenclatura è il trattamento degli elemen
 
 Nella nomenclatura IUPAC l'ambiguità si risolve con i prefissi numerici, che contano direttamente gli atomi nella formula: il prefisso mono- si usa solo davanti al termine caratteristico della classe (per esempio "ossido", "idruro") quando l'elemento metallico ha più di un numero di ossidazione possibile, altrimenti si omette. Nella nomenclatura di Stock l'ambiguità si risolve indicando esplicitamente il numero di ossidazione in numeri romani tra parentesi dopo il nome dell'elemento. Nella nomenclatura tradizionale si usano i suffissi -oso (numero di ossidazione più basso) e -ico (numero di ossidazione più alto); se l'elemento ha un solo numero di ossidazione possibile, non si usa alcun suffisso, ma si antepone "di" al nome dell'elemento.
 
-**Esempio svolto 3.5.** Assegnare i tre nomi (IUPAC, Stock, tradizionale) al composto $\text{Fe}_2\text{O}_3$.
+:::example{id="3.5"}
+Assegnare i tre nomi (IUPAC, Stock, tradizionale) al composto $\text{Fe}_2\text{O}_3$.
 
 1. *Dati.* Formula $\text{Fe}_2\text{O}_3$; il ferro ha due numeri di ossidazione comuni, $+2$ e $+3$.
 2. *Strategia.* Si determina il numero di ossidazione del ferro in questo composto imponendo l'elettroneutralità, poi si applicano le regole della classe "ossidi basici".
@@ -262,10 +271,13 @@ Nella nomenclatura IUPAC l'ambiguità si risolve con i prefissi numerici, che co
    - Nome di Stock: poiché il ferro ha più numeri di ossidazione possibili, si specifica: ossido di ferro(III).
    - Nome tradizionale: poiché il ferro ha due numeri di ossidazione, si usa il suffisso -ico per il valore più alto ($+3$): ossido ferrico.
 4. *Verifica.* La somma dei numeri di ossidazione, $2 \times (+3) + 3 \times (-2) = 6 - 6 = 0$, è nulla come richiesto per un composto neutro, in accordo con la regola della somma algebrica dei numeri di ossidazione discussa in [Numero di ossidazione](ref:chapter/3#p3).
+:::
 
 Lo stesso schema, applicato al cloruro di ferro, dà $\text{FeCl}_2$ = dicloruro di ferro (IUPAC) oppure cloruro di ferro(II) (Stock), cloruro ferroso (tradizionale), e $\text{FeCl}_3$ = tricloruro di ferro (IUPAC) oppure cloruro di ferro(III) (Stock), cloruro ferrico (tradizionale).
 
-**Errore tipico 3.4.** Confondere il ruolo dei due numeri romani che possono apparire in un nome: nella nomenclatura di Stock il numero romano indica sempre il numero di ossidazione di un atomo (del metallo o, negli ossiacidi e nei sali ternari, del non metallo), mentre i prefissi IUPAC (di-, tri-, tetra-, ...) contano il numero di atomi nella formula. Scrivere "triossido di diferro(III)" sommando le due convenzioni nello stesso nome è un errore: nel nome IUPAC puro non si indica il numero di ossidazione tra parentesi, e nel nome di Stock non si usano i prefissi moltiplicativi davanti al nome dell'elemento caratteristico.
+:::mistake{id="3.4"}
+Confondere il ruolo dei due numeri romani che possono apparire in un nome: nella nomenclatura di Stock il numero romano indica sempre il numero di ossidazione di un atomo (del metallo o, negli ossiacidi e nei sali ternari, del non metallo), mentre i prefissi IUPAC (di-, tri-, tetra-, ...) contano il numero di atomi nella formula. Scrivere "triossido di diferro(III)" sommando le due convenzioni nello stesso nome è un errore: nel nome IUPAC puro non si indica il numero di ossidazione tra parentesi, e nel nome di Stock non si usano i prefissi moltiplicativi davanti al nome dell'elemento caratteristico.
+:::
 
 ### Composti con più di un elemento variabile
 
@@ -277,7 +289,9 @@ Gli ossidi, insieme a idrossidi, perossidi e idruri, sono composti binari o tern
 
 ### Ossidi basici
 
-**Definizione 3.2** (ossido basico). Un ossido basico è un composto binario di un metallo e ossigeno (N.O.(O) $= -2$, formula generale $M_xO_y$) che reagisce con gli acidi formando un sale e acqua. Questo comportamento è tipico dei metalli dei gruppi 1 e 2, in qualsiasi N.O., e dei metalli di transizione nei loro stati di ossidazione più bassi; gruppo e N.O. indicano però solo una tendenza, non una condizione necessaria, come mostra $Fe_2O_3$ (Fe, N.O. $+3$), che è comunque un ossido basico.
+:::definition{id="3.2" title="ossido basico"}
+Un ossido basico è un composto binario di un metallo e ossigeno (N.O.(O) $= -2$, formula generale $M_xO_y$) che reagisce con gli acidi formando un sale e acqua. Questo comportamento è tipico dei metalli dei gruppi 1 e 2, in qualsiasi N.O., e dei metalli di transizione nei loro stati di ossidazione più bassi; gruppo e N.O. indicano però solo una tendenza, non una condizione necessaria, come mostra $Fe_2O_3$ (Fe, N.O. $+3$), che è comunque un ossido basico.
+:::
 
 I metalli cedono elettroni all'ossigeno formando legami prevalentemente ionici. Alcuni ossidi basici, come $CaO$, reagiscono con l'acqua formando idrossidi; il carattere basico si riconosce invece dalla reazione con gli acidi. La reazione generale per gli ossidi che reagiscono con l'acqua è
 
@@ -289,16 +303,20 @@ Molti ossidi di metalli di transizione, come $Fe_2O_3$, sono invece poco solubil
 
 La nomenclatura IUPAC degli ossidi basici è «prefisso–ossido di prefisso–metallo», con i prefissi mono–, di–, tri–, tetra–, penta–, esa–, epta– (mono– si usa solo davanti a «ossido», e solo se il metallo ha più numeri di ossidazione). La nomenclatura tradizionale è «ossido + nome del metallo-suffisso», con i suffissi –oso per il N.O. più basso e –ico per quello più alto; se il metallo ha un solo N.O. non si usa alcun suffisso, ma si premette «di» al nome del metallo.
 
-**Esempio svolto 3.6.** Assegnare i nomi IUPAC e tradizionale a $Cu_2O$, $CaO$ e $Fe_2O_3$.
+:::example{id="3.6"}
+Assegnare i nomi IUPAC e tradizionale a $Cu_2O$, $CaO$ e $Fe_2O_3$.
 
 1. Dati: $Cu_2O$ (Cu ha N.O. $+1$ e $+2$); $CaO$ (Ca ha solo N.O. $+2$); $Fe_2O_3$ (Fe ha N.O. $+2$ e $+3$).
 2. Strategia: si assegna il N.O. del metallo imponendo la somma algebrica nulla con N.O.(O)$=-2$, poi si applicano le due nomenclature.
 3. Calcolo: in $Cu_2O$, $2x + 1\cdot(-2) = 0 \Rightarrow x = +1$, il N.O. più basso del rame, quindi «monossido di dirame» (IUPAC) e «ossido rameoso» (tradizionale). In $CaO$, Ca ha un solo N.O. possibile ($+2$), quindi «ossido di calcio» in entrambi i sistemi. In $Fe_2O_3$, $2x - 6 = 0 \Rightarrow x = +3$, il N.O. più alto del ferro, quindi «triossido di diferro» (IUPAC) e «ossido ferrico» (tradizionale).
 4. Verifica: la somma dei N.O. pesati per gli indici è nulla in ciascun composto, coerentemente con {{formula:3.3}}.
+:::
 
 ### Ossidi acidi (anidridi)
 
-**Definizione 3.3** (ossido acido o anidride). Un ossido acido è un composto binario formato da un non metallo, o da un metallo di transizione nei suoi stati di ossidazione più alti (5, 6, 7), e ossigeno, con N.O.(O) $=-2$; la formula generale è $X_xO_y$.
+:::definition{id="3.3" title="ossido acido o anidride"}
+Un ossido acido è un composto binario formato da un non metallo, o da un metallo di transizione nei suoi stati di ossidazione più alti (5, 6, 7), e ossigeno, con N.O.(O) $=-2$; la formula generale è $X_xO_y$.
+:::
 
 I non metalli condividono gli elettroni con l'ossigeno formando legami covalenti; in acqua gli ossidi acidi si comportano da acidi, liberando ioni $H^+$ e reagendo con le basi:
 
@@ -312,11 +330,15 @@ La nomenclatura IUPAC è «prefisso–ossido di prefisso–non metallo», con gl
 
 Gli ossidi comuni dell'azoto comprendono specie neutre e acide, non una serie di ossidi basici e acidi analoga a quella del cromo e del manganese. Per cromo e manganese il carattere degli ossidi varia con il N.O.: ai N.O. più bassi gli ossidi sono basici, mentre a quelli più alti sono acidi. Il manganese forma $MnO$ (ossido manganoso, N.O. $+2$, basico) e $Mn_2O_7$ (anidride permanganica, N.O. $+7$, acida), passando per $MnO_2$ (diossido di manganese, N.O. $+4$); il cromo segue uno schema analogo, da $CrO$ (ossido cromoso) a $CrO_3$ (anidride cromica). «Anfoteri» si definiscono i singoli ossidi che reagiscono sia da acidi sia da basi.
 
-**Errore tipico 3.5.** Confondere il N.O. dell'ossigeno nei perossidi (trattati più avanti) con quello ordinario $-2$ usato per calcolare il N.O. del metallo o del non metallo in un ossido: la relazione $2x + y\cdot(-2) = 0$ vale solo per gli ossidi «normali», non per i perossidi.
+:::mistake{id="3.5"}
+Confondere il N.O. dell'ossigeno nei perossidi (trattati più avanti) con quello ordinario $-2$ usato per calcolare il N.O. del metallo o del non metallo in un ossido: la relazione $2x + y\cdot(-2) = 0$ vale solo per gli ossidi «normali», non per i perossidi.
+:::
 
 ### Idrossidi
 
-**Definizione 3.4** (idrossido). Un idrossido è un composto ternario ionico formato dal catione di un metallo (gruppi 1, 2, o un metallo di transizione a basso N.O.) e dallo ione poliatomico idrossido $OH^-$, in cui l'ossigeno ha N.O. $-2$ e l'idrogeno $+1$, per una carica complessiva del gruppo di $-1$. La formula generale è $M_x(OH)_y$.
+:::definition{id="3.4" title="idrossido"}
+Un idrossido è un composto ternario ionico formato dal catione di un metallo (gruppi 1, 2, o un metallo di transizione a basso N.O.) e dallo ione poliatomico idrossido $OH^-$, in cui l'ossigeno ha N.O. $-2$ e l'idrogeno $+1$, per una carica complessiva del gruppo di $-1$. La formula generale è $M_x(OH)_y$.
+:::
 
 :::image{src="assets/99cc2fbc-struttura-ione-idrossido.svg" alt="Struttura di Lewis dello ione idrossido con ossigeno legato a idrogeno, due coppie solitarie sull'ossigeno e carica negativa (OH^-)" caption="Fig. 3.4 — Struttura di Lewis dello ione idrossido OH⁻: l'ossigeno porta due coppie solitarie, un legame covalente con l'idrogeno e la carica negativa"}
 :::
@@ -325,34 +347,44 @@ Gli idrossidi si formano dalla reazione di un ossido basico con l'acqua, secondo
 
 La nomenclatura IUPAC è «prefisso–idrossido di metallo»; quella tradizionale è «idrossido + nome del metallo-suffisso», con le stesse regole di suffisso già viste per gli ossidi basici (–oso/–ico, oppure nessun suffisso con «di» anteposto se il metallo ha un solo N.O.).
 
-**Esempio svolto 3.7.** Assegnare i nomi a $Fe(OH)_2$ e a $RbOH$.
+:::example{id="3.7"}
+Assegnare i nomi a $Fe(OH)_2$ e a $RbOH$.
 
 1. Dati: il ferro ha N.O. $+2$ e $+3$; il rubidio, metallo del gruppo 1, ha solo N.O. $+1$.
 2. Strategia: si identifica il N.O. del metallo dagli indici dello ione $OH^-$ (carica $-1$) e si applicano le due nomenclature.
 3. Calcolo: in $Fe(OH)_2$ il ferro ha N.O. $+2$ (il più basso), quindi «diidrossido di ferro» (IUPAC) e «idrossido ferroso» (tradizionale); in $RbOH$ il rubidio ha un solo N.O., quindi «idrossido di rubidio» in entrambi i sistemi.
+:::
 
 ### Perossidi
 
-**Definizione 3.5** (perossido). Un perossido è un composto binario in cui l'ossigeno ha N.O. $-1$ perché è legato a un altro atomo di ossigeno, formando il gruppo perossidico $-O-O-$. Nel perossido di idrogeno $H_2O_2$ la formula minima è $HO$, la formula molecolare è $H_2O_2$ e la formula di struttura è $H-O-O-H$, un esempio già incontrato in [Simboli, formule e ioni](ref:chapter/3#p2) per distinguere i tre tipi di formula.
+:::definition{id="3.5" title="perossido"}
+Un perossido è un composto binario in cui l'ossigeno ha N.O. $-1$ perché è legato a un altro atomo di ossigeno, formando il gruppo perossidico $-O-O-$. Nel perossido di idrogeno $H_2O_2$ la formula minima è $HO$, la formula molecolare è $H_2O_2$ e la formula di struttura è $H-O-O-H$, un esempio già incontrato in [Simboli, formule e ioni](ref:chapter/3#p2) per distinguere i tre tipi di formula.
+:::
 
 La nomenclatura IUPAC usa «prefisso–ossido di prefisso–elemento» (equivalentemente «biossido di» quando l'elemento compare una sola volta nella formula a fronte di due atomi di ossigeno), mentre la nomenclatura tradizionale usa «perossido di + nome dell'elemento». Ad esempio $H_2O_2$ è «perossido di idrogeno» (acqua ossigenata), $CaO_2$ è «perossido di calcio», $BaO_2$ è «perossido di bario» (o «biossido di bario» in IUPAC) e $K_2O_2$ è «diossido di dipotassio» (IUPAC) o «perossido di potassio» (tradizionale).
 
-**Errore tipico 3.6.** Applicare a un perossido la regola generale N.O.(O) $=-2$ per calcolare il N.O. del metallo: in $K_2O_2$, se si impone erroneamente $-2$ per l'ossigeno si ottiene un N.O. assurdo per il potassio; usando correttamente $-1$ per l'ossigeno del gruppo perossidico si ritrova K con N.O. $+1$, come richiesto dal gruppo 1.
+:::mistake{id="3.6"}
+Applicare a un perossido la regola generale N.O.(O) $=-2$ per calcolare il N.O. del metallo: in $K_2O_2$, se si impone erroneamente $-2$ per l'ossigeno si ottiene un N.O. assurdo per il potassio; usando correttamente $-1$ per l'ossigeno del gruppo perossidico si ritrova K con N.O. $+1$, come richiesto dal gruppo 1.
+:::
 
 ### Idruri
 
-**Definizione 3.6** (idruro). Un idruro è un composto binario in cui l'idrogeno è legato a un altro elemento $E$; si distingue tra idruri metallici (o salini), formati da un metallo e idrogeno, e idruri covalenti, formati da un non metallo o semimetallo e idrogeno. Il N.O.(H) si assegna confrontando l'elettronegatività con $E$: è $-1$ quando $E$ è meno elettronegativo dell'idrogeno, come nei metalli, ed è $+1$ quando $E$ è più elettronegativo, come in $NH_3$.
+:::definition{id="3.6" title="idruro"}
+Un idruro è un composto binario in cui l'idrogeno è legato a un altro elemento $E$; si distingue tra idruri metallici (o salini), formati da un metallo e idrogeno, e idruri covalenti, formati da un non metallo o semimetallo e idrogeno. Il N.O.(H) si assegna confrontando l'elettronegatività con $E$: è $-1$ quando $E$ è meno elettronegativo dell'idrogeno, come nei metalli, ed è $+1$ quando $E$ è più elettronegativo, come in $NH_3$.
+:::
 
 Negli idruri salini l'idrogeno, più elettronegativo del metallo, acquista l'elettrone di legame e assume N.O. $-1$: la formula generale è $M_xH_y$. La nomenclatura IUPAC è «prefisso–idruro di prefisso–elemento» (il prefisso mono– si usa solo davanti a «idruro», quando il metallo ha più N.O.); quella tradizionale è «idruro + nome del metallo-suffisso», con le stesse regole di suffisso già viste (se E non è un metallo si preferiscono i nomi comuni). Ad esempio $BaH_2$ è «diidruro di bario» (IUPAC) e «idruro di bario» (tradizionale), mentre $AlH_3$ è «triidruro di alluminio».
 
 Negli idruri covalenti l'idrogeno è legato a un non metallo o semimetallo più elettronegativo, e assume il consueto N.O. $+1$. Molti di questi composti sono indicati con nomi comuni anziché con le regole sistematiche: $CH_4$ metano, $SiH_4$ silano, $NH_3$ ammoniaca, $PH_3$ fosfina, $AsH_3$ arsina.
 
-**Esempio svolto 3.8.** Assegnare i nomi a $SrH_2$ e $CuH_2$.
+:::example{id="3.8"}
+Assegnare i nomi a $SrH_2$ e $CuH_2$.
 
 1. Dati: lo stronzio (gruppo 2) ha un solo N.O. possibile, $+2$; il rame ha N.O. $+1$ e $+2$.
 2. Strategia: si usa N.O.(H) $=-1$ (idruro salino) e la regola della somma nulla per trovare il N.O. del metallo.
 3. Calcolo: in $SrH_2$, $x - 2 = 0 \Rightarrow x = +2$, l'unico N.O. dello stronzio, quindi «diidruro di stronzio» (IUPAC) e «idruro di stronzio» (tradizionale, senza suffisso). In $CuH_2$, $x - 2 = 0 \Rightarrow x = +2$, il N.O. più alto del rame, quindi «diidruro di rame» (IUPAC) e «idruro rameico» (tradizionale).
 4. Verifica: in entrambi i casi la somma algebrica dei N.O. pesati sugli indici è zero, in accordo con {{formula:3.3}}.
+:::
 
 Il criterio per distinguere rapidamente un idruro da un idracido è la natura dell'altro elemento: con un metallo si ha un idruro salino basico (H a $-1$); con un non metallo tipicamente alogeno, zolfo, selenio o il gruppo ciano si ha invece un idracido acido (H a $+1$), trattato nella sezione successiva insieme agli ossiacidi.
 
@@ -362,27 +394,35 @@ Gli idracidi e gli ossiacidi sono le due famiglie di acidi binari e ternari prev
 
 ### Idracidi
 
-**Definizione 3.7** (idracido). Un idracido binario è un composto in cui l'idrogeno, con numero di ossidazione $+1$, è legato a un non metallo $E$ scelto fra gli alogeni, lo zolfo o il selenio; la formula generale è $HE$ oppure, se $E$ ha carica $-2$, $H_2E$. Il cianuro di idrogeno $HCN$ è trattato per analogia come un idracido, pur essendo ternario per composizione (contiene H, C e N): il gruppo pseudo-alogeno cianuro $CN^-$ si comporta come un non metallo univalente e non ha un ossiacido corrispondente nella nomenclatura.
+:::definition{id="3.7" title="idracido"}
+Un idracido binario è un composto in cui l'idrogeno, con numero di ossidazione $+1$, è legato a un non metallo $E$ scelto fra gli alogeni, lo zolfo o il selenio; la formula generale è $HE$ oppure, se $E$ ha carica $-2$, $H_2E$. Il cianuro di idrogeno $HCN$ è trattato per analogia come un idracido, pur essendo ternario per composizione (contiene H, C e N): il gruppo pseudo-alogeno cianuro $CN^-$ si comporta come un non metallo univalente e non ha un ossiacido corrispondente nella nomenclatura.
+:::
 
 La nomenclatura degli idracidi segue due regole alternative, legate anche allo stato fisico della sostanza.
 
 - Nomenclatura IUPAC: $E$-uro di (prefisso) idrogeno. Si usa correntemente per la sostanza allo stato gassoso; se la molecola contiene più di un atomo di H si antepongono i prefissi di-, tri-, ... davanti a «idrogeno».
 - Nomenclatura tradizionale: acido $E$-idrico. Si usa per la sostanza in soluzione acquosa, cioè allo stato liquido.
 
-**Esempio svolto 3.9.** Assegnare le nomenclature IUPAC e tradizionale a $H_2Se$ e a $HCN$.
+:::example{id="3.9"}
+Assegnare le nomenclature IUPAC e tradizionale a $H_2Se$ e a $HCN$.
 
 1. Dati: in $H_2Se$ l'idrogeno (N.O. $+1$) è legato al selenio (N.O. $-2$); in $HCN$ l'idrogeno è legato al gruppo ciano $(CN)^-$.
 2. Strategia: si applica lo schema $E$-uro di (prefisso) idrogeno per l'IUPAC e acido $E$-idrico per la nomenclatura tradizionale, usando il prefisso di- quando ci sono due atomi di H.
 3. Calcolo: $H_2Se$ diventa seleniuro di diidrogeno (IUPAC) e acido selenidrico (tradizionale); $HCN$ diventa cianuro di idrogeno (IUPAC) e acido cianidrico (tradizionale).
 4. Verifica: in entrambi i casi la somma dei numeri di ossidazione è nulla, come richiesto per una molecola neutra {{formula:3.3}}.
+:::
 
 Gli stessi passaggi, applicati agli alogenuri di idrogeno più comuni, danno: $HF$ = fluoruro di idrogeno / acido fluoridrico; $HCl$ = cloruro di idrogeno / acido cloridrico; $HBr$ = bromuro di idrogeno / acido bromidrico; $HI$ = ioduro di idrogeno / acido iodidrico; $H_2S$ = solfuro di idrogeno / acido solfidrico.
 
-**Errore tipico 3.7.** Scrivere «acido cloruro» o «cloruro acido» mescolando le due nomenclature: il suffisso -idrico appartiene solo alla nomenclatura tradizionale e va sempre preceduto dalla parola «acido», mentre il suffisso -uro appartiene solo alla nomenclatura IUPAC e non si accompagna mai alla parola «acido».
+:::mistake{id="3.7"}
+Scrivere «acido cloruro» o «cloruro acido» mescolando le due nomenclature: il suffisso -idrico appartiene solo alla nomenclatura tradizionale e va sempre preceduto dalla parola «acido», mentre il suffisso -uro appartiene solo alla nomenclatura IUPAC e non si accompagna mai alla parola «acido».
+:::
 
 ### Ossiacidi e la loro formazione dall'anidride
 
-**Definizione 3.8** (ossiacido). Un ossiacido è un composto ternario formato da idrogeno, un non metallo (o un metallo di transizione ad alto numero di ossidazione) e ossigeno, con formula generale $H_hNM_nO_o$.
+:::definition{id="3.8" title="ossiacido"}
+Un ossiacido è un composto ternario formato da idrogeno, un non metallo (o un metallo di transizione ad alto numero di ossidazione) e ossigeno, con formula generale $H_hNM_nO_o$.
+:::
 
 Gli ossiacidi si ottengono formalmente facendo reagire l'ossido acido (l'anidride) corrispondente con l'acqua.
 
@@ -397,12 +437,14 @@ La nomenclatura degli ossiacidi usa prefissi numerali e, nella forma IUPAC, anch
 - Nomenclatura IUPAC: acido (prefisso)-osso-(prefisso)-$NM$-ico (N.O. in numeri romani). I prefissi sono mon-, di-, tri-, tetra-, ...; il prefisso mon- si usa solo davanti al termine «osso», mai davanti al nome del non metallo.
 - Nomenclatura tradizionale: acido + (prefisso)-$NM$-suffisso, con i suffissi ipo-...-oso per il N.O. più basso, -oso per un N.O. basso, -ico per un N.O. alto, per-...-ico per il N.O. più alto; se il non metallo ha solo due N.O. possibili, si usano le opzioni centrali della scala (-oso e -ico).
 
-**Esempio svolto 3.10.** Assegnare le nomenclature a $HClO_4$ e a $HNO_3$.
+:::example{id="3.10"}
+Assegnare le nomenclature a $HClO_4$ e a $HNO_3$.
 
 1. Dati: il cloro in $HClO_4$ ha N.O. $+7$, il più alto della sua scala; l'azoto in $HNO_3$ ha N.O. $+5$.
 2. Strategia: si contano gli atomi di ossigeno per il prefisso IUPAC e si identifica la posizione del N.O. nella scala per il suffisso tradizionale.
 3. Calcolo: $HClO_4$ ha quattro atomi di O, quindi acido tetraossoclorico (VII) in IUPAC; poiché $+7$ è il N.O. più alto del cloro, il nome tradizionale è acido perclorico. Per $HNO_3$, tre atomi di O danno acido triossonitrico (V); poiché l'azoto ha N.O. $+3$ e $+5$ che danno ossiacidi, $+5$ essendo il più alto porta al nome tradizionale acido nitrico.
 4. Verifica: con la stessa logica $H_2SO_4$ risulta acido tetraossosolforico (VI) / acido solforico.
+:::
 
 Due restrizioni vanno ricordate: l'azoto forma ossiacidi solo nei numeri di ossidazione $+3$ e $+5$ (acido nitroso $HNO_2$ e acido nitrico $HNO_3$), mentre il carbonio forma ossiacidi solo con N.O. $+4$.
 
@@ -417,11 +459,15 @@ Analogamente $H_4As_2O_5$, che contiene due molecole di acqua in più rispetto a
 :::image{src="assets/68a6a30b-struttura-acido-solforico.svg" alt="Struttura di Lewis dell'acido solforico (H2SO4)" caption="Fig. 3.5 — Struttura di Lewis di H2SO4: lo zolfo centrale è legato a quattro atomi di ossigeno, due dei quali portano anche un idrogeno"}
 :::
 
-**Errore tipico 3.8.** Dimenticare che il prefisso mon- nella nomenclatura IUPAC si applica solo alla parola «osso» (monossido $\to$ monosso-) e non al nome del non metallo, oppure applicare le regole dei prefissi meta-/piro-/orto- a elementi diversi da fosforo, boro, arsenico e silicio.
+:::mistake{id="3.8"}
+Dimenticare che il prefisso mon- nella nomenclatura IUPAC si applica solo alla parola «osso» (monossido $\to$ monosso-) e non al nome del non metallo, oppure applicare le regole dei prefissi meta-/piro-/orto- a elementi diversi da fosforo, boro, arsenico e silicio.
+:::
 
 ### Composti e specie anfotere
 
-**Definizione 3.9** (comportamento anfotero). Una specie chimica si dice anfiprotica quando, come l'acqua o alcuni ioni, può sia cedere sia accettare un protone secondo le circostanze. Un composto come un ossido o un idrossido si dice invece anfotero quando la stessa specie può reagire sia con gli acidi sia con le basi, senza che questo richieda necessariamente la cessione di un proprio protone, come nel caso dell'ossido anfotero $Al_2O_3$.
+:::definition{id="3.9" title="comportamento anfotero"}
+Una specie chimica si dice anfiprotica quando, come l'acqua o alcuni ioni, può sia cedere sia accettare un protone secondo le circostanze. Un composto come un ossido o un idrossido si dice invece anfotero quando la stessa specie può reagire sia con gli acidi sia con le basi, senza che questo richieda necessariamente la cessione di un proprio protone, come nel caso dell'ossido anfotero $Al_2O_3$.
+:::
 
 Questo comportamento compare a più livelli nella chimica inorganica.
 
@@ -429,14 +475,18 @@ Questo comportamento compare a più livelli nella chimica inorganica.
 - Per cromo e manganese, il carattere acido o basico degli ossidi varia con il numero di ossidazione: ai N.O. bassi ($Cr^{2+}$, $Mn^{2+}$) formano ossidi basici (ossido cromoso $CrO$, idrossido $Cr(OH)_2$); l'idrossido di cromo(III), $Cr(OH)_3$, è anfotero; ai N.O. alti ($Cr^{6+}$, $Mn^{7+}$) formano ossidi acidi che danno ossiacidi (anidride cromica $CrO_3$, acido cromico $H_2CrO_4$; acido permanganico $HMnO_4$). Occorre quindi verificare il N.O. prima di scegliere se trattarli come ossidi basici o come anidridi, secondo le regole viste nella sezione sulle [classi di composti e regole di nomenclatura](ref:chapter/3#p4).
 - L'acqua stessa è una specie anfiprotica: nella reazione $HCl_{(aq)} + H_2O_{(l)} \to Cl^-_{(aq)} + H_3O^+_{(aq)}$ l'acqua accetta un protone e si comporta da base, mentre nella reazione $NH_{3(aq)} + H_2O_{(l)} \rightleftharpoons NH_4^+{}_{(aq)} + OH^-_{(aq)}$ l'acqua cede un protone e si comporta da acido. Questa doppia natura dell'acqua sarà ripresa e formalizzata nella sezione sulle [teorie acido-base e la forza degli acidi](ref:chapter/13#p2).
 
-**Esempio svolto 3.11.** Nominare le specie di cromo e manganese ai diversi numeri di ossidazione indicati: $Cr(OH)_2$, $Cr(OH)_3$, $H_2CrO_4$ (Cr); $Mn(OH)_2$, $H_2MnO_4$, $HMnO_4$ (Mn).
+:::example{id="3.11"}
+Nominare le specie di cromo e manganese ai diversi numeri di ossidazione indicati: $Cr(OH)_2$, $Cr(OH)_3$, $H_2CrO_4$ (Cr); $Mn(OH)_2$, $H_2MnO_4$, $HMnO_4$ (Mn).
 
 1. Dati: $Cr$ con N.O. $+2$ forma un idrossido basico, con N.O. $+3$ forma l'idrossido anfotero $Cr(OH)_3$ e con N.O. $+6$ forma un ossiacido; $Mn$ con N.O. $+2$ forma un idrossido, con N.O. $+6$ e $+7$ forma ossiacidi.
 2. Strategia: si applicano le regole degli idrossidi (viste nella sezione precedente) ai N.O. bassi e quelle degli ossiacidi ai N.O. alti; per $Cr(OH)_3$ si segnala il comportamento anfotero.
 3. Calcolo: $Cr(OH)_2$ = diidrossido di cromo / idrossido cromoso; $Cr(OH)_3$ = triidrossido di cromo / idrossido cromico (idrossido anfotero); $H_2CrO_4$ = acido tetraossocromico (VI) / acido cromico; $Mn(OH)_2$ = diidrossido di manganese / idrossido manganoso; $H_2MnO_4$ = acido tetraossomanganico (VI) / acido manganico; $HMnO_4$ = acido tetraossomanganico (VII) / acido permanganico.
 4. Verifica: in ciascun caso il suffisso tradizionale (-oso per N.O. basso, -ico per N.O. alto) e il numero romano IUPAC sono coerenti con il N.O. calcolato, confermando la coerenza con la regola della somma dei numeri di ossidazione {{formula:3.3}}.
+:::
 
-**Errore tipico 3.9.** Trattare l'ossido o l'idrossido di un elemento anfotero sempre nello stesso modo, senza controllare prima il numero di ossidazione: per cromo e manganese la scelta fra regole degli ossidi basici/idrossidi e regole degli ossidi acidi/ossiacidi dipende esclusivamente dal N.O. dell'atomo centrale.
+:::mistake{id="3.9"}
+Trattare l'ossido o l'idrossido di un elemento anfotero sempre nello stesso modo, senza controllare prima il numero di ossidazione: per cromo e manganese la scelta fra regole degli ossidi basici/idrossidi e regole degli ossidi acidi/ossiacidi dipende esclusivamente dal N.O. dell'atomo centrale.
+:::
 
 ## p7 | Sali
 
@@ -499,14 +549,14 @@ Vale la corrispondenza diretta tra il nome dell'acido di partenza e il nome del 
 
 Altri esempi completi: $Sn(CO_3)_2$, di-triossocarbonato di stagno(IV) / carbonato stannico; $Cs_3PO_4$, tetraossofosfato(V) di cesio / ortofosfato di cesio; $Fe_2(CO_3)_3$, tri-triossocarbonato di ferro(III) / carbonato ferrico; $K_2MnO_4$, tetraossomanganato(VI) di potassio / manganato di potassio.
 
-**Esempio svolto 3.12** (dall'acido all'ossoanione)
-
+:::example{id="3.12" title="dall'acido all'ossoanione"}
 Si vuole scrivere la formula e il nome del sale che si ottiene facendo reagire acido fosforico $H_3PO_4$ con idrossido di calcio $Ca(OH)_2$.
 
 1. *Dati*: acido ortofosforico $H_3PO_4$, dà ione $PO_4^{3-}$ (ortofosfato); base $Ca(OH)_2$, dà ione $Ca^{2+}$.
 2. *Strategia*: si combinano catione e anione scambiando le cariche come indici, poi si semplifica se possibile, come già visto per i composti ionici.
 3. *Calcolo*: per avere elettroneutralità servono 3 ioni $Ca^{2+}$ (carica totale $+6$) e 2 ioni $PO_4^{3-}$ (carica totale $-6$), quindi la formula è $Ca_3(PO_4)_2$.
 4. *Verifica*: $3 \times (+2) + 2\times(-3) = 0$, la neutralità è rispettata; il nome tradizionale è ortofosfato di calcio, coerente con la desinenza -ico dell'acido di partenza che diventa -ato nel sale.
+:::
 
 :::image{src="assets/76139141-ione-fosfato.svg" alt="Struttura dello ione fosfato PO4 3- (PO4^3-)" caption="Fig. 3.6 — Struttura di Lewis dello ione ortofosfato PO4³-, l'anione che si forma dall'acido fosforico e che compone il sale Ca3(PO4)2 dell'esempio"}
 :::
