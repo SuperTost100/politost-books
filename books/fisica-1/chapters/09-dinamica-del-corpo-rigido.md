@@ -606,7 +606,7 @@ Questo capitolo è chiesto quasi sempre all'esame. Compare soprattutto nel secon
 1. Si calcola la velocità prima dell'urto con energia e lavoro dell'attrito, se c'è una discesa su un piano scabro ([Energia nel moto del corpo rigido](ref:chapter/9#p3)).
 2. Si stabilisce se il corpo è vincolato. Con un perno la quantità di moto non si conserva, perché la reazione vincolare è impulsiva. Su un piano liscio, senza vincoli, si conservano $\vec p$ e il momento angolare rispetto al CM ([Urti](ref:chapter/7#p7)).
 3. Si sceglie come polo il punto del vincolo e si impone la conservazione di $L$, oppure della sola componente assiale $L_z$ se il vincolo fissa soltanto un asse, come in {{formula:9.11}} ([Urti con corpi rigidi](ref:chapter/9#p5)).
-4. Si scrivono i momenti angolari prima e dopo l'urto: $m v b$ per il punto e $I_z\omega$ per il corpo rigido, con $I_z$ comprensivo del punto se questo rimane attaccato ([Momento d'inerzia](ref:chapter/8#p3)).
+4. Si scrivono i momenti angolari prima e dopo l'urto: per il punto si usa $m v b$; per il corpo rigido vincolato si usa $I_z\omega$, con $I_z$ comprensivo del punto se questo rimane attaccato. Nel caso del disco libero, rispetto al CM iniziale del sistema, si includono il momento angolare interno del disco, $I_{z,CM}\omega$, e il contributo orbitale del suo centro di massa, $\vec r_{CM}\times M\vec v_{CM}$ ([Momento d'inerzia](ref:chapter/8#p3)).
 5. Si aggiunge, solo se l'urto è dichiarato elastico, la conservazione dell'energia cinetica. Altrimenti l'energia dissipata si calcola come differenza.
 6. Dopo l'urto si usa di nuovo l'energia per trovare altezza o angolo raggiunti, ricordando il termine $\tfrac12 I_z\omega^2$.
 

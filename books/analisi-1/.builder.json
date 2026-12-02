@@ -1,7 +1,7 @@
 {
   "projectId": "00005efd-1d6a-448d-9385-82e8792d72e8",
-  "exportId": "0d34c057-bb01-4eb4-8c97-8260cffbb85e",
-  "exportedAt": "2026-12-02T08:04:05.079Z",
+  "exportId": "eaadb99e-be4b-4fa4-83e6-9c9a3a1c4ff7",
+  "exportedAt": "2026-12-02T08:14:26.807Z",
   "builderVersion": "0.7.0-alpha",
   "files": {
     "assets/085f8d30-soluzione-cauchy-esponenziale.svg": "c933587387217d3f86cad50f97eba854cda13e740c8f6aa2eaa6bfb2b6d122e9",
@@ -49,7 +49,7 @@
     "assets/ed02552b-area-con-segno-vs-modulo.svg": "eb3e30a326cffcaac751546237598437b449e4799774c9ca0cf4743e47c34bb8",
     "assets/f3b5ae8c-teorema-carabinieri-esempio.svg": "eafdf0917b471f3bb979eac4933117cd1abbdb783de0963b9eb0e9916bd8427d",
     "assets/f41d430c-confronto-1-x-1-x2-infinito.svg": "4e743a8c82a57b45931aec2f7cfc3af81df02132da2b2547e0a652cc4a007b9f",
-    "chapters/01-numeri-reali.md": "106bc347eb461c1ecd472e60703ef4d1f03eabf399fef49016ef13d6e0f81854",
+    "chapters/01-numeri-reali.md": "f36c86093f152a99fafbb41aef390d3f80cbfe7f12ff8c7f3a0cfc6df01523b2",
     "chapters/02-numeri-complessi.md": "70cb215aaa2a865d77bb5370a2bda4f3daa4140cfb53e58e681c913bf2c2de89",
     "chapters/03-funzioni-reali.md": "78c96ab8dab2b23886d8bd17656740c96f01335b883ba6251fcd3e4cd1681964",
     "chapters/04-limiti-e-successioni.md": "d3bd655d74b67a7c888b5850e7be3862081d6df2ae1a8b221e5fec887560cdf9",
@@ -63,7 +63,7 @@
     "esami.md": "93113d59504083c828785bec1bb453e36e47b31ec580b123c0e9a74f587f99f6",
     "esercizi.md": "534ad52ff054c64741f59488e39a6760f1d031bba639e01ac725b74d850d31a3",
     "grafici.json": "d63682167fa4be55b258131370b0bd148d149b8e9776f91419ea45efbce55cf2",
-    "ptsb.json": "07556aefceaeb2ebad79b64d1142249cc781351f7f0c6d5db3579becf3a2819d",
+    "ptsb.json": "37339a2ccc0d9f4e40960ba1900861f9629b2842b842274021e9710be5efb694",
     "smartbook.json": "52d2a512db47702f1e297d751a0e8f27d078a086f1c52dab5e3b2504b31eae63"
   },
   "findings": [

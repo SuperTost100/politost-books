@@ -891,14 +891,14 @@ Questo capitolo è chiesto quasi sempre all'esame. Compare soprattutto nei probl
 1. Disegnare il diagramma di corpo libero di ciascun corpo, scegliere gli assi parallelo e perpendicolare al piano e proiettare la seconda legge ([Principi della dinamica](ref:chapter/3#p2)).
 2. Scomporre il peso con $mg\sin\theta$ lungo il piano e $mg\cos\theta$ perpendicolarmente. Ricavare $N$ dall'equilibrio nella direzione normale ([Reazioni vincolari ed equilibrio](ref:chapter/3#p5)).
 3. Scegliere il modello di attrito. Se il corpo scivola, usare $f_d = \mu_d N$ opposta alla velocità. Se il corpo è fermo o rotola senza strisciare, la forza $f_s$ è incognita e va verificata la condizione $|f_s| \le \mu_s N$ ([Forze di attrito](ref:chapter/3#p6)).
-4. Per corpi collegati da un filo ideale senza massa o da una barretta rigida, scrivere un'equazione per ciascun corpo con la stessa accelerazione. Se il filo passa su una carrucola massiva che accelera, le tensioni ai suoi estremi sono diverse: scrivere anche l'equazione del moto rotazionale della carrucola.
+4. Per corpi collegati da un filo ideale senza massa o da una barretta rigida, scrivere un'equazione per ciascun corpo con la stessa accelerazione solo se il vincolo impone spostamenti di uguale modulo, come con un filo che passa su una carrucola fissa. Se il filo passa su una carrucola massiva che accelera, le tensioni ai suoi estremi sono diverse: scrivere anche l'equazione del moto rotazionale della carrucola.
 5. Se servono velocità in funzione dello spazio percorso, usare il teorema lavoro-energia con il lavoro dell'attrito ([Energia cinetica e teorema lavoro-energia](ref:chapter/4#p3)) e controllare il segno dell'accelerazione ottenuta.
 
 **Errori tipici.**
 
 - Scambiare seno e coseno nella scomposizione del peso, o dimenticare che $N = mg\cos\theta$ vale solo senza altre forze perpendicolari al piano.
 - Usare $\mu_s N$ come valore dell'attrito statico: nei casi statici si ricava $f_s$ dalle equazioni di equilibrio; nei corpi che rotolano e accelerano si ricava dalle equazioni del moto, includendo quella di rotazione. In entrambi i casi si verifica poi che $|f_s| \le \mu_s N$.
-- Assegnare tensioni diverse ai due estremi di un filo ideale senza massa, oppure accelerazioni diverse a corpi vincolati insieme.
+- Assegnare tensioni diverse ai due estremi di un filo ideale senza massa e con carrucola ideale, oppure accelerazioni diverse a corpi vincolati insieme.
 - Orientare l'attrito nel verso del moto invece che opposto.
 
 **Esempi.**

@@ -560,7 +560,7 @@ Questo capitolo è chiesto a volte all'esame. Il tipo di esercizio più frequent
 
 1. Determinare monotonia e punti critici con lo studio del segno della derivata ([Studio di funzione completo](ref:chapter/8#p4)).
 2. Confrontare i valori nei punti critici con i limiti agli estremi del dominio.
-3. Un valore assunto è massimo (o minimo) solo se è maggiore (o minore) o uguale a tutti gli altri valori della funzione; un limite non assunto è soltanto $\sup$ (o $\inf$), e se la funzione tende a $\pm\infty$ l'estremo è infinito, secondo le convenzioni per $\mathbb{R}^*$.
+3. Un valore assunto è massimo (o minimo) solo se è maggiore (o minore) o uguale a tutti gli altri valori della funzione; un limite non assunto è $\sup$ (o $\inf$) solo dopo aver verificato che costituisca un maggiorante (o minorante) di tutti i valori della funzione. Se la funzione tende a $\pm\infty$ l'estremo è infinito, secondo le convenzioni per $\mathbb{R}^*$.
 4. Per $F(x)=\int_0^x f(t)\,dt$ usare il segno di $f$ per la monotonia e il teorema fondamentale del calcolo ([Teorema fondamentale del calcolo integrale](ref:chapter/9#p4)). Se $F$ è crescente su un dominio con estremo destro $+\infty$, calcolare $\lim_{x\to+\infty}F(x)$ come integrale improprio; nel caso generale confrontare i valori nei punti critici, quelli agli estremi inclusi e i limiti agli estremi del dominio.
 
 **Errori tipici.**
