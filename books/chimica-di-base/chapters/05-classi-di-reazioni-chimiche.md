@@ -195,6 +195,7 @@ Si mescolano una soluzione di nitrato di piombo(II) e una soluzione di ioduro di
 3. *Conclusione*: il precipitato è $\mathrm{PbI_2}$, e la reazione procede perché la formazione del solido rimuove ioni dalla soluzione, fornendo la forza motrice della reazione.
 
 $$2\,\mathrm{NaI_{(aq)}} + \mathrm{Pb(NO_3)_{2(aq)}} \to \mathrm{PbI_{2(s)}} + 2\,\mathrm{NaNO_{3(aq)}}$$
+
 :::
 
 ### Equazioni molecolari, ioniche complete e ioniche nette
@@ -378,7 +379,8 @@ Una reazione redox può essere scritta in forma molecolare o in forma ionica net
 $$n_{e^-}^{\text{ceduti (ossidazione)}} = n_{e^-}^{\text{acquistati (riduzione)}}$$
 :::
 
-**Esempio svolto in ambiente acido.** Si bilanci
+:::example{id="5.6" title="in ambiente acido"}
+Si bilanci
 
 $$\text{I}^- + \text{H}^+ + \text{Cr}_2\text{O}_7^{2-} \to \text{I}_2 + \text{H}_2\text{O} + \text{Cr}^{3+}$$
 
@@ -389,6 +391,7 @@ $$2\,\text{I}^- \to \text{I}_2 + 2e^-$$
 $$14\,\text{H}^+ + \text{Cr}_2\text{O}_7^{2-} + 6e^- \to 2\,\text{Cr}^{3+} + 7\,\text{H}_2\text{O}$$
 
 Per uguagliare gli elettroni (minimo comune multiplo di 2 e 6, cioè 6) si moltiplica per 3 la prima semireazione e si lascia invariata la seconda; sommando si ottiene la reazione ionica netta bilanciata, con 6 ioduri ossidati per ogni ione dicromato ridotto.
+:::
 
 Quando la reazione avviene in **ambiente basico**, si procede inizialmente come in ambiente acido (bilanciando con $\text{H}^+$ e $\text{H}_2\text{O}$); una volta ottenuta l'equazione bilanciata, si aggiunge ad entrambi i membri un numero di ioni $\text{OH}^-$ pari agli $\text{H}^+$ presenti, che con questi formano $\text{H}_2\text{O}$, e si semplificano le molecole d'acqua in eccesso. Un esempio di reazione risultante in ambiente basico è
 
@@ -398,7 +401,7 @@ in cui il cloro, specie elementare, si riduce a cloruro e lo iodio si ossida a i
 
 Il **metodo del numero di ossidazione**, equivalente a quello delle semireazioni, lavora invece direttamente sull'equazione molecolare: si assegnano tutti i N.O., si calcola $\Delta$N.O. degli elementi che variano (moltiplicato per il numero di loro atomi nella specie di partenza), si usa tale valore come coefficiente stechiometrico della specie che contiene l'elemento complementare e viceversa, e infine si bilanciano gli altri elementi, lasciando H e O per ultimi.
 
-:::example{id="5.6"}
+:::example{id="5.7"}
 Si bilanci $\text{P}_2\text{O}_3 + \text{Zn} + \text{H}_2\text{SO}_4 \to \text{PH}_3 + \text{ZnSO}_4 + \text{H}_2\text{O}$. Il fosforo passa da $+3$ a $-3$ ($\Delta$N.O. = 6, ma con 2 atomi di P nella molecola di partenza, $\Delta$N.O. complessivo = 12); lo zinco passa da $0$ a $+2$ ($\Delta$N.O. = 2). Scambiando i valori come coefficienti si scrive $2\,\text{P}_2\text{O}_3 + 12\,\text{Zn} + \ldots \to 4\,\text{PH}_3 + 12\,\text{ZnSO}_4 + \ldots$; bilanciando poi zolfo, idrogeno e ossigeno, e riducendo ai minimi termini, si ottiene
 
 $$\text{P}_2\text{O}_3 + 6\,\text{Zn} + 6\,\text{H}_2\text{SO}_4 \to 2\,\text{PH}_3 + 6\,\text{ZnSO}_4 + 3\,\text{H}_2\text{O}$$
@@ -414,7 +417,7 @@ Uno sbaglio frequente è bilanciare prima la massa per ispezione e solo dopo con
 
 Si definisce **dismutazione** (o disproporzionamento, detta anche reazione di ossidoriduzione interna) una redox particolare in cui lo stesso elemento, all'interno dello stesso composto di partenza, si ossida in parte e si riduce in parte: molecole identiche di reagente generano sia il prodotto ossidato sia quello ridotto.
 
-:::example{id="5.7"}
+:::example{id="5.8"}
 Si bilanci $\text{NaClO} \to \text{NaClO}_3 + \text{NaCl}$. Calcolando i numeri di ossidazione, $\text{Na}^{(+1)}\text{Cl}^{(+1)}\text{O}^{(-2)} \to \text{Na}^{(+1)}\text{Cl}^{(+5)}\text{O}_3^{(-2)} + \text{Na}^{(+1)}\text{Cl}^{(-1)}$: il cloro dell'ipoclorito passa da $+1$ a $+5$ (si ossida, formando clorato) oppure da $+1$ a $-1$ (si riduce, formando cloruro). Conviene considerare la reazione inversa per individuare i coefficienti: in quella direzione, il Cl del cloruro si ossida da $-1$ a $+1$ ($\Delta$N.O. = 2) mentre il Cl del clorato si riduce da $+5$ a $+1$ ($\Delta$N.O. = 4). Moltiplicando la prima semireazione per 2 e la seconda per 1, si ottengono 2 moli di NaCl per ogni mole di NaClO3; riportando il risultato alla reazione originale si trova
 
 $$3\,\text{NaClO} \to \text{NaClO}_3 + 2\,\text{NaCl}$$
@@ -454,7 +457,7 @@ Nelle reazioni tra un elemento e l'ossigeno variano i numeri di ossidazione: aum
 
 Nei composti organici, il carbonio che forma più legami con O e meno legami con H risulta ossidato. Si parla spesso di "ossidazione" del composto organico, ma la riduzione di $\mathrm{O_2}$ avviene sempre in parallelo.
 
-:::example{id="5.8" title="numeri di ossidazione nella combustione del metano"}
+:::example{id="5.9" title="numeri di ossidazione nella combustione del metano"}
 1. Dati: $\mathrm{CH_4 + 2\,O_2 \to CO_2 + 2\,H_2O}$.
 2. Strategia: si assegnano i numeri di ossidazione con le regole viste in [Numero di ossidazione](ref:chapter/3#p3).
 3. Calcolo: in $\mathrm{CH_4}$ si ha H(+1), quindi C($-4$). In $\mathrm{CO_2}$ si ha O($-2$), quindi C($+4$). L'ossigeno passa da 0 in $\mathrm{O_2}$ a $-2$.
@@ -473,7 +476,7 @@ $$\mathrm{C_xH_y} + \left(x+\frac{y}{4}\right)\mathrm{O_2} \to x\,\mathrm{CO_2} 
 
 La formula si ricava contando gli atomi: $x$ atomi di C danno $x$ molecole di $\mathrm{CO_2}$, $y$ atomi di H danno $y/2$ molecole di $\mathrm{H_2O}$. L'ossigeno richiesto è $2x + y/2$ atomi, cioè $x + y/4$ molecole di $\mathrm{O_2}$. Se compaiono frazioni, si moltiplicano tutti i coefficienti per il minimo comune denominatore, perché i coefficienti finali devono essere interi non ulteriormente semplificabili.
 
-:::example{id="5.9" title="ottano, $\mathrm{C_8H_{18}}$"}
+:::example{id="5.10" title="ottano, $\mathrm{C_8H_{18}}$"}
 1. Dati: $\mathrm{C_8H_{18} + O_2 \to CO_2 + H_2O}$.
 2. Strategia: si bilanciano C, H e infine O.
 3. Calcolo: C dà $8\,\mathrm{CO_2}$; H dà $18/2 = 9\,\mathrm{H_2O}$; O richiede $(16 + 9)/2 = 25/2$ molecole di $\mathrm{O_2}$. Moltiplicando per 2:
@@ -495,11 +498,17 @@ I coefficienti legano moli, non grammi: 2 g di Mg e 1 g di $\mathrm{O_2}$ reagis
 
 Se l'ossigeno non basta, l'ossidazione è parziale e può formarsi monossido di carbonio, CO, molto pericoloso. Il CO è velenoso, incolore e inodore. Un esempio di reazione è $\mathrm{2\,CH_4 + 3\,O_2 \to 2\,CO + 4\,H_2O}$. Nel CO il carbonio ha numero di ossidazione $+2$, contro il $+4$ di $\mathrm{CO_2}$. Con carenza ancora maggiore si può formare anche carbonio (fuliggine). In difetto di ossigeno si formano anche idrocarburi policiclici aromatici, potenti inquinanti.
 
-**Errore tipico 5.8**: scrivere sempre $\mathrm{CO_2}$ come prodotto. Prima di bilanciare occorre verificare se il testo parla di eccesso o di difetto di ossigeno.
+:::mistake{id="5.8"}
+Scrivere sempre $\mathrm{CO_2}$ come prodotto. Prima di bilanciare occorre verificare se il testo parla di eccesso o di difetto di ossigeno.
+:::
 
-**Errore tipico 5.9**: cambiare i pedici delle formule per far tornare i conti. Si modificano solo i coefficienti, perché cambiare un pedice significa scrivere un'altra sostanza.
+:::mistake{id="5.9"}
+Cambiare i pedici delle formule per far tornare i conti. Si modificano solo i coefficienti, perché cambiare un pedice significa scrivere un'altra sostanza.
+:::
 
-**Errore tipico 5.10**: lasciare coefficienti frazionari o non ridotti, come $\mathrm{C_4H_{10} + \tfrac{13}{2}\,O_2}$. Nella forma finale bisogna moltiplicare per 2: $\mathrm{2\,C_4H_{10} + 13\,O_2 \to 8\,CO_2 + 10\,H_2O}$.
+:::mistake{id="5.10"}
+Lasciare coefficienti frazionari o non ridotti, come $\mathrm{C_4H_{10} + \tfrac{13}{2}\,O_2}$. Nella forma finale bisogna moltiplicare per 2: $\mathrm{2\,C_4H_{10} + 13\,O_2 \to 8\,CO_2 + 10\,H_2O}$.
+:::
 
 ## p7 | Come viene chiesto all'esame
 

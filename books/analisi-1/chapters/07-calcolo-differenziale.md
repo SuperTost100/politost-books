@@ -74,6 +74,7 @@ $$f'(x_0) = \lim_{\overline{x}\to x_0} (\overline{x} + x_0) = 2x_0.$$
 Per esempio, nel punto $x_0 = 1$ si ha $f(1) = 1$ e $f'(1) = 2$, quindi la retta tangente al grafico di $f(x) = x^2$ nel punto $(1,1)$ è
 
 $$y = 1 + 2(x-1) = 2x - 1.$$
+
 :::
 
 ### Prima formula dell'incremento finito
@@ -153,18 +154,21 @@ A queste si aggiungono i due teoremi seguenti, relativi alla composizione e all'
 Siano $f: A \to \mathbb{R}$ e $g: B \to \mathbb{R}$, con $A, B \subseteq \mathbb{R}$, $x_0 \in B$ interno a $B$ e tale che esista un intorno $I(x_0) \subseteq B$ con $g(I(x_0)) \subseteq A$. Se $g$ è derivabile in $x_0$ e $f$ è derivabile in $g(x_0)$, allora $h = f \circ g$ è derivabile in $x_0$ e
 
 $$h'(x_0) = f'(g(x_0)) \cdot g'(x_0).$$
+
 :::
 
 :::theorem{id="7.3" title="derivata della funzione inversa"}
 Sia $f$ continua e invertibile in un intorno $I$ di $x_0$, con $I \subseteq \operatorname{dom} f$, sia $f$ derivabile in $x_0$ con $f'(x_0) \neq 0$ e sia $y_0 = f(x_0)$. Allora $f^{-1}$ è derivabile in $y_0$ e
 
 $$(f^{-1})'(y_0) = \frac{1}{f'(x_0)}.$$
+
 :::
 
 :::example{id="7.3"}
 Calcoliamo la derivata di $h(x) = \log(1 + x^2)$ usando la regola della composta con $g(x) = 1 + x^2$ e $f(u) = \log u$. Si ha $g'(x) = 2x$ e $f'(u) = \dfrac{1}{u}$, quindi
 
 $$h'(x) = f'(g(x)) \cdot g'(x) = \frac{1}{1+x^2} \cdot 2x = \frac{2x}{1+x^2}.$$
+
 :::
 
 ### Errori tipici
@@ -439,6 +443,7 @@ $$g(a) = f(a), \qquad g(b) = f(b) - \frac{f(b)-f(a)}{b-a}(b-a) = f(b) - \big(f(b
 Quindi $g$ soddisfa tutte le ipotesi del teorema di Rolle sull'intervallo $\lbrack a,b\rbrack $: esiste $x_0 \in \,\rbrack a,b\lbrack \,$ tale che $g'(x_0) = 0$, cioè
 
 $$f'(x_0) - \frac{f(b)-f(a)}{b-a} = 0 \implies f'(x_0) = \frac{f(b)-f(a)}{b-a}. \qquad \square$$
+
 :::
 
 **Dal teorema di Lagrange al test di monotonia.** Una delle applicazioni più importanti del teorema di Lagrange è la deduzione rigorosa del legame tra segno della derivata e monotonia della funzione.
@@ -532,6 +537,7 @@ $$\lim_{x\to 0} \frac{\sin x}{6x} = \frac{1}{6} \lim_{x\to 0} \frac{\sin x}{x} =
 usando [(6.6)](ref:formula/6.6). Poiché l'ultimo limite esiste (finito), per il teorema applicato a ritroso anche i due limiti precedenti valgono $\frac{1}{6}$, dunque
 
 $$\lim_{x\to 0} \frac{x - \sin x}{x^3} = \frac{1}{6}.$$
+
 :::
 
 :::example{id="7.10" title="forma $\infty/\infty$"}
@@ -599,7 +605,7 @@ Questo capitolo è chiesto spesso all'esame. Il tipo più comune è lo studio di
 **Esempi.**
 
 - Esame del 31 gennaio 2024, esercizio 1: funzione con modulo sotto radice al denominatore. Si chiedono simmetrie, asintoti e punti di non derivabilità. Gli zeri di $|x^4-\cdots|$ sono esclusi dal dominio: lì si studiano i limiti e gli asintoti verticali, mentre la derivabilità si controlla nei punti del dominio.
-- Esame del 11 febbraio 2020, esercizio 1: funzione del tipo $|(x+1)\sqrt[3]{1-x}|$. La radice cubica dà una tangente verticale in $x=1$, mentre il modulo crea un punto angoloso dove si annulla il fattore $x+1$; il segno di $f'$ decide poi i massimi e i minimi.
+- Esame del 11 febbraio 2020, esercizio 1: funzione del tipo $|(x+1)\sqrt[3]{1-x}|$. In $x=1$ la funzione è $(x+1)|x-1|^{1/3}$: le derivate laterali tendono rispettivamente a $-\infty$ e $+\infty$, quindi il punto è una cuspide. Il modulo crea un punto angoloso dove si annulla il fattore $x+1$; il segno di $f'$ decide poi i massimi e i minimi.
 - Esame del 14 febbraio 2017, esercizio 1, primo turno: funzione $\sqrt{3x^2-x^3}$. Si cercano gli zeri, si studiano le derivate laterali nei punti di non derivabilità e si ricavano monotonia ed estremi assoluti e relativi.
 - Esame del 21 giugno 2024, esercizio 1: funzione definita a tratti con $e^{-1/x}$. Si studiano continuità e derivabilità nel punto di raccordo tramite limiti del rapporto incrementale.
 

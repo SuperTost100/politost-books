@@ -21,6 +21,7 @@ In questa sezione introduciamo il linguaggio degli **intorni**, che useremo sist
 Dato $x_0 \in \mathbb{R}$ e $r>0$, si chiama **intorno di centro $x_0$ e raggio $r$** l'intervallo aperto
 
 $$I_r(x_0) = \;\rbrack x_0-r,\, x_0+r\lbrack  \,.$$
+
 :::
 
 Osserviamo che
@@ -51,6 +52,7 @@ Diciamo che $x_0$ è un **punto isolato** di $A$ se esiste un intorno $I$ di $x_
 Diciamo che $x_0$ è un **punto di accumulazione** per $A$ se ogni intorno di $x_0$ contiene almeno un punto di $A$ diverso da $x_0$. In formule, per ogni $r>0$:
 
 $$\left( I_r(x_0) \setminus \{x_0\} \right) \cap A \neq \emptyset.$$
+
 :::
 
 Questa nozione non richiede che $x_0$ appartenga ad $A$: un punto di accumulazione per $A$ può anche stare fuori da $A$. Essa è la condizione essenziale affinché abbia senso scrivere $\lim_{x \to x_0} f(x)$, come vedremo nella prossima sezione.
@@ -324,6 +326,7 @@ Poiché $\lim_{x \to 0} (-x^2) = \lim_{x \to 0} x^2 = 0$, il teorema dei carabin
 $$
 \lim_{x \to 0} x^2 \sin\left(\frac{1}{x}\right) = 0.
 $$
+
 :::
 
 :::image{src="assets/f3b5ae8c-teorema-carabinieri-esempio.svg" alt="Grafico di x^2 sin(1/x) compreso tra le parabole -x^2 e x^2 vicino a x=0" caption="Fig. 4.3 — La funzione g(x) = x² sin(1/x) è schiacciata tra f(x) = -x² e h(x) = x² in un intorno di x = 0"}
@@ -370,6 +373,7 @@ Gli altri casi sono analoghi. □
 Sia $f$ crescente in un intervallo $I$ e sia $x_0$ interno a $I$. Allora esistono finiti i limiti $\ell_- = \lim_{x\to x_0^-}f(x)$ e $\ell_+ = \lim_{x\to x_0^+}f(x)$, e vale
 
 $$\ell_-\le f(x_0)\le \ell_+.$$
+
 :::
 
 Di conseguenza $f$ è continua in $x_0$ se e solo se $\ell_- = \ell_+$. Se invece $\ell_- < \ell_+$, la discontinuità in $x_0$ è di prima specie, cioè di salto. Le discontinuità eliminabili e quelle di seconda specie non possono quindi comparire. Se $f$ è decrescente, si ha invece $\ell_-\ge f(x_0)\ge\ell_+$; in questo caso la discontinuità è di salto quando $\ell_->\ell_+$. La continuità equivale ancora a $\ell_- = \ell_+$.
@@ -512,6 +516,7 @@ Per $x>0$ si ha $\sqrt{x^2+x}=x\sqrt{1+\frac1x}$, quindi
 $$
 \frac{x}{x\sqrt{1+\frac1x}+x}=\frac{1}{\sqrt{1+\frac1x}+1}\longrightarrow\frac{1}{1+1}=\frac12.
 $$
+
 :::
 
 :::example{id="4.12"}
@@ -520,6 +525,7 @@ Calcoliamo $\displaystyle\lim_{x\to-\infty}\frac{\sqrt{x^2+1}}{x}$. Per $x<0$ va
 $$
 \frac{\sqrt{x^2+1}}{x}=-\sqrt{1+\frac1{x^2}}\longrightarrow-1.
 $$
+
 :::
 
 :::mistake{id="4.9"}
@@ -610,6 +616,7 @@ In particolare, se $(a_n)$ è crescente e superiormente limitata, il limite è f
 La successione $a_n = \left(1 + \frac{1}{n}\right)^n$, definita per $n\in\mathbb{N}^+$, si dimostra essere crescente e superiormente limitata; per il Teorema 4.10 essa ammette dunque limite finito, che si definisce come il numero $e$:
 
 $$\lim_{n\to+\infty} \left(1+\frac{1}{n}\right)^n = e.$$
+
 :::
 
 Questo limite di successione riguarda soltanto valori agli indici interi e, da solo, non implica i corrispondenti limiti per una variabile reale. Per passare dai limiti notevoli delle successioni a quelli delle funzioni occorrono dimostrazioni specifiche, che si trovano nella sezione [Limiti notevoli](ref:chapter/6#p2).
@@ -689,8 +696,6 @@ Questo capitolo è chiesto spesso all'esame. Il tipo più comune è il calcolo d
 
 **Errori tipici.**
 
-**Errori tipici.**
-
 - Calcolare solo il limite bilatero in un punto in cui la funzione cambia espressione, o in cui compare $1/x$ in un esponenziale: i limiti laterali vanno controllati separatamente perché possono essere diversi.
 - Scrivere $\sqrt{x^2}=x$ invece di $|x|$ quando $x\to-\infty$.
 - Dichiarare «forma indeterminata, il limite non esiste» invece di eliminare l'indeterminazione.
@@ -716,7 +721,7 @@ Questo capitolo è chiesto spesso all'esame. Il tipo più comune è il calcolo d
 
 **Errori tipici.**
 
-- Applicare il confronto con un solo lato: servono due funzioni con lo stesso limite.
+- Applicare il confronto con un solo lato per un limite finito: servono due funzioni con lo stesso limite. Un solo lato basta soltanto per i limiti infiniti.
 - Dimenticare il valore assoluto, e quindi i due lati della disuguaglianza.
 - Per la derivabilità, calcolare il limite di $g(x)$ invece di quello del rapporto incrementale.
 - Confondere il confronto tra funzioni con la conservazione di una disuguaglianza *stretta* al limite: al limite la disuguaglianza diventa debole.

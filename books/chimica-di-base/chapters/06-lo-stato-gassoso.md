@@ -21,6 +21,7 @@ Lo stato gassoso è il più semplice da descrivere quantitativamente perché le 
 La pressione $P$ di un fluido su una superficie è il rapporto tra la forza $F$ che agisce ortogonalmente su quella superficie e l'area $A$ della superficie stessa
 
 $$P = \frac{F}{A}$$
+
 :::
 
 Nel Sistema Internazionale l'unità di pressione è il pascal, definito come $1\ \text{Pa} = 1\ \text{N}/\text{m}^2$; trattandosi di un'unità molto piccola, in chimica si usano più spesso l'atmosfera, il millimetro di mercurio (o torr) e il bar. Le relazioni di conversione sono
@@ -296,7 +297,10 @@ Calcolare la velocità quadratica media delle molecole di $\text{N}_2$ (gas idea
 *Strategia.* Si applica {{formula:6.12}}, ricordando che $R$ in J/(mol·K) richiede $M$ in kg/mol per ottenere $\bar{u}$ in m/s.
 
 *Calcolo.*
-$$\bar{u} = \sqrt{\frac{3\times 8{,}314\ \text{J/(mol·K)}\times 293{,}15\ \text{K}}{0{,}0280\ \text{kg/mol}}} = \sqrt{2{,}611\times 10^{5}\ \text{m}^2/\text{s}^2} \approx 511\ \text{m/s}$$
+
+$$
+\bar{u} = \sqrt{\frac{3\times 8{,}314\ \text{J/(mol·K)}\times 293{,}15\ \text{K}}{0{,}0280\ \text{kg/mol}}} = \sqrt{2{,}611\times 10^{5}\ \text{m}^2/\text{s}^2} \approx 511\ \text{m/s}
+$$
 
 *Verifica.* Il valore è coerente con quello riportato per $\text{N}_2$ a $20\ \text{°C}$ e $1\ \text{atm}$, dove la velocità media è circa $470\ \text{m/s}$ e $\bar{u}$ circa $510\ \text{m/s}$: le due velocità (media semplice e quadratica media) sono vicine ma non identiche, perché mediano in modo diverso la distribuzione delle velocità. Dividendo la velocità media per il cammino libero medio (circa $6{,}6\times10^{-8}\ \text{m}$ per $\text{N}_2$ in queste condizioni) si ottiene la frequenza degli urti, dell'ordine di $7{,}1\times10^{9}$ urti al secondo per ciascuna molecola.
 :::

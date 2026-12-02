@@ -345,16 +345,16 @@ Schema: serbatoio con superficie libera a quota $y_a$, foro a quota $y_b = y_a -
 Per {{formula:11.8}}:
 
 $$v_b = \sqrt{2gh} = \sqrt{2 \cdot 9,81\,\mathrm{m/s^2}\cdot 2,0\,\mathrm{m}} = \sqrt{39,2\,\mathrm{m^2/s^2}} \approx 6,3\,\mathrm{m/s}$$
-:::
-
-:::image{src="assets/c9687187-torricelli-velocita-altezza.svg" alt="Curva v_b = radice di 2gh crescente con h, con punto evidenziato a h=2m, v=6,3 m/s" caption="Fig. 11.5 — Velocità di efflusso v_b in funzione dell'altezza h del pelo libero sopra il foro, secondo il teorema di Torricelli; il punto segnato corrisponde all'esempio con h = 2,0 m."}
-:::
 
 La portata volumica attraverso il foro, trascurando la contrazione del getto all'uscita, per {{formula:11.5}}, vale
 
 $$Q_v = v_b\, S_f = 6,3\,\mathrm{m/s} \cdot 1,0\cdot 10^{-4}\,\mathrm{m^2} \approx 6,3\cdot 10^{-4}\,\mathrm{m^3/s}$$
 
 Controllo: le unità tornano ($\sqrt{(\mathrm{m/s^2})(\mathrm{m})} = \mathrm{m/s}$, e $\mathrm{m/s}\cdot\mathrm{m^2} = \mathrm{m^3/s}$); l'ordine di grandezza è ragionevole per un foro piccolo a due metri di profondità, e la velocità coincide con quella di un grave caduto da 2,0 m, come previsto dal teorema.
+:::
+
+:::image{src="assets/c9687187-torricelli-velocita-altezza.svg" alt="Curva v_b = radice di 2gh crescente con h, con punto evidenziato a h=2m, v=6,3 m/s" caption="Fig. 11.5 — Velocità di efflusso v_b in funzione dell'altezza h del pelo libero sopra il foro, secondo il teorema di Torricelli; il punto segnato corrisponde all'esempio con h = 2,0 m."}
+:::
 
 :::mistake{id="11.4"}
 Applicare il teorema di Bernoulli, e con esso il teorema di Torricelli, a fluidi reali con viscosità apprezzabile senza verificarne la validità: entrambi i risultati valgono solo per il modello di fluido ideale ($\eta = 0$); in presenza di attrito interno significativo compaiono perdite di carico che riducono la velocità di efflusso rispetto al valore $\sqrt{2gh}$, come si vedrà nella sezione su [viscosità e regimi di flusso](ref:chapter/11#p4). Un secondo errore frequente è confondere il ruolo di sezione e velocità nell'equazione di continuità, scrivendo $v_1 S_1 = v_2 S_2$ ma poi applicando il risultato con sezione e velocità proporzionali invece che inversamente proporzionali. Un terzo errore è dimenticare che, nell'applicazione del teorema di Torricelli, l'approssimazione $v_a \approx 0$ richiede esplicitamente che la sezione del serbatoio sia molto maggiore di quella del foro: se le due sezioni sono confrontabili occorre tenere entrambe le velocità nell'equazione di Bernoulli, accoppiandola con l'equazione di continuità.

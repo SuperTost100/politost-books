@@ -21,6 +21,7 @@ La continuità è la proprietà che rende il grafico di una funzione "privo di s
 Sia $f: \operatorname{dom}(f) \to \mathbb{R}$ e sia $x_0 \in \operatorname{dom}(f)$. Si dice che $f$ è continua in $x_0$ se e solo se
 
 $$\forall \varepsilon > 0 \; \exists \delta > 0 \text{ tale che } \forall x \in \operatorname{dom}(f), \; |x - x_0| < \delta \implies |f(x) - f(x_0)| < \varepsilon.$$
+
 :::
 
 Rispetto alla definizione di limite data in [Definizione di limite](ref:chapter/4#p3), qui compare una differenza essenziale: non si richiede $x \neq x_0$, e non è necessario che $x_0$ sia un punto di accumulazione del dominio. Infatti se $x_0$ è un punto isolato del dominio la condizione è automaticamente soddisfatta (basta scegliere $\delta$ abbastanza piccolo da isolare $x_0$), e ogni funzione è continua in un punto isolato del proprio dominio. Quando invece $x_0$ è un punto di accumulazione di $\operatorname{dom}(f)$, la definizione si riconduce esattamente alla nozione di limite:
@@ -134,6 +135,7 @@ Distingueremo le discontinuità eliminabili, di prima specie (o di salto) e di s
 Un punto di discontinuità $x_0 \in \operatorname{dom}(f)$ si dice **eliminabile** se esiste finito il limite
 
 $$\lim_{x \to x_0} f(x) = l \in \mathbb{R}, \qquad \text{con } l \neq f(x_0).$$
+
 :::
 
 Se $x_0$ appartiene al dominio e il limite finito non coincide con $f(x_0)$, la discontinuità è eliminabile: assegnando a $f(x_0)$ il valore del limite si ottiene una funzione continua nel punto. Se invece $x_0$ è escluso dal dominio ma il limite finito esiste, si parla di **lacuna prolungabile**: definendo la funzione in $x_0$ con quel valore si ottiene un prolungamento continuo.
@@ -165,6 +167,7 @@ Un errore tipico è credere che, una volta semplificata l'espressione algebrica,
 Un punto di discontinuità $x_0$ è detto di **prima specie** (o **di salto**) quando esistono finiti entrambi i limiti laterali ma sono diversi fra loro:
 
 $$\lim_{x \to x_0^+} f(x) = l_1 \in \mathbb{R}, \qquad \lim_{x \to x_0^-} f(x) = l_2 \in \mathbb{R}, \qquad \text{con } l_1 \neq l_2.$$
+
 :::
 
 Graficamente il grafico di $f$ presenta un vero e proprio "salto" verticale di ampiezza $|l_1 - l_2|$, detta **ampiezza del salto**. A differenza del caso eliminabile, qui non c'è alcun modo di ridefinire $f(x_0)$ per rendere la funzione continua in $x_0$: qualunque valore si scelga per $f(x_0)$, almeno uno dei due limiti laterali non potrà coincidere con esso.
@@ -274,12 +277,14 @@ La dimostrazione è costruttiva: fornisce un algoritmo (il **metodo di bisezione
 
 Supponiamo, senza perdita di generalità, che $f(a) < 0$ e $f(b) > 0$. Poniamo $a_0 = a$, $b_0 = b$. Ad ogni passo $n$ consideriamo il punto medio dell'intervallo corrente e valutiamo $f$ in esso:
 
-$$\frac{a_n+b_n}{2} \longrightarrow f\left(\frac{a_n+b_n}{2}\right) =
+$$
+\frac{a_n+b_n}{2} \longrightarrow f\left(\frac{a_n+b_n}{2}\right) =
 \begin{cases}
 0 &\Rightarrow c = \dfrac{a_n+b_n}{2} \quad \text{(STOP, trovato lo zero)}\\[4pt]
 <0 &\Rightarrow \text{poniamo } a_{n+1} = \dfrac{a_n+b_n}{2},\quad b_{n+1} = b_n\\[4pt]
 >0 &\Rightarrow \text{poniamo } b_{n+1} = \dfrac{a_n+b_n}{2},\quad a_{n+1} = a_n
-\end{cases}$$
+\end{cases}
+$$
 
 In questo modo, se il processo non termina prima, si ottiene per ogni $n$ che $f(a_{n+1}) < 0$ e $f(b_{n+1}) > 0$, mentre l'ampiezza dell'intervallo si dimezza ad ogni passo:
 
@@ -539,7 +544,7 @@ Questo capitolo è chiesto spesso all'esame. Il caso più frequente è lo studio
 
 **Metodo.**
 
-1. Scrivere la definizione richiesta in forma di limite: $f$ continua in $x_0$ se e solo se $\lim_{x\to x_0}f(x)=f(x_0)$ ([Funzioni continue](ref:chapter/5#p2)).
+1. Scrivere la definizione richiesta in forma di limite: se $x_0$ è un punto di accumulazione del dominio, $f$ è continua in $x_0$ se e solo se $\lim_{x\to x_0}f(x)=f(x_0)$ ([Funzioni continue](ref:chapter/5#p2)).
 2. Per le maggiorazioni del tipo $|g(x)|\le|x-x_0|$, dedurre dal teorema dei due carabinieri che $g(x)\to0$ ([Teoremi sui limiti](ref:chapter/4#p4)); calcolando $g(x_0)$ dalla stessa disuguaglianza si ottiene $g(x_0)=0$, e quindi la continuità.
 3. Per la derivabilità, scrivere il rapporto incrementale in $x_0$ e stimarlo con la maggiorazione data ([Derivata e retta tangente](ref:chapter/7#p2)).
 4. Per un esempio richiesto (funzione continua con una proprietà di segno), partire da una funzione semplice come una potenza dispari.

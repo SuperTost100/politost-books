@@ -271,6 +271,7 @@ $$\rho = |z| = \sqrt{1^2+1^2} = \sqrt{2}, \qquad \cos\theta = \frac{1}{\sqrt{2}}
 Pertanto
 
 $$z = 1+i = \sqrt{2}\left(\cos\frac{\pi}{4} + i\sin\frac{\pi}{4}\right) = \sqrt{2}\,e^{i\frac{\pi}{4}}.$$
+
 :::
 
 ### Coniugato, reciproco ed esponenziale in forma esponenziale
@@ -445,6 +446,7 @@ Se $z_0$ è una radice di $P_n(z)$, cioè $P_n(z_0)=0$, allora il binomio $(z-z_
 $$
 P_n(z) = (z-z_0)\,Q(z).
 $$
+
 :::
 
 Applicando il teorema fondamentale dell'algebra a $Q(z)$ si trova una sua radice $z_1$ (eventualmente coincidente con $z_0$), si fattorizza di nuovo e si itera il procedimento. Dopo $n$ passi si ottiene:
@@ -471,6 +473,7 @@ Sia $P_n$ un polinomio a coefficienti reali e sia $z_0 \in \mathbb{C}\setminus\m
 $$
 P_n(z_0) = 0 \implies P_n(\overline{z_0}) = 0.
 $$
+
 :::
 
 La ragione è semplice: scrivendo $P_n(z) = \sum_{k=0}^n a_k z^k$ con $a_k \in \mathbb{R}$, e usando le proprietà del coniugato (in particolare $\overline{a_k z_0^k} = a_k \overline{z_0}^k$ poiché $a_k$ è reale e il coniugato è moltiplicativo), si ottiene $\overline{P_n(z_0)} = P_n(\overline{z_0})$; se $P_n(z_0)=0$ allora anche $\overline{P_n(z_0)}=\overline{0}=0$, da cui $P_n(\overline{z_0})=0$.

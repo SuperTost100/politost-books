@@ -35,10 +35,6 @@ Un nuotatore attraversa un fiume di larghezza $L = 20\ \text{m}$ partendo dal pu
 Si scelgono gli assi con $x$ lungo la corrente e $y$ lungo la direzione di attraversamento; la velocità assoluta del nuotatore ha quindi le due componenti
 
 $$\frac{dy}{dt} = v_y = \text{costante}, \qquad \frac{dx}{dt} = v(y) = \lambda y(L-y),$$
-:::
-
-:::image{src="assets/77388cff-profilo-velocita-corrente-fiume.svg" alt="Grafico a campana della velocità della corrente in funzione della distanza dalla sponda di partenza" caption="Fig. 6.1 — Velocità di trascinamento della corrente v(y) = λy(L−y) lungo la larghezza del fiume: nulla alle due sponde, massima a metà"}
-:::
 
 ottenute applicando la composizione delle velocità $\vec{v} = \vec{v}\,' + \vec{v}_{\text{corrente}}$: la componente $y$ è interamente dovuta al nuoto (velocità relativa), la componente $x$ è interamente dovuta al trascinamento della corrente. Integrando la prima equazione si ha $y(t)=v_y t$, da cui $dt = dy/v_y$; sostituendo nella seconda e separando le variabili,
 
@@ -49,12 +45,16 @@ Numericamente,
 $$x_B = \frac{5{,}0\cdot10^{-3}\ \text{m}^{-1}\text{s}^{-1}\cdot (20\ \text{m})^3}{6\cdot 1{,}0\ \text{m/s}} \approx 6{,}7\ \text{m},$$
 
 mentre $y_B = L = 20\ \text{m}$. Il controllo dimensionale è immediato: $\lbrack \lambda\rbrack \lbrack L^3\rbrack /\lbrack v\rbrack  = (\text{m}^{-1}\text{s}^{-1})(\text{m}^3)/(\text{m/s}) = \text{m}$, coerente con una lunghezza; l'ordine di grandezza (pochi metri su una larghezza di 20 m) è ragionevole per una corrente debole.
+:::
+
+:::image{src="assets/77388cff-profilo-velocita-corrente-fiume.svg" alt="Grafico a campana della velocità della corrente in funzione della distanza dalla sponda di partenza" caption="Fig. 6.1 — Velocità di trascinamento della corrente v(y) = λy(L−y) lungo la larghezza del fiume: nulla alle due sponde, massima a metà"}
+:::
 
 :::image{src="assets/77388cff-traiettoria-nuotatore-fiume.svg" alt="Curva della posizione x in funzione di y per il nuotatore che attraversa il fiume" caption="Fig. 6.2 — Traiettoria del nuotatore nel piano xy: la deriva x(y) dovuta alla corrente, da A (y=0) a B (y=L=20 m, x_B ≈ 6,7 m)"}
 :::
 
 :::mistake{id="6.1"}
-è applicare le trasformazioni di Galileo anche quando gli assi mobili ruotano, dimenticando i termini aggiuntivi legati a $\vec{\omega}$ che vengono introdotti nella sottosezione seguente; un altro errore frequente è confondere la velocità di trascinamento (quella dell'origine o del punto del riferimento mobile coincidente con $P$) con la velocità relativa del corpo rispetto al mezzo.
+Un errore tipico è applicare le trasformazioni di Galileo anche quando gli assi mobili ruotano, dimenticando i termini aggiuntivi legati a $\vec{\omega}$ che vengono introdotti nella sottosezione seguente; un altro errore frequente è confondere la velocità di trascinamento (quella dell'origine o del punto del riferimento mobile coincidente con $P$) con la velocità relativa del corpo rispetto al mezzo.
 :::
 
 ### Riferimenti in rotazione
@@ -150,7 +150,7 @@ $$\vec{v} = \vec{v}_2 - \vec{v}_1 = (R-r_1)\,\omega\,\hat{u}_\theta, \qquad \vec
 :::
 
 :::mistake{id="6.2"}
-è scrivere $\vec{v} = \vec{v}_{O'} + \vec{v}\,'$ dimenticando il termine $\vec{\omega}\times\vec{r}\,'$ non appena il riferimento mobile ruota (per esempio una piattaforma girevole), oppure, simmetricamente, applicare il termine di Coriolis $2\vec{\omega}\times\vec{v}\,'$ anche quando il punto è in quiete nel riferimento mobile ($\vec{v}\,'=\vec{0}$), caso in cui tale termine è identicamente nullo. Un altro errore frequente è confondere il termine centripeto $\vec{\omega}\times(\vec{\omega}\times\vec{r}\,')$, che ha modulo $\omega^2 r'_\perp$, con $r'_\perp$ distanza di $P$ dall'asse di rotazione, ed è diretto verso l'asse di rotazione (il termine centrifugo, apparente, ha lo stesso modulo ma segno opposto), con l'accelerazione di Coriolis, che invece è ortogonale sia a $\vec{\omega}$ sia a $\vec{v}\,'$ e si annulla per un punto fermo rispetto al riferimento mobile. Queste scomposizioni dell'accelerazione sono il punto di partenza per interpretare, nella sezione successiva, i termini $-m\vec{a}_T$ e $-m\vec{a}_{Co}$ come [forze apparenti](ref:chapter/6#p3) in un riferimento non inerziale.
+Un errore tipico è scrivere $\vec{v} = \vec{v}_{O'} + \vec{v}\,'$ dimenticando il termine $\vec{\omega}\times\vec{r}\,'$ non appena il riferimento mobile ruota (per esempio una piattaforma girevole), oppure, simmetricamente, applicare il termine di Coriolis $2\vec{\omega}\times\vec{v}\,'$ anche quando il punto è in quiete nel riferimento mobile ($\vec{v}\,'=\vec{0}$), caso in cui tale termine è identicamente nullo. Un altro errore frequente è confondere il termine centripeto $\vec{\omega}\times(\vec{\omega}\times\vec{r}\,')$, che ha modulo $\omega^2 r'_\perp$, con $r'_\perp$ distanza di $P$ dall'asse di rotazione, ed è diretto verso l'asse di rotazione (il termine centrifugo, apparente, ha lo stesso modulo ma segno opposto), con l'accelerazione di Coriolis, che invece è ortogonale sia a $\vec{\omega}$ sia a $\vec{v}\,'$ e si annulla per un punto fermo rispetto al riferimento mobile. Queste scomposizioni dell'accelerazione sono il punto di partenza per interpretare, nella sezione successiva, i termini $-m\vec{a}_T$ e $-m\vec{a}_{Co}$ come [forze apparenti](ref:chapter/6#p3) in un riferimento non inerziale.
 :::
 
 ## p3 | Forze apparenti
@@ -336,12 +336,12 @@ $$x'(t^\ast) = \frac{1}{3}\omega\cos\phi\sqrt{\frac{8h^3}{g}}$$
 Per $h = 100\ \text{m}$ e $\phi = 45°$ si ha $t^\ast = \sqrt{2\cdot 100/9,81}\ \text{s} \approx 4,52\ \text{s}$ e
 
 $$x'(t^\ast) \approx \frac{1}{3}\cdot 7,29\cdot 10^{-5}\ \text{s}^{-1}\cdot \cos 45° \cdot \sqrt{\frac{8\cdot (100\ \text{m})^3}{9,81\ \text{m/s}^2}} \approx 1,6\ \text{cm}$$
+
+un effetto piccolissimo ma non nullo, coerente con l'ordine di grandezza di $\omega$: nessun esperimento di laboratorio ordinario lo rivela, ma esso è misurabile con strumenti di precisione ed è la stessa causa fisica della deviazione dei venti e delle correnti oceaniche su scala planetaria (effetto Coriolis). Il controllo dimensionale conferma $\lbrack \omega\rbrack \lbrack g\rbrack \lbrack t^3\rbrack  = \text{s}^{-1}\cdot\text{m/s}^2\cdot\text{s}^3 = \text{m}$, coerente con una lunghezza.
 :::
 
 :::image{src="assets/d33fbe37-deviazione-est-caduta.svg" alt="Grafico della deviazione verso est in funzione del tempo durante una caduta libera di 100 metri a latitudine 45 gradi" caption="Fig. 6.6 — Deviazione verso est x'(t) durante la caduta libera dell'esempio (h = 100 m, φ = 45°): la crescita è cubica nel tempo e raggiunge circa 1,6 cm all'istante di impatto t* ≈ 4,52 s"}
 :::
-
-un effetto piccolissimo ma non nullo, coerente con l'ordine di grandezza di $\omega$: nessun esperimento di laboratorio ordinario lo rivela, ma esso è misurabile con strumenti di precisione ed è la stessa causa fisica della deviazione dei venti e delle correnti oceaniche su scala planetaria (effetto Coriolis). Il controllo dimensionale conferma $\lbrack \omega\rbrack \lbrack g\rbrack \lbrack t^3\rbrack  = \text{s}^{-1}\cdot\text{m/s}^2\cdot\text{s}^3 = \text{m}$, coerente con una lunghezza.
 
 :::mistake{id="6.3"}
 Un errore frequente consiste nel trascurare completamente gli effetti della rotazione terrestre anche quando l'esercizio richiede esplicitamente una stima quantitativa (confondendo "piccolo" con "nullo"), oppure nel sommare scalarmente i moduli di $\vec{g}_0$ e del termine centrifugo senza tenerne conto come vettori con direzioni diverse a latitudine intermedia, un errore analogo a quello già segnalato per la scomposizione della forza peso sul piano inclinato. Un secondo errore tipico è introdurre la forza di Coriolis anche quando si risolve il problema nel riferimento inerziale (ad esempio un osservatore fuori dalla Terra): le forze apparenti compaiono solo nelle equazioni scritte nel riferimento non inerziale.

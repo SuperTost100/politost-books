@@ -197,14 +197,20 @@ $$\int_0^1 \log x \, dx.$$
 La funzione $f(x) = \log x$ è continua su $\rbrack 0,1\rbrack $, quindi localmente integrabile, ma $\lim_{x\to 0^+}\log x = -\infty$: è illimitata vicino a $0$, e l'integrale è improprio di seconda specie.
 
 Per definizione,
-$$\int_0^1 \log x\,dx = \lim_{c\to 0^+}\int_c^1 \log x \, dx.$$
+
+$$
+\int_0^1 \log x\,dx = \lim_{c\to 0^+}\int_c^1 \log x \, dx.
+$$
 
 Calcoliamo una primitiva per parti, integrando $1 \cdot \log x$:
 
 $$\int \log x \, dx = x\log x - \int x \cdot \frac{1}{x}\,dx = x\log x - x + k.$$
 
 Quindi
-$$\int_c^1 \log x \, dx = \big[x\log x - x\big]_c^1 = (1\cdot \log 1 - 1) - (c\log c - c) = -1 - c\log c + c.$$
+
+$$
+\int_c^1 \log x \, dx = \big[x\log x - x\big]_c^1 = (1\cdot \log 1 - 1) - (c\log c - c) = -1 - c\log c + c.
+$$
 
 Per $c \to 0^+$ si ha $c \to 0$ e, per il limite notevole della parte principale di $x\log x$ in $0$, $c\log c \to 0$ (infinitesimo campione dominante sul logaritmo). Quindi
 
@@ -258,7 +264,10 @@ L'idea geometrica è semplice: se $f$ sta sotto $g$ e l'area sotto $g$ è finita
 :::
 
 Un enunciato identico, con le disuguaglianze opportunamente adattate, vale per gli integrali di seconda specie confrontando il comportamento vicino al punto di singolarità, e per entrambe le specie vale la formulazione equivalente in termini di disuguaglianza tra integrali:
-$$0 \le f(x) \le g(x)\ \ \forall x \ge a \ \Longrightarrow\ 0 \le \int_a^{+\infty} f(x)\,dx \le \int_a^{+\infty} g(x)\,dx.$$
+
+$$
+0 \le f(x) \le g(x)\ \ \forall x \ge a \ \Longrightarrow\ 0 \le \int_a^{+\infty} f(x)\,dx \le \int_a^{+\infty} g(x)\,dx.
+$$
 
 Il criterio del confronto richiede di conoscere o costruire una maggiorante o una minorante esplicita, cosa che spesso è scomoda. Nella pratica si usa quasi sempre la sua versione asintotica, più semplice da applicare.
 
@@ -302,7 +311,10 @@ Occorre inoltre ricordare che se l'integrale del modulo **diverge**, non si può
 ### Esempio svolto: uso combinato dei criteri
 
 Studiamo la convergenza di
-$$\int_0^{+\infty} \frac{1}{(1+x)\sqrt[3]{x-1}}\,dx.$$
+
+$$
+\int_0^{+\infty} \frac{1}{(1+x)\sqrt[3]{x-1}}\,dx.
+$$
 
 Il dominio della funzione integranda richiede $x \ne 1$ (il denominatore si annulla), quindi l'integrale è multi-improprio: oltre all'estremo $+\infty$, c'è una singolarità interna in $x=1$. Spezziamo l'intervallo in tre parti: $\lbrack 0,1\lbrack $, $\rbrack 1,2\rbrack $, $\lbrack 2,+\infty\lbrack $.
 
@@ -453,8 +465,6 @@ Questo capitolo è chiesto a volte all'esame. Compare soprattutto nello scritto,
 ### Studio della convergenza di un integrale
 
 **Cosa chiede l'esame.** È il tipo più comune: studiare il comportamento di un integrale improprio, di prima o di seconda specie, con integrando esplicito. Spesso l'integrando ha segno variabile, per la presenza di $\sin x$, oppure contiene un parametro come $k$ da discutere.
-
-**Metodo.**
 
 **Metodo.**
 

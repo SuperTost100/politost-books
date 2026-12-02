@@ -145,6 +145,7 @@ Sia $I=\lbrack a,b\rbrack $ limitato e chiuso, siano le $f_n$ integrabili su $I$
 $$
 \int_a^b f_n(x)\,dx\longrightarrow\int_a^b f(x)\,dx.
 $$
+
 :::
 
 :::theorem{id="7.4" title="derivazione"}
@@ -296,6 +297,7 @@ Se le $f_k$ sono continue in $\lbrack a,b\rbrack $ e $\sum f_k$ converge uniform
 $$
 \int_a^b s(x)\,dx = \sum_{k=0}^{\infty} \int_a^b f_k(x)\,dx.
 $$
+
 :::
 
 :::theorem{id="7.9" title="derivazione termine a termine"}
@@ -304,6 +306,7 @@ Sia $I$ un intervallo limitato e siano $f_k \in C^1(I)$. Se $\sum f_k$ converge 
 $$
 s'(x) = \sum_{k=0}^{\infty} f_k'(x).
 $$
+
 :::
 
 :::mistake{id="7.5"}
@@ -427,6 +430,7 @@ Le serie ottenute hanno lo stesso raggio $R$. In particolare $s\in C^\infty$ e i
 $$
 a_k=\frac{s^{(k)}(x_0)}{k!}.
 $$
+
 :::
 
 La formula dei coefficienti si ottiene derivando $k$ volte e valutando in $x_0$.
@@ -654,13 +658,12 @@ Questo capitolo è chiesto spesso all'esame. Il tipo di esercizio più comune è
 
 **Metodo.**
 
-1. Individua il centro $x_0$ e riconosci se la serie è lacunare o contiene una potenza $(x-x_0)^{m k}$ con $m>1$. In questo caso poni $y=(x-x_0)^m$ e studia la serie in $y$ ([Serie di potenze](ref:chapter/7#p4)).
-2. Scrivi il coefficiente $a_k$ nella variabile $y$, senza segni alterni né potenze di $y$. Calcola $\lim |a_{k+1}/a_k|$ con il criterio del rapporto oppure $\lim \sqrt[k]{|a_k|}$ con quello della radice, secondo la formula {{formula:7.3}} ([Serie a termini positivi](ref:chapter/6#p4)). Il raggio in $y$ è l'inverso del limite.
-3. Torna alla variabile $x$. Da $|y|<\rho$ segue $|x-x_0|^m<\rho$, cioè $R=\rho^{1/m}$ ([Serie di potenze](ref:chapter/7#p4)).
-4. Se è richiesto l'insieme di convergenza, sostituisci i due estremi $x_0\pm R$ e studia le serie numeriche ottenute, con confronto, Leibniz o convergenza assoluta ([Serie di segno qualunque](ref:chapter/6#p5)).
-5. Se è richiesta la somma, riconduci la serie a una nota (geometrica, logaritmo, arcotangente) derivando o integrando termine a termine, che non cambia il raggio ([Serie di potenze](ref:chapter/7#p4)).
-
-**Errori tipici.**
+1. Individua il centro $x_0$ e verifica se gli esponenti sono multipli fissi di un intero $m>1$. In tal caso poni $y=(x-x_0)^m$ e studia la serie in $y$ ([Serie di potenze](ref:chapter/7#p4)).
+2. Per una serie lacunare come $\sum x^{k!}$, applica il criterio del rapporto ai termini non nulli, come nel capitolo [Serie a termini positivi](ref:chapter/6#p4).
+3. Scrivi il coefficiente $a_k$ nella variabile $y$, senza segni alterni né potenze di $y$. Calcola $\lim |a_{k+1}/a_k|$ con il criterio del rapporto oppure $\lim \sqrt[k]{|a_k|}$ con quello della radice, secondo la formula {{formula:7.3}} ([Serie a termini positivi](ref:chapter/6#p4)). Il raggio in $y$ è l'inverso del limite.
+4. Torna alla variabile $x$. Da $|y|<\rho$ segue $|x-x_0|^m<\rho$, cioè $R=\rho^{1/m}$ ([Serie di potenze](ref:chapter/7#p4)).
+5. Se è richiesto l'insieme di convergenza, sostituisci i due estremi $x_0\pm R$ e studia le serie numeriche ottenute, con confronto, Leibniz o convergenza assoluta ([Serie di segno qualunque](ref:chapter/6#p5)).
+6. Se è richiesta la somma, riconduci la serie a una nota (geometrica, logaritmo, arcotangente) derivando o integrando termine a termine, che non cambia il raggio ([Serie di potenze](ref:chapter/7#p4)).
 
 **Errori tipici.**
 

@@ -63,6 +63,7 @@ Quindi $\nabla f(x,y) = \mathbf{x}/\|\mathbf{x}\|$, con $\operatorname{dom}\nabl
 $$
 \nabla f(2,-1) = \left(\frac{2}{\sqrt5},-\frac{1}{\sqrt5}\right)=\frac{1}{\sqrt5}(2,-1). \quad
 $$
+
 :::
 
 :::example{id="2.2" title="tre variabili"}
@@ -138,6 +139,7 @@ Per $f=\sqrt{x^2+y^2}$ in $(2,-1)$ si prenda $\mathbf{v}=\frac{1}{\sqrt2}(1,1)$,
 $$
 \frac{\partial f}{\partial\mathbf{v}}(2,-1)=\frac{1}{\sqrt5}(2,-1)\cdot\frac{1}{\sqrt2}(1,1)=\frac{2-1}{\sqrt{10}}=\frac{1}{\sqrt{10}}.
 $$
+
 :::
 
 :::mistake{id="2.1"}
@@ -296,6 +298,7 @@ Se $f$ è differenziabile in $\mathbf{x}_0$, esiste la derivata direzionale lung
 $$
 \frac{\partial f}{\partial \mathbf{v}}(\mathbf{x}_0)=\nabla f(\mathbf{x}_0)\cdot\mathbf{v}=\frac{\partial f}{\partial x_1}(\mathbf{x}_0)v_1+\cdots+\frac{\partial f}{\partial x_n}(\mathbf{x}_0)v_n.
 $$
+
 :::
 
 L'idea della dimostrazione: si pone $\mathbf{x}=\mathbf{x}_0+t\mathbf{v}$ nella relazione di differenziabilità. Poiché $\|t\mathbf{v}\|=|t|\,\|\mathbf{v}\|$, il resto è $o(t)$, e dividendo per $t$ e passando al limite resta $\nabla f(\mathbf{x}_0)\cdot\mathbf{v}$.
@@ -520,6 +523,7 @@ $$Hf(\mathbf{0})=\begin{pmatrix} 1 & 2 & -3\\ 2 & 4 & -6\\ -3 & -6 & 9\end{pmatr
 Il termine quadratico $\tfrac12(x,y,z)\cdot Hf(\mathbf{0})(x,y,z)$ vale $\tfrac12\,(x^2+4y^2+9z^2+4xy-6xz-12yz)$. Dunque
 
 $$Tf_{2,\mathbf{0}}(x,y,z) = 1 + x + 2y - 3z + \frac{1}{2}\left(x^2 + 4y^2 + 9z^2 + 4xy - 6xz - 12yz\right).$$
+
 :::
 
 ### Uso per approssimare

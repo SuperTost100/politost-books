@@ -151,6 +151,7 @@ Le funzioni reali nascono dalle parti reale e immaginaria di $e^{(\alpha+i\beta)
 Per $y'''+y''-2y=0$ il polinomio caratteristico è $\chi(\lambda)=\lambda^3+\lambda^2-2$, con la radice reale $\lambda_1=1$. Dividendo si ottiene $\chi(\lambda)=(\lambda-1)(\lambda^2+2\lambda+2)$, da cui le radici complesse coniugate $\lambda_{2,3}=-1\pm i$. L'integrale generale reale è
 
 $$y(t)=c_1e^{t}+c_2e^{-t}\cos t+c_3e^{-t}\sin t,\qquad c_1,c_2,c_3\in\mathbb{R}.$$
+
 :::
 
 ### Soluzione particolare: il metodo di somiglianza
@@ -344,6 +345,7 @@ Calcolare $\mathcal{L}\lbrack e^{2t}\cos 3t\rbrack $.
 Si ha $\mathcal{L}\lbrack \cos 3t\rbrack =\dfrac{s}{s^2+9}$. Per la traslazione in $s$ con $a=2$ si sostituisce $s$ con $s-2$:
 
 $$\mathcal{L}\lbrack e^{2t}\cos 3t\rbrack =\frac{s-2}{(s-2)^2+9},\qquad s>2.$$
+
 :::
 
 :::example{id="9.6"}
@@ -352,6 +354,7 @@ Calcolare $\mathcal{L}\lbrack \sin^2 t\rbrack $ usando la derivata.
 Sia $f(t)=\sin^2t$, con $f(0)=0$ e $f'(t)=2\sin t\cos t=\sin 2t$. Allora $\mathcal{L}\lbrack f'\rbrack =\dfrac{2}{s^2+4}$, e per la regola della derivata $sF(s)-f(0)=sF(s)$. Perciò
 
 $$F(s)=\frac{2}{s\,(s^2+4)}.$$
+
 :::
 
 :::example{id="9.7"}
@@ -364,6 +367,7 @@ $$H(t-2)\,t^2=H(t-2)\big[(t-2)^2+4(t-2)+4\big].$$
 Posto $f(\tau)=\tau^2+4\tau+4$, si ha $F(s)=\dfrac{2}{s^3}+\dfrac{4}{s^2}+\dfrac{4}{s}$, e infine
 
 $$\mathcal{L}\lbrack H(t-2)\,t^2\rbrack =e^{-2s}\left(\frac{2}{s^3}+\frac{4}{s^2}+\frac4s\right).$$
+
 :::
 
 In modo analogo, la finestra $H(t-1)-H(t-3)$, uguale a $1$ per $1\le t<3$ e a $0$ altrove, ha trasformata $\dfrac{e^{-s}-e^{-3s}}{s}$.
@@ -463,6 +467,7 @@ Date $f,g$ continue a tratti su $\lbrack 0,+\infty)$, il loro prodotto di convol
 $$
 (f*g)(t)=\int_0^t f(u)\,g(t-u)\,du,\qquad t\ge0.
 $$
+
 :::
 
 La convoluzione è commutativa, associativa e distributiva rispetto alla somma. Si ha $f*g=g*f$, come si vede col cambio di variabile $u\mapsto t-u$.
@@ -503,6 +508,7 @@ Antitrasformare $F(s)=\dfrac{e^{-2s}}{s(s+1)}$. Si scompone $\dfrac{1}{s(s+1)}=\
 $$
 f(t)=H(t-2)\left(1-e^{-(t-2)}\right)=\begin{cases}0 & 0\le t<2,\\[2pt] 1-e^{-(t-2)} & t\ge2.\end{cases}
 $$
+
 :::
 
 :::image{src="assets/f09fb713-antitrasformata-ritardo-grafico.svg" alt="Grafico di f(t) = H(t-2)(1-e^{-(t-2)}) e della funzione non ritardata 1-e^{-t}" caption="Fig. 9.2 — La curva continua è la funzione ritardata: nulla fino a t = 2, poi uguale a 1 - e^{-(t-2)}. La curva tratteggiata è 1 - e^{-t}: la prima è la seconda traslata a destra di 2."}
@@ -717,8 +723,6 @@ Questo capitolo è chiesto spesso all'esame, e il tipo di esercizio più frequen
 ### Antitrasformata di una funzione razionale
 
 **Cosa chiede l'esame.** Data una funzione razionale come $F(s)=\frac{3s^3-s^2-4}{s^4+4s^2}$, si chiede di individuare tra quattro funzioni del tempo quella che ha $F$ come trasformata. Il denominatore contiene di solito un fattore $s^2$ (radice doppia in zero) e un fattore quadratico irriducibile; le alternative differiscono per seno o coseno e per il segno dei termini.
-
-**Metodo.**
 
 **Metodo.**
 

@@ -99,7 +99,9 @@ Il numero del periodo e il numero del gruppo hanno un significato preciso in ter
 
 La tavola si divide in tre grandi blocchi. I **gruppi 1, 2 e 13–18** contengono gli elementi dei **gruppi principali**; i **gruppi 3–12** contengono gli **elementi di transizione**; al di sotto del corpo principale della tavola si collocano due serie di **elementi di transizione interna** (i lantanidi e gli attinidi), che si inseriscono, nell'ordine di numero atomico, tra gli elementi del gruppo 3 e quelli del gruppo 4.
 
-**Errore tipico 2.2**: collocare l'idrogeno tra i metalli alcalini solo perché occupa la prima casella del gruppo 1. L'idrogeno ha configurazione elettronica $1s^1$ e condivide con i metalli alcalini il numero di elettroni esterni, ma il suo comportamento chimico è molto diverso: non è un metallo e va considerato un caso a parte.
+:::mistake{id="2.2"}
+Collocare l'idrogeno tra i metalli alcalini solo perché occupa la prima casella del gruppo 1. L'idrogeno ha configurazione elettronica $1s^1$ e condivide con i metalli alcalini il numero di elettroni esterni, ma il suo comportamento chimico è molto diverso: non è un metallo e va considerato un caso a parte.
+:::
 
 ### Nomi dei principali gruppi
 
@@ -160,6 +162,7 @@ Si definisce unità di massa atomica, indicata con $u$ (o uma, o dalton, $\mathr
 $$
 1\ u = \frac{1}{12}\, m(^{12}\mathrm{C}) = 1{,}66059\times 10^{-27}\ \mathrm{kg} = 1{,}66\times 10^{-24}\ \mathrm{g}.
 $$
+
 :::
 
 Il carbonio-12 è stato scelto come riferimento perché, con questa convenzione, protoni e neutroni hanno massa praticamente unitaria, il che semplifica il confronto tra atomi diversi.
@@ -182,7 +185,10 @@ Dati: $m_1 = 106{,}90509\ u$, $x_1 = 0{,}5184$; $m_2 = 108{,}90476\ u$, $x_2 = 0
 Strategia: applicare la media pesata della formula {{formula:2.3}}, verificando che $x_1+x_2=1$.
 
 Calcolo:
-$$\mathrm{MA}(\mathrm{Ag}) = 106{,}90509 \times 0{,}5184 + 108{,}90476 \times 0{,}4816 = 55{,}42\ u + 52{,}45\ u = 107{,}87\ u.$$
+
+$$
+\mathrm{MA}(\mathrm{Ag}) = 106{,}90509 \times 0{,}5184 + 108{,}90476 \times 0{,}4816 = 55{,}42\ u + 52{,}45\ u = 107{,}87\ u.
+$$
 
 Verifica: il risultato è compreso tra le due masse isotopiche, come deve essere per qualunque media pesata, ed è più vicino a $106{,}91\ u$ perché quell'isotopo ha abbondanza leggermente maggiore. Il valore $107{,}87\ u$ coincide con quello tabulato per l'argento.
 :::
@@ -261,7 +267,10 @@ Dati: $n_{\mathrm{Ag}} = 0{,}0342\ \mathrm{mol}$; $M_{\mathrm{Ag}} = 107{,}87\ \
 Strategia: isolare $m$ dalla formula {{formula:2.4}}, ottenendo $m = n \cdot M$.
 
 Calcolo:
-$$m_{\mathrm{Ag}} = n_{\mathrm{Ag}} \cdot M_{\mathrm{Ag}} = 0{,}0342\ \mathrm{mol} \times 107{,}87\ \mathrm{g/mol} = 3{,}69\ \mathrm{g}.$$
+
+$$
+m_{\mathrm{Ag}} = n_{\mathrm{Ag}} \cdot M_{\mathrm{Ag}} = 0{,}0342\ \mathrm{mol} \times 107{,}87\ \mathrm{g/mol} = 3{,}69\ \mathrm{g}.
+$$
 
 Verifica: l'ordine di grandezza è ragionevole, perché $0{,}0342\ \mathrm{mol}$ è una piccola frazione di mole, e $3{,}69\ \mathrm{g}$ è una massa piccola ma misurabile con una bilancia da laboratorio.
 :::
@@ -274,7 +283,10 @@ Dati: $n_{\mathrm{H_2O}} = 2{,}33\ \mathrm{mol}$; in ogni molecola di $\mathrm{H
 Strategia: applicare la formula {{formula:2.5}} con $a=2$.
 
 Calcolo:
-$$n^{\circ}_{\text{atomi di H}} = a \cdot n_{\mathrm{H_2O}} \cdot N_A = 2 \times 2{,}33 \times 6{,}022\times 10^{23} = 2{,}81 \times 10^{24}.$$
+
+$$
+n^{\circ}_{\text{atomi di H}} = a \cdot n_{\mathrm{H_2O}} \cdot N_A = 2 \times 2{,}33 \times 6{,}022\times 10^{23} = 2{,}81 \times 10^{24}.
+$$
 
 Verifica: il risultato è circa il doppio di $n_{\mathrm{H_2O}} \cdot N_A \approx 1{,}40\times10^{24}$, coerentemente con i due atomi di idrogeno per molecola.
 :::
@@ -324,7 +336,7 @@ Questo capitolo è chiesto spesso all'esame. Di solito non compare come esercizi
 2. Converti la massa in grammi e poi in moli con {{formula:2.4}}.
 3. Converti il volume finale in litri ($980\,\mathrm{cm^3} = 0{,}980\,\mathrm{L}$) e calcola la molarità con [(11.3)](ref:formula/11.3): [Espressioni della concentrazione](ref:chapter/11#p3).
 4. Per un'aliquota, la concentrazione resta la stessa e cambiano le moli: moltiplica la molarità per il volume prelevato in litri.
-5. Se il sale è ionico, ricorda che si dissocia: la concentrazione di ciascuno ione si ottiene moltiplicando la molarità per il numero di ioni per formula: [Simboli, formule e ioni](ref:chapter/3#p2).
+5. Se il sale è ionico, la molarità moltiplicata per il numero di ioni per formula dà la concentrazione analitica di ciascuno ione; la concentrazione all'equilibrio può differire se lo ione reagisce ulteriormente in acqua: [Simboli, formule e ioni](ref:chapter/3#p2).
 
 **Errori tipici.**
 

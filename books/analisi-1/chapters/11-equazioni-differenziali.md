@@ -42,6 +42,7 @@ Un'equazione può già essere data in questa forma, oppure può essere necessari
 Una funzione $y: I \to \mathbb{R}$, con $I$ intervallo, derivabile $n$ volte su $I$, è **soluzione** dell'equazione differenziale sull'intervallo $I$ se e solo se
 
 $$F\left(t,\, y(t),\, y'(t),\, \ldots,\, y^{(n)}(t)\right) = 0 \quad \text{per ogni } t \in I.$$
+
 :::
 
 In particolare, se l'equazione è scritta in forma normale come in {{formula:11.1}}, la condizione di soluzione si riduce a $y^{(n)}(t) = g\left(t,\, y(t),\, y'(t),\, \ldots,\, y^{(n-1)}(t)\right)$ per ogni $t \in I$, dove $g$ è la funzione a secondo membro della forma normale, in generale distinta dalla $F$ dell'equazione implicita.
@@ -90,6 +91,7 @@ $$k e^{1} = 3 \quad \Longrightarrow \quad k = \frac{3}{e}.$$
 Sostituendo si ottiene l'unica soluzione del problema di Cauchy:
 
 $$y(t) = \frac{3}{e}\,e^t = 3e^{t-1}.$$
+
 :::
 
 :::image{src="assets/085f8d30-soluzione-cauchy-esponenziale.svg" alt="grafico di y = 3 e^(t-1) con il punto (1,3) evidenziato" caption="Fig. 11.1 — La curva integrale che passa per il punto (1,3): tra tutte le y = k e^t, la condizione iniziale seleziona k = 3/e"}
@@ -567,6 +569,7 @@ $$
 che, risolto, dà $c_1 = 0$ e $c_2 = -\dfrac{17}{48}$. La soluzione del problema di Cauchy è quindi
 
 $$y(t) = -\frac{17}{48} e^{-3t} - \frac{1}{16} e^t.$$
+
 :::
 
 Come sempre accade con un problema di Cauchy, le due condizioni iniziali selezionano, tra le infinite soluzioni dell'equazione differenziale (parametrizzate da $c_1, c_2$), un'unica soluzione; senza di esse resterebbe una famiglia a due parametri.
@@ -617,8 +620,8 @@ Questo capitolo è chiesto a volte all'esame. Compare soprattutto nell'esercizio
 2. Cercare le soluzioni costanti, cioè gli zeri di $f$: sono soluzioni a tutti gli effetti e vanno scritte esplicitamente.
 3. Dove $f(y)\neq 0$, separare le variabili e integrare i due membri, ottenendo $F(y)=G(t)+c$ come in {{formula:11.8}}. Gli integrali richiedono le tecniche di [integrazione](ref:chapter/9#p2) viste nel capitolo sugli integrali indefiniti.
 4. Ricavare $y$ in forma esplicita, se possibile.
-5. Con il dato iniziale, determinare la costante $c$. Se il dato iniziale è uno zero di $f$, la soluzione è la costante corrispondente.
-6. Determinare l'intervallo massimale: è il più grande intervallo contenente $t_0$ su cui l'espressione trovata è definita e soddisfa l'equazione. Controllare dove si annullano i denominatori e dove i logaritmi e le radici perdono senso. Si veda l'esempio di $y'=y^2$ nella [sezione sulle variabili separabili](ref:chapter/11#p4).
+5. Con il dato iniziale, determinare la costante $c$. Se il dato iniziale è uno zero di $f$, la funzione costante corrispondente è soluzione, ed è l'unica quando vale l'unicità.
+6. Determinare l'intervallo massimale: è il più grande intervallo contenente $t_0$ su cui l'espressione trovata è definita e soddisfa l'equazione. Controllare dove si annullano i denominatori e dove i logaritmi e le radici perdono senso. Se a un estremo la soluzione raggiunge uno zero di $f$, controllare anche se si prolunga con la soluzione costante. Si veda l'esempio di $y'=y^2$ nella [sezione sulle variabili separabili](ref:chapter/11#p4).
 
 **Errori tipici.**
 

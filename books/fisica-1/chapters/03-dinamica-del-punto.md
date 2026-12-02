@@ -458,6 +458,7 @@ $$F_{s,\mathrm{MAX}} = \mu_s N$$
 :::
 
 La condizione che garantisce la quiete (condizione di aderenza) è quindi una disuguaglianza, non un'uguaglianza:
+
 $$
 |\vec{f}_s| \le \mu_s N.
 $$
@@ -890,10 +891,8 @@ Questo capitolo è chiesto quasi sempre all'esame. Compare soprattutto nei probl
 1. Disegnare il diagramma di corpo libero di ciascun corpo, scegliere gli assi parallelo e perpendicolare al piano e proiettare la seconda legge ([Principi della dinamica](ref:chapter/3#p2)).
 2. Scomporre il peso con $mg\sin\theta$ lungo il piano e $mg\cos\theta$ perpendicolarmente. Ricavare $N$ dall'equilibrio nella direzione normale ([Reazioni vincolari ed equilibrio](ref:chapter/3#p5)).
 3. Scegliere il modello di attrito. Se il corpo scivola, usare $f_d = \mu_d N$ opposta alla velocità. Se il corpo è fermo o rotola senza strisciare, la forza $f_s$ è incognita e va verificata la condizione $|f_s| \le \mu_s N$ ([Forze di attrito](ref:chapter/3#p6)).
-4. Per corpi collegati da un filo ideale o da una barretta, scrivere una equazione per ciascun corpo con la stessa accelerazione e la stessa tensione, quindi risolvere il sistema.
+4. Per corpi collegati da un filo ideale senza massa o da una barretta rigida, scrivere un'equazione per ciascun corpo con la stessa accelerazione. Se il filo passa su una carrucola massiva che accelera, le tensioni ai suoi estremi sono diverse: scrivere anche l'equazione del moto rotazionale della carrucola.
 5. Se servono velocità in funzione dello spazio percorso, usare il teorema lavoro-energia con il lavoro dell'attrito ([Energia cinetica e teorema lavoro-energia](ref:chapter/4#p3)) e controllare il segno dell'accelerazione ottenuta.
-
-**Errori tipici.**
 
 **Errori tipici.**
 
@@ -911,8 +910,6 @@ Questo capitolo è chiesto quasi sempre all'esame. Compare soprattutto nei probl
 ### Molla ed energia
 
 **Cosa chiede l'esame.** Un corpo urta o comprime una molla, spesso dopo aver percorso un tratto liscio e uno scabro. Si chiedono la compressione massima, la velocità all'uscita dal tratto scabro o la condizione perché il corpo si fermi. Con un disco che rotola attaccato alla molla si chiede anche la pulsazione delle oscillazioni e il valore massimo dell'ampiezza compatibile con l'aderenza.
-
-**Metodo.**
 
 **Metodo.**
 

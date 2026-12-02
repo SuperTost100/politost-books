@@ -59,12 +59,14 @@ sfruttando proprio il limite notevole di successioni $\lim_{n\to\infty}\left(1+\
 
 Anche per $x\to-\infty$ vale lo stesso limite. Per dimostrarlo si pone $t = -x$, cosicché $x\to-\infty \iff t\to+\infty$, e si calcola
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \lim_{t\to+\infty} \left(1-\frac{1}{t}\right)^{-t}
 &= \lim_{t\to+\infty} \left(\frac{t-1}{t}\right)^{-t}
 = \lim_{t\to+\infty} \left(\frac{t-1}{t-1}+\frac{1}{t-1}\right)^{t}\\
 &= \lim_{t\to+\infty} \left(1+\frac{1}{t-1}\right)^{t-1} \cdot \left(1+\frac{1}{t-1}\right) = e \cdot 1 = e.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Il passaggio chiave è la scomposizione dell'esponente $t = (t-1) + 1$, che isola esattamente il limite notevole già noto.
 
@@ -153,6 +155,7 @@ $$\lim_{x\to 0} \frac{e^{2x}-1}{2x} = \lim_{t\to 0}\frac{e^t - 1}{t} = 1, \qquad
 per {{formula:6.4}} e per {{formula:6.6}} (nella forma reciproca). Quindi
 
 $$\lim_{x\to 0} \frac{e^{2x}-1}{\sin(3x)} = 1 \cdot 1 \cdot \frac{2}{3} = \frac{2}{3}.$$
+
 :::
 
 :::example{id="6.2"}
@@ -490,7 +493,7 @@ Questo capitolo è chiesto spesso all'esame. Compare soprattutto dentro l'Eserci
 
 **Metodo.**
 
-1. Si scrive la definizione con tutte le ipotesi: l'intorno del punto, la funzione al denominatore non nulla, il limite del rapporto ([{{formula:@o-piccolo-definizione}}](ref:chapter/6#p3)).
+1. Si scrive la definizione con tutte le ipotesi: l'intorno del punto, la funzione al denominatore non nulla, il limite del rapporto {{formula:6.9}}.
 2. Si traduce l'affermazione in termini di limiti dei rapporti con il campione.
 3. Si cerca un controesempio semplice con potenze: $f=x^k+x^{k+1}$ e $g=-x^k$, oppure $f=x^k$ e $g=-x^k$ (per le somme che si annullano).
 4. Se l'affermazione è vera, si dimostra con l'algebra dei limiti e con le proprietà dell'o piccolo ([Algebra dei limiti e forme indeterminate](ref:chapter/4#p6)).
@@ -498,7 +501,7 @@ Questo capitolo è chiesto spesso all'esame. Compare soprattutto dentro l'Eserci
 
 **Errori tipici.**
 
-- Dimenticare che la somma di due infinitesimi di ordine $\alpha$ ha ordine almeno $\alpha$, non esattamente $\alpha$: i coefficienti principali possono cancellarsi.
+- Dimenticare che nella somma di due infinitesimi di ordine $\alpha$ i coefficienti principali possono cancellarsi: l'ordine della somma, se esiste, è almeno $\alpha$ e non necessariamente $\alpha$.
 - Trattare $o(\cdot)$ come una funzione specifica, per esempio scrivere $o(x)-o(x)=0$.
 - Dedurre da $f=o(g)$ che $e^f=o(e^g)$: la relazione non si conserva sotto composizione con l'esponenziale.
 - Dimostrare con un solo esempio un'affermazione generale, o rifiutarla senza costruire un controesempio esplicito.

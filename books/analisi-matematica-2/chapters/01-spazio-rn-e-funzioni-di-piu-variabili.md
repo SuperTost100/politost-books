@@ -258,7 +258,10 @@ Alcuni esempi tipici: $f(x,y)=\dfrac{y^2+x^2}{y^2-x^2}$ è definita su $\mathbb{
 
 :::example{id="1.6" title="dominio con logaritmo"}
 Determinare e disegnare il dominio di
-$$f(x,y)=\log\!\big[(y-x^2)(2x^2-y)\big].$$
+
+$$
+f(x,y)=\log\!\big[(y-x^2)(2x^2-y)\big].
+$$
 
 *Passo 1.* L'unica restrizione è quella del logaritmo: $(y-x^2)(2x^2-y)>0$.
 

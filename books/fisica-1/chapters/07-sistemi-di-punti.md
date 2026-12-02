@@ -89,10 +89,6 @@ Il momento risultante, rispetto a un polo qualsiasi, di tutte le forze interne a
 Si calcoli, rispetto a un polo $O$ arbitrario, la somma dei momenti della coppia di forze interne scambiate tra $P_i$ e $P_j$:
 
 $$\vec{M}_{i,j}^{(I)} = \vec{r}_i \times \vec{F}_{i,j} + \vec{r}_j \times \vec{F}_{j,i} = \vec{r}_i \times \vec{F}_{i,j} - \vec{r}_j \times \vec{F}_{i,j} = (\vec{r}_i - \vec{r}_j) \times \vec{F}_{i,j} = -\vec{r}_{i,j} \times \vec{F}_{i,j}.$$
-:::
-
-:::image{src="assets/406232d1-centralita-forze-interne.svg" alt="Diagramma vettoriale con un polo O e due punti P_i e P_j: i vettori posizione r_i e r_j partono da O, il vettore r_ij congiunge P_i a P_j ed è la retta d'azione delle forze interne centrali F_ij e F_ji." caption="Fig. 7.1 — Punti Pᵢ e Pⱼ rispetto a un polo O: i vettori posizione rᵢ e rⱼ individuano i due punti, mentre rᵢⱼ congiunge Pᵢ a Pⱼ. Se la forza interna Fᵢⱼ è centrale, cioè diretta lungo la stessa retta di rᵢⱼ, il prodotto vettoriale rᵢⱼ × Fᵢⱼ è nullo: per questo il momento della coppia interna si annulla."}
-:::
 
 Poiché $\vec{r}_{i,j}$ è parallelo a $\vec{F}_{i,j}$, il prodotto vettoriale è nullo per ogni coppia di punti:
 
@@ -106,6 +102,11 @@ Il momento totale è dunque la somma, sulle coppie distinte, dei momenti già ca
 
 :::formula{id="7.3" label="Momento delle forze interne"}
 $$\vec{M}^{(I)} = -\sum_{i<j} \vec{r}_{i,j} \times \vec{F}_{i,j} = \vec{0}$$
+:::
+
+:::
+
+:::image{src="assets/406232d1-centralita-forze-interne.svg" alt="Diagramma vettoriale con un polo O e due punti P_i e P_j: i vettori posizione r_i e r_j partono da O, il vettore r_ij congiunge P_i a P_j ed è la retta d'azione delle forze interne centrali F_ij e F_ji." caption="Fig. 7.1 — Punti Pᵢ e Pⱼ rispetto a un polo O: i vettori posizione rᵢ e rⱼ individuano i due punti, mentre rᵢⱼ congiunge Pᵢ a Pⱼ. Se la forza interna Fᵢⱼ è centrale, cioè diretta lungo la stessa retta di rᵢⱼ, il prodotto vettoriale rᵢⱼ × Fᵢⱼ è nullo: per questo il momento della coppia interna si annulla."}
 :::
 
 Questo risultato è alla base della **seconda equazione cardinale**, già incontrata per il punto materiale nella sezione sul [momento angolare del punto](ref:chapter/5#p3) e che per un sistema di punti, con polo $O$ fisso in un riferimento inerziale, diventa
@@ -128,7 +129,9 @@ Se le forze interne sono centrali rispetto alla coppia di punti, cioè dirette l
 
 **Classificazione delle forze.** Conviene definire il sistema come l'insieme $\{m_1, m_2\}$. Durante l'urto, $m_1$ e $m_2$ interagiscono con una coppia di forze mutue che sono, per definizione, forze interne al sistema; esse danno luogo a una deformazione e alla successiva adesione dei due corpi (urto anelastico). La molla, invece, agisce solo su $m_1$ e non appartiene al sistema: la forza elastica è dunque una forza esterna al sistema $\{m_1, m_2\}$, che in generale non è isolato.
 
-**Osservazione chiave.** L'urto tra $m_1$ e $m_2$ avviene proprio quando le due masse si trovano nella posizione di equilibrio della molla, $x_0$. In quell'istante preciso la forza elastica (esterna al sistema) è nulla per definizione, anche se durante la breve durata dell'urto le masse si spostano leggermente da $x_0$ e la forza elastica può assumere valori non nulli. Assumendo che l'urto sia sufficientemente breve, al limite istantaneo, l'impulso trasmesso dalla molla nell'intervallo di tempo dell'urto risulta trascurabile rispetto a quello scambiato tra $m_1$ e $m_2$: sotto questa ipotesi si può applicare la conservazione della quantità di moto del sistema $\{m_1, m_2\}$ per calcolare la velocità comune dopo l'urto, pur non essendo il sistema isolato in generale. Questo esempio mostra con chiarezza perché la classificazione interna/esterna debba essere rifatta con attenzione a ogni istante e per ogni scelta del sistema: la stessa forza elastica, che in altri istanti modificherebbe la quantità di moto del sistema, in un urto istantaneo centrato sulla posizione di equilibrio non produce un impulso apprezzabile.
+:::remark{id="7.1" title="chiave"}
+L'urto tra $m_1$ e $m_2$ avviene proprio quando le due masse si trovano nella posizione di equilibrio della molla, $x_0$. In quell'istante preciso la forza elastica (esterna al sistema) è nulla per definizione, anche se durante la breve durata dell'urto le masse si spostano leggermente da $x_0$ e la forza elastica può assumere valori non nulli. Assumendo che l'urto sia sufficientemente breve, al limite istantaneo, l'impulso trasmesso dalla molla nell'intervallo di tempo dell'urto risulta trascurabile rispetto a quello scambiato tra $m_1$ e $m_2$: sotto questa ipotesi si può applicare la conservazione della quantità di moto del sistema $\{m_1, m_2\}$ per calcolare la velocità comune dopo l'urto, pur non essendo il sistema isolato in generale. Questo esempio mostra con chiarezza perché la classificazione interna/esterna debba essere rifatta con attenzione a ogni istante e per ogni scelta del sistema: la stessa forza elastica, che in altri istanti modificherebbe la quantità di moto del sistema, in un urto istantaneo centrato sulla posizione di equilibrio non produce un impulso apprezzabile.
+:::
 
 Un secondo esempio istruttivo riguarda due blocchi sovrapposti, uno dei quali scivola sotto l'azione di una forza esterna $F$: se tra i due blocchi esiste attrito, il blocco inferiore esercita su quello superiore una forza $\mu_D m g$ (forza interna al sistema dei due blocchi) che lo trascina nel moto, mentre per il terzo principio della dinamica il blocco superiore esercita sull'inferiore una forza uguale e contraria. Anche qui le due forze di attrito reciproco sono interne al sistema costituito dai due blocchi, mentre $F$ resta esterna.
 
@@ -484,10 +487,6 @@ Due punti materiali di massa uguale $m = 0,50\ \text{kg}$ sono fissati agli estr
 *Dati*: $m=0,50\ \text{kg}$ per ciascun punto, $R=0,20\ \text{m}$, $\omega=10\ \text{s}^{-1}$, $v_0=0,80\ \text{m/s}$.
 
 *Schema e riferimento*: scegliamo l'asse $z$ perpendicolare al piano del moto e l'asse $x$ lungo la direzione di $v_0$, con il polo $O$ fisso su quella retta.
-:::
-
-:::image{src="assets/9ab5bcdb-schema-esempio-due-punti-rotanti.svg" alt="Due punti materiali su una circonferenza di raggio R centrata nel centro di massa CM, con il polo fisso O sulla stessa retta orizzontale percorsa dal centro di massa" caption="Fig. 7.5 — Schema dell'esempio nell'istante considerato: i due punti di massa m ruotano sulla circonferenza di raggio R attorno al centro di massa CM, che percorre la retta fissa passante per il polo O"}
-:::
 
 *Momento angolare interno*. Nel riferimento del centro di massa i due punti percorrono una circonferenza di raggio $R$ con velocità relativa di modulo $v' = R\omega$, in direzioni opposte rispetto al centro: entrambi i contributi $m\vec{r}'_i\times\vec{v}'_i$ hanno lo stesso verso (lungo $\hat{u}_z$), quindi si sommano. Usando [(5.4)](ref:formula/5.4) per ciascun punto e moltiplicando per due,
 
@@ -502,6 +501,10 @@ diretto lungo $\hat{u}_z$.
 $$\vec{L}_O(t) = \vec{0} + \vec{L}' = 0,40\ \text{kg}\cdot\text{m}^2/\text{s}\ \hat{u}_z \quad \text{per ogni } t.$$
 
 *Controllo*. Le unità sono corrette: $\text{kg}\cdot\text{m}^2\cdot\text{s}^{-1}$, coerenti con $\lbrack \vec{L}\rbrack =\lbrack \vec{r}\rbrack \lbrack m\rbrack \lbrack \vec{v}\rbrack $. Il risultato è costante nel tempo pur essendo il sistema soggetto, in generale, a forze esterne (le reazioni vincolari dell'asta e della piattaforma): questo non contraddice la seconda equazione cardinale, perché il moto rettilineo del centro di massa lungo una retta passante per il polo rende nullo, istante per istante, il momento di queste forze rispetto a $O$. Si noti che, se il polo fosse scelto fuori da quella retta, il termine $\vec{r}_{CM}\times m\vec{v}_{CM}$ non sarebbe più nullo e il valore di $\vec{L}_O$ cambierebbe, in accordo con l'osservazione che il momento angolare dipende dal polo.
+:::
+
+:::image{src="assets/9ab5bcdb-schema-esempio-due-punti-rotanti.svg" alt="Due punti materiali su una circonferenza di raggio R centrata nel centro di massa CM, con il polo fisso O sulla stessa retta orizzontale percorsa dal centro di massa" caption="Fig. 7.5 — Schema dell'esempio nell'istante considerato: i due punti di massa m ruotano sulla circonferenza di raggio R attorno al centro di massa CM, che percorre la retta fissa passante per il polo O"}
+:::
 
 :::image{src="assets/9ab5bcdb-momento-angolare-funzione-distanza-polo.svg" alt="Retta che mostra come il momento angolare rispetto al polo O cresca linearmente con la distanza d dalla retta del centro di massa, a partire dal valore 0,40 chilogrammo metro quadrato al secondo per d uguale zero" caption="Fig. 7.6 — Momento angolare L_O dell'esempio in funzione della distanza d del polo dalla retta percorsa dal centro di massa: resta pari a L' = 0,40 kg·m²/s solo se d = 0, altrimenti cresce linearmente"}
 :::

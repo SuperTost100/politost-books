@@ -306,6 +306,7 @@ Questo criterio locale è spesso più comodo da verificare rispetto al calcolo d
 Data una forza conservativa $\vec{F}$, si chiama energia potenziale associata a $\vec{F}$ una funzione scalare $E_p(x,y,z)$, definita a meno di una costante additiva arbitraria, tale che
 
 $$F_x = -\frac{\partial E_p}{\partial x}, \qquad F_y = -\frac{\partial E_p}{\partial y}, \qquad F_z = -\frac{\partial E_p}{\partial z} .$$
+
 :::
 
 In forma compatta, usando il gradiente, questa relazione si scrive
@@ -489,15 +490,11 @@ Questo capitolo è chiesto quasi sempre all'esame, e di solito non da solo: comp
 
 **Metodo.**
 
-**Metodo.**
-
 1. Separare le fasi: durante l'urto l'energia meccanica in generale non si conserva, mentre prima e dopo si può usare il bilancio energetico. Conviene scrivere uno schema con tre istanti: subito prima dell'urto, subito dopo, stato finale.
 2. Nella fase che precede l'urto ricavare la velocità con il bilancio energetico (conservazione se la pista è liscia, teorema dell'energia meccanica se c'è attrito), come nel tipo precedente.
 3. Per l'urto usare la conservazione della quantità di moto, o del momento angolare se il corpo è vincolato a ruotare attorno a un perno ([Urti](ref:chapter/7#p7), [Urti con corpi rigidi](ref:chapter/9#p5)). L'energia si conserva solo se l'urto è elastico.
 4. Nella fase successiva riprendere il bilancio energetico a partire dalle velocità dopo l'urto. Se si chiede la tensione del filo o la reazione della guida, scrivere la seconda legge nella direzione normale, con l'accelerazione centripeta ([Dinamica del moto curvilineo](ref:chapter/3#p8)).
 5. Verificare che, in un urto passivo, l'energia dissipata sia non negativa: è nulla se l'urto è elastico e positiva se è anelastico. Controllare anche che i risultati siano compatibili, per esempio che la velocità finale del proiettile sia minore di quella iniziale.
-
-**Errori tipici.**
 
 **Errori tipici.**
 

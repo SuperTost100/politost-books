@@ -67,6 +67,7 @@ $$L_z = \sum_i m_i R_i^2\,\omega = I_z\,\omega .$$
 Per un corpo rigido le distanze $R_i$ dall'asse fisso non cambiano nel tempo, quindi $I_z$ è costante. Derivando si ottiene
 
 $$M_z = \frac{dL_z}{dt} = I_z\,\frac{d\omega}{dt} = I_z\,\alpha . \qquad\blacksquare$$
+
 :::
 
 La dimostrazione non richiede che $\vec{L}$ sia parallelo a $\vec{\omega}$: se lo è, per esempio quando l'asse è di simmetria, la stessa relazione vale anche in forma vettoriale, $\vec{M} = I_z\vec{\alpha}$.
@@ -361,11 +362,13 @@ Un disco omogeneo di massa $M$ e raggio $R$, momento d'inerzia $I=\tfrac{1}{2}MR
 
 *Equazioni.* Scegliendo l'asse $\hat{u}_\parallel$ lungo il piano (verso la salita) per il disco, e il verso positivo verso il basso per $m$, con il CM come polo per la rotazione del disco si ottiene il sistema
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 mg - T &= ma && \text{(traslazione di } m\text{)}\\
 -Mg\sin\theta - F_{att} + T &= Ma && \text{(traslazione del CM del disco)}\\
 \frac{I}{R^2}\,a &= F_{att} && \text{(rotazione del disco attorno al CM)}
-\end{aligned}$$
+\end{aligned}
+$$
 
 dove si è già usata la condizione di filo inestensibile $a_{CM}=a$ e la condizione di puro rotolamento {{formula:9.8}} per scrivere $\alpha=a/R$ e sostituire $I\alpha/R = (I/R^2)a = F_{att}$ nella terza equazione.
 

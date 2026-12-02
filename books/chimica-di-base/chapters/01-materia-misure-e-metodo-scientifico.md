@@ -226,7 +226,10 @@ Dati: $m = 125 \text{ g}$, $c = 0,387 \text{ J}\,\text{g}^{-1}\,\text{K}^{-1}$, 
 Strategia: applicare la formula {{formula:1.8}}.
 
 Calcolo:
-$$q = 125 \cdot 0,387 \cdot 275,0 = 1,33 \times 10^4 \text{ J}$$
+
+$$
+q = 125 \cdot 0,387 \cdot 275,0 = 1,33 \times 10^4 \text{ J}
+$$
 
 Il risultato va arrotondato a tre cifre significative, coerentemente con il dato meno preciso.
 :::

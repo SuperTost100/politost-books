@@ -87,6 +87,7 @@ Con $r=1+4t^2$ si ha $dr=8t\,dt$, cioè $4t\,dt = \tfrac12\,dr$, e gli estremi d
 $$
 \int_{\boldsymbol{\gamma}} f\,ds=\frac12\int_1^5\sqrt r\,dr=\frac12\left[\frac23 r^{3/2}\right]_1^5=\frac{5\sqrt5-1}{3}.
 $$
+
 :::
 
 :::example{id="5.2" title="curva nello spazio"}
@@ -101,6 +102,7 @@ Inoltre $f(\boldsymbol{\gamma}(t)) = 3\sqrt2\cdot\tfrac{t^3}{3}\cdot\tfrac{\sqrt
 $$
 \int_{\boldsymbol{\gamma}} f\,ds=\int_0^1 t^7(1+t^2)\,dt=\left[\frac{t^8}{8}+\frac{t^{10}}{10}\right]_0^1=\frac{9}{40}.
 $$
+
 :::
 
 :::example{id="5.3" title="lunghezza"}
@@ -109,6 +111,7 @@ La lunghezza dell'arco di parabola $y=x^2$ tra $O$ e $A$ è $\int_0^1\sqrt{1+4t^
 $$
 \ell=\frac14\left[2\sqrt5+\log\left(2+\sqrt5\right)\right]=\frac{\sqrt5}{2}+\frac{\log(2+\sqrt5)}{4}.
 $$
+
 :::
 
 :::mistake{id="5.1"}
@@ -208,6 +211,7 @@ Se $\boldsymbol{\gamma}$ è un arco regolare e chiuso, l'integrale di linea di $
 $$
 \oint_{\boldsymbol{\gamma}} \mathbf{F}\cdot\boldsymbol{\tau}\, ds .
 $$
+
 :::
 
 :::image{src="assets/e9432dc9-componente-tangenziale-orientazione.svg" alt="Arco orientato con campo e versore tangente" caption="Fig. 5.2 — Su un arco orientato, in un punto P il campo F e il versore tangente tau: il lavoro elementare è la proiezione di F su tau. Invertendo il verso, tau cambia segno e con lui il contributo."}
@@ -238,6 +242,7 @@ Quindi
 $$
 \int_{\boldsymbol{\gamma}} \mathbf{F}\cdot\boldsymbol{\tau}\, ds = (e-1) + 2\left(\frac13+\frac14\right) + 3\left(\frac15+\frac16\right) = e - 1 + \frac76 + \frac{11}{10} = e + \frac{19}{15}.
 $$
+
 :::
 
 :::example{id="5.7" title="circuitazione"}
@@ -246,6 +251,7 @@ Sia $\mathbf{F}(x,y)=(y,x)$ e sia l'ellisse $\dfrac{x^2}{9}+\dfrac{y^2}{4}=1$ pe
 $$
 \oint_{\boldsymbol{\gamma}} \mathbf{F}\cdot\boldsymbol{\tau}\, ds = 6\int_0^{2\pi}\cos 2t\,dt = 6\left[\tfrac12\sin 2t\right]_0^{2\pi} = 0 .
 $$
+
 :::
 
 Una circuitazione nulla non è un caso: ne parleremo in [Campi conservativi e potenziale](ref:chapter/5#p4).
@@ -442,6 +448,7 @@ $$\varphi(x,y)=\int\big(y\cos(xy)+2x\big)\,dx=\sin(xy)+x^2+\psi(y).$$
 *Passo 5: lavoro.* Il lavoro di $\mathbf{F}$ lungo un qualunque arco da $(0,0)$ a $(1,\pi)$ è
 
 $$\varphi(1,\pi)-\varphi(0,0)=\big(\sin\pi+1+\pi^3\big)-0=1+\pi^3.$$
+
 :::
 
 :::mistake{id="5.6"}
@@ -551,6 +558,7 @@ Calcolare l'area della parte di paraboloide $z=\tfrac12(x^2+y^2)$ compresa tra l
 Il piano $z=4$ taglia il paraboloide dove $x^2+y^2=8$, quindi $K=\{x^2+y^2\le 8\}$. Con $g=\tfrac12(x^2+y^2)$ si ha $g_x=x$, $g_y=y$, dunque $\boldsymbol{\nu}=(-x,-y,1)$ e $\|\boldsymbol{\nu}\|=\sqrt{1+x^2+y^2}$. In polari, $x^2+y^2=r^2$ e $dx\,dy=r\,dr\,d\theta$, con $0\le r\le 2\sqrt2$:
 
 $$\operatorname{area}=\int_0^{2\pi}\!\!\int_0^{2\sqrt2}\sqrt{1+r^2}\;r\,dr\,d\theta=2\pi\left[\frac{(1+r^2)^{3/2}}{3}\right]_0^{2\sqrt2}=2\pi\cdot\frac{27-1}{3}=\frac{52\pi}{3}.$$
+
 :::
 
 :::example{id="5.14" title="integrale di una funzione"}
@@ -563,6 +571,7 @@ $$\iint_\Sigma z\,d\sigma=\int_0^{2\pi}\!\!\int_0^{2\sqrt2}\tfrac12 r^2\sqrt{1+r
 Con $t=1+r^2$ si ha $r^2=t-1$ e $r\,dr=dt/2$; gli estremi diventano $t=1$ e $t=9$. Quindi
 
 $$\frac{\pi}{2}\int_1^9 (t-1)\sqrt t\,dt=\frac{\pi}{2}\left[\frac25 t^{5/2}-\frac23 t^{3/2}\right]_1^9=\frac{\pi}{2}\left[\left(\frac{486}{5}-18\right)+\frac{4}{15}\right]=\frac{\pi}{2}\cdot\frac{1192}{15}=\frac{596\pi}{15}.$$
+
 :::
 
 :::mistake{id="5.8"}
@@ -744,6 +753,7 @@ Sia $E=\{x^2/a^2+y^2/b^2\le 1\}$, con bordo $\boldsymbol\gamma(t)=(a\cos t,\,b\s
 $$
 \operatorname{area}(E)=\frac12\int_0^{2\pi}ab\,dt=\pi ab.
 $$
+
 :::
 
 :::example{id="5.18" title="circuitazione tramite Green"}
@@ -878,8 +888,6 @@ Questo capitolo è chiesto quasi sempre all'esame. Il tipo più frequente è il 
 ### Flusso uscente con il teorema della divergenza
 
 **Cosa chiede l'esame.** Si chiede il flusso uscente di un campo attraverso il bordo di un solido semplice, come un cubo o un cilindro. Spesso il solido è chiuso da basi piane che richiedono un calcolo separato.
-
-**Metodo.**
 
 **Metodo.**
 

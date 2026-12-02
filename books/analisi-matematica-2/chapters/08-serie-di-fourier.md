@@ -132,6 +132,7 @@ Se $k$ è pari, $b_k=0$; se $k$ è dispari, $b_k=\dfrac4{\pi k}$. Scrivendo $k=2
 $$
 \frac4\pi\sum_{m=0}^\infty\frac1{2m+1}\sin(2m+1)x .
 $$
+
 :::
 
 :::image{src="assets/63d4ad6f-onda-quadra-somma-parziale.svg" alt="Onda quadra e somma parziale S5 del suo sviluppo di Fourier" caption="Fig. 8.1 — Onda quadra di periodo 2π (valori ±1) e polinomio trigonometrico S5 = (4/π)(sin x + sin 3x/3 + sin 5x/5): oscilla attorno ai tratti piatti e passa per 0 nei salti."}
@@ -155,6 +156,7 @@ Se $k$ è dispari, $k\pm1$ sono pari, i coseni valgono $1$ e l'integrale è null
 $$
 f\sim\frac2\pi-\frac4\pi\sum_{m=1}^\infty\frac1{4m^2-1}\cos 2mx .
 $$
+
 :::
 
 Per il dente di sega $f(x)=x$ su $(-\pi,\pi)$, che è dispari, un'integrazione per parti dà $b_k=\frac2\pi\int_0^\pi x\sin kx\,dx=\frac{2(-1)^{k+1}}{k}$.
@@ -221,6 +223,7 @@ $$a_0=\frac12\int_{-1}^{1}(1-x^2)\,dx=\int_0^1(1-x^2)\,dx=\frac23,\qquad a_k=\fr
 Per $k\ge1$ si ha $\int_0^1\cos k\pi x\,dx=0$. Per parti, $\int_0^1 x^2\cos k\pi x\,dx=-\frac{2}{k\pi}\int_0^1 x\sin k\pi x\,dx$, perché il termine di bordo $\bigl[\frac{x^2\sin k\pi x}{k\pi}\bigr]_0^1$ è nullo. Ancora per parti, $\int_0^1x\sin k\pi x\,dx=-\frac{(-1)^k}{k\pi}$. Dunque $\int_0^1x^2\cos k\pi x\,dx=\frac{2(-1)^k}{k^2\pi^2}$ e
 
 $$a_k=-2\cdot\frac{2(-1)^k}{k^2\pi^2}=\frac{4(-1)^{k+1}}{k^2\pi^2},\qquad f\sim\frac23+\frac4{\pi^2}\sum_{k=1}^\infty\frac{(-1)^{k+1}}{k^2}\cos k\pi x.$$
+
 :::
 
 :::mistake{id="8.5"}
@@ -371,6 +374,7 @@ Siano $f$ e $f_k$, $k\ge k_0$, funzioni di quadrato integrabile su $\lbrack a,b\
 $$
 \lim_{n\to\infty}\int_a^b\left|f(x)-\sum_{k=k_0}^{n}f_k(x)\right|^2dx=\lim_{n\to\infty}\left\|f-\sum_{k=k_0}^{n}f_k\right\|_2^2=0.
 $$
+
 :::
 
 La convergenza totale implica quella quadratica. Per la serie di Fourier la convergenza quadratica vale sempre.
@@ -544,6 +548,7 @@ Sia $f\in\widetilde{C}_{2\pi}$. Se la serie formalmente derivata {{formula:8.17}
 $$
 f'(x)=\sum_{k=1}^{\infty}\left(kb_k\cos kx-ka_k\sin kx\right),\qquad x\in\mathbb{R}.
 $$
+
 :::
 
 L'idea della dimostrazione è breve. La convergenza totale della serie derivata equivale a $\sum k|a_k|<\infty$ e $\sum k|b_k|<\infty$. A maggior ragione convergono $\sum|a_k|$ e $\sum|b_k|$, quindi la serie di $f$ converge totalmente, e il teorema di derivazione per serie di funzioni dà la tesi.

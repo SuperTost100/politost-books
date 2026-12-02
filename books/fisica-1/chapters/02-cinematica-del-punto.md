@@ -730,10 +730,12 @@ $$\theta(t) = \omega_0 t - \frac{1}{2}\alpha t^2, \qquad \omega(t) = \omega_0 - 
 
 Imponendo le condizioni finali $\theta(t_f) = 2\pi$ e $\omega(t_f) = 0$ si ha un sistema di due equazioni nelle due incognite $t_f$ e $\alpha$:
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \omega_0 t_f - \frac{1}{2}\alpha t_f^2 &= 2\pi,\\
 \omega_0 - \alpha t_f &= 0.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Dalla seconda equazione $\alpha = \omega_0/t_f$; sostituendo nella prima,
 
@@ -752,12 +754,12 @@ mentre la posizione angolare si ottiene da $\theta(t_f/2) = \omega_0 (t_f/2) - \
 $$|a_T| = \alpha R \approx 1{,}99\ \text{s}^{-2} \cdot 0{,}40\ \text{m} \approx 0{,}80\ \text{m/s}^2, \qquad a_N = \omega^2\!\left(\frac{t_f}{2}\right) R \approx (2{,}5\ \text{s}^{-1})^2 \cdot 0{,}40\ \text{m} \approx 2{,}5\ \text{m/s}^2,$$
 
 $$a = \sqrt{a_T^2 + a_N^2} \approx \sqrt{0{,}80^2 + 2{,}5^2}\ \text{m/s}^2 \approx 2{,}6\ \text{m/s}^2.$$
+
+Controllo: le unità sono coerenti ($\text{s}^{-2}\cdot\text{m} = \text{m/s}^2$); l'ordine di grandezza è ragionevole per un punto che percorre una circonferenza di raggio $40\ \text{cm}$ fermandosi in poco più di due secondi. Il risultato conferma che, a metà decelerazione, il punto ha ancora velocità angolare non nulla e dunque accelerazione centripeta significativa, oltre alla componente tangenziale dovuta alla frenata.
 :::
 
 :::image{src="assets/4c7aba5d-omega-t-frenata-circolare.svg" alt="Grafico della velocità angolare in funzione del tempo per il moto circolare uniformemente decelerato dell'esempio" caption="Fig. 2.11 — Velocità angolare ω(t) durante la frenata dell'esempio: decresce linearmente da ω₀ = 5 s⁻¹ a zero in t_f ≈ 2,51 s; a metà di questo intervallo vale ancora 2,5 s⁻¹"}
 :::
-
-Controllo: le unità sono coerenti ($\text{s}^{-2}\cdot\text{m} = \text{m/s}^2$); l'ordine di grandezza è ragionevole per un punto che percorre una circonferenza di raggio $40\ \text{cm}$ fermandosi in poco più di due secondi. Il risultato conferma che, a metà decelerazione, il punto ha ancora velocità angolare non nulla e dunque accelerazione centripeta significativa, oltre alla componente tangenziale dovuta alla frenata.
 
 ### Errore tipico
 
@@ -888,8 +890,6 @@ Questo capitolo è chiesto spesso all'esame, ma di rado come esercizio a sé: la
 ### Moto circolare di un pendolo con urto
 
 **Cosa chiede l'esame.** Un corpo puntiforme appeso a un filo ideale viene colpito da un proiettile oppure rilasciato da un angolo assegnato. Si chiede la velocità subito dopo l'urto, la tensione del filo in un punto della traiettoria, la velocità minima perché il corpo compia il giro completo, oppure la forza orizzontale che lo tiene fermo a un certo angolo. La cinematica serve a scrivere l'accelerazione centripeta e a leggere la traiettoria circolare.
-
-**Metodo.**
 
 **Metodo.**
 

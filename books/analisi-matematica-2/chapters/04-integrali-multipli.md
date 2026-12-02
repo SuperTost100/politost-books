@@ -112,6 +112,7 @@ Calcoliamo $\iint_B x\,e^{y}\,dx\,dy$ con $B=\lbrack 0,2\rbrack \times[0,1]$. Po
 $$
 \iint_B x\,e^y\,dx\,dy=\left(\int_0^2 x\,dx\right)\left(\int_0^1 e^y\,dy\right)=2\,(e-1).
 $$
+
 :::
 
 :::mistake{id="4.1"}
@@ -196,10 +197,6 @@ Sviluppando si ottiene $x^4-x^3-12x^2+3x+9$. Quindi
 $$
 \iint_\Omega (x+2y)\,dx\,dy=\int_0^1(x^4-x^3-12x^2+3x+9)\,dx=\frac15-\frac14-4+\frac32+9=\frac{129}{20}.
 $$
-:::
-
-:::image{src="assets/be3365e1-dominio-verticali-orizzontali.svg" alt="Regione compresa tra la retta y = 2x e la parabola y = 3 - x² per x tra 0 e 1" caption="Fig. 4.2 — Regione dell'esempio: tra y = 2x (sotto) e y = 3 − x² (sopra), con 0 ≤ x ≤ 1. Il vertice destro (1, 2) è il punto in cui le due curve si incontrano."}
-:::
 
 Per orizzontali bisognerebbe scrivere $\Omega=\{0\le y\le 3,\ 0\le x\le h_2(y)\}$ con
 
@@ -217,6 +214,10 @@ $$
 $$
 
 La somma è $3+\frac14+\frac{16}{5}=\frac{129}{20}$, come prima. Il risultato non dipende dall'ordine, ma il lavoro sì.
+:::
+
+:::image{src="assets/be3365e1-dominio-verticali-orizzontali.svg" alt="Regione compresa tra la retta y = 2x e la parabola y = 3 - x² per x tra 0 e 1" caption="Fig. 4.2 — Regione dell'esempio: tra y = 2x (sotto) e y = 3 − x² (sopra), con 0 ≤ x ≤ 1. Il vertice destro (1, 2) è il punto in cui le due curve si incontrano."}
+:::
 
 :::mistake{id="4.2"}
 Dimenticare di verificare che $g_1(x)\le g_2(x)$ su tutto l'intervallo $\lbrack a,b\rbrack $ scelto. Se $g_1\le g_2$ vale solo su un sottointervallo $\lbrack h,k\rbrack \subseteq[a,b]$, il dominio è definito solo lì, e gli estremi esterni di integrazione vanno cambiati in $h$ e $k$. In generale, se il dominio è dato da $\text{SIN}(t)\le s\le\text{DES}(t)$, bisogna imporre $\text{SIN}(t)\le\text{DES}(t)$ per trovare l'intervallo di variabilità di $t$.
@@ -481,10 +482,6 @@ Calcoliamo $\iiint_\Omega x\,dx\,dy\,dz$, con $\Omega$ il tetraedro limitato dai
 $$
 \Omega=\{(x,y,z):(x,y)\in D,\ 0\le z\le 1-x-y\},\qquad D=\{0\le x\le 1,\ 0\le y\le 1-x\}.
 $$
-:::
-
-:::image{src="assets/222e51ab-tetraedro-fili.svg" alt="Tetraedro con un filo parallelo a z" caption="Fig. 4.4 — Il tetraedro x+y+z ≤ 1 nel primo ottante: il triangolo D nel piano xy e un filo verticale che va da z = 0 a z = 1 − x − y."}
-:::
 
 Per fili:
 
@@ -501,6 +498,10 @@ $$
 $$
 
 I due metodi danno lo stesso risultato.
+:::
+
+:::image{src="assets/222e51ab-tetraedro-fili.svg" alt="Tetraedro con un filo parallelo a z" caption="Fig. 4.4 — Il tetraedro x+y+z ≤ 1 nel primo ottante: il triangolo D nel piano xy e un filo verticale che va da z = 0 a z = 1 − x − y."}
+:::
 
 :::mistake{id="4.9"}
 Si scrivono estremi di integrazione interni che dipendono dalla variabile esterna sbagliata, oppure si scambiano le variabili dopo aver integrato, per esempio mettendo $z$ negli estremi dell'integrale in $z$. L'estremo di un integrale può dipendere solo dalle variabili ancora da integrare, cioè quelle *esterne* (nell'esempio $x,y$ per l'integrale in $z$). L'ultimo integrale, quello più esterno, ha estremi costanti. Un altro errore è non controllare che $g_1\le g_2$ su tutto $D$: se vale solo su una parte, il dominio di integrazione si restringe a quella parte.
@@ -516,6 +517,7 @@ Siano $\Omega',\Omega\subset\mathbb{R}^3$ misurabili e $\mathbf\Phi:\Omega'\to\O
 $$
 \iiint_\Omega f(\mathbf x)\,d\Omega=\iiint_{\Omega'}f(\mathbf\Phi(\mathbf u))\,|\det J\mathbf\Phi(\mathbf u)|\,d\Omega'.
 $$
+
 :::
 
 **Coordinate cilindriche.** Con $x=r\cos\theta$, $y=r\sin\theta$, $z=z$ si ha $\det J\mathbf\Phi=r>0$:
@@ -540,6 +542,7 @@ Calcoliamo $\iiint_\Omega(x^2+y^2)\,dx\,dy\,dz$, con $\Omega$ interno al cilindr
 $$
 \iiint_\Omega(x^2+y^2)\,dx\,dy\,dz=\int_0^{2\pi}\!\!\int_0^1\!\!\int_{1-r^2}^{3}r^2\cdot r\,dz\,dr\,d\theta=2\pi\int_0^1r^3(2+r^2)\,dr=2\pi\left(\frac12+\frac16\right)=\frac{4\pi}3 .
 $$
+
 :::
 
 :::image{src="assets/222e51ab-sezione-cilindriche.svg" alt="Sezione nel piano (r, z) della regione" caption="Fig. 4.5 — Nel piano (r, z) la regione è compresa tra la parabola z = 1 − r² (sotto) e la retta z = 3 (sopra), per 0 ≤ r ≤ 1: gli estremi in z dipendono da r."}
@@ -551,6 +554,7 @@ Calcoliamo $\iiint_\Omega\sqrt{y^2+z^2}\,dx\,dy\,dz$, con $\Omega$ delimitato da
 $$
 \iiint_\Omega\sqrt{y^2+z^2}\,dx\,dy\,dz=\int_0^2\left(\int_0^{2\pi}\!\!\int_0^{\sqrt x}\rho\cdot\rho\,d\rho\,d\theta\right)dx=2\pi\int_0^2\frac{x^{3/2}}{3}\,dx=\frac{2\pi}{3}\cdot\frac25\,2^{5/2}=\frac{16\sqrt2\,\pi}{15}.
 $$
+
 :::
 
 :::example{id="4.12" title="sferiche"}
@@ -559,6 +563,7 @@ Calcoliamo il volume del solido $\Omega=\{x^2+y^2+z^2\le1,\ z\ge\sqrt{x^2+y^2}\}
 $$
 \operatorname{vol}(\Omega)=\int_0^{2\pi}\!\!\int_0^{\pi/4}\!\!\int_0^1r^2\sin\varphi\,dr\,d\varphi\,d\theta=2\pi\cdot\frac13\left(1-\frac{\sqrt2}{2}\right)=\frac{\pi(2-\sqrt2)}{3}.
 $$
+
 :::
 
 :::mistake{id="4.10"}

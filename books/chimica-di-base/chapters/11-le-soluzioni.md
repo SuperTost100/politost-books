@@ -61,7 +61,9 @@ dove sono i valori assoluti relativi dei due termini a determinare il segno fina
 
 Un $\Delta H_{\text{soluz}}$ favorevole, cioè negativo o modesto, non basta da solo a garantire che una sostanza si sciolga: bisogna considerare anche l'**entropia**, la grandezza termodinamica legata al numero di modi in cui un sistema può distribuire la propria energia e alla libertà di movimento delle sue particelle. Nella dissoluzione di un solido o di un liquido sono spesso possibili più interazioni e configurazioni che nel soluto e nel solvente separati, per cui l'entropia tende ad aumentare ($\Delta S_{\text{soluz}} > 0$); tuttavia il segno di $\Delta S_{\text{soluz}}$ dipende dal sistema, perché conta anche il grado di organizzazione del solvente attorno al soluto, e può risultare negativo, come accade per molte dissoluzioni di gas. I sistemi tendono spontaneamente a minimizzare l'entalpia e massimizzare l'entropia, e la spontaneità della dissoluzione è decisa dal bilancio $\Delta G_{\text{soluz}} = \Delta H_{\text{soluz}} - T \Delta S_{\text{soluz}}$. Nel caso di NH4NO3 in acqua, ad esempio, la dissoluzione avviene nonostante $\Delta H_{\text{soluz}} > 0$ perché l'aumento di entropia è così grande da prevalere comunque.
 
-**Errore tipico 11.1**: pensare che una dissoluzione endotermica ($\Delta H_{\text{soluz}} > 0$) sia impossibile. Il criterio corretto per la spontaneità coinvolge sempre entalpia ed entropia insieme (ripreso formalmente in [Energia libera di Gibbs](ref:chapter/14#p3)); un valore sfavorevole di $\Delta H$ può essere compensato da un forte aumento di $\Delta S$.
+:::mistake{id="11.1"}
+Pensare che una dissoluzione endotermica ($\Delta H_{\text{soluz}} > 0$) sia impossibile. Il criterio corretto per la spontaneità coinvolge sempre entalpia ed entropia insieme (ripreso formalmente in [Energia libera di Gibbs](ref:chapter/14#p3)); un valore sfavorevole di $\Delta H$ può essere compensato da un forte aumento di $\Delta S$.
+:::
 
 ### Effetto della temperatura sulla solubilità
 
@@ -100,7 +102,9 @@ $$c = k_H \, p_i = (1,3 \times 10^{-3} \ \text{mol}/(\text{L}\cdot\text{atm})) \
 
 Una delle applicazioni più note di questo fenomeno è la variazione della solubilità dei gas respiratori con la profondità in immersione subacquea: aumentando la pressione aumenta la pressione parziale di ogni gas respirato e quindi la sua solubilità nel sangue, con effetti fisiologici che vanno dalla narcosi da azoto alla tossicità dell'ossigeno.
 
-**Errore tipico 11.2**: applicare la legge di Henry anche a solidi o liquidi disciolti, oppure confondere la pressione parziale del gas sopra la soluzione con la pressione totale della miscela gassosa; la legge di Henry si applica a un singolo componente gassoso tramite la sua pressione parziale, concetto già definito in [Densità, massa molare e miscele gassose](ref:chapter/6#p3).
+:::mistake{id="11.2"}
+Applicare la legge di Henry anche a solidi o liquidi disciolti, oppure confondere la pressione parziale del gas sopra la soluzione con la pressione totale della miscela gassosa; la legge di Henry si applica a un singolo componente gassoso tramite la sua pressione parziale, concetto già definito in [Densità, massa molare e miscele gassose](ref:chapter/6#p3).
+:::
 
 ## p3 | Espressioni della concentrazione
 
@@ -169,7 +173,10 @@ Calcolo. Su 100 g di soluzione: 30,0 g sono $\mathrm{H_2O_2}$ e 70,0 g sono $\ma
 $$n_{\mathrm{H_2O_2}} = \frac{30,0}{34,02} = 0,882\ \mathrm{mol}$$
 
 Molalità:
-$$m_{\mathrm{H_2O_2}} = \frac{0,882\ \mathrm{mol}}{70,0 \times 10^{-3}\ \mathrm{kg}} = 12,6\ \mathrm{mol/kg}$$
+
+$$
+m_{\mathrm{H_2O_2}} = \frac{0,882\ \mathrm{mol}}{70,0 \times 10^{-3}\ \mathrm{kg}} = 12,6\ \mathrm{mol/kg}
+$$
 
 Frazione molare: con $n_{\mathrm{H_2O}} = 70,0/18,02 = 3,88\ \mathrm{mol}$ e $n_{\text{tot}} = 0,882 + 3,88 = 4,76\ \mathrm{mol}$,
 
@@ -178,8 +185,14 @@ x_{\mathrm{H_2O_2}} = \frac{0,882}{4,76} = 0,185
 $$
 
 Molarità: occorre prima il volume della soluzione tramite la densità,
-$$V_{\text{soluzione}} = \frac{m_{\text{soluzione}}}{\rho} = \frac{100\ \mathrm{g}}{1,11\ \mathrm{g/mL}} = 90,1\ \mathrm{mL}$$
-$$M_{\mathrm{H_2O_2}} = \frac{0,882\ \mathrm{mol}}{90,1 \times 10^{-3}\ \mathrm{L}} = 9,79\ \mathrm{mol/L}$$
+
+$$
+V_{\text{soluzione}} = \frac{m_{\text{soluzione}}}{\rho} = \frac{100\ \mathrm{g}}{1,11\ \mathrm{g/mL}} = 90,1\ \mathrm{mL}
+$$
+
+$$
+M_{\mathrm{H_2O_2}} = \frac{0,882\ \mathrm{mol}}{90,1 \times 10^{-3}\ \mathrm{L}} = 9,79\ \mathrm{mol/L}
+$$
 
 Verifica: usando unità coerenti, la molarità si calcola da $c = \rho\,w/M_{\mathrm{H_2O_2}}$, dove $w = 0,300$ è la frazione massica e si esprime la densità in $\mathrm{g/L}$: $c = (1110\ \mathrm{g/L})(0{,}300)/(34{,}02\ \mathrm{g/mol}) = 9{,}79\ \mathrm{mol/L}$.
 :::
@@ -218,8 +231,14 @@ Dati: $M_i = 2,00\ \mathrm{mol/L}$, $V_i = 250\ \mathrm{mL}$, $M_f = 0,100\ \mat
 Strategia: le moli di $\mathrm{HCl}$ restano costanti durante la diluizione, quindi si applica {{formula:11.7}} per trovare il volume finale, da cui, supponendo i volumi additivi, si sottrae il volume iniziale per avere il volume di acqua da aggiungere.
 
 Calcolo.
-$$V_f = \frac{M_i V_i}{M_f} = \frac{2,00 \times 250\ \mathrm{mL}}{0,100} = 5,00 \times 10^3\ \mathrm{mL} = 5,00\ \mathrm{L}$$
-$$V_{\mathrm{acqua\ aggiunta}} = V_f - V_i = 5,00\ \mathrm{L} - 0,250\ \mathrm{L} = 4,75\ \mathrm{L}$$
+
+$$
+V_f = \frac{M_i V_i}{M_f} = \frac{2,00 \times 250\ \mathrm{mL}}{0,100} = 5,00 \times 10^3\ \mathrm{mL} = 5,00\ \mathrm{L}
+$$
+
+$$
+V_{\mathrm{acqua\ aggiunta}} = V_f - V_i = 5,00\ \mathrm{L} - 0,250\ \mathrm{L} = 4,75\ \mathrm{L}
+$$
 
 Verifica: il volume finale è 20 volte quello iniziale, quindi la concentrazione finale è un ventesimo di quella iniziale: $2,00\ \mathrm{mol/L}/20 = 0,100\ \mathrm{mol/L}$, in accordo con il calcolo.
 :::
@@ -402,8 +421,6 @@ Questo capitolo è chiesto spesso all'esame. Le soluzioni compaiono soprattutto 
 
 **Metodo.**
 
-**Metodo.**
-
 1. Stabilire se il soluto è un non elettrolita o un elettrolita e fissare il coefficiente $i$: vale 1 per i soluti che non si ionizzano né si associano; per gli elettroliti forti vale il numero di ioni liberati dalla formula ([Proprietà colligative](ref:chapter/11#p4)).
 2. Ricavare la molalità dalla variazione di temperatura, con $\Delta T_{eb} = i\,K_{eb}\,m$ o con la legge crioscopica corrispondente, oppure la molarità dalla pressione osmotica ([Proprietà colligative](ref:chapter/11#p4)).
 3. Per ebullioscopia e crioscopia, calcolare la massa di solvente in kg: se è data come volume, si moltiplica per la densità ([Espressioni della concentrazione](ref:chapter/11#p3)).
@@ -412,11 +429,9 @@ Questo capitolo è chiesto spesso all'esame. Le soluzioni compaiono soprattutto 
 
 **Errori tipici.**
 
-**Errori tipici.**
-
 - Dividere le moli per il volume del solvente in litri, o per la massa della soluzione, invece che per la massa del solvente in kg.
 - Dimenticare la densità e usare i millilitri di acqua come se fossero grammi, o i grammi come se fossero kg.
-- Applicare $i>1$ a un elettrolita, oppure $i=1$ a un soluto che si ionizza o si associa.
+- Applicare $i=1$ a un soluto che si ionizza o si associa, oppure $i>1$ a un non elettrolita.
 - Usare la temperatura finale di ebollizione al posto della variazione $\Delta T$.
 - Sbagliare il numero di legami di un atomo di carbonio nel determinare l'ibridazione.
 

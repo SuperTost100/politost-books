@@ -175,10 +175,6 @@ Un'equazione bilanciata resta bilanciata se si moltiplicano tutti i coefficienti
 
 :::example{id="4.5"}
 Si bilanci la reazione di combustione completa dell'ottano, $C_8H_{18}$, che produce anidride carbonica e acqua.
-:::
-
-:::image{src="assets/f0aef864-ottano-struttura.svg" alt="Struttura scheletrica dell'ottano (C8H18)" caption="Fig. 4.3 — Struttura scheletrica dell'ottano, C8H18, il reagente della combustione bilanciata nell'esempio svolto."}
-:::
 
 - *Dati*: reagenti $C_8H_{18}$ e $O_2$; prodotti $CO_2$ e $H_2O$.
 - *Strategia*: si bilanciano prima il carbonio, poi l'idrogeno, e infine l'ossigeno per ultimo, come richiede la regola generale.
@@ -203,11 +199,19 @@ Poiché i coefficienti devono essere interi, si moltiplica l'intera equazione pe
 $$2\,C_8H_{18} + 25\,O_2 \rightarrow 16\,CO_2 + 18\,H_2O$$
 
 - *Verifica*: al primo membro ci sono $2 \times 8 = 16$ atomi di C, $2 \times 18 = 36$ atomi di H e $25 \times 2 = 50$ atomi di O; al secondo membro, $16$ atomi di C (da $16\,CO_2$), $18 \times 2 = 36$ atomi di H (da $18\,H_2O$) e $16 \times 2 + 18 \times 1 = 50$ atomi di O. I coefficienti 2, 25, 16, 18 sono già nel minimo rapporto intero, quindi l'equazione bilanciata è quella scritta sopra.
+:::
+
+:::image{src="assets/f0aef864-ottano-struttura.svg" alt="Struttura scheletrica dell'ottano (C8H18)" caption="Fig. 4.3 — Struttura scheletrica dell'ottano, C8H18, il reagente della combustione bilanciata nell'esempio svolto."}
+:::
 
 ### Verifica quantitativa della massa e della carica
 
 Una volta bilanciata l'equazione, la legge di Lavoisier non è solo un vincolo formale sugli atomi, ma si può verificare numericamente passando dal numero di molecole al numero di moli (tramite la costante di Avogadro, vedi [Masse atomiche, mole e massa molare](ref:chapter/2#p4)) e quindi alla massa, tramite la massa molare. Per la sintesi dell'acqua,
-$$2\,H_2 + O_2 \rightarrow 2\,H_2O,$$
+
+$$
+2\,H_2 + O_2 \rightarrow 2\,H_2O,
+$$
+
 considerando le quantità in moli corrispondenti ai coefficienti si trova che 4 g di idrogeno reagiscono con 32 g di ossigeno per dare 36 g di acqua: la massa totale del sistema, 36 g, è la stessa prima e dopo la reazione. Analogamente, nella formazione del cloruro di sodio da sodio e cloro, 23 g di Na più 35,4 g di Cl danno 58,4 g di NaCl, in accordo con la conservazione della massa.
 
 :::mistake{id="4.4"}

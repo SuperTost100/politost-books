@@ -91,7 +91,9 @@ Una funzione si dice **biettiva** (o biunivoca) se e solo se è contemporaneamen
 :::image{src="assets/9715ac5f-x-quadro-non-iniettiva.svg" alt="Grafico di x al quadrato con una retta orizzontale che lo interseca in due punti" caption="Fig. 3.1 — La funzione x² su R non è iniettiva: la retta y = 4 interseca il grafico in due punti, x = -2 e x = 2"}
 :::
 
-**Esempio svolto completo.** Studiamo iniettività, suriettività e biettività di
+:::example{id="3.3" title="completo"}
+Studiamo iniettività, suriettività e biettività di
+
 $$
 f: \mathbb{R} \to \mathbb{R}, \qquad f(x) = x^2.
 $$
@@ -107,6 +109,7 @@ quindi la condizione di iniettività è violata.
 *Non è suriettiva*: il codominio dichiarato è $\mathbb{R}$, ma $\operatorname{im} f = \lbrack 0, +\infty\lbrack $, poiché $x^2 \ge 0$ per ogni $x$ reale. In particolare non esiste alcun $x \in \mathbb{R}$ tale che $f(x) = -1$, quindi $-1 \in \mathbb{R}$ non è raggiunto.
 
 Di conseguenza $f$ non è nemmeno biettiva. Si osservi però che, cambiando dominio e codominio, la stessa legge $x \mapsto x^2$ cambia natura: ristretta a $f: \lbrack 0,+\infty\lbrack  \to \lbrack 0,+\infty\lbrack $ diventa sia iniettiva sia suriettiva, dunque biettiva. Questo mostra che iniettività e suriettività **non sono proprietà della sola formula**, ma dipendono dalla scelta di dominio e codominio.
+:::
 
 Un secondo esempio utile riguarda $f(x) = 2 + \sin x$ con $A = \mathbb{R}$: scegliendo come codominio $B = \lbrack 1,3\rbrack $, la funzione è suriettiva perché ogni valore di $\lbrack 1,3\rbrack $ viene raggiunto (il seno oscilla fra $-1$ e $1$); se invece si scegliesse $B = \mathbb{R}$, la stessa funzione non sarebbe suriettiva, perché $\operatorname{im} f = \lbrack 1,3\rbrack  \subsetneq \mathbb{R}$.
 
@@ -174,7 +177,7 @@ $$
 
 Il grafico di una funzione dispari è simmetrico rispetto all'origine; l'esempio tipico è $f(x) = x^3$. Una trattazione più ampia di parità e periodicità, con esempi su funzioni definite a tratti, si trova nella sezione successiva ([Simmetrie, periodicità e funzioni particolari](ref:chapter/3#p4)).
 
-:::example{id="3.3"}
+:::example{id="3.4"}
 Si voglia disegnare $f(x) = |x - 1| + 2$. Si parte dal grafico elementare $y = |x|$ (una V con vertice nell'origine), si trasla di $1$ verso destra ottenendo $y = |x-1|$ (vertice in $(1,0)$), e infine si trasla di $2$ verso l'alto ottenendo $y = |x-1|+2$ (vertice in $(1,2)$). Il dominio è $\mathbb{R}$ e l'immagine è $\lbrack 2, +\infty\lbrack $, poiché il vertice è il punto di minimo.
 :::
 
@@ -197,13 +200,14 @@ e legge
 $$
 (g \circ f)(x) = g(f(x)) \qquad \forall x \in \operatorname{dom}(g \circ f).
 $$
+
 :::
 
 :::mistake{id="3.2"}
 L'errore più frequente nel calcolo del dominio di una composta è limitarsi a intersecare $\operatorname{dom} f$ con $\operatorname{dom} g$, trascurando che occorre invece verificare per quali $x \in \operatorname{dom} f$ il valore $f(x)$ cade dentro $\operatorname{dom} g$: bisogna cioè confrontare l'immagine di $f$ con il dominio di $g$, non i due domini tra loro.
 :::
 
-:::example{id="3.4"}
+:::example{id="3.5"}
 Siano $f(x) = \log x$, con $\operatorname{dom} f = \,\rbrack 0,+\infty\lbrack $, e $g(x) = \sqrt{x-1}$, con $\operatorname{dom} g = \lbrack 1,+\infty\lbrack $. Calcoliamo $\operatorname{dom}(g \circ f)$:
 
 $$
@@ -219,7 +223,7 @@ Associata a una funzione $f: A \to B$ vi è, per ogni sottoinsieme $k \subseteq 
 $$f^{-1}(k) = \{a \in A : f(a) \in k\}$$
 :::
 
-:::example{id="3.5"}
+:::example{id="3.6"}
 Sia $f: \mathbb{R} \to \mathbb{R}$, $f(x) = x^2$. Allora $f^{-1}(\{9\}) = \{+3,-3\}$, mentre $f^{-1}(\{4,9\}) = \{+2,-2,+3,-3\}$: la controimmagine di un singolo valore può contenere più di un punto, perché $f$ non è iniettiva.
 :::
 
@@ -253,7 +257,7 @@ Graficamente, se $G(f) = \{(x, f(x)) : x \in \operatorname{dom} f\}$ allora $G(f
 :::image{src="assets/a638d69c-funzione-inversa-simmetria.svg" alt="Grafici di f(x)=exp(x) e della sua inversa log(x), simmetrici rispetto alla retta y=x" caption="Fig. 3.3 — I grafici di y = eˣ e y = log x sono simmetrici rispetto alla bisettrice y = x"}
 :::
 
-:::example{id="3.6" title="calcolo dell'inversa"}
+:::example{id="3.7" title="calcolo dell'inversa"}
 Sia $f(x) = ax + b$ con $a \neq 0$, definita e biettiva su $\mathbb{R}$. Per trovare $f^{-1}$ si pone $y = ax+b$ e si risolve rispetto a $x$:
 
 $$
@@ -265,6 +269,7 @@ Verifichiamo la relazione $f^{-1} \circ f = \operatorname{id}$:
 $$
 (f^{-1} \circ f)(x) = f^{-1}(ax+b) = \frac{(ax+b) - b}{a} = \frac{ax}{a} = x.
 $$
+
 :::
 
 Quando una funzione $f$ non è iniettiva su tutto il suo dominio, come $f(x)=x^2$ su $\mathbb{R}$, si possono invertire le sue restrizioni a intervalli su cui è strettamente monotona. È così che si definiscono le funzioni $\arcsin$, $\arccos$ e $\arctan$, restringendo opportunamente il dominio di seno, coseno e tangente. La stretta monotonia garantisce l'iniettività e quindi l'invertibilità sulla propria immagine, senza richiedere la continuità. La monotonia è approfondita nella sezione sulle [funzioni limitate e monotone](ref:chapter/3#p5); il comportamento della composizione rispetto a limiti e continuità è trattato nelle sezioni sui [teoremi sui limiti](ref:chapter/4#p4) e sulle [funzioni continue](ref:chapter/5#p2).
@@ -287,6 +292,7 @@ e se inoltre
 $$
 f(x) = f(-x) \qquad \text{per ogni } x \in \operatorname{dom} f.
 $$
+
 :::
 
 Graficamente, una funzione pari ha un grafico simmetrico rispetto all'asse $y$: il punto $(x, f(x))$ e il punto $(-x, f(-x)) = (-x, f(x))$ sono il riflesso l'uno dell'altro rispetto all'asse delle ordinate. L'esempio più semplice è $f(x) = x^2$, definita su tutto $\mathbb{R}$ (insieme simmetrico), per cui $f(-x) = (-x)^2 = x^2 = f(x)$.
@@ -303,6 +309,7 @@ e se inoltre
 $$
 f(-x) = -f(x) \qquad \text{per ogni } x \in \operatorname{dom} f.
 $$
+
 :::
 
 Il grafico di una funzione dispari è simmetrico rispetto all'origine: il punto $(-x, f(-x)) = (-x, -f(x))$ si ottiene ruotando di $180°$ il punto $(x, f(x))$. L'esempio tipico è $f(x) = x^3$, per cui $f(-x) = -x^3 = -f(x)$.
@@ -323,8 +330,9 @@ $$
 Una funzione può non essere né pari né dispari: ad esempio $h(x) = x + x^2$ soddisfa $h(-x) = -x + x^2$, che non coincide né con $h(x)$ né con $-h(x)$. Esistono poi funzioni pari e dispari **contemporaneamente**: l'unica è la funzione nulla $f(x) = 0$ su un dominio simmetrico. Infine, la somma $\sin x + \cos x$ non è pari né dispari, pur essendo somma di una funzione dispari ($\sin$) e una pari ($\cos$) su $\mathbb{R}$: la somma di una funzione pari e di una dispari non ha, in generale, alcuna simmetria.
 :::
 
-:::example{id="3.7"}
+:::example{id="3.8"}
 Studiamo la parità di
+
 $$
 f(x) = \frac{x^2}{x^2 - 1}.
 $$
@@ -373,7 +381,7 @@ Le funzioni trigonometriche $\sin x$ e $\cos x$ sono periodiche di periodo fonda
 Se $T$ è un periodo di $f$, anche ogni multiplo intero positivo $kT$, con $k\in\mathbb{N}^{+}$, è un periodo. Se due funzioni hanno un periodo comune $T$, questo è un periodo anche della loro somma e del loro prodotto, definiti sull'intersezione dei domini. Il periodo fondamentale della combinazione va però determinato separatamente: $\sin x\cdot\sin x=\sin^2 x$ ha periodo fondamentale $\pi$, mentre ciascun fattore ha periodo fondamentale $2\pi$.
 :::
 
-:::example{id="3.8"}
+:::example{id="3.9"}
 Determiniamo il periodo di $f(x) = \sin x + \sin(2x)$. La funzione $\sin x$ ha periodo fondamentale $2\pi$, mentre $\sin(2x)$ ha periodo fondamentale $\pi$ (perché $\sin(2(x+\pi)) = \sin(2x + 2\pi) = \sin(2x)$). Il periodo $2\pi$ è un multiplo di $\pi$, quindi $2\pi$ è un periodo comune: verifichiamo che
 
 $$
@@ -414,6 +422,7 @@ La **funzione mantissa** (o parte frazionaria) di $x \in \mathbb{R}$, indicata c
 $$
 M(x) = x - \lbrack x\rbrack .
 $$
+
 :::
 
 Il valore di $M(x)$ è sempre un numero reale non negativo minore di $1$, cioè $M(x) \in \lbrack 0, 1\lbrack $ per ogni $x \in \mathbb{R}$.
@@ -442,7 +451,7 @@ Per $x < 0$ non si deve "troncare" la parte decimale verso lo zero: $\lbrack -2.
 
 Molte funzioni di interesse non sono descritte da un'unica espressione analitica su tutto il dominio, ma da espressioni diverse su sottointervalli diversi. Per studiarne dominio, continuità o derivabilità occorre analizzare separatamente ogni tratto e poi verificare la compatibilità nei punti di raccordo.
 
-:::example{id="3.9" title="prolungamento per continuità"}
+:::example{id="3.10" title="prolungamento per continuità"}
 Consideriamo
 
 $$
@@ -458,7 +467,7 @@ $$
 che risulta continua su tutto $\mathbb{R}$. Si dice che $\tilde f$ è il **prolungamento per continuità** di $f$ nel punto $x=1$: la funzione originaria $f$ non era definita (e quindi non era continua) in $x=1$, ma il limite esisteva finito e ha permesso di "tappare il buco".
 :::
 
-:::example{id="3.10"}
+:::example{id="3.11"}
 Studiamo la funzione definita a tratti
 
 $$
@@ -495,7 +504,7 @@ Questa condizione equivale a richiedere che esista $N \in \mathbb{R}$ tale che $
 
 Per indicare che l’immagine di $f$ è limitata superiormente si scrive $\sup(\operatorname{im} f) \in \mathbb{R}$; se invece non è limitata superiormente si scrive $\sup(\operatorname{im} f) = +\infty$. In modo analogo si usano $\inf(\operatorname{im} f)$ per la parte inferiore.
 
-:::example{id="3.11"}
+:::example{id="3.12"}
 Le funzioni trigonometriche $\sin x$ e $\cos x$ sono limitate, poiché la loro immagine è $\lbrack -1,1\rbrack $: in questo caso $\sup(\operatorname{im} f) = 1$ e $\inf(\operatorname{im} f) = -1$. Lo stesso vale per la funzione mantissa $M(x) = x - \lbrack x\rbrack $, la cui immagine è $\lbrack 0,1\lbrack $, dunque limitata sia superiormente che inferiormente, anche se il massimo non è raggiunto ($\sup(\operatorname{im} f) = 1$ ma non esiste $x$ con $M(x) = 1$). Si tratta di funzioni periodiche: come osservato nella sezione precedente, il comportamento su un periodo determina già la limitatezza su tutto il dominio.
 
 Al contrario, $f(x) = x^2$ su $\mathbb{R}$ è limitata inferiormente ($\inf(\operatorname{im} f) = 0$) ma non superiormente, mentre $f(x) = \tan x$ non è limitata né superiormente né inferiormente su nessun intervallo che contenga al suo interno un asintoto verticale.
@@ -583,7 +592,7 @@ $$x_0 \text{ è punto di massimo relativo} \iff \exists \delta>0: \forall x \in 
 
 Ogni punto di massimo (o minimo) assoluto è anche un punto di massimo (o minimo) relativo, ma non viceversa: una funzione può avere molti massimi e minimi relativi senza che alcuno di essi sia assoluto.
 
-:::example{id="3.12"}
+:::example{id="3.13"}
 Consideriamo $f(x) = x^3 - 3x + 2$ su $\lbrack -2, 2\rbrack $. Si verifica (con gli strumenti del calcolo differenziale) che $f$ ha un punto di massimo relativo in $x = -1$, con valore $f(-1) = 4$, e un punto di minimo relativo in $x = 1$, con valore $f(1) = 0$. Poiché agli estremi dell'intervallo si ha $f(-2) = 0$ e $f(2) = 4$, i valori $4$ e $0$ sono anche il massimo e il minimo assoluti di $f$ su $\lbrack -2,2\rbrack $; in questo caso essi sono raggiunti sia in punti interni che agli estremi, il che mostra che un punto di estremo relativo può coincidere con un punto di estremo assoluto ma non è garantito che accada.
 :::
 
@@ -654,7 +663,7 @@ $$\sin(\arcsin y)=y\ \ \forall y\in[-1,1],\qquad \arcsin(\sin x)=x\ \Longleftrig
 
 La prima relazione segue da $f\circ f^{-1}=\mathrm{id}$, la seconda da $f^{-1}\circ f=\mathrm{id}$ solo sul dominio ristretto. La terza segue da $\sin\left(\frac{\pi}{2}-x\right)=\cos x$. Valgono relazioni analoghe per $\arctan$.
 
-:::example{id="3.13"}
+:::example{id="3.14"}
 Calcoliamo $\arcsin\left(\sin\frac{5\pi}{6}\right)$. Poiché $\frac{5\pi}{6}\notin\left[-\frac{\pi}{2},\frac{\pi}{2}\right]$, non si può semplificare. Si ha $\sin\frac{5\pi}{6}=\frac12$, e l'unico angolo di $\left[-\frac{\pi}{2},\frac{\pi}{2}\right]$ con seno $\frac12$ è $\frac{\pi}{6}$. Quindi $\arcsin\left(\sin\frac{5\pi}{6}\right)=\frac{\pi}{6}$.
 :::
 
@@ -666,19 +675,19 @@ Scrivere $\arcsin(\sin x)=x$ per ogni $x$. L'uguaglianza vale solo per $x\in\lef
 
 Il principio guida è la monotonia. Se $f$ è strettamente crescente su un intervallo, allora per $x,y$ nell'intervallo si ha $f(x)<f(y)\Leftrightarrow x<y$ e $f(x)=f(y)\Leftrightarrow x=y$. Se $f$ è strettamente decrescente, il verso della disuguaglianza si inverte. Prima di applicare la funzione inversa bisogna **sempre** controllare il dominio.
 
-:::example{id="3.14" title="esponenziale"}
+:::example{id="3.15" title="esponenziale"}
 Risolviamo $e^{2x}-3e^x+2=0$. Posto $t=e^x>0$, si ottiene $t^2-3t+2=0$, cioè $t=1$ oppure $t=2$. Entrambe le soluzioni sono positive, quindi accettabili, e danno $x=\log1=0$ oppure $x=\log2$.
 :::
 
-:::example{id="3.15" title="logaritmo"}
+:::example{id="3.16" title="logaritmo"}
 Risolviamo $\log(x-1)<2$. Il dominio richiede $x>1$. Poiché $\log$ è strettamente crescente, la disequazione equivale a $x-1<e^2$. Quindi $1<x<1+e^2$, cioè $x\in\,\rbrack 1,1+e^2\lbrack $.
 :::
 
-:::example{id="3.16" title="base minore di 1"}
+:::example{id="3.17" title="base minore di 1"}
 Risolviamo $\log_{1/2}x>1$. Il dominio è $x>0$. Il logaritmo in base $\frac12$ è decrescente, quindi la disuguaglianza si inverte: $x<\left(\frac12\right)^1$. Quindi $x\in\left\rbrack 0,\frac12\right\lbrack $.
 :::
 
-:::example{id="3.17" title="trigonometrica"}
+:::example{id="3.18" title="trigonometrica"}
 Le soluzioni di $\sin x\ge\frac12$ si leggono sulla circonferenza goniometrica, o sul grafico del seno su un periodo. Risulta $\frac{\pi}{6}+2k\pi\le x\le\frac{5\pi}{6}+2k\pi$, con $k\in\mathbb{Z}$. Anche l'equazione $\cos x=\frac12$ ha infinite soluzioni: $x=\pm\frac{\pi}{3}+2k\pi$, mentre $\arccos\frac12=\frac{\pi}{3}$ è soltanto una di esse. Per la tangente, $\tan x=1$ dà $x=\frac{\pi}{4}+k\pi$, con $k\in\mathbb{Z}$.
 :::
 
@@ -772,7 +781,7 @@ Questo capitolo è chiesto spesso all'esame. Il tipo di esercizio più frequente
 - Esame del 25 gennaio 2023, esercizio 2: si chiede la definizione di massimo assoluto, l'enunciato dei valori intermedi e la dimostrazione che una continua su $\lbrack 1,3\rbrack $ con $f(1)=-3$, $f(2)=-2$, $f(3)=-4$ non è iniettiva. Il valore $-\tfrac52$ è assunto sia in $\rbrack 1,2\lbrack $ sia in $\rbrack 2,3\lbrack $.
 - Esame del 11 febbraio 2020 - Io turno, esercizio 2A: si enuncia il teorema degli zeri e si prova che $e^x+x^3$ ha un unico zero, perché è continua e strettamente crescente con limiti $\mp\infty$. Si studia poi l'invertibilità di $\log f$.
 - Esame del 11 febbraio 2020 - Io turno, esercizio 2D: si chiedono la definizione di funzione inversa, una condizione sufficiente di invertibilità e lo sviluppo $f^{-1}(x)=m(x-x_0)+o(x-x_0)$ per $f(x)=e^{3x}+x^5$. Si ottiene $x_0=f(0)=1$ e $m=1/f'(0)=1/3$.
-- Esame del 27 gennaio 2021 - Io turno, esercizio 2: si enuncia il teorema degli zeri e si decide la verità di un'affermazione su una funzione strettamente crescente con limiti $\mp\infty$, che ha uno zero perché è continua e ha immagine $\mathbb{R}$.
+- Esame del 27 gennaio 2021 - Io turno, esercizio 2: si enuncia il teorema degli zeri e si decide la verità di un'affermazione su una funzione strettamente crescente con limiti $\mp\infty$, che ha uno zero se è continua e ha immagine $\mathbb{R}$.
 
 ### Parte intera, mantissa e periodicità
 

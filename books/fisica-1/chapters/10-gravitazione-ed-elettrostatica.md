@@ -155,10 +155,6 @@ La velocità di fuga non dipende dalla massa del corpo lanciato, ma solo dalla m
 
 :::example{id="10.1"}
 Un satellite viene posto in orbita circolare a $300\ \mathrm{km}$ di altezza sopra la superficie terrestre. Si vuole calcolare la sua velocità orbitale e il periodo, e confrontarli con la velocità di fuga dalla superficie terrestre.
-:::
-
-:::image{src="assets/0a630f03-satellite-orbita-bassa.jpg" alt="Satellite artificiale in orbita attorno alla Terra vista dallo spazio" caption="Fig. 10.2 — Un satellite artificiale in orbita bassa attorno alla Terra, come quello dell'esempio a 300 km di altezza. Foto: NASA Johnson Space Center / Wikimedia Commons, Public domain"}
-:::
 
 Dati: raggio terrestre $R_T = 6{,}37\cdot 10^6\ \mathrm{m}$, massa terrestre $M_T = 5{,}98\cdot 10^{24}\ \mathrm{kg}$, altitudine $h = 300\ \mathrm{km} = 3{,}00\cdot 10^5\ \mathrm{m}$, $G = 6{,}67\cdot 10^{-11}\ \mathrm{N\cdot m^2/kg^2}$.
 
@@ -185,9 +181,16 @@ T = \frac{2\pi r}{v} = \frac{2\pi\cdot 6{,}67\cdot 10^6\ \mathrm{m}}{7{,}73\cdot
 $$
 
 Per confronto, la velocità di fuga dalla superficie terrestre è
-$$v_F = \sqrt{\frac{2GM_T}{R_T}} = \sqrt{\frac{2\cdot 3{,}99\cdot 10^{14}}{6{,}37\cdot 10^6}}\ \mathrm{m/s} \approx 1{,}12\cdot 10^4\ \mathrm{m/s} = 11{,}2\ \mathrm{km/s} . $$
+
+$$
+v_F = \sqrt{\frac{2GM_T}{R_T}} = \sqrt{\frac{2\cdot 3{,}99\cdot 10^{14}}{6{,}37\cdot 10^6}}\ \mathrm{m/s} \approx 1{,}12\cdot 10^4\ \mathrm{m/s} = 11{,}2\ \mathrm{km/s} .
+$$
 
 Controllo: dimensionalmente $\lbrack GM/r\rbrack  = \mathrm{m^3\,s^{-2}/m} = \mathrm{m^2/s^2}$, coerente con una velocità al quadrato. Numericamente $v < v_F$ come deve essere: il satellite è legato, mentre $v_F$ rappresenta la soglia per sfuggire del tutto al campo gravitazionale; l'ordine di grandezza (pochi $\mathrm{km/s}$) è quello tipico dei satelliti in orbita bassa.
+:::
+
+:::image{src="assets/0a630f03-satellite-orbita-bassa.jpg" alt="Satellite artificiale in orbita attorno alla Terra vista dallo spazio" caption="Fig. 10.2 — Un satellite artificiale in orbita bassa attorno alla Terra, come quello dell'esempio a 300 km di altezza. Foto: NASA Johnson Space Center / Wikimedia Commons, Public domain"}
+:::
 
 :::mistake{id="10.1"}
 Un errore frequente è usare il raggio della Terra $R_T$ al posto del raggio dell'orbita $r = R_T + h$ nelle formule di velocità orbitale e periodo: le formule {{formula:10.3}} e {{formula:10.4}} vanno sempre applicate con la distanza dal centro del corpo attrattore, non con la quota sopra la sua superficie. Un secondo errore è confondere massa inerziale e massa gravitazionale trattandole come concettualmente identiche per definizione, invece di riconoscere che la loro uguaglianza è un risultato sperimentale (il principio di equivalenza) e non un'ovvietà logica.
@@ -249,10 +252,6 @@ Due masse puntiformi identiche $m_1 = m_2 = 2{,}0\cdot10^{3}$ kg sono poste nel 
 *Dati.* $m_1=m_2=2{,}0\cdot10^3$ kg, coordinate di $A$, $B$, $P$ come sopra, $G = 6{,}67\cdot10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$.
 
 *Schema.* Per simmetria rispetto all'asse $y$, i due vettori campo $\vec{G}_1$ e $\vec{G}_2$ hanno uguale modulo e sono simmetrici rispetto a tale asse: le componenti orizzontali si elidono, quelle verticali si sommano.
-:::
-
-:::image{src="assets/c1ffc0ec-esempio-campo-due-masse-geometria.svg" alt="Punti A, B e P nel piano xy con le distanze dell'esempio" caption="Fig. 10.3 — Geometria dell'esempio: le masse identiche in A e B sono simmetriche rispetto all'asse y, mentre P si trova sull'asse y a quota 2,0 m."}
-:::
 
 *Riferimento.* Assi cartesiani $x,y$ con origine nel punto medio di $AB$, versori $\hat{u}_x$, $\hat{u}_y$.
 
@@ -275,6 +274,10 @@ $$G_y(P) = -\frac{(4{,}0\ \text{m}) \cdot (6{,}67\cdot10^{-11}\ \text{N}\cdot\te
 Quindi $\vec{G}(P) \approx -4{,}8\cdot10^{-8}\,\hat{u}_y$ m/s².
 
 *Controllo.* Le unità del risultato sono N/kg $=$ m/s², coerenti con la definizione di campo come forza per unità di massa; il verso negativo (verso il basso, cioè verso le masse) è quello aspettato per un campo attrattivo, e la cancellazione delle componenti orizzontali è imposta dalla simmetria del problema, come previsto allo schema iniziale.
+:::
+
+:::image{src="assets/c1ffc0ec-esempio-campo-due-masse-geometria.svg" alt="Punti A, B e P nel piano xy con le distanze dell'esempio" caption="Fig. 10.3 — Geometria dell'esempio: le masse identiche in A e B sono simmetriche rispetto all'asse y, mentre P si trova sull'asse y a quota 2,0 m."}
+:::
 
 ### Errori tipici
 

@@ -187,6 +187,7 @@ Il valore assoluto (o modulo) di un numero reale misura la sua distanza dall'ori
 Sia $x \in \mathbb{R}$. Si chiama **valore assoluto** (o modulo) di $x$ il numero
 
 $$|x| = \begin{cases} x & \text{se } x \ge 0 \\ -x & \text{se } x < 0 \end{cases}$$
+
 :::
 
 Dalla definizione segue che $|x| \ge 0$ per ogni $x \in \mathbb{R}$, che $|x|=0$ se e solo se $x=0$ e che $|-x|=|x|$. Geometricamente, $|x|$ è la distanza di $x$ dall'origine sulla retta reale; più in generale, $|x-y|$ è la distanza tra $x$ e $y$. Un **intorno** di centro $x_0$ e raggio $r>0$ è l'intervallo aperto $I_r(x_0)=(x_0-r,x_0+r)=\{x\in\mathbb{R}:|x-x_0|<r\}$.
@@ -263,6 +264,7 @@ $$2x-1 \ge -(x+2) \implies 3x \ge -1 \implies x \ge -\tfrac{1}{3}.$$
 Mettendo insieme le condizioni $x \ge -2$, $x \le 3$ e $x \ge -\tfrac{1}{3}$, l'insieme delle soluzioni è
 
 $$S = \left[-\tfrac{1}{3}, 3\right].$$
+
 :::
 
 :::example{id="1.6"}
@@ -346,7 +348,9 @@ Riprendendo l'esempio $A = \lbrack 0,1\rbrack  \cup \{2\}$: $M = 2$ è un maggio
 
 Non tutti gli insiemi limitati possiedono massimo o minimo: ad esempio $A = \,\rbrack 0,1\lbrack \,$ è limitato (ogni elemento è compreso tra $0$ e $1$) ma non ha né massimo né minimo, perché $0$ e $1$ non appartengono ad $A$ e, per ogni elemento $x \in A$, si può sempre trovare un elemento di $A$ più vicino ai bordi. Serve quindi una nozione più fine, che catturi il comportamento "al limite" anche quando massimo e minimo non esistono: è l'estremo superiore e l'estremo inferiore.
 
-**Errore tipico:** confondere maggiorante con massimo. Un maggiorante è un qualunque numero reale che domina l'insieme dall'alto (e non è unico, né deve appartenere ad $A$); il massimo, se esiste, è l'unico maggiorante che appartiene ad $A$. Molti studenti scrivono "$M = \max A$" quando in realtà $M$ è soltanto uno dei maggioranti.
+:::mistake{id="1.8"}
+Confondere maggiorante con massimo. Un maggiorante è un qualunque numero reale che domina l'insieme dall'alto (e non è unico, né deve appartenere ad $A$); il massimo, se esiste, è l'unico maggiorante che appartiene ad $A$. Molti studenti scrivono "$M = \max A$" quando in realtà $M$ è soltanto uno dei maggioranti.
+:::
 
 ### Caratterizzazione degli estremi
 
@@ -394,7 +398,9 @@ Consideriamo la successione $a_n = \dfrac{n}{n+1}$ per $n \in \mathbb{N}$, e stu
 Poiché $a_n = 1 - \dfrac{1}{n+1}$, si ha $a_n < 1$ per ogni $n$, e $a_n$ cresce al crescere di $n$: il più piccolo elemento è $a_0 = 0$, che quindi è il minimo di $A$ (e coincide con $\inf A$). L'insieme è limitato superiormente da $M = 1$, e si verifica facilmente la caratterizzazione con $\varepsilon$: fissato $\varepsilon > 0$, basta scegliere $n$ sufficientemente grande da avere $\dfrac{1}{n+1} < \varepsilon$, cioè $n > \dfrac{1}{\varepsilon} - 1$; per un tale $n$ si ha $a_n = 1 - \dfrac{1}{n+1} > 1 - \varepsilon$. Dunque $\sup A = 1$. Poiché nessun termine della successione raggiunge mai il valore $1$, l'insieme non ha massimo.
 :::
 
-**Errore tipico:** nella verifica della condizione con $\varepsilon$, dimenticare che $\varepsilon$ deve essere arbitrario e trovare l'elemento $x \in A$ solo per qualche valore particolare di $\varepsilon$ (ad esempio solo per $\varepsilon = 0{,}1$). La dimostrazione è completa solo se si esibisce, per ogni $\varepsilon > 0$ generico, un elemento $x \in A$ che soddisfa la disuguaglianza richiesta, come fatto negli esempi precedenti.
+:::mistake{id="1.9"}
+Nella verifica della condizione con $\varepsilon$, dimenticare che $\varepsilon$ deve essere arbitrario e trovare l'elemento $x \in A$ solo per qualche valore particolare di $\varepsilon$ (ad esempio solo per $\varepsilon = 0{,}1$). La dimostrazione è completa solo se si esibisce, per ogni $\varepsilon > 0$ generico, un elemento $x \in A$ che soddisfa la disuguaglianza richiesta, come fatto negli esempi precedenti.
+:::
 
 Osserviamo infine che sup e inf, quando esistono finiti, sono unici: se $M_1$ e $M_2$ fossero entrambi estremo superiore di $A$, ciascuno sarebbe il minimo dei maggioranti, quindi $M_1 \leq M_2$ e $M_2 \leq M_1$, da cui $M_1 = M_2$.
 
@@ -484,7 +490,7 @@ Questo capitolo è chiesto a volte all'esame. Il tipo di esercizio più frequent
 2. Trovare un candidato maggiorante e un candidato minorante, cioè il valore massimo e minimo raggiunto o il limite verso cui l'insieme si accumula.
 3. Controllare se il candidato appartiene all'insieme: se sì è massimo (o minimo), altrimenti è solo estremo superiore (o inferiore).
 4. Se il candidato non appartiene all'insieme, giustificare con la caratterizzazione con $\varepsilon$ ({{formula:1.5}} e {{formula:1.6}}) che nessun numero più piccolo, rispettivamente più grande, è maggiorante, rispettivamente minorante.
-5. Per l'immagine $g(A)$, usare la monotonia o la simmetria di $g$ per trasportare gli estremi: se $g$ è decrescente, i limiti di $g$ agli estremi di $A$ determinano gli estremi di $g(A)$; se $g$ è definita e continua agli estremi finiti interessati, tali limiti coincidono con i valori della funzione in quegli estremi (si veda [Funzioni limitate e monotone, massimi e minimi](ref:chapter/3#p5)).
+5. Per l'immagine $g(A)$, usare la monotonia o la simmetria di $g$ per determinare gli estremi: confrontare tutti i valori di $g$ sugli elementi di $A$, compresi gli eventuali valori assunti agli estremi finiti inclusi, con i limiti di $g$ ai punti di accumulazione di $A$.
 
 **Errori tipici.**
 
@@ -526,8 +532,6 @@ Questo capitolo è chiesto a volte all'esame. Il tipo di esercizio più frequent
 
 **Metodo.**
 
-**Metodo.**
-
 1. Studiare il segno dell'argomento del modulo e riscrivere $f$ a tratti, come in [Valore assoluto](ref:chapter/1#p4).
 2. Calcolare limiti e asintoti separatamente nei rami in cui il modulo diventa $\pm$ il suo argomento ([Algebra dei limiti e forme indeterminate](ref:chapter/4#p6)).
 3. Derivare ciascun ramo e studiare i punti di raccordo con le derivate unilatere: dove il modulo si annulla si cerca un punto angoloso, una cuspide o un punto liscio ([Punti di non derivabilità](ref:chapter/7#p3)).
@@ -554,11 +558,9 @@ Questo capitolo è chiesto a volte all'esame. Il tipo di esercizio più frequent
 
 **Metodo.**
 
-**Metodo.**
-
 1. Determinare monotonia e punti critici con lo studio del segno della derivata ([Studio di funzione completo](ref:chapter/8#p4)).
 2. Confrontare i valori nei punti critici con i limiti agli estremi del dominio.
-3. Se un valore è assunto è massimo (o minimo); se è solo un limite non assunto è soltanto $\sup$ (o $\inf$); se la funzione tende a $\pm\infty$ l'estremo è infinito, come nelle convenzioni per $\mathbb{R}^*$.
+3. Un valore assunto è massimo (o minimo) solo se è maggiore (o minore) o uguale a tutti gli altri valori della funzione; un limite non assunto è soltanto $\sup$ (o $\inf$), e se la funzione tende a $\pm\infty$ l'estremo è infinito, secondo le convenzioni per $\mathbb{R}^*$.
 4. Per $F(x)=\int_0^x f(t)\,dt$ usare il segno di $f$ per la monotonia e il teorema fondamentale del calcolo ([Teorema fondamentale del calcolo integrale](ref:chapter/9#p4)). Se $F$ è crescente su un dominio con estremo destro $+\infty$, calcolare $\lim_{x\to+\infty}F(x)$ come integrale improprio; nel caso generale confrontare i valori nei punti critici, quelli agli estremi inclusi e i limiti agli estremi del dominio.
 
 **Errori tipici.**

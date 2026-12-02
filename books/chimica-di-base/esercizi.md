@@ -2834,21 +2834,25 @@ Usa $\Delta G^\circ=\Delta H^\circ-T\Delta S^\circ$: poni questa espressione ugu
 :::solution
 Si converte l'entropia: $\Delta S^\circ=-0{,}198\,\mathrm{kJ\,mol^{-1}\,K^{-1}}$. Alla soglia, $\Delta G^\circ=0$, quindi
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 0&=\Delta H^\circ-T_{\mathrm{soglia}}\Delta S^\circ\\
 T_{\mathrm{soglia}}&=\frac{\Delta H^\circ}{\Delta S^\circ}\\
 &=\frac{-92{,}0}{-0{,}198}\,\mathrm{K}\\
 &\approx465\,\mathrm{K}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Per $T<465\,\mathrm{K}$, il termine $-T\Delta S^\circ$ è positivo, ma di valore assoluto minore di $|\Delta H^\circ|$, dunque $\Delta G^\circ<0$. Per $T>465\,\mathrm{K}$, il termine positivo supera $|\Delta H^\circ|$, dunque $\Delta G^\circ>0$. La reazione è spontanea secondo la stima standard sotto la soglia.
 
 A $298\,\mathrm{K}$,
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \Delta G^\circ&=-92{,}0-(298)(-0{,}198)\\
 &=-33{,}0\,\mathrm{kJ\,mol^{-1}}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Il valore negativo conferma la spontaneità standard a questa temperatura.
 :::
@@ -2865,26 +2869,32 @@ Calcola ciascuna variazione come somma dei contributi dei prodotti meno somma de
 :::solution
 Per l'entropia standard di reazione si ottiene
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \Delta S^\circ&=2S^\circ(\mathrm{SO_3})-\lbrack 2S^\circ(\mathrm{SO_2})+S^\circ(\mathrm{O_2})\rbrack \\
 &=2(256{,}8)-\lbrack 2(248{,}2)+205{,}0\rbrack \\
 &=-187{,}8\,\mathrm{J\,mol^{-1}\,K^{-1}}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Dalle entalpie standard di formazione, con $\Delta H_f^\circ(\mathrm{O_2})=0$, segue
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \Delta H^\circ&=2(-395{,}7)-\lbrack 2(-296{,}8)+0\rbrack \\
 &=-197{,}8\,\mathrm{kJ\,mol^{-1}}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Si converte l'entropia: $-187{,}8\,\mathrm{J\,mol^{-1}\,K^{-1}}=-0{,}1878\,\mathrm{kJ\,mol^{-1}\,K^{-1}}$. Quindi
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \Delta G^\circ&=\Delta H^\circ-T\Delta S^\circ\\
 &=-197{,}8-(298)(-0{,}1878)\\
 &=-141{,}8\,\mathrm{kJ\,mol^{-1}}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Poiché $\Delta G^\circ<0$, la reazione è spontanea nelle condizioni standard a $298\,\mathrm{K}$.
 :::

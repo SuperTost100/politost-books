@@ -224,19 +224,28 @@ Una mole di gas ideale biatomico occupa un volume $V_A = 10\ \mathrm{L}$ ed è t
 Dati: $n = 1$ mol, $V_A = 10\ \mathrm{L}$, $p_A = 1$ bar.
 
 Si convertono tutti i dati nelle unità del Sistema Internazionale prima di sostituire nell'equazione di stato:
-$$V_A = 10\ \mathrm{L} = 10\cdot10^{-3}\ \mathrm{m^3} = 10^{-2}\ \mathrm{m^3}, \qquad p_A = 1\ \mathrm{bar} = 10^5\ \mathrm{Pa}.$$
+
+$$
+V_A = 10\ \mathrm{L} = 10\cdot10^{-3}\ \mathrm{m^3} = 10^{-2}\ \mathrm{m^3}, \qquad p_A = 1\ \mathrm{bar} = 10^5\ \mathrm{Pa}.
+$$
 
 Dall'equazione di stato {{formula:13.3}} si ricava la temperatura:
-$$T_A = \frac{p_A V_A}{nR}.$$
+
+$$
+T_A = \frac{p_A V_A}{nR}.
+$$
 
 Sostituendo i valori numerici con le relative unità:
-$$T_A = \frac{(1\cdot10^5\ \mathrm{N/m^2})(10^{-2}\ \mathrm{m^3})}{(1\ \mathrm{mol})\left(8{,}314\ \mathrm{J/(mol\,K)}\right)} = \frac{10^3\ \mathrm{N\,m}}{8{,}314\ \mathrm{J/K}} = 120{,}3\ \mathrm{K}.$$
+
+$$
+T_A = \frac{(1\cdot10^5\ \mathrm{N/m^2})(10^{-2}\ \mathrm{m^3})}{(1\ \mathrm{mol})\left(8{,}314\ \mathrm{J/(mol\,K)}\right)} = \frac{10^3\ \mathrm{N\,m}}{8{,}314\ \mathrm{J/K}} = 120{,}3\ \mathrm{K}.
+$$
+
+Il controllo dimensionale è immediato: $\mathrm{N\,m} = \mathrm{J}$, quindi il numeratore ha unità $\mathrm{J}$ e il denominatore unità $\mathrm{J/K}$. Il rapporto ha dunque unità $\mathrm{J}/(\mathrm{J/K}) = \mathrm{K}$. L'ordine di grandezza, poco più di cento kelvin, è compatibile con un gas a bassa pressione racchiuso in un piccolo volume.
 :::
 
 :::image{src="assets/861fbdaf-isoterma-esempio-gas-ideale.svg" alt="Curva p in funzione di V per T costante, con il punto A alle coordinate dell'esempio" caption="Fig. 13.2 — Isoterma a T = 120,3 K nel piano di Clapeyron: il punto A corrisponde ai dati dell'esempio, V_A = 10 L e p_A = 1 bar"}
 :::
-
-Il controllo dimensionale è immediato: $\mathrm{N\,m} = \mathrm{J}$, quindi il numeratore ha unità $\mathrm{J}$ e il denominatore unità $\mathrm{J/K}$. Il rapporto ha dunque unità $\mathrm{J}/(\mathrm{J/K}) = \mathrm{K}$. L'ordine di grandezza, poco più di cento kelvin, è compatibile con un gas a bassa pressione racchiuso in un piccolo volume.
 
 ### Errore tipico
 
@@ -476,6 +485,7 @@ $$pV = \frac{1}{3}Nm\,\overline{v^2} = \frac{2}{3}N\,\overline{\tfrac{1}{2}mv^2}
 5. Confrontando con $pV = nRT = Nk_BT$ si ricava
 
 $$\bar{K} = \frac{3}{2}k_BT.$$
+
 :::
 
 ### Equipartizione dell'energia

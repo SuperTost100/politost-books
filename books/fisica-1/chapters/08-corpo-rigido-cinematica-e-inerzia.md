@@ -472,10 +472,6 @@ Nei problemi di equilibrio con attrito (travi incastrate, ruote su piani inclina
 
 :::example{id="8.4" title="scala con attrito al suolo"}
 Una scala omogenea di lunghezza $L = 5$ m e massa $m = 20$ kg è appoggiata, con l'estremo superiore, contro una parete verticale liscia e, con l'estremo inferiore, su un pavimento scabro con coefficiente di attrito statico $\mu_s = 0{,}4$. La scala forma un angolo $\theta = 60°$ con il pavimento. Si vuole verificare se la scala resta in equilibrio in questa configurazione.
-:::
-
-:::image{src="assets/84b6e82a-scala-geometria.svg" alt="Diagramma geometrico della scala inclinata di 60 gradi tra il pavimento scabro e la parete liscia" caption="Fig. 8.3 — Geometria della scala appoggiata: il piede, soggetto ad attrito statico sul pavimento scabro, e la sommità, a contatto con la parete verticale liscia, formano un angolo di 60° con il pavimento"}
-:::
 
 Le forze esterne applicate alla scala sono: il peso $m\vec{g}$, applicato nel punto medio della scala; la reazione normale della parete $\vec{N}_p$, orizzontale, applicata all'estremo superiore (la parete è liscia, quindi non vi è componente tangenziale); la reazione normale del pavimento $\vec{N}_s$, verticale, e la forza di attrito statico $\vec{f}_s$, orizzontale, entrambe applicate all'estremo inferiore.
 
@@ -503,6 +499,10 @@ f_s = \frac{196{,}2\ \text{N}}{2\tan 60°} \approx 56{,}6\ \text{N}.
 $$
 
 Per verificare che la configurazione sia effettivamente di equilibrio occorre controllare che l'attrito richiesto non superi quello massimo disponibile, $f_{s,max}=\mu_s N_s = 0{,}4\cdot196{,}2\ \text{N} \approx 78{,}5$ N. Poiché $|f_s|\approx56{,}6\ \text{N} \le f_{s,max}\approx78{,}5$ N, la condizione di aderenza è soddisfatta e la scala resta effettivamente in equilibrio.
+:::
+
+:::image{src="assets/84b6e82a-scala-geometria.svg" alt="Diagramma geometrico della scala inclinata di 60 gradi tra il pavimento scabro e la parete liscia" caption="Fig. 8.3 — Geometria della scala appoggiata: il piede, soggetto ad attrito statico sul pavimento scabro, e la sommità, a contatto con la parete verticale liscia, formano un angolo di 60° con il pavimento"}
+:::
 
 Un cilindro appoggiato su un piano inclinato scabro e trattenuto da una fune orizzontale illustra bene il punto: il testo garantisce solo che l'attrito statico sia sufficiente a impedire lo slittamento, cioè
 
@@ -516,10 +516,6 @@ ma non impone $|f_s| = \mu_s N$.
 
 :::example{id="8.5" title="mensola serrata per attrito"}
 Una mensola rigida orizzontale a sbalzo, di peso trascurabile e lunghezza $l = 0{,}5$ m, sporge da una parete e sostiene all'estremo libero $B$ un carico $F = 100$ N diretto verso il basso. La mensola è trattenuta da due pioli posti nella parete, $A$ in alto e $A'$ in basso, distanti $d = 0{,}1$ m. I pioli esercitano sulla mensola forze normali orizzontali uguali e opposte, di modulo $N$; il coefficiente di attrito statico ai contatti è $\mu_s = 0{,}5$. Determiniamo la normale necessaria all'equilibrio e verifichiamo la condizione di aderenza.
-:::
-
-:::image{src="assets/84b6e82a-mensola-pioli.svg" alt="Diagramma della mensola orizzontale incastrata tra due pioli A e A' nella parete, con il carico applicato all'estremo libero B" caption="Fig. 8.4 — Schema della mensola a sbalzo: i pioli A e A' nella parete, distanti d = 0,1 m, trattengono la mensola per attrito, mentre il carico F = 100 N è applicato all'estremo libero B a distanza l = 0,5 m dalla parete"}
-:::
 
 Le forze esterne applicate alla mensola sono: il carico $\vec{F} = -F\,\hat{u}_y$ in $B$; la reazione normale orizzontale $\vec{N}_A$ nel piolo superiore $A$ e la reazione normale orizzontale $\vec{N}_{A'} = -\vec{N}_A$ nel piolo inferiore $A'$, entrambe di modulo $N$; le forze di attrito statico verticali $\vec{f}_A$ e $\vec{f}_{A'}$, applicate rispettivamente in $A$ e $A'$.
 
@@ -543,6 +539,10 @@ $$
 Sostituendo i dati numerici, $N = \dfrac{100\ \text{N}\cdot 0{,}5\ \text{m}}{0{,}1\ \text{m}} = 500$ N.
 
 La forza d'attrito complessiva richiesta è $f_A+f_{A'}=F=100$ N. Per controllare l'aderenza ai due contatti, occorre verificare che esista una ripartizione delle forze d'attrito che soddisfi $|f_A|\leq\mu_s N$ e $|f_{A'}|\leq\mu_s N$. Una ripartizione simmetrica, $f_A=f_{A'}=50$ N, è possibile perché ciascun contatto può esercitare al massimo $\mu_sN=0{,}5\cdot500\ \text{N}=250$ N. La mensola resta quindi in equilibrio senza slittare.
+:::
+
+:::image{src="assets/84b6e82a-mensola-pioli.svg" alt="Diagramma della mensola orizzontale incastrata tra due pioli A e A' nella parete, con il carico applicato all'estremo libero B" caption="Fig. 8.4 — Schema della mensola a sbalzo: i pioli A e A' nella parete, distanti d = 0,1 m, trattengono la mensola per attrito, mentre il carico F = 100 N è applicato all'estremo libero B a distanza l = 0,5 m dalla parete"}
+:::
 
 :::mistake{id="8.5"}
 È un errore frequente scrivere direttamente $f_s = \mu_s N\cos\theta$ (o $f_s=\mu_s mg\cos\theta$) come se l'attrito statico assumesse sempre il suo valore massimo: questo vale soltanto al limite di distacco, non in condizioni generali di equilibrio. In generale il valore vero di $f_s$ dipende dalle altre forze in gioco (tensioni, pesi, angoli) e deve essere ricavato risolvendo il sistema completo delle equazioni cardinali, come già segnalato nella sezione sulle [forze di attrito](ref:chapter/3#p6).

@@ -31,7 +31,9 @@ Di conseguenza, se $g$ è una primitiva di $f$ su $I$, ogni altra primitiva di $
 $$\int f(x)\, dx = F(x) + c, \qquad c \in \mathbb{R}, \quad F'(x) = f(x) \ \text{su } I.$$
 :::
 
-**Errore tipico 9.1**: dimenticare il "$+c$" al termine del calcolo. In un integrale indefinito la costante non è un dettaglio stilistico ma parte della risposta: senza di essa si scrive solo una primitiva, non l'intero integrale indefinito.
+:::mistake{id="9.1"}
+Dimenticare il "$+c$" al termine del calcolo. In un integrale indefinito la costante non è un dettaglio stilistico ma parte della risposta: senza di essa si scrive solo una primitiva, non l'intero integrale indefinito.
+:::
 
 **Linearità.** Siano $f$ e $g$ dotate di primitiva su $I$, e siano $a,b\in\mathbb{R}$. Scelte primitive $F$ di $f$ e $G$ di $g$, la funzione $aF+bG$ è una primitiva di $af+bg$.
 
@@ -138,6 +140,7 @@ $$\frac{3x+5}{(x-1)(x+1)}=\frac{A}{x-1}+\frac{B}{x+1}.$$
 Moltiplicando per $(x-1)(x+1)$ si ottiene $3x+5=A(x+1)+B(x-1)$. Sostituendo $x=1$ si ha $8=2A$, quindi $A=4$. Sostituendo $x=-1$ si ha $2=-2B$, quindi $B=-1$. Su ciascun intervallo che non contiene $-1$ o $1$ risulta
 
 $$\int\frac{3x+5}{x^2-1}\,dx=\int\frac{4}{x-1}\,dx-\int\frac{1}{x+1}\,dx=4\log|x-1|-\log|x+1|+c.$$
+
 :::
 
 L'errore più comune in questa tecnica è dimenticare di controllare che $\deg N < \deg D$ prima di decomporre (altrimenti la decomposizione non è valida), oppure sbagliare la fattorizzazione del denominatore confondendo radici reali distinte con radici multiple o con fattori irriducibili.
@@ -154,6 +157,7 @@ L'integrale definito nasce dal problema di misurare l'area della regione di pian
 Sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$. Diciamo che $f$ è una **funzione a scala** se esiste una suddivisione $a = a_0 < a_1 < a_2 < \cdots < a_n = b$ e costanti $c_1, \dots, c_n \in \mathbb{R}$ tali che
 
 $$f|_{\rbrack a_{k-1},a_k\lbrack } = c_k, \qquad k = 1, \dots, n.$$
+
 :::
 
 In altre parole, $f$ è costante a tratti su ciascuno degli intervalli della suddivisione (i valori nei punti $a_0, \dots, a_n$ sono irrilevanti per quanto segue).
@@ -168,6 +172,7 @@ Per una funzione a scala l'area con segno sotto il grafico si calcola in modo im
 Sia $f$ una funzione a scala come sopra. Il suo **integrale definito** è
 
 $$I = c_1(a_1 - a_0) + c_2(a_2-a_1) + \cdots + c_n(a_n - a_{n-1}).$$
+
 :::
 
 Si può dimostrare che, sebbene la suddivisione di $\lbrack a,b\rbrack $ che rende $f$ a scala non sia unica, il valore di $I$ non dipende dalla suddivisione scelta.
@@ -209,6 +214,7 @@ Una formulazione equivalente, spesso più maneggevole nelle dimostrazioni, è la
 Sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$ limitata. Allora $f$ è integrabile su $\lbrack a,b\rbrack $ se e solo se
 
 $$\forall \varepsilon > 0 \ \ \exists f_s^+ \in \varphi_f^+, \ f_s^- \in \varphi_f^- \ \text{tali che} \ \int_a^b f_s^+(x)\,dx - \int_a^b f_s^-(x)\,dx < \varepsilon.$$
+
 :::
 
 Intuitivamente, $f$ è integrabile quando è possibile stringere arbitrariamente la "morsa" tra una funzione a scala che la approssima dall'alto e una che la approssima dal basso.
@@ -279,6 +285,7 @@ Se $f$ è integrabile su $\lbrack a,b\rbrack $, ha senso definire il valore medi
 Siano $a,b \in \mathbb{R}$ con $a<b$ e sia $f: \lbrack a,b\rbrack  \to \mathbb{R}$ integrabile. Si chiama **media integrale** di $f$ su $\lbrack a,b\rbrack $ il numero
 
 $$m_f(a,b) = \frac{1}{b-a} \int_a^b f(x)\,dx.$$
+
 :::
 
 :::theorem{id="9.5" title="della media integrale"}
@@ -423,6 +430,7 @@ Questa formula è lo strumento di calcolo effettivo: tutte le tecniche della sez
 Calcoliamo $\displaystyle \int_0^2 t^2\,dt$. Una primitiva di $t^2$ è $G(t) = \dfrac{t^3}{3}$. Per la formula di Torricelli-Barrow:
 
 $$\int_0^2 t^2\,dt = \left[\frac{t^3}{3}\right]_0^2 = \frac{2^3}{3} - \frac{0^3}{3} = \frac{8}{3}.$$
+
 :::
 
 Se l'estremo di integrazione contiene una funzione composta, conviene applicare prima la sostituzione già studiata per gli integrali indefiniti e ricordarsi di cambiare anche gli estremi, oppure tornare alla variabile originale prima di valutare.
@@ -472,6 +480,7 @@ $$\text{Area} = \int_a^b |f(x)|\,dx.$$
 Calcolare l'area compresa tra il grafico di una funzione che cambia segno e l'asse $x$ integrando direttamente $f$ invece di $|f|$: il risultato è la somma algebrica (positiva meno negativa) e non l'area richiesta. La formula generale è
 
 $$\text{Area} = \int_a^b |f(x)|\,dx.$$
+
 :::
 
 Se $f$ ha un numero finito di cambi di segno, si possono determinare gli zeri che li separano, suddividere l'intervallo in tratti di segno costante e sommare i valori assoluti degli integrali su ciascun tratto:
@@ -548,8 +557,6 @@ Questo capitolo è chiesto a volte all'esame. Compare soprattutto nel secondo es
 ### Funzione integrale: monotonia, limiti, stime e asintoti
 
 **Cosa chiede l'esame.** Data $F(x)=\int_0^x f(t)\,dt$, o una sua composizione come $F(x^5)$, si chiede di studiarne il comportamento senza calcolare l'integrale in forma chiusa: monotonia, stime superiori, esistenza di asintoti orizzontali, estremo superiore. Altre volte si calcola direttamente l'integrale improprio per ottenere il limite di $F$.
-
-**Metodo.**
 
 **Metodo.**
 

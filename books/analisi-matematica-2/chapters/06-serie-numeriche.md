@@ -450,6 +450,7 @@ Una serie a termini di segno alterno è una serie della forma
 $$
 \sum_{k=0}^{\infty} (-1)^k b_k \qquad \text{con } b_k>0 \text{ per ogni } k\ge 0.
 $$
+
 :::
 
 :::theorem{id="6.11" title="criterio di Leibniz"}
@@ -599,7 +600,7 @@ Questo capitolo è chiesto quasi sempre all'esame. Il tipo più comune è lo stu
 1. Controllare se $a_k\to 0$: se non è così, la serie non converge e, se il limite non esiste o la serie ha segni alterni, è indeterminata o divergente a seconda dei casi, come visto in [Serie numeriche: definizioni ed esempi](ref:chapter/6#p3), con la condizione {{formula:6.6}}.
 2. Passare al modulo $|a_k|$ e studiare la serie a termini positivi $\sum |a_k|$. Si semplifica con la gerarchia degli infiniti ({{formula:6.2}}, in [Richiami sulle successioni](ref:chapter/6#p2)) e si cerca un asintotico semplice, oppure si maggiora il fattore oscillante con $1$, come $|\sin k|\le 1$.
 3. Confrontare con la serie armonica generalizzata {{formula:6.7}} usando il confronto o il confronto asintotico, come in [Serie a termini positivi](ref:chapter/6#p4).
-4. Se $\sum|a_k|$ converge, la serie converge assolutamente e quindi anche semplicemente, per la {{formula:6.11}}. Si risponde «convergente assolutamente».
+4. Se $\sum|a_k|$ converge, la serie converge assolutamente e quindi converge, per la {{formula:6.11}}. Si risponde «convergente assolutamente».
 5. Se $\sum|a_k|$ diverge e la serie è a segni alterni, verificare entrambe le ipotesi del criterio di Leibniz: $b_k\to0$ e $b_k$ decrescente almeno definitivamente. Se valgono, la serie converge semplicemente e non assolutamente. Si veda [Serie di segno qualunque](ref:chapter/6#p5).
 
 **Errori tipici.**

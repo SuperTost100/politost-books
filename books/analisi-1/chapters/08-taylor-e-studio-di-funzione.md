@@ -143,6 +143,7 @@ $$\lim_{x \to +\infty} \frac{e^x + x}{e^{2x} + \log x}.$$
 Per $x \to +\infty$ confrontiamo i termini con la gerarchia degli infiniti [(6.11)](ref:formula/6.11): $x = o(e^x)$ e $\log x = o(e^{2x})$. Allora
 
 $$\lim_{x \to +\infty} \frac{e^x + o(e^x)}{e^{2x} + o(e^{2x})} = \lim_{x \to +\infty} \frac{e^x}{e^{2x}} = \lim_{x \to +\infty} \frac{1}{e^x} = 0.$$
+
 :::
 
 Questo esempio mostra che il principio di eliminazione dei termini trascurabili è anche il metodo naturale per trattare limiti all'infinito, non solo sviluppi locali in un punto finito: l'idea di "tenere solo il termine dominante e scartare l'$o$-piccolo" è la stessa.
@@ -322,6 +323,7 @@ Negli esercizi d'esame compare spesso una variante: la funzione dipende da un pa
 Sia $x_0\in\mathbb{R}$ un punto di accumulazione di $\operatorname{dom} f$, appartenente o no al dominio. La retta $x=x_0$ è un **asintoto verticale** per $f$ se almeno un limite unilaterale, calcolato lungo il dominio, è infinito:
 
 $$\lim_{x\to x_0^+}f(x)=\pm\infty\qquad\text{oppure}\qquad\lim_{x\to x_0^-}f(x)=\pm\infty.$$
+
 :::
 
 Per cercare gli asintoti verticali si esaminano le ascisse reali di accumulazione del dominio, comprese quelle in cui la funzione è definita. Gli asintoti per $x\to+\infty$ e $x\to-\infty$ si studiano separatamente.
@@ -461,7 +463,7 @@ Questo capitolo è chiesto quasi sempre all'esame. Il tipo di esercizio più fre
 - Esame del 13 giugno 2025 - turno U - versione 1, esercizio 1: la funzione è $x\sqrt[3]{(\log|x|)^2}$. Si usano la simmetria dispari per ridurre lo studio, i limiti agli estremi e in $0$, e la derivata per classificare il punto di non derivabilità in cui il logaritmo si annulla.
 - Esame del 31 gennaio 2024 - turno 1, esercizio 1: $f(x)=x^3/\sqrt{|x^4-1|}$. Dominio con esclusione degli zeri del radicando, simmetria, asintoti verticali nei punti esclusi, derivata e tabella di monotonia; l'esercizio prosegue con un integrale improprio che coinvolge la funzione.
 - Esame del 9 febbraio 2021, esercizio 1: $f(x)=\frac{x+2}{x+3}+\ln|x+1|$. Il metodo è lo stesso, con due punti esclusi dal dominio e la discussione di massimi e minimi relativi o assoluti a partire dai limiti.
-- Esame del 7 febbraio 2025 - turno 1 - versione 3, esercizio 1: funzione con $\arctan\frac{1}{x|x|}$ e $\log(1+x^4)$. Si studia il comportamento in $0$ (discontinuità), si classificano i punti di non derivabilità e si usa de l'Hôpital dove serve.
+- Esame del 7 febbraio 2025 - turno 1 - versione 3, esercizio 1: per la funzione con $\arctan\frac{1}{x|x|}$ e $\log(1+x^4)$, il punto $0$ è escluso dal dominio e non è un punto di discontinuità. Il limite destro è $\frac{\pi}{2}$ e il limite sinistro è $-\frac{\pi}{2}$, quindi non esiste un prolungamento continuo in $0$. Si classificano i punti di non derivabilità nel dominio e si usa de l'Hôpital dove serve.
 
 ### Continuità, prolungamento e parametro
 
@@ -470,7 +472,7 @@ Questo capitolo è chiesto quasi sempre all'esame. Il tipo di esercizio più fre
 **Metodo.**
 
 1. Calcolare il limite nel punto problematico con i [limiti notevoli](ref:chapter/6#p2) e il [principio di sostituzione](ref:chapter/6#p4); il valore del limite fissa il valore da assegnare alla funzione o al parametro.
-2. Definire il prolungamento e studiarne la derivabilità nel punto aggiunto con il rapporto incrementale o con il [teorema tappabuchi](ref:chapter/5#p2) applicato alla derivata: [derivata e retta tangente](ref:chapter/7#p2).
+2. Definire il prolungamento e studiarne la derivabilità nel punto aggiunto con il rapporto incrementale o con il [teorema tappabuchi](ref:chapter/7#p3) applicato alla derivata: [derivata e retta tangente](ref:chapter/7#p2).
 3. Fissare il parametro come indicato e proseguire con monotonia, estremi e grafico come nello studio completo: [studio di funzione](ref:chapter/8#p4).
 
 **Errori tipici.**

@@ -187,11 +187,13 @@ Per una reazione si misura $k_1 = 3{,}0 \times 10^{-4}\ \text{s}^{-1}$ a $T_1 = 
 2. Strategia: si usa la forma a due punti dell'equazione di Arrhenius, risolta per $E_a$ {{formula:15.8}}.
 3. Calcolo:
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \ln\frac{k_2}{k_1} &= \ln\frac{2{,}4\times10^{-3}}{3{,}0\times10^{-4}} = \ln(8{,}0) = 2{,}08 \\
 \frac{1}{T_2}-\frac{1}{T_1} &= \frac{1}{320}-\frac{1}{300} = -2{,}08\times10^{-4}\ \text{K}^{-1} \\
 E_a &= -R\cdot\frac{\ln(k_2/k_1)}{\frac{1}{T_2}-\frac{1}{T_1}} = -8{,}314\cdot\frac{2{,}08}{-2{,}08\times10^{-4}} \approx 8{,}3\times10^{4}\ \text{J/mol} = 83\ \text{kJ/mol}
-\end{aligned}$$
+\end{aligned}
+$$
 
 4. Verifica: il risultato ha segno positivo, come deve essere per $E_a$; l'ordine di grandezza (decine-centinaia di kJ/mol) è tipico delle reazioni in fase gassosa o in soluzione.
 :::

@@ -36,9 +36,17 @@ Questa definizione svincola il comportamento acido-base dalla presenza obbligato
 Un punto concettuale da tenere a mente è che il protone $H^+$ non può esistere isolato in soluzione: è estremamente instabile e reattivo, e passa sempre direttamente da un acido a una base durante la reazione; per questo un acido può manifestarsi come tale solo in presenza di una base che accetti il protone, e viceversa.
 
 Quando un acido si scioglie in acqua, è l'acqua stessa a comportarsi da base accettando il protone:
-$$HCl_{(aq)} + H_2O_{(l)} \to Cl^-{}_{(aq)} + H_3O^+{}_{(aq)}$$
+
+$$
+HCl_{(aq)} + H_2O_{(l)} \to Cl^-{}_{(aq)} + H_3O^+{}_{(aq)}
+$$
+
 quando invece è una base a sciogliersi in acqua, è l'acqua a comportarsi da acido donando il protone:
-$$NH_{3(aq)} + H_2O_{(l)} \rightleftharpoons NH_4^+{}_{(aq)} + OH^-{}_{(aq)}$$
+
+$$
+NH_{3(aq)} + H_2O_{(l)} \rightleftharpoons NH_4^+{}_{(aq)} + OH^-{}_{(aq)}
+$$
+
 L'acqua è dunque una **specie anfotera**, perché può comportarsi sia da acido sia da base secondo la specie con cui reagisce.
 
 **Coppie coniugate.** Una reazione acido-base di Brønsted-Lowry si scrive in generale nella forma

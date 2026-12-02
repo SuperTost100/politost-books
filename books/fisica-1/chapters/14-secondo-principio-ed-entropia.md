@@ -423,7 +423,9 @@ L'entropia è inoltre una grandezza **additiva** ed **estensiva**: dati due sist
 
 Una conseguenza pratica fondamentale è la seguente regola di calcolo, valida anche quando la trasformazione realmente seguita è irreversibile.
 
-**Definizione operativa.** Per calcolare la variazione di entropia $\Delta S$ di un sistema tra uno stato $A$ e uno stato $B$ collegati da una trasformazione irreversibile, è sufficiente scegliere una qualunque trasformazione reversibile che collega gli stessi stati $A$ e $B$ e applicare a questa la formula {{formula:14.11}}: poiché $S$ è funzione di stato, il risultato ottenuto è valido indipendentemente dalla trasformazione reale percorsa.
+:::definition{id="14.3" title="operativa"}
+Per calcolare la variazione di entropia $\Delta S$ di un sistema tra uno stato $A$ e uno stato $B$ collegati da una trasformazione irreversibile, è sufficiente scegliere una qualunque trasformazione reversibile che collega gli stessi stati $A$ e $B$ e applicare a questa la formula {{formula:14.11}}: poiché $S$ è funzione di stato, il risultato ottenuto è valido indipendentemente dalla trasformazione reale percorsa.
+:::
 
 ### Principio di aumento dell'entropia
 
@@ -487,12 +489,12 @@ $$\Delta S_2 = \int \frac{-\delta Q}{T_2} = -\frac{Q}{T_2} < 0$$
 La variazione di entropia dell'universo (sistema isolato costituito dalle due sorgenti) è la somma delle due, per l'additività dell'entropia:
 
 $$\Delta S_U = \Delta S_1 + \Delta S_2 = Q\left(\frac{1}{T_1} - \frac{1}{T_2}\right) = Q\,\frac{T_2 - T_1}{T_1 T_2}$$
+
+Poiché $T_2 > T_1 > 0$, il numeratore $T_2-T_1$ e il denominatore $T_1T_2$ sono entrambi positivi, dunque $\Delta S_U > 0$, in accordo con il principio di aumento dell'entropia applicato a un processo irreversibile. Si osservi che il processo inverso (calore che fluisce spontaneamente dal corpo freddo al corpo caldo) darebbe $\Delta S_U < 0$: per questo motivo è vietato dal secondo principio, coerentemente con l'enunciato di Clausius già visto nella sezione [Secondo principio](ref:chapter/14#p3).
 :::
 
 :::image{src="assets/caf70116-entropia-scambio-due-sorgenti.svg" alt="Diagramma di entropia con due colonne, sorgente fredda e sorgente calda, e freccie che mostrano l'aumento e la diminuzione di entropia" caption="Fig. 14.6 — Variazione di entropia delle due sorgenti nello scambio di calore Q da T₂ (calda) a T₁ (fredda), con T₂ > T₁: la sorgente fredda guadagna ΔS₁ = Q/T₁, maggiore in valore assoluto della perdita ΔS₂ = −Q/T₂ della sorgente calda, cosicché ΔS_U = ΔS₁ + ΔS₂ > 0."}
 :::
-
-Poiché $T_2 > T_1 > 0$, il numeratore $T_2-T_1$ e il denominatore $T_1T_2$ sono entrambi positivi, dunque $\Delta S_U > 0$, in accordo con il principio di aumento dell'entropia applicato a un processo irreversibile. Si osservi che il processo inverso (calore che fluisce spontaneamente dal corpo freddo al corpo caldo) darebbe $\Delta S_U < 0$: per questo motivo è vietato dal secondo principio, coerentemente con l'enunciato di Clausius già visto nella sezione [Secondo principio](ref:chapter/14#p3).
 
 :::mistake{id="14.7"}
 Un errore frequente è calcolare la variazione di entropia integrando $\delta Q/T$ lungo la trasformazione realmente seguita, quando questa è irreversibile: se il sistema scambia calore con una sorgente a temperatura $T$ diversa dalla propria temperatura istantanea, l'integrale $\int(\delta Q/T)_{irrev}$ non coincide con $\Delta S$, ma è strettamente minore (per i sistemi che scambiano calore con l'esterno questo integrale può anche risultare negativo pur essendo $\Delta S>0$). Per i sistemi isolati, invece, $\delta Q=0$ lungo tutta la trasformazione reale, per cui l'integrale $\int(\delta Q/T)_{irrev}$ è sempre nullo, anche quando $\Delta S>0$. Occorre sempre costruire una trasformazione reversibile fittizia fra gli stessi stati estremi e integrare lungo quella.
@@ -506,7 +508,7 @@ Infine, va evitato di confondere la disuguaglianza di Clausius $\oint \delta Q/T
 
 La definizione di entropia introdotta nella sezione precedente, $dS = (\delta Q/T)_{rev}$, permette di calcolare $\Delta S$ per qualunque trasformazione, anche irreversibile, purché si scelga, tra gli stati iniziale e finale, una qualunque trasformazione reversibile che li collega: l'entropia è infatti una funzione di stato, e il suo valore dipende solo dalle coordinate termodinamiche degli estremi, non dal cammino seguito.
 
-:::definition{id="14.3" title="metodo generale di calcolo di $\Delta S$"}
+:::definition{id="14.4" title="metodo generale di calcolo di $\Delta S$"}
 Dati due stati $A$ e $B$ di un sistema, collegati da una trasformazione qualsiasi (reversibile o irreversibile), si ha
 
 $$S(B) - S(A) = \int_{A}^{B} \left(\frac{\delta Q}{T}\right)_{rev}$$

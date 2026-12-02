@@ -165,8 +165,14 @@ Un esercizio tipico di calorimetria richiede di esprimere tutte le temperature i
 **Dati**. Un disco di ferro si trova inizialmente alla temperatura $t_{i,\text{Fe}} = -20\ ^\circ\text{C}$; una quantità di ossigeno gassoso si trova alla temperatura $t_{i,\text{O}_2} = 30\ ^\circ\text{C}$.
 
 **Soluzione**. Si applica la formula di conversione {{formula:12.2}}:
-$$T_{i,\text{Fe}} = (273,15 - 20)\ \text{K} = 253,15\ \text{K}$$
-$$T_{i,\text{O}_2} = (273,15 + 30)\ \text{K} = 303,15\ \text{K}$$
+
+$$
+T_{i,\text{Fe}} = (273,15 - 20)\ \text{K} = 253,15\ \text{K}
+$$
+
+$$
+T_{i,\text{O}_2} = (273,15 + 30)\ \text{K} = 303,15\ \text{K}
+$$
 
 **Controllo**. Entrambi i valori sono positivi e dell'ordine delle centinaia di kelvin, come ci si aspetta per temperature ordinarie lontane dallo zero assoluto; il disco di ferro, più freddo in Celsius, resta più freddo anche in Kelvin, perché la traslazione è la stessa per entrambe le temperature.
 
@@ -368,6 +374,7 @@ Il ghiaccio, per sciogliersi completamente, deve prima scaldarsi fino a $T_0=0\ 
 A quel punto l'acqua originaria si trova ancora a una temperatura $T^*>T_0$, calcolabile da $Q_{gh,1}=-m_ac_a(T^*-T_2)$, da cui $T^*\approx 281{,}4\ \text{K}$. Nel recipiente ci sono ora due masse d'acqua liquida, a $T_0$ e a $T^*$: imponendo il bilancio termico finale $m_{gh}c_a(T_f-T_0)+m_ac_a(T_f-T^*)=0$ si ricava
 
 $$T_f = \frac{m_{gh}T_0+m_aT^*}{m_{gh}+m_a} \approx 278{,}3\ \text{K} \;(\approx 5{,}2\ ^\circ\text{C}).$$
+
 :::
 
 :::image{src="assets/e164df6b-bilancio-termico-ghiaccio-acqua.svg" alt="Temperatura del ghiaccio e dell'acqua in funzione del calore scambiato, con le due curve che si incontrano alla temperatura di equilibrio" caption="Fig. 12.4 — Bilancio termico dell'esempio con cambiamento di fase: il ghiaccio (curva crescente) si scalda da −15 °C a 0 °C, fonde a temperatura costante, poi si scalda come acqua, mentre l'acqua iniziale a 60 °C si raffredda cedendo calore (curva decrescente); le due curve si incontrano alla temperatura di equilibrio T_f ≈ 5,2 °C."}
@@ -484,8 +491,6 @@ Questo capitolo è chiesto spesso all'esame, quasi sempre dentro un problema str
 
 **Metodo.**
 
-**Metodo.**
-
 1. Individua il tipo di trasformazione e converti le temperature in kelvin, usando {{formula:12.2}}: la miscela acqua-ghiaccio impone $T = 273{,}15\,\mathrm{K}$ ([Temperatura e termometria](ref:chapter/12#p3)).
 2. Se serve, ricava le grandezze mancanti dall'equazione di stato dei gas ideali, avendo cura di esprimere volumi in $\mathrm{m^3}$ e pressioni in $\mathrm{Pa}$ ([Gas ideali](ref:chapter/13#p3)).
 3. Calcola il lavoro come integrale di $p\,dV$ lungo la trasformazione reversibile. Per l'isoterma usa [(13.8)](ref:formula/13.8), con il segno corretto: $W>0$ in espansione, $W<0$ in compressione ([Calore e lavoro](ref:chapter/12#p4), [Trasformazioni dei gas ideali](ref:chapter/13#p4)).
@@ -497,7 +502,7 @@ Questo capitolo è chiesto spesso all'esame, quasi sempre dentro un problema str
 
 - Lasciare la temperatura in gradi Celsius nell'equazione di stato o nei logaritmi.
 - Sbagliare il segno di $W$ e di $Q$ in compressione: il gas cede calore alla miscela, quindi $Q<0$ per il gas e il ghiaccio fonde.
-- Scrivere $\Delta U \ne 0$ per un'isoterma di gas ideale, o usare $c_V\,\Delta T$ anche quando $\Delta T = 0$.
+- Scrivere $\Delta U \ne 0$ per un'isoterma di gas ideale, o calcolare il calore $Q$ con $n c_V\,\Delta T$ quando $\Delta T = 0$.
 - Dimenticare che il calore latente si riferisce alla massa di ghiaccio fusa e non a una variazione di temperatura.
 - Calcolare l'entropia della sorgente con il calore del gas senza cambiarne il segno.
 
@@ -509,8 +514,6 @@ Questo capitolo è chiesto spesso all'esame, quasi sempre dentro un problema str
 ### Macchina termica tra due masse d'acqua e ghiaccio
 
 **Cosa chiede l'esame.** Una macchina reversibile lavora tra una massa d'acqua, che si raffredda, e una massa di ghiaccio a $0\,^\circ\mathrm{C}$, che resta a temperatura costante finché fonde. La macchina smette di produrre lavoro quando le due temperature coincidono. Si chiedono la temperatura finale, il calore scambiato dalle sorgenti, il lavoro totale prodotto e la massa di ghiaccio fusa.
-
-**Metodo.**
 
 **Metodo.**
 

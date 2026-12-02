@@ -118,6 +118,7 @@ Per un sistema a pressione $p$ e volume $V$, con energia interna $U$, si definis
 $$
 H = U + p\cdot V .
 $$
+
 :::
 
 Di conseguenza, per una trasformazione a pressione costante, la variazione di entalpia è
@@ -228,7 +229,10 @@ n_{Al} = 2 \cdot 0,597\ \text{mol} = 1,19\ \text{mol}.
 $$
 
 La massa di alluminio è quindi
-$$m_{Al} = 1,19\ \text{mol} \cdot 26,98\ \text{g/mol} = 32,2\ \text{g}.$$
+
+$$
+m_{Al} = 1,19\ \text{mol} \cdot 26,98\ \text{g/mol} = 32,2\ \text{g}.
+$$
 
 Verifica: l'ordine di grandezza è ragionevole (circa 0,6 mol di ossido, che contiene il doppio di moli di Al, con una massa molare moderata, dà qualche decina di grammi).
 :::
@@ -247,6 +251,7 @@ Per una molecola biatomica $AB$ gassosa, l'energia di legame (anche detta entalp
 $$
 AB_{(g)} \to A_{(g)} + B_{(g)} .
 $$
+
 :::
 
 La rottura di un legame è sempre un processo endotermico, quindi l'energia di legame è per definizione una grandezza positiva; equivalentemente, è la differenza di energia tra gli atomi legati e gli atomi separati. Poiché la stessa quantità di energia assorbita per rompere il legame viene rilasciata quando il legame si forma, la formazione di un legame è un processo esotermico, con variazione di entalpia negativa.
@@ -345,9 +350,13 @@ Il calore di reazione a volume costante coincide quindi con la variazione di ene
 
 Nella maggior parte delle reazioni che coinvolgono solo solidi e liquidi $\Delta V \approx 0$, per cui i due tipi di misura danno risultati quasi coincidenti ($\Delta U \approx \Delta H$); quando invece sono coinvolti gas, la differenza fra $q_p$ e $q_v$ va corretta con la relazione tra $\Delta H$ e $\Delta U$ {{formula:7.4}}, già discussa a proposito delle equazioni termochimiche.
 
-**Errore tipico 7.6**: confondere il calore misurato in un calorimetro a volume costante (una bomba calorimetrica, che fornisce $\Delta U$) con il $\Delta H$ di reazione tabulato nei dati termochimici standard, che si riferisce invece a trasformazioni a pressione costante; i due valori coincidono solo in assenza di variazione del numero di moli gassose, e in generale differiscono di $\Delta n_{\text{gas}} RT$.
+:::mistake{id="7.6"}
+Confondere il calore misurato in un calorimetro a volume costante (una bomba calorimetrica, che fornisce $\Delta U$) con il $\Delta H$ di reazione tabulato nei dati termochimici standard, che si riferisce invece a trasformazioni a pressione costante; i due valori coincidono solo in assenza di variazione del numero di moli gassose, e in generale differiscono di $\Delta n_{\text{gas}} RT$.
+:::
 
-**Errore tipico 7.7**: dimenticare che, nella relazione $q = c \cdot m \cdot \Delta T$, la differenza di temperatura $\Delta T$ ha lo stesso valore numerico in kelvin e in gradi Celsius, per cui non è necessaria alcuna conversione quando si calcola una variazione; la conversione $T(\text{K}) = t(^\circ\text{C}) + 273{,}15$ resta invece obbligatoria ogni volta che una formula richiede una temperatura assoluta (per esempio in $pV = nRT$).
+:::mistake{id="7.7"}
+Dimenticare che, nella relazione $q = c \cdot m \cdot \Delta T$, la differenza di temperatura $\Delta T$ ha lo stesso valore numerico in kelvin e in gradi Celsius, per cui non è necessaria alcuna conversione quando si calcola una variazione; la conversione $T(\text{K}) = t(^\circ\text{C}) + 273{,}15$ resta invece obbligatoria ogni volta che una formula richiede una temperatura assoluta (per esempio in $pV = nRT$).
+:::
 
 ## p5 | Legge di Hess ed entalpie standard di formazione
 
@@ -396,12 +405,22 @@ $$
 *Strategia.* Si confronta la posizione di ciascuna specie nell'equazione obiettivo con quella nelle equazioni note. La reazione 1 ha già CO tra i reagenti e $\mathrm{CO_2}$ tra i prodotti, quindi è conforme e va usata tale e quale. Nella reazione 2, invece, NO compare tra i prodotti mentre nell'obiettivo compare tra i reagenti: la reazione va perciò invertita, cambiando il segno di $\Delta H_2$.
 
 *Calcolo.* Invertendo la reazione 2 si ottiene
-$$\mathrm{NO_{(g)} \to \tfrac{1}{2}N_{2(g)} + \tfrac{1}{2}O_{2(g)}}, \qquad \Delta H_2' = -90{,}3 \ \text{kJ/mol}$$
+
+$$
+\mathrm{NO_{(g)} \to \tfrac{1}{2}N_{2(g)} + \tfrac{1}{2}O_{2(g)}}, \qquad \Delta H_2' = -90{,}3 \ \text{kJ/mol}
+$$
 
 Sommando questa equazione alla reazione 1,
-$$\mathrm{CO_{(g)} + \tfrac{1}{2}O_{2(g)} + NO_{(g)} \to CO_{2(g)} + \tfrac{1}{2}N_{2(g)} + \tfrac{1}{2}O_{2(g)}}$$
+
+$$
+\mathrm{CO_{(g)} + \tfrac{1}{2}O_{2(g)} + NO_{(g)} \to CO_{2(g)} + \tfrac{1}{2}N_{2(g)} + \tfrac{1}{2}O_{2(g)}}
+$$
+
 l'ossigeno, presente con lo stesso coefficiente da entrambe le parti, si cancella, lasciando esattamente l'equazione obiettivo. Il calore di reazione cercato è quindi
-$$\Delta H = \Delta H_1 + \Delta H_2' = -283{,}0 + (-90{,}3) = -373{,}3 \ \text{kJ/mol}$$
+
+$$
+\Delta H = \Delta H_1 + \Delta H_2' = -283{,}0 + (-90{,}3) = -373{,}3 \ \text{kJ/mol}
+$$
 
 *Verifica.* L'equazione somma coincide atomo per atomo con quella obiettivo e nessuna specie oltre all'ossigeno è stata introdotta o persa: la combinazione è corretta.
 :::
@@ -416,6 +435,7 @@ L'entalpia standard di formazione $\Delta H^\circ_f$ di una sostanza è la varia
 $$
 \mathrm{C_{(grafite)} + 2H_{2(g)} \to CH_{4(g)}}, \qquad \Delta H^\circ_f = -74{,}8 \ \text{kJ/mol a 25 °C}
 $$
+
 :::
 
 Due conseguenze della definizione vanno ricordate con cura.
@@ -443,30 +463,37 @@ Le entalpie standard di formazione, nell'ordine $\mathrm{NH_3}$, $\mathrm{O_2}$,
 *Strategia.* Si applica la formula {{formula:7.10}}, moltiplicando ogni $\Delta H^\circ_f$ per il proprio coefficiente stechiometrico e notando che $\Delta H^\circ_f(\mathrm{O_2}) = 0$ perché è un elemento nel suo stato standard.
 
 *Calcolo.*
-$$\begin{aligned}
+
+$$
+\begin{aligned}
 \Delta H^\circ_r &= \left[4\Delta H^\circ_f(\mathrm{NO}) + 6\Delta H^\circ_f(\mathrm{H_2O})\right] - \left[4\Delta H^\circ_f(\mathrm{NH_3}) + 5\Delta H^\circ_f(\mathrm{O_2})\right] \\
 &= \left[4(90{,}3) + 6(-241{,}8)\right] - \left[4(-45{,}9) + 5(0)\right] \\
 &= \left[361{,}2 - 1450{,}8\right] - \left[-183{,}6\right] \\
 &= -1089{,}6 + 183{,}6 = -906{,}0 \ \text{kJ}
-\end{aligned}$$
+\end{aligned}
+$$
 
 *Verifica.* Il valore è negativo, coerente con una combustione (fortemente esotermica); il risultato è riferito ai coefficienti scritti nell'equazione bilanciata, quindi a 4 mol di $\mathrm{NH_3}$ consumate.
 :::
 
 Lo stesso principio si applica a reazioni che non avvengono in modo pulito e diretto. La formazione del metano dalla grafite e dall'idrogeno non è misurabile sperimentalmente, ma si può ricostruire con la legge di Hess usando tre reazioni note. Si considerano la combustione del metano e le reazioni di formazione della $\mathrm{CO_2}$ e dell'acqua liquida:
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \mathrm{CH_{4(g)} + 2O_{2(g)} \to CO_{2(g)} + 2H_2O_{(l)}} &\qquad \Delta H_1^\circ = -890{,}3\ \text{kJ/mol} \\
 \mathrm{C_{(grafite)} + O_{2(g)} \to CO_{2(g)}} &\qquad \Delta H_2^\circ = -393{,}5\ \text{kJ/mol} \\
 \mathrm{2H_{2(g)} + O_{2(g)} \to 2H_2O_{(l)}} &\qquad \Delta H_3^\circ = -571{,}6\ \text{kJ/mol}
-\end{aligned}$$
+\end{aligned}
+$$
 
 Invertendo la prima equazione, il suo $\Delta H^\circ$ cambia segno. Sommando le equazioni così modificate, si cancellano $\mathrm{CO_2}$, $\mathrm{H_2O}$ e $\mathrm{O_2}$ presenti da entrambi i membri e si ottiene la reazione obiettivo:
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \mathrm{CO_{2(g)} + 2H_2O_{(l)} + C_{(grafite)} + 2H_{2(g)}} &\to \mathrm{CH_{4(g)} + 2O_{2(g)} + CO_{2(g)} + 2H_2O_{(l)}} \\
 \mathrm{C_{(grafite)} + 2H_{2(g)}} &\to \mathrm{CH_{4(g)}}
-\end{aligned}$$
+\end{aligned}
+$$
 
 La variazione di entalpia standard è la somma dei valori modificati:
 
