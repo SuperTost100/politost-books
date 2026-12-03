@@ -33,4 +33,4 @@ CI also runs `npm run builder-sync`, which fails a pull request that edits a boo
 
 ## Caching and reproducible builds
 
-Packages and pages are cached for a year under their `id@version` name, and `catalog.json` pins the sha256 of each package. `build` sets the package timestamp to the last commit that touched the book, so building the same commit twice gives identical files.
+Packages and pages are cached for a year under their `id@version` name, and `catalog.json` pins the sha256 of each package. `build` sets the package timestamp to the last commit that touched the book, so building the same commit twice gives identical files except for the `generatedAt` time in `catalog.json`.
