@@ -317,7 +317,7 @@ La **distribuzione di Maxwell-Boltzmann**, elaborata nell'Ottocento da Maxwell e
 
 La curva parte da zero, sale fino a un massimo (la velocità più probabile) e poi scende lentamente, con una coda verso le alte velocità. L'area sotto la curva è sempre la stessa, perché rappresenta il numero totale di molecole $N$.
 
-:::image{src="assets/a33cef6d-maxwell-boltzmann-n2.svg" alt="Distribuzione delle velocità molecolari di N2 a 300 K e a 1000 K" caption="Fig. 6.4 — Distribuzione delle velocità di N2 a 300 K e a 1000 K. Alla temperatura maggiore il massimo è più basso e spostato verso destra, la curva è più larga e la coda ad alta velocità è più popolata. L'area sotto le due curve è la stessa."}
+:::image{src="assets/a33cef6d-maxwell-boltzmann-n2-rd72d42.svg" alt="Distribuzione delle velocità molecolari di N₂ a 300 K e a 1000 K" caption="Fig. 6.4 — Distribuzione delle velocità di N₂ a 300 K e a 1000 K. Alla temperatura maggiore il massimo è più basso e spostato verso destra, la curva è più larga e la coda ad alta velocità è più popolata. L'area sotto le due curve è la stessa."}
 :::
 
 Gli effetti da ricordare sono due.
@@ -386,7 +386,7 @@ Questo andamento è il risultato di due effetti che si sovrappongono parzialment
 
 Gas con molecole molto piccole e forze intermolecolari deboli, come $\text{H}_2$ e $\text{He}$, non mostrano la fase iniziale con $Z < 1$: per essi l'effetto del volume molecolare domina già a pressioni basse, e $Z$ cresce con la pressione fin dall'inizio.
 
-:::image{src="assets/08742662-comprimibilita-gas-reali.svg" alt="Fattore di comprimibilità Z in funzione della pressione per un gas ideale, per un gas tipico come CH4 e per H2" caption="Fig. 6.5 — Andamento del fattore di comprimibilità Z=PV/RT con la pressione: il gas ideale resta a Z=1, un gas tipico come CH4 scende sotto 1 per le attrazioni intermolecolari e poi risale per il volume molecolare, mentre H2 cresce da subito."}
+:::image{src="assets/08742662-comprimibilita-gas-reali-re43770.svg" alt="Fattore di comprimibilità Z in funzione della pressione per un gas ideale, per un gas tipico come CH₄ e per H₂" caption="Fig. 6.5 — Andamento del fattore di comprimibilità Z=PV/RT con la pressione: il gas ideale resta a Z=1, un gas tipico come CH₄ scende sotto 1 per le attrazioni intermolecolari e poi risale per il volume molecolare, mentre H₂ cresce da subito."}
 :::
 
 ### L'equazione di van der Waals

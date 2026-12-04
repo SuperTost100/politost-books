@@ -101,7 +101,7 @@ $$AB + CD \to AD + BC$$
 
 Queste reazioni possono portare alla formazione di un gas (come $\mathrm{CO_2}$, $\mathrm{SO_2}$, $\mathrm{NH_3}$), di un precipitato (un composto insolubile in acqua) oppure di acqua, nel caso di una neutralizzazione. Due esempi classici sono $2\mathrm{KI} + \mathrm{Pb(NO_3)_2} \to 2\mathrm{KNO_3} + \mathrm{PbI_2}$, in cui precipita lo ioduro di piombo(II), e $\mathrm{Na_2CO_3} + \mathrm{Ca(OH)_2} \to \mathrm{CaCO_3} + 2\mathrm{NaOH}$. Le reazioni di doppio scambio non comportano variazione dei numeri di ossidazione: ogni ione mantiene la propria carica, cambia solo il partner a cui è associato. Il riconoscimento del precipitato formato e le regole di solubilità che lo permettono sono trattati in [L'acqua come solvente e le reazioni di precipitazione](ref:chapter/5#p3); il caso particolare della neutralizzazione acido-base è approfondito in [Reazioni acido-base e neutralizzazione](ref:chapter/5#p4).
 
-:::image{src="assets/0001dc9b-precipitato-ioduro-piombo.jpg" alt="Precipitato solido giallo brillante di PbI2 sul fondo di una provetta contenente una soluzione acquosa" caption="Fig. 5.2 — Il precipitato giallo di ioduro di piombo(II) che si forma nella reazione di doppio scambio tra ioduro di potassio e nitrato di piombo(II). Foto: Sjtanarur / Wikimedia Commons, CC BY-SA 4.0"}
+:::image{src="assets/0001dc9b-precipitato-ioduro-piombo-r76ca3d.jpg" alt="Precipitato solido giallo brillante di PbI₂ sul fondo di una provetta contenente una soluzione acquosa" caption="Fig. 5.2 — Il precipitato giallo di ioduro di piombo(II) che si forma nella reazione di doppio scambio tra ioduro di potassio e nitrato di piombo(II). Foto: Sjtanarur / Wikimedia Commons, CC BY-SA 4.0"}
 :::
 
 ### Distinguere reazioni redox e non redox
@@ -129,13 +129,13 @@ Un secondo punto da chiarire riguarda il lessico: in senso stretto le basi ionic
 
 Molte reazioni chimiche di interesse per l'ingegneria si svolgono in soluzione acquosa. Si definisce solvente il componente maggioritario di una soluzione, e il ruolo che esso svolge dipende dalla sua natura chimica: alcuni solventi si limitano a disperdere il soluto in singole molecole senza interagire con esso, mentre l'acqua interagisce fortemente con i soluti, arrivando in alcuni casi a modificarne i legami.
 
-Quando l'acqua sciogle un composto ionico come KBr, gli ioni K^+ e Br^- si separano e ciascuno si circonda di molecole d'acqua orientate in modo da esporre verso lo ione la propria estremità di carica opposta: questo processo si chiama solvatazione.
+Quando l'acqua sciogle un composto ionico come KBr, gli ioni $\mathrm{K^+}$ e $\mathrm{Br^-}$ si separano e ciascuno si circonda di molecole d'acqua orientate in modo da esporre verso lo ione la propria estremità di carica opposta: questo processo si chiama solvatazione.
 
 $$\mathrm{KBr_{(s)} \rightarrow K^{+}_{(aq)} + Br^{-}_{(aq)}}$$
 
 Il potere dell'acqua come solvente ionizzante deriva da due caratteristiche molecolari: la distribuzione asimmetrica dei suoi elettroni di legame (che rende l'ossigeno parzialmente negativo e gli idrogeni parzialmente positivi) e la sua geometria piegata, che permette alle molecole d'acqua di orientarsi efficacemente attorno a ciascun ione.
 
-:::image{src="assets/0c3d550b-acqua-struttura-lewis.svg" alt="Struttura di Lewis della molecola d'acqua con doppietti solitari sull'ossigeno (H2O)" caption="Fig. 5.4 — Struttura di Lewis della molecola d'acqua: la geometria piegata e la distribuzione asimmetrica degli elettroni di legame rendono l'ossigeno parzialmente negativo e gli idrogeni parzialmente positivi."}
+:::image{src="assets/0c3d550b-acqua-struttura-lewis-rc1ba72.svg" alt="Struttura di Lewis della molecola d'acqua con doppietti solitari sull'ossigeno (H₂O)" caption="Fig. 5.4 — Struttura di Lewis della molecola d'acqua: la geometria piegata e la distribuzione asimmetrica degli elettroni di legame rendono l'ossigeno parzialmente negativo e gli idrogeni parzialmente positivi."}
 :::
 
 :::definition{id="5.6" title="elettrolita"}
@@ -170,17 +170,17 @@ Per decidere, prima ancora di fare calcoli, se una certa combinazione di ioni d�
 
 Sono considerati **solubili**:
 
-- tutti i composti dei cationi del gruppo 1A (Li^+, Na^+, K^+, ...) e dello ione ammonio NH_4^+;
+- tutti i composti dei cationi del gruppo 1A ($\mathrm{Li^+}$, $\mathrm{Na^+}$, $\mathrm{K^+}$, ...) e dello ione ammonio $\mathrm{NH_4^+}$;
 - tutti i nitrati, gli acetati e la maggior parte dei perclorati;
-- tutti i cloruri, i bromuri e gli ioduri, eccetto quelli di Ag^+, Pb^{2+}, Cu^+ e Hg_2^{2+};
-- tutti i fluoruri, eccetto quelli di Pb^{2+} e degli ioni del gruppo 2A;
-- tutti i solfati, eccetto quelli di Ca^{2+}, Sr^{2+}, Ba^{2+} e Pb^{2+}.
+- tutti i cloruri, i bromuri e gli ioduri, eccetto quelli di $\mathrm{Ag^+}$, $\mathrm{Pb^{2+}}$, $\mathrm{Cu^+}$ e $\mathrm{Hg_2^{2+}}$;
+- tutti i fluoruri, eccetto quelli di $\mathrm{Pb^{2+}}$ e degli ioni del gruppo 2A;
+- tutti i solfati, eccetto quelli di $\mathrm{Ca^{2+}}$, $\mathrm{Sr^{2+}}$, $\mathrm{Ba^{2+}}$ e $\mathrm{Pb^{2+}}$.
 
 Sono considerati **insolubili** (salvo eccezioni indicate):
 
-- tutti gli idrossidi metallici, eccetto quelli del gruppo 1A e dei membri più pesanti del gruppo 2A (da Ca^{2+} in su);
-- tutti i carbonati e i fosfati, eccetto quelli del gruppo 1A e di NH_4^+;
-- tutti i solfuri, eccetto quelli del gruppo 1A, del gruppo 2A e di NH_4^+.
+- tutti gli idrossidi metallici, eccetto quelli del gruppo 1A e dei membri più pesanti del gruppo 2A (da $\mathrm{Ca^{2+}}$ in su);
+- tutti i carbonati e i fosfati, eccetto quelli del gruppo 1A e di $\mathrm{NH_4^+}$;
+- tutti i solfuri, eccetto quelli del gruppo 1A, del gruppo 2A e di $\mathrm{NH_4^+}$.
 
 :::image{src="assets/0c3d550b-gruppi-1a-2a-solubilita.svg" alt="Tavola periodica con i gruppi 1A e 2A evidenziati" caption="Fig. 5.5 — I cationi del gruppo 1A (sempre solubili) e del gruppo 2A (che compaiono come eccezioni in più regole di solubilità) ricorrono spesso nelle regole empiriche di solubilità."}
 :::
@@ -240,7 +240,7 @@ Un errore frequente è dissociare anche i solidi, i gas o gli elettroliti deboli
 
 Una **reazione acido-base**, o di **neutralizzazione**, avviene quando un acido reagisce con una base. Nella formulazione più elementare, dovuta ad Arrhenius, un acido è una sostanza che contiene H nella formula e si dissocia in acqua liberando lo ione $H_3O^+_{(aq)}$ (per esempio HCl), mentre una base è una sostanza che contiene OH nella formula e si dissocia in acqua liberando lo ione $OH^-_{(aq)}$ (per esempio NaOH).
 
-:::image{src="assets/5fea05db-ione-idronio.svg" alt="Struttura di Lewis dello ione H3O+ con ossigeno centrale, tre legami O-H, una coppia solitaria e carica positiva formale" caption="Fig. 5.6 — Struttura dello ione idronio H3O+, prodotto dalla dissociazione di un acido secondo Arrhenius"}
+:::image{src="assets/5fea05db-ione-idronio-r55fe52.svg" alt="Struttura di Lewis dello ione H₃O⁺ con ossigeno centrale, tre legami O-H, una coppia solitaria e carica positiva formale" caption="Fig. 5.6 — Struttura dello ione idronio H₃O⁺, prodotto dalla dissociazione di un acido secondo Arrhenius"}
 :::
 
 Questa definizione, pur utile per scrivere e bilanciare le reazioni di questa sezione, è ristretta: molte basi (come $NH_3$) non contengono OH nella formula. La teoria di Brønsted-Lowry generalizza il concetto definendo l'acido come qualsiasi specie capace di donare un protone e la base come qualsiasi specie capace di accettarlo, scrivendo la reazione acido-base come $Acido_1 + Base_2 \rightleftharpoons Base_1 + Acido_2$; questa formulazione, insieme alla teoria di Lewis, sarà approfondita in [Teorie acido-base e forza degli acidi](ref:chapter/13#p2). In questa sezione ci si limita alla descrizione a livello di Arrhenius, sufficiente per scrivere le equazioni di salificazione.
@@ -271,7 +271,7 @@ $$HCl + NH_3 \rightarrow NH_4Cl$$
 
 . La reazione tra HCl e NH₃ è invece un trasferimento di protone, anch’esso non redox. In questo caso non si forma acqua come prodotto separato perché $NH_3$, a differenza di $NaOH$, non contiene OH nella formula: il protone dell’acido si lega direttamente all’azoto.
 
-:::image{src="assets/5fea05db-ione-ammonio.svg" alt="Struttura di Lewis dello ione NH4+ con azoto centrale legato a quattro atomi di idrogeno e carica positiva formale" caption="Fig. 5.7 — Struttura dello ione ammonio NH4+, formato quando il protone di HCl si lega direttamente all'azoto di NH3"}
+:::image{src="assets/5fea05db-ione-ammonio-r196b76.svg" alt="Struttura di Lewis dello ione NH₄⁺ con azoto centrale legato a quattro atomi di idrogeno e carica positiva formale" caption="Fig. 5.7 — Struttura dello ione ammonio NH₄⁺, formato quando il protone di HCl si lega direttamente all'azoto di NH₃"}
 :::
 
 Oltre alla reazione diretta tra un acido e un idrossido, esistono altre vie di salificazione altrettanto importanti, in cui uno o entrambi i reagenti sono ossidi:
@@ -365,7 +365,7 @@ Prima di applicare qualunque metodo di bilanciamento conviene verificare che la 
 
 Una reazione redox può essere scritta in forma molecolare o in forma ionica netta, con le stesse convenzioni di spettatori introdotte in [L'acqua come solvente e le reazioni di precipitazione](ref:chapter/5#p3). Il **metodo delle semireazioni** (o metodo ionico-elettronico) bilancia separatamente ossidazione e riduzione e poi le ricompone, rappresentando in modo più realistico ciò che avviene, ad esempio, in una cella elettrochimica.
 
-:::image{src="assets/fd3fd294-cella-redox-fe-h.svg" alt="Cella elettrochimica con elettrodo di ferro in soluzione di FeCl2 e elettrodo di platino in acido cloridrico, collegati da un ponte salino" caption="Fig. 5.8 — Rappresentazione della reazione Fe + 2H+ → Fe2+ + H2 come cella elettrochimica: le due semireazioni, separate nei due comparti, mostrano concretamente il trasferimento di elettroni dal riducente (Fe) all'ossidante (H+)."}
+:::image{src="assets/fd3fd294-cella-redox-fe-h-rc071a8.svg" alt="Cella elettrochimica con elettrodo di ferro in soluzione di FeCl₂ e elettrodo di platino in acido cloridrico, collegati da un ponte salino" caption="Fig. 5.8 — Rappresentazione della reazione Fe + 2H⁺ → Fe²⁺ + H₂ come cella elettrochimica: le due semireazioni, separate nei due comparti, mostrano concretamente il trasferimento di elettroni dal riducente (Fe) all'ossidante (H⁺)."}
 :::
 
 **Procedura.**
@@ -418,7 +418,7 @@ Uno sbaglio frequente è bilanciare prima la massa per ispezione e solo dopo con
 Si definisce **dismutazione** (o disproporzionamento, detta anche reazione di ossidoriduzione interna) una redox particolare in cui lo stesso elemento, all'interno dello stesso composto di partenza, si ossida in parte e si riduce in parte: molecole identiche di reagente generano sia il prodotto ossidato sia quello ridotto.
 
 :::example{id="5.8"}
-Si bilanci $\text{NaClO} \to \text{NaClO}_3 + \text{NaCl}$. Calcolando i numeri di ossidazione, $\text{Na}^{(+1)}\text{Cl}^{(+1)}\text{O}^{(-2)} \to \text{Na}^{(+1)}\text{Cl}^{(+5)}\text{O}_3^{(-2)} + \text{Na}^{(+1)}\text{Cl}^{(-1)}$: il cloro dell'ipoclorito passa da $+1$ a $+5$ (si ossida, formando clorato) oppure da $+1$ a $-1$ (si riduce, formando cloruro). Conviene considerare la reazione inversa per individuare i coefficienti: in quella direzione, il Cl del cloruro si ossida da $-1$ a $+1$ ($\Delta$N.O. = 2) mentre il Cl del clorato si riduce da $+5$ a $+1$ ($\Delta$N.O. = 4). Moltiplicando la prima semireazione per 2 e la seconda per 1, si ottengono 2 moli di NaCl per ogni mole di NaClO3; riportando il risultato alla reazione originale si trova
+Si bilanci $\text{NaClO} \to \text{NaClO}_3 + \text{NaCl}$. Calcolando i numeri di ossidazione, $\text{Na}^{(+1)}\text{Cl}^{(+1)}\text{O}^{(-2)} \to \text{Na}^{(+1)}\text{Cl}^{(+5)}\text{O}_3^{(-2)} + \text{Na}^{(+1)}\text{Cl}^{(-1)}$: il cloro dell'ipoclorito passa da $+1$ a $+5$ (si ossida, formando clorato) oppure da $+1$ a $-1$ (si riduce, formando cloruro). Conviene considerare la reazione inversa per individuare i coefficienti: in quella direzione, il Cl del cloruro si ossida da $-1$ a $+1$ ($\Delta$N.O. = 2) mentre il Cl del clorato si riduce da $+5$ a $+1$ ($\Delta$N.O. = 4). Moltiplicando la prima semireazione per 2 e la seconda per 1, si ottengono 2 moli di NaCl per ogni mole di $\mathrm{NaClO_3}$; riportando il risultato alla reazione originale si trova
 
 $$3\,\text{NaClO} \to \text{NaClO}_3 + 2\,\text{NaCl}$$
 

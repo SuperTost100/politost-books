@@ -251,7 +251,7 @@ $$\lbrack CO\rbrack  = \lbrack H_2O\rbrack  = 2{,}00 - 1{,}1107 = 0{,}889\ \text
 
 :::
 
-:::image{src="assets/346cdc25-ice-co-h2o-concentrazioni.svg" alt="Grafico a punti che confronta le concentrazioni iniziali e di equilibrio di CO, H2O, CO2 e H2 nell'esempio dello schema ICE" caption="Fig. 12.2 — Concentrazioni iniziali e di equilibrio per la reazione CO(g) + H2O(g) ⇌ CO2(g) + H2(g), ricavate dallo schema ICE: CO e H2O passano da 2,00 M a 0,889 M, mentre CO2 e H2 passano da 0 M a 1,1107 M."}
+:::image{src="assets/346cdc25-ice-co-h2o-concentrazioni-rfb0d36.svg" alt="Grafico a punti che confronta le concentrazioni iniziali e di equilibrio di CO, H₂O, CO₂ e H₂ nell'esempio dello schema ICE" caption="Fig. 12.2 — Concentrazioni iniziali e di equilibrio per la reazione CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g), ricavate dallo schema ICE: CO e H₂O passano da 2,00 M a 0,889 M, mentre CO₂ e H₂ passano da 0 M a 1,1107 M."}
 :::
 
 :::mistake{id="12.4"}
@@ -361,7 +361,7 @@ A differenza delle perturbazioni di concentrazione, volume e pressione, cambiand
 
 Per la decomposizione del carbonato di calcio, $\mathrm{CaCO_3(s) \rightleftharpoons CaO(s) + CO_2(g)}$, reazione endotermica, un aumento di temperatura favorisce quindi la formazione di $\mathrm{CaO}$ e $\mathrm{CO_2}$, mentre una diminuzione di pressione (lavorando sempre a temperatura fissata) favorisce lo stesso spostamento verso destra, poiché il prodotto gassoso occupa più moli di gas dei reagenti (nessuno, essendo entrambi solidi).
 
-:::image{src="assets/f977c3df-diagramma-entalpia-caco3.svg" alt="Diagramma a due livelli con CaCO3 solido in basso e CaO più CO2 in alto, collegati da una freccia verso l'alto etichettata reazione endotermica" caption="Fig. 12.3 — Diagramma di reazione per la decomposizione endotermica di CaCO3(s) in CaO(s) e CO2(g): un aumento di temperatura sposta l'equilibrio verso i prodotti, che si trovano a energia maggiore."}
+:::image{src="assets/f977c3df-diagramma-entalpia-caco3-r7d80c5.svg" alt="Diagramma a due livelli con CaCO₃ solido in basso e CaO più CO₂ in alto, collegati da una freccia verso l'alto etichettata reazione endotermica" caption="Fig. 12.3 — Diagramma di reazione per la decomposizione endotermica di CaCO₃(s) in CaO(s) e CO₂(g): un aumento di temperatura sposta l'equilibrio verso i prodotti, che si trovano a energia maggiore."}
 :::
 
 ### Verifica quantitativa dello spostamento
@@ -389,7 +389,7 @@ Poiché $Q_c(t_+) = 123{,}3\ \mathrm{M^{-1}} < K_c = 246{,}5\ \mathrm{M^{-1}}$, 
 Impostando lo schema IVE a partire da $c_{\mathrm{NO_2}}(t_+) = 0{,}40\ \mathrm{M}$ e $c_{\mathrm{N_2O_4}}(t_+) = 19{,}72\ \mathrm{M}$, con variazione $-2x$ e $+x$ rispettivamente, e risolvendo $K_c = (19{,}72+x)/(0{,}40-2x)^2 = 246{,}5$, si trova all'equilibrio $\lbrack \mathrm{NO_2}\rbrack  \approx 0{,}283\ \mathrm{M}$ e $\lbrack \mathrm{N_2O_4}\rbrack  \approx 19{,}78\ \mathrm{M}$: il numero totale di moli (cioè $10{,}03\ \mathrm{mol}$ dopo la compressione, in $0{,}500\ \mathrm{L}$) è effettivamente diminuito rispetto alle $10{,}06\ \mathrm{mol}$ di partenza, confermando lo spostamento verso i prodotti previsto da Le Châtelier.
 :::
 
-:::image{src="assets/f977c3df-struttura-n2o4.svg" alt="Struttura di Lewis di N2O4 con legame N-N centrale, due azoti ciascuno con una carica formale positiva e due ossigeni, uno con doppio legame e uno con carica formale negativa" caption="Fig. 12.4 — Struttura di N2O4, il dimero formato dall'equilibrio 2 NO2 ⇌ N2O4 discusso nell'esempio svolto."}
+:::image{src="assets/f977c3df-struttura-n2o4-rd6e091.svg" alt="Struttura di Lewis di N₂O₄ con legame N-N centrale, due azoti ciascuno con una carica formale positiva e due ossigeni, uno con doppio legame e uno con carica formale negativa" caption="Fig. 12.4 — Struttura di N₂O₄, il dimero formato dall'equilibrio 2 NO₂ ⇌ N₂O₄ discusso nell'esempio svolto."}
 :::
 
 Una applicazione industriale importante di questi principi è la sintesi dell'ammoniaca, $\mathrm{N_2(g) + 3\,H_2(g) \rightleftharpoons 2\,NH_3(g)}$, discussa nella sezione [Equilibrio dinamico e costante di equilibrio](ref:chapter/12#p2): poiché la reazione passa da quattro a due moli di gas, lavorare ad alte pressioni favorisce la formazione di $\mathrm{NH_3}$; la resa viene inoltre aumentata utilizzando un eccesso di reagenti economici (in particolare $\mathrm{N_2}$) e sottraendo continuamente il prodotto, liquefatto e allontanato dalla miscela di reazione, in modo da mantenere basso $Q_c$ rispetto a $K_c$ e favorire ulteriore produzione.

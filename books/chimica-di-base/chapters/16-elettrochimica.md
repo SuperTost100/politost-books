@@ -285,7 +285,7 @@ Per orientarsi nei problemi introduttivi, i cationi di metalli molto reattivi, c
 4. **Verifica.** Le due semireazioni scambiano entrambe $2$ elettroni. In ciascuna sono conservati gli atomi e la carica. La formazione di $\mathrm{OH^-}$ rende basica la zona vicina al catodo.
 :::
 
-:::image{src="assets/c726c717-cella-elettrolitica-ki-acquoso.svg" alt="Cella elettrolitica con KI in acqua: al catodo si riduce l'acqua a idrogeno e ioni OH-, all'anodo si ossida lo ioduro a iodio" caption="Fig. 16.4 — Elettrolisi di una soluzione acquosa di ioduro di potassio con elettrodi inerti"}
+:::image{src="assets/c726c717-cella-elettrolitica-ki-acquoso-r09aba0.svg" alt="Cella elettrolitica con KI in acqua: al catodo si riduce l'acqua a idrogeno e ioni OH⁻, all'anodo si ossida lo ioduro a iodio" caption="Fig. 16.4 — Elettrolisi di una soluzione acquosa di ioduro di potassio con elettrodi inerti"}
 :::
 
 Quando gli ioni disciolti servono soprattutto a condurre corrente, l'acqua può reagire a entrambi gli elettrodi. Con un elettrolita come $\mathrm{Na_2SO_4}$ e prodotti gassosi separati, al catodo si forma $\mathrm{H_2}$ e all'anodo $\mathrm{O_2}$. La reazione complessiva bilanciata è $2\mathrm{H_2O}_{(l)}\to2\mathrm{H_2}_{(g)}+\mathrm{O_2}_{(g)}$: a uguali temperatura e pressione, il volume di idrogeno raccolto è doppio di quello dell'ossigeno.

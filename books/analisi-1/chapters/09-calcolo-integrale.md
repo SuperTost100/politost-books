@@ -363,7 +363,8 @@ Questo primo risultato è già significativo: la funzione integrale è sempre al
 
 ### Enunciato e dimostrazione del teorema fondamentale
 
-**Teorema 9.7 (Teorema fondamentale del calcolo integrale).** Sia $f$ una funzione continua su un intervallo $I$, sia $x_0 \in I$ fissato e sia $F$ la funzione integrale
+:::theorem{id="9.7" title="Teorema fondamentale del calcolo integrale"}
+Sia $f$ una funzione continua su un intervallo $I$, sia $x_0 \in I$ fissato e sia $F$ la funzione integrale
 
 $$F(x) = \int_{x_0}^{x} f(t)\,dt, \qquad x \in I.$$
 
@@ -376,6 +377,7 @@ $$F'(\bar{x}) = f(\bar{x}) \qquad \text{per ogni punto interno } \bar{x} \text{ 
 Se $I$ contiene uno dei suoi estremi, in quell'estremo vale la corrispondente derivata unilaterale.
 
 In altre parole, $F$ è una primitiva di $f$ su $I$.
+:::
 
 :::proof
 Fissiamo un punto interno $\bar{x} \in I$ e consideriamo, per $x \ne \bar{x}$, il rapporto incrementale di $F$ in $\bar{x}$:

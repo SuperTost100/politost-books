@@ -422,7 +422,7 @@ Si preveda il comportamento magnetico dello ione manganoso $\mathrm{Mn^{2+}}$ e 
 2. *Hg.* Configurazione condensata di $\mathrm{Hg^{2+}}$: $\lbrack Xe\rbrack \,4f^{14} 5d^{10}$. I sottolivelli $4f$ e $5d$ sono entrambi completamente pieni, dunque tutti gli elettroni sono appaiati: $\mathrm{Hg^{2+}}$ è diamagnetico.
 :::
 
-:::image{src="assets/2a2b5e1b-orbitali-mn2.svg" alt="Caselle orbitaliche di Mn2+ con core [Ar] e sottolivello 3d5 con cinque elettroni spaiati" caption="Fig. 8.9 — Configurazione dello ione Mn2+: i cinque elettroni 3d occupano ciascuno un orbitale diverso con spin parallelo, tutti spaiati, da cui il paramagnetismo dello ione."}
+:::image{src="assets/2a2b5e1b-orbitali-mn2-r946de9.svg" alt="Caselle orbitaliche di Mn²⁺ con core [Ar] e sottolivello 3d5 con cinque elettroni spaiati" caption="Fig. 8.9 — Configurazione dello ione Mn²⁺: i cinque elettroni 3d occupano ciascuno un orbitale diverso con spin parallelo, tutti spaiati, da cui il paramagnetismo dello ione."}
 :::
 
 Questo tipo di verifica sperimentale (misura dell'attrazione o repulsione di un campione in un campo magnetico) è anche uno strumento indipendente per controllare le configurazioni elettroniche dedotte dagli spettri atomici, trattati in [Spettri atomici e modello di Bohr](ref:chapter/8#p3). Le configurazioni elettroniche così stabilite, in particolare quelle del livello esterno, costituiscono la base per spiegare gli andamenti periodici di raggio atomico, energia di ionizzazione e affinità elettronica, oggetto della sezione seguente.
@@ -521,7 +521,7 @@ Si ordinino in ordine di raggio crescente gli ioni $\text{Ca}^{2+}$, $\text{Cl}^
 4. Verifica: il risultato è coerente con la regola generale, perché $\text{S}^{2-}$ è un anione (atteso il raggio più grande della serie) e $\text{Ca}^{2+}$ è il catione con carica più alta (atteso il raggio più piccolo): l'ordine di raggio crescente è quindi $\text{Ca}^{2+} < \text{K}^+ < \text{Cl}^- < \text{S}^{2-}$.
 :::
 
-:::image{src="assets/ac1e8204-raggio-ionico-serie-isoelettronica.svg" alt="Grafico a punti del raggio ionico in funzione del numero atomico per S2-, Cl-, K+, Ca2+" caption="Fig. 8.10 — Raggio ionico di una serie isoelettronica (18 elettroni, configurazione dell'argon): a parità di elettroni, il raggio diminuisce al crescere del numero atomico Z, cioè della carica nucleare."}
+:::image{src="assets/ac1e8204-raggio-ionico-serie-isoelettronica-rbff465.svg" alt="Grafico a punti del raggio ionico in funzione del numero atomico per S²⁻, Cl⁻, K⁺, Ca²⁺" caption="Fig. 8.10 — Raggio ionico di una serie isoelettronica (18 elettroni, configurazione dell'argon): a parità di elettroni, il raggio diminuisce al crescere del numero atomico Z, cioè della carica nucleare."}
 :::
 
 :::mistake{id="8.9"}

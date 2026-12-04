@@ -43,7 +43,7 @@ In sintesi, le tre formule rispondono a domande diverse e sempre più dettagliat
 $$f = \frac{M_{\text{sperimentale}}}{M_{\text{formula minima}}}$$
 :::
 
-:::image{src="assets/18bdce18-perossido-idrogeno-struttura.svg" alt="Struttura di Lewis del perossido di idrogeno H2O2" caption="Fig. 3.1 — Formula di struttura del perossido di idrogeno: due atomi di ossigeno legati tra loro, ciascuno legato a un atomo di idrogeno"}
+:::image{src="assets/18bdce18-perossido-idrogeno-struttura-r69449b.svg" alt="Struttura di Lewis del perossido di idrogeno H₂O₂" caption="Fig. 3.1 — Formula di struttura del perossido di idrogeno: due atomi di ossigeno legati tra loro, ciascuno legato a un atomo di idrogeno"}
 :::
 
 :::example{id="3.1" title="dalla formula minima alla formula molecolare"}
@@ -86,7 +86,7 @@ Le cariche più comuni degli ioni monoatomici si possono prevedere dalla posizio
 
 Molti composti ionici contengono anche ioni poliatomici, cioè gruppi di atomi legati covalentemente tra loro che portano complessivamente una carica netta, come l'anione solfato $\mathrm{SO_4^{2-}}$ o il catione ammonio $\mathrm{NH_4^+}$; anche in questo caso vale la regola dell'elettroneutralità, considerando la carica complessiva dello ione poliatomico.
 
-:::image{src="assets/18bdce18-ione-solfato-lewis.svg" alt="Struttura di Lewis dello ione solfato SO4 2- (SO4^2-)" caption="Fig. 3.2 — Lo ione poliatomico solfato: un atomo di zolfo centrale legato a quattro atomi di ossigeno, con carica complessiva -2"}
+:::image{src="assets/18bdce18-ione-solfato-lewis-r508802.svg" alt="Struttura di Lewis dello ione solfato SO₄²⁻ (SO₄²⁻)" caption="Fig. 3.2 — Lo ione poliatomico solfato: un atomo di zolfo centrale legato a quattro atomi di ossigeno, con carica complessiva -2"}
 :::
 
 :::example{id="3.2" title="formula di un composto ionico"}
@@ -340,7 +340,7 @@ Confondere il N.O. dell'ossigeno nei perossidi (trattati più avanti) con quello
 Un idrossido è un composto ternario ionico formato dal catione di un metallo (gruppi 1, 2, o un metallo di transizione a basso N.O.) e dallo ione poliatomico idrossido $OH^-$, in cui l'ossigeno ha N.O. $-2$ e l'idrogeno $+1$, per una carica complessiva del gruppo di $-1$. La formula generale è $M_x(OH)_y$.
 :::
 
-:::image{src="assets/99cc2fbc-struttura-ione-idrossido.svg" alt="Struttura di Lewis dello ione idrossido con ossigeno legato a idrogeno, due coppie solitarie sull'ossigeno e carica negativa (OH^-)" caption="Fig. 3.4 — Struttura di Lewis dello ione idrossido OH⁻: l'ossigeno porta due coppie solitarie, un legame covalente con l'idrogeno e la carica negativa"}
+:::image{src="assets/99cc2fbc-struttura-ione-idrossido-rc0b02f.svg" alt="Struttura di Lewis dello ione idrossido con ossigeno legato a idrogeno, due coppie solitarie sull'ossigeno e carica negativa (OH⁻)" caption="Fig. 3.4 — Struttura di Lewis dello ione idrossido OH⁻: l'ossigeno porta due coppie solitarie, un legame covalente con l'idrogeno e la carica negativa"}
 :::
 
 Gli idrossidi si formano dalla reazione di un ossido basico con l'acqua, secondo {{formula:3.5}}. In acqua molti idrossidi sono solubili e si dissociano liberando gli ioni costitutivi, ad esempio $Ca(OH)_2 \to Ca^{2+} + 2\,OH^-$; le sostanze che liberano ioni $OH^-$ in soluzione sono per definizione basi.
@@ -456,7 +456,7 @@ $$P_2O_5 + 3\,H_2O \to 2\,H_3PO_4 \quad (\text{acido ortofosforico})$$
 
 Analogamente $H_4As_2O_5$, che contiene due molecole di acqua in più rispetto all'anidride di base e ha As con N.O. $+3$ (dispari), si chiama acido piroarsenioso in nomenclatura tradizionale e acido pentaossodiarsenico (III) in IUPAC.
 
-:::image{src="assets/68a6a30b-struttura-acido-solforico.svg" alt="Struttura di Lewis dell'acido solforico (H2SO4)" caption="Fig. 3.5 — Struttura di Lewis di H2SO4: lo zolfo centrale è legato a quattro atomi di ossigeno, due dei quali portano anche un idrogeno"}
+:::image{src="assets/68a6a30b-struttura-acido-solforico-r6308c4.svg" alt="Struttura di Lewis dell'acido solforico (H₂SO₄)" caption="Fig. 3.5 — Struttura di Lewis di H₂SO₄: lo zolfo centrale è legato a quattro atomi di ossigeno, due dei quali portano anche un idrogeno"}
 :::
 
 :::mistake{id="3.8"}
@@ -558,14 +558,14 @@ Si vuole scrivere la formula e il nome del sale che si ottiene facendo reagire a
 4. *Verifica*: $3 \times (+2) + 2\times(-3) = 0$, la neutralità è rispettata; il nome tradizionale è ortofosfato di calcio, coerente con la desinenza -ico dell'acido di partenza che diventa -ato nel sale.
 :::
 
-:::image{src="assets/76139141-ione-fosfato.svg" alt="Struttura dello ione fosfato PO4 3- (PO4^3-)" caption="Fig. 3.6 — Struttura di Lewis dello ione ortofosfato PO4³-, l'anione che si forma dall'acido fosforico e che compone il sale Ca3(PO4)2 dell'esempio"}
+:::image{src="assets/76139141-ione-fosfato-r0a676d.svg" alt="Struttura dello ione fosfato PO₄³⁻ (PO₄³⁻)" caption="Fig. 3.6 — Struttura di Lewis dello ione ortofosfato PO₄³⁻, l'anione che si forma dall'acido fosforico e che compone il sale Ca₃(PO₄)₂ dell'esempio"}
 :::
 
 ### Sali acidi
 
 I sali acidi sono sali che derivano dalla neutralizzazione parziale di un acido poliprotico: nell'anione resta ancora almeno un atomo di idrogeno ionizzabile, per esempio nello ione $HSO_4^-$.
 
-:::image{src="assets/76139141-ione-idrogenosolfato.svg" alt="Struttura dello ione idrogenosolfato HSO4- (HSO4^-)" caption="Fig. 3.7 — Struttura di Lewis dello ione idrogenosolfato HSO4⁻, l'anione tipico dei sali acidi derivati dall'acido solforico"}
+:::image{src="assets/76139141-ione-idrogenosolfato-r8d72e9.svg" alt="Struttura dello ione idrogenosolfato HSO₄⁻ (HSO₄⁻)" caption="Fig. 3.7 — Struttura di Lewis dello ione idrogenosolfato HSO₄⁻, l'anione tipico dei sali acidi derivati dall'acido solforico"}
 :::
 
 Nella nomenclatura:

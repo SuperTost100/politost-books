@@ -3,6 +3,6 @@
   "packageType": "smartbook",
   "encrypted": false,
   "access": "public",
-  "createdAt": "2026-12-02T08:14:26.228Z",
-  "producer": "politost-smart-builder/0.7.0-alpha"
+  "createdAt": "2026-12-04T13:32:00.251Z",
+  "producer": "politost-smart-builder/0.7.1-alpha"
 }

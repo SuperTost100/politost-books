@@ -276,7 +276,7 @@ $$
 
 Per la reazione $H_{2(g)} + F_{2(g)} \to 2\,HF_{(g)}$, con $D(H\text{-}H) = 436\ \text{kJ/mol}$, $D(F\text{-}F) = 159\ \text{kJ/mol}$ e $D(H\text{-}F) = 565\ \text{kJ/mol}$, si ottiene $\Delta H \approx (436 + 159) - 2 \cdot 565 = -535\ \text{kJ/mol}$, valore vicino a quello sperimentale di $-546\ \text{kJ/mol}$. Questa stima è utile quando non si dispone di dati calorimetrici diretti, ma resta un'approssimazione, perché le energie di legame tabulate sono valori medi su molte molecole e non tengono conto dell'esatto ambiente chimico circostante.
 
-:::image{src="assets/b686730a-ciclo-energie-legame-h2-f2.svg" alt="Diagramma a livelli con i reagenti H2 più F2 come livello di partenza, gli atomi separati come livello intermedio più alto raggiunto rompendo i legami (436 più 159 kJ assorbiti), e i prodotti 2 HF come livello finale più basso raggiunto formando i legami (2 volte 565 kJ rilasciati), con ΔH netto di circa meno 535 kJ per mole" caption="Fig. 7.3 — Stima di ΔH dalle energie di legame per H2(g) + F2(g) → 2 HF(g): energia assorbita per rompere i legami H-H e F-F, energia rilasciata nella formazione dei legami H-F, e ΔH netto risultante"}
+:::image{src="assets/b686730a-ciclo-energie-legame-h2-f2-rb38554.svg" alt="Diagramma a livelli con i reagenti H₂ più F₂ come livello di partenza, gli atomi separati come livello intermedio più alto raggiunto rompendo i legami (436 più 159 kJ assorbiti), e i prodotti 2 HF come livello finale più basso raggiunto formando i legami (2 volte 565 kJ rilasciati), con ΔH netto di circa meno 535 kJ per mole" caption="Fig. 7.3 — Stima di ΔH dalle energie di legame per H₂(g) + F₂(g) → 2 HF(g): energia assorbita per rompere i legami H-H e F-F, energia rilasciata nella formazione dei legami H-F, e ΔH netto risultante"}
 :::
 
 :::mistake{id="7.5"}
@@ -340,7 +340,7 @@ $$\Delta H = q_p = n \cdot C_m \cdot (T_2 - T_1)$$
 
 cioè, in questo caso, il calore necessario per variare la temperatura della sostanza coincide con la variazione di entalpia del processo di riscaldamento stesso. Quando invece il calorimetro a pressione costante serve a misurare il calore di una reazione o di una dissoluzione, la temperatura misurata è quella dell'ambiente calorimetrico (soluzione e contenitore), e il calore di reazione ha segno opposto a quello assorbito da questo ambiente: $q_{\text{reazione}} = -q_{\text{soluzione}} - q_{\text{calorimetro}}$, con $\Delta H_{\text{reazione}} = q_{\text{reazione}}$ a pressione costante.
 
-Nel **calorimetro a volume costante**, detto **bomba calorimetrica**, il campione (tipicamente un combustibile) viene posto insieme a O2 in un recipiente metallico rigido e sigillato (la "bomba"), immerso in un bagno d'acqua termicamente isolato e agitato, dotato di termometro; una resistenza elettrica innesca la combustione, e il calore sviluppato innalza la temperatura della bomba, dell'acqua e delle altre parti del calorimetro. Poiché il volume del sistema è fissato dalle pareti rigide, non viene compiuto lavoro di espansione ($w = -p\Delta V = 0$), e il primo principio $\Delta U = q + w$ si riduce a
+Nel **calorimetro a volume costante**, detto **bomba calorimetrica**, il campione (tipicamente un combustibile) viene posto insieme a $\mathrm{O_2}$ in un recipiente metallico rigido e sigillato (la "bomba"), immerso in un bagno d'acqua termicamente isolato e agitato, dotato di termometro; una resistenza elettrica innesca la combustione, e il calore sviluppato innalza la temperatura della bomba, dell'acqua e delle altre parti del calorimetro. Poiché il volume del sistema è fissato dalle pareti rigide, non viene compiuto lavoro di espansione ($w = -p\Delta V = 0$), e il primo principio $\Delta U = q + w$ si riduce a
 
 :::formula{id="7.8" label="Calore a volume costante ed energia interna"}
 $$\Delta U_{\text{reazione}} = q_{v,\text{reazione}} = -C_{\text{calorimetro}} \cdot \Delta T$$
@@ -499,7 +499,7 @@ La variazione di entalpia standard è la somma dei valori modificati:
 
 $$\Delta H_r^\circ = -\Delta H_1^\circ + \Delta H_2^\circ + \Delta H_3^\circ = 890{,}3 - 393{,}5 - 571{,}6 = -74{,}8\ \text{kJ/mol}$$
 
-:::image{src="assets/f55cd940-ciclo-hess-metano.svg" alt="Diagramma a livelli che mostra il ciclo di Hess usato per calcolare l'entalpia di formazione del metano" caption="Fig. 7.5 — Ciclo di Hess per la formazione del metano dalla grafite e dall'idrogeno, passando per la combustione del metano e la formazione di CO2 e H2O(l)"}
+:::image{src="assets/f55cd940-ciclo-hess-metano-r764ae1.svg" alt="Diagramma a livelli che mostra il ciclo di Hess usato per calcolare l'entalpia di formazione del metano" caption="Fig. 7.5 — Ciclo di Hess per la formazione del metano dalla grafite e dall'idrogeno, passando per la combustione del metano e la formazione di CO₂ e H₂O(l)"}
 :::
 
 ### Errori tipici

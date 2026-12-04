@@ -47,7 +47,7 @@ Confondere il pedice $a$ con il numero di atomi di $E$ in una singola molecola p
 ### Dalla composizione percentuale alla formula minima
 
 :::definition{id="4.2" title="formula minima"}
-La formula minima, o empirica, indica il rapporto di numeri interi più semplice tra le quantità (in moli) di ciascun elemento presente in un composto. Per le sostanze ioniche o polimeriche, in cui non esistono molecole discrete, si usa di norma la formula minima (fanno eccezione i composti con ioni come $\mathrm{O_2^{2-}}$, per cui il perossido di sodio si scrive $\mathrm{Na_2O_2}$): ad esempio nel cloruro di sodio ogni ione Na+ è circondato da sei ioni Cl- e viceversa, con rapporto 1:1.
+La formula minima, o empirica, indica il rapporto di numeri interi più semplice tra le quantità (in moli) di ciascun elemento presente in un composto. Per le sostanze ioniche o polimeriche, in cui non esistono molecole discrete, si usa di norma la formula minima (fanno eccezione i composti con ioni come $\mathrm{O_2^{2-}}$, per cui il perossido di sodio si scrive $\mathrm{Na_2O_2}$): ad esempio nel cloruro di sodio ogni ione $\mathrm{Na^+}$ è circondato da sei ioni $\mathrm{Cl^-}$ e viceversa, con rapporto 1:1.
 :::
 
 Per ricavare la formula minima a partire da dati analitici si procede così.
@@ -69,13 +69,13 @@ $$\text{Zn}: \frac{0,21}{0,14} = 1,5 \qquad \text{P}: \frac{0,14}{0,14} = 1 \qqu
 
 Il pedice dello zinco (1,5) non è intero; moltiplicando tutti i pedici per 2 si ottengono numeri interi.
 
-4. Verifica: $\text{Zn}_3\text{P}_2\text{O}_8$ è la formula minima, ed è elettricamente coerente con ioni Zn2+ e PO4^3- (fosfato di zinco).
+4. Verifica: $\text{Zn}_3\text{P}_2\text{O}_8$ è la formula minima, ed è elettricamente coerente con ioni $\mathrm{Zn^{2+}}$ e $\mathrm{PO_4^{3-}}$ (fosfato di zinco).
 :::
 
 ### Dalla formula minima alla formula molecolare
 
 :::definition{id="4.3" title="formula molecolare"}
-La formula molecolare indica il numero reale di atomi di ciascun elemento presente in una molecola del composto; in alcuni casi coincide con la formula minima (come per H2O), in altri ne è un multiplo intero. Per determinarla serve conoscere, oltre alla composizione percentuale, anche la massa molare sperimentale del composto, perché la sola composizione percentuale non distingue, ad esempio, HO da H2O2.
+La formula molecolare indica il numero reale di atomi di ciascun elemento presente in una molecola del composto; in alcuni casi coincide con la formula minima (come per $\mathrm{H_2O}$), in altri ne è un multiplo intero. Per determinarla serve conoscere, oltre alla composizione percentuale, anche la massa molare sperimentale del composto, perché la sola composizione percentuale non distingue, ad esempio, HO da $\mathrm{H_2O_2}$.
 :::
 
 Il multiplo si trova con il fattore
@@ -93,23 +93,23 @@ Un composto contiene 5,9% di H e 94,0% di O; la massa molecolare sperimentale è
 
 $$f = \frac{34,10}{17,01} \approx 2$$
 
-4. Verifica: moltiplicando i pedici di HO per 2 si ottiene la formula molecolare H2O2, perossido di idrogeno, coerente con la massa molecolare data.
+4. Verifica: moltiplicando i pedici di HO per 2 si ottiene la formula molecolare $\mathrm{H_2O_2}$, perossido di idrogeno, coerente con la massa molecolare data.
 :::
 
-Anche l'acido lattico ($MM = 90,08$ g/mol, composizione 40,0% C, 6,71% H, 53,3% O) segue lo stesso schema: la formula minima risulta CH2O ($MM = 30,03$ g/mol) e, poiché $f = 90,08/30,03 \approx 3$, la formula molecolare è C3H6O3.
+Anche l'acido lattico ($MM = 90,08$ g/mol, composizione 40,0% C, 6,71% H, 53,3% O) segue lo stesso schema: la formula minima risulta $\mathrm{CH_2O}$ ($MM = 30,03$ g/mol) e, poiché $f = 90,08/30,03 \approx 3$, la formula molecolare è $\mathrm{C_3H_6O_3}$.
 
-:::image{src="assets/1910c3dc-acido-lattico-struttura.svg" alt="Struttura di Lewis dell'acido lattico C3H6O3" caption="Fig. 4.1 — Acido lattico (C3H6O3): la formula minima CH2O, moltiplicata per il fattore f=3, porta a questa formula molecolare con un gruppo ossidrile e un gruppo carbossilico."}
+:::image{src="assets/1910c3dc-acido-lattico-struttura-r291dee.svg" alt="Struttura di Lewis dell'acido lattico C₃H₆O₃" caption="Fig. 4.1 — Acido lattico (C₃H₆O₃): la formula minima CH₂O, moltiplicata per il fattore f=3, porta a questa formula molecolare con un gruppo ossidrile e un gruppo carbossilico."}
 :::
 
 ### Determinazione della formula tramite analisi per combustione
 
-Quando il composto incognito contiene carbonio e idrogeno, ed eventualmente un terzo elemento, un metodo sperimentale diffuso per ottenere le masse degli elementi costituenti è l'analisi per combustione: il campione viene bruciato in ossigeno puro in un apparecchio con una camera di combustione seguita da assorbitori che catturano in sequenza l'acqua prodotta, tutto l'idrogeno del campione, e il biossido di carbonio prodotto, tutto il carbonio del campione. Dalle masse di CO2 e H2O raccolte si calcolano le moli, e quindi le masse, di carbonio e idrogeno originari; la massa di un eventuale terzo elemento si ottiene per differenza rispetto alla massa totale del campione bruciato.
+Quando il composto incognito contiene carbonio e idrogeno, ed eventualmente un terzo elemento, un metodo sperimentale diffuso per ottenere le masse degli elementi costituenti è l'analisi per combustione: il campione viene bruciato in ossigeno puro in un apparecchio con una camera di combustione seguita da assorbitori che catturano in sequenza l'acqua prodotta, tutto l'idrogeno del campione, e il biossido di carbonio prodotto, tutto il carbonio del campione. Dalle masse di $\mathrm{CO_2}$ e $\mathrm{H_2O}$ raccolte si calcolano le moli, e quindi le masse, di carbonio e idrogeno originari; la massa di un eventuale terzo elemento si ottiene per differenza rispetto alla massa totale del campione bruciato.
 
 :::example{id="4.4"}
-1,000 g di vitamina C ($MM = 176,12$ g/mol) viene bruciato, producendo un aumento di massa di 1,50 g nell'assorbitore di CO2 e di 0,410 g in quello di H2O. Determinare la formula molecolare.
+1,000 g di vitamina C ($MM = 176,12$ g/mol) viene bruciato, producendo un aumento di massa di 1,50 g nell'assorbitore di $\mathrm{CO_2}$ e di 0,410 g in quello di $\mathrm{H_2O}$. Determinare la formula molecolare.
 
 1. Dati: $m_{CO_2} = 1,50$ g, $m_{H_2O} = 0,410$ g, massa campione $= 1,000$ g, $MM = 176,12$ g/mol.
-2. Strategia: ricavare le moli di C e H dalle moli di CO2 e H2O, ottenere la massa di O per differenza, calcolare i pedici e infine la formula molecolare con il fattore $f$.
+2. Strategia: ricavare le moli di C e H dalle moli di $\mathrm{CO_2}$ e $\mathrm{H_2O}$, ottenere la massa di O per differenza, calcolare i pedici e infine la formula molecolare con il fattore $f$.
 3. Calcolo:
 
 $$n_{CO_2} = \frac{1,50}{44,01} = 3,40 \times 10^{-2}\ \text{mol} = n_C$$
@@ -118,12 +118,12 @@ $$n_{H_2O} = \frac{0,410}{18,02} = 2,28 \times 10^{-2}\ \text{mol} \;\Rightarrow
 
 Le masse corrispondenti sono $m_C = 0,408$ g e $m_H = 4,60 \times 10^{-2}$ g; per differenza $m_O = 1,000 - 0,408 - 0,0460 = 0,546$ g, da cui $n_O = 0,546/16,00 = 3,41 \times 10^{-2}$ mol.
 
-Dividendo per il più piccolo valore ($3,40 \times 10^{-2}$ mol) si ottengono i pedici $C:1$, $H:1,34$, $O:1$; moltiplicando per 3 si eliminano le frazioni e si ottiene la formula minima C3H4O3, con $MM = 88,07$ g/mol.
+Dividendo per il più piccolo valore ($3,40 \times 10^{-2}$ mol) si ottengono i pedici $C:1$, $H:1,34$, $O:1$; moltiplicando per 3 si eliminano le frazioni e si ottiene la formula minima $\mathrm{C_3H_4O_3}$, con $MM = 88,07$ g/mol.
 
-4. Verifica: il fattore $f = 176,12/88,07 \approx 2$ dà la formula molecolare C6H8O6, che è effettivamente la formula della vitamina C, l'acido ascorbico.
+4. Verifica: il fattore $f = 176,12/88,07 \approx 2$ dà la formula molecolare $\mathrm{C_6H_8O_6}$, che è effettivamente la formula della vitamina C, l'acido ascorbico.
 :::
 
-:::image{src="assets/1910c3dc-acido-ascorbico-struttura.svg" alt="Struttura scheletrica dell'acido ascorbico C6H8O6" caption="Fig. 4.2 — Acido ascorbico, la vitamina C (C6H8O6): la formula molecolare ottenuta moltiplicando per 2 la formula minima C3H4O3 ricavata dall'analisi per combustione."}
+:::image{src="assets/1910c3dc-acido-ascorbico-struttura-r097d48.svg" alt="Struttura scheletrica dell'acido ascorbico C₆H₈O₆" caption="Fig. 4.2 — Acido ascorbico, la vitamina C (C₆H₈O₆): la formula molecolare ottenuta moltiplicando per 2 la formula minima C₃H₄O₃ ricavata dall'analisi per combustione."}
 :::
 
 :::mistake{id="4.2"}
@@ -201,7 +201,7 @@ $$2\,C_8H_{18} + 25\,O_2 \rightarrow 16\,CO_2 + 18\,H_2O$$
 - *Verifica*: al primo membro ci sono $2 \times 8 = 16$ atomi di C, $2 \times 18 = 36$ atomi di H e $25 \times 2 = 50$ atomi di O; al secondo membro, $16$ atomi di C (da $16\,CO_2$), $18 \times 2 = 36$ atomi di H (da $18\,H_2O$) e $16 \times 2 + 18 \times 1 = 50$ atomi di O. I coefficienti 2, 25, 16, 18 sono già nel minimo rapporto intero, quindi l'equazione bilanciata è quella scritta sopra.
 :::
 
-:::image{src="assets/f0aef864-ottano-struttura.svg" alt="Struttura scheletrica dell'ottano (C8H18)" caption="Fig. 4.3 — Struttura scheletrica dell'ottano, C8H18, il reagente della combustione bilanciata nell'esempio svolto."}
+:::image{src="assets/f0aef864-ottano-struttura-rd9f1b0.svg" alt="Struttura scheletrica dell'ottano (C₈H₁₈)" caption="Fig. 4.3 — Struttura scheletrica dell'ottano, C₈H₁₈, il reagente della combustione bilanciata nell'esempio svolto."}
 :::
 
 ### Verifica quantitativa della massa e della carica
