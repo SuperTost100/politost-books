@@ -95,7 +95,7 @@ $$
 
 in cui NH$_3$ dona la coppia di elettroni solitaria dell'azoto (base di Lewis) e H$^+$ la accetta (acido di Lewis); questa stessa reazione, letta come trasferimento di protone, è anche una reazione acido-base di Brønsted-Lowry, a conferma che la teoria di Lewis non contraddice le precedenti ma le inquadra in un contesto più ampio. La teoria di Lewis permette di classificare come acidi anche specie prive di H, come BF$_3$ o i cationi metallici, cosa impossibile con le due teorie precedenti; questo collegamento con il legame covalente dativo è già stato anticipato nella sezione su [legame covalente e strutture di Lewis](ref:chapter/9#p3).
 
-:::image{src="assets/6bdeb43f-bf3-acido-lewis.svg" alt="Struttura di Lewis del trifluoruro di boro con il boro circondato da tre legami B-F e nessuna coppia solitaria sul boro (BF3)" caption="Fig. 13.1 — Trifluoruro di boro BF3: il boro ha solo sei elettroni di valenza e un orbitale vuoto, che lo rende un acido di Lewis capace di accettare una coppia elettronica pur non contenendo H nella formula"}
+:::image{src="assets/6bdeb43f-bf3-acido-lewis-r2a203e.svg" alt="Struttura di Lewis del trifluoruro di boro con il boro circondato da tre legami B-F e nessuna coppia solitaria sul boro (BF₃)" caption="Fig. 13.1 — Trifluoruro di boro BF₃: il boro ha solo sei elettroni di valenza e un orbitale vuoto, che lo rende un acido di Lewis capace di accettare una coppia elettronica pur non contenendo H nella formula"}
 :::
 
 ### Forza degli acidi e struttura molecolare
@@ -195,7 +195,7 @@ Scrivere $\mathrm{pH} = -\log[H_3O^+]$ usando direttamente la molarità anche in
 
 ### Acidi e basi forti
 
-Gli acidi forti e le basi forti sono elettroliti forti: in acqua si dissociano (o reagiscono con l'acqua) in modo completo, così che la concentrazione iniziale del soluto si trasforma integralmente in prodotti. Gli acidi forti più comuni sono HCl, HBr, HI, HNO3, H2SO4, H2SeO4, HClO3 e HClO4; tra gli ossiacidi, sono forti quelli in cui il numero di atomi di ossigeno supera di due o più unità il numero di atomi di idrogeno acido, criterio già incontrato in [Teorie acido-base e forza degli acidi](ref:chapter/13#p2). Le basi forti sono gli idrossidi dei metalli del gruppo 1 e gli idrossidi fortemente basici del gruppo 2, come Ca(OH)2, Sr(OH)2 e Ba(OH)2; Be(OH)2, invece, è anfotero e non si comporta da base forte.
+Gli acidi forti e le basi forti sono elettroliti forti: in acqua si dissociano (o reagiscono con l'acqua) in modo completo, così che la concentrazione iniziale del soluto si trasforma integralmente in prodotti. Gli acidi forti più comuni sono HCl, HBr, HI, $\mathrm{HNO_3}$, $\mathrm{H_2SO_4}$, $\mathrm{H_2SeO_4}$, $\mathrm{HClO_3}$ e $\mathrm{HClO_4}$; tra gli ossiacidi, sono forti quelli in cui il numero di atomi di ossigeno supera di due o più unità il numero di atomi di idrogeno acido, criterio già incontrato in [Teorie acido-base e forza degli acidi](ref:chapter/13#p2). Le basi forti sono gli idrossidi dei metalli del gruppo 1 e gli idrossidi fortemente basici del gruppo 2, come $\mathrm{Ca(OH)_2}$, $\mathrm{Sr(OH)_2}$ e $\mathrm{Ba(OH)_2}$; $\mathrm{Be(OH)_2}$, invece, è anfotero e non si comporta da base forte.
 
 Per un acido forte monoprotico $HA$, la reazione con l'acqua è praticamente totale,
 
@@ -204,7 +204,7 @@ $$HA(aq) + H_2O(l) \to H_3O^+(aq) + A^-(aq),$$
 e quindi $\lbrack H_3O^+\rbrack $ coincide (a meno del contributo trascurabile dell'autoionizzazione dell'acqua) con la concentrazione iniziale dell'acido. Lo stesso vale per una base forte monoprotica, dove $\lbrack OH^-\rbrack $ coincide con la concentrazione iniziale della base.
 
 :::example{id="13.3" title="pH di un acido forte da una massa nota"}
-Determinare il pH di 250 mL di una soluzione acquosa contenente 15 g di acido nitrico HNO3.
+Determinare il pH di 250 mL di una soluzione acquosa contenente 15 g di acido nitrico $\mathrm{HNO_3}$.
 
 Dati: $m_{HNO_3} = 15\ \text{g}$, $M_{HNO_3} = 63,01\ \text{g/mol}$, $V = 250\ \text{mL} = 0,250\ \text{L}$.
 
@@ -216,7 +216,7 @@ $$n_{HNO_3} = \frac{15}{63,01} = 0,238\ \text{mol}$$
 
 $$\lbrack HNO_3\rbrack _i = \frac{0,238}{0,250} = 0,952\ \text{M}$$
 
-Poiché HNO3 è un acido forte, si consuma l'intera quantità iniziale e si forma la stessa quantità di $H_3O^+$ e $NO_3^-$:
+Poiché $\mathrm{HNO_3}$ è un acido forte, si consuma l'intera quantità iniziale e si forma la stessa quantità di $H_3O^+$ e $NO_3^-$:
 
 $$\lbrack H_3O^+\rbrack  = 0,952\ \text{M} \qquad \mathrm{pH} = -\log(0,952) = 0,02$$
 
@@ -224,7 +224,7 @@ Verifica: il pH ottenuto è nettamente inferiore a 7, coerente con una soluzione
 :::
 
 :::mistake{id="13.3"}
-Per le basi forti con più ioni idrossido, come Ba(OH)2, occorre ricordare che ogni mole di soluto libera più moli di $OH^-$ (per H2SO4 invece la prima dissociazione, l'unica completa, libera una sola mole di $H_3O^+$ e la seconda va trattata come equilibrio a parte): trascurare il coefficiente stechiometrico porta a sottostimare la concentrazione degli ioni e quindi a un pH errato.
+Per le basi forti con più ioni idrossido, come $\mathrm{Ba(OH)_2}$, occorre ricordare che ogni mole di soluto libera più moli di $OH^-$ (per $\mathrm{H_2SO_4}$ invece la prima dissociazione, l'unica completa, libera una sola mole di $H_3O^+$ e la seconda va trattata come equilibrio a parte): trascurare il coefficiente stechiometrico porta a sottostimare la concentrazione degli ioni e quindi a un pH errato.
 :::
 
 ### Acidi e basi deboli, K_a e K_b
@@ -277,8 +277,8 @@ Un errore frequente è dimenticare di verificare l'approssimazione $C_0 - x \app
 
 - Sale da acido forte e base forte (per esempio NaCl, da HCl + NaOH): nessuno dei due ioni liberati reagisce con l'acqua, non c'è idrolisi e la soluzione resta neutra (pH = 7).
 - Sale da acido debole e base forte: l'anione, base coniugata dell'acido debole, reagisce con l'acqua secondo idrolisi basica, e il pH risultante è sempre basico. La costante di idrolisi si scrive $K_i = K_w/K_a$.
-- Sale da acido forte e base debole (per esempio NH4Cl, da HCl + NH3): il catione, acido coniugato della base debole, reagisce con l'acqua, $NH_4^+ + H_2O \rightleftharpoons NH_3 + H_3O^+$, secondo idrolisi acida, e il pH risultante è sempre acido. La costante di idrolisi si scrive $K_i = K_w/K_b$.
-- Sale da acido debole e base debole (per esempio NH4NO2, da HNO2 + NH3): reagiscono entrambi gli ioni, il catione secondo idrolisi acida e l'anione secondo idrolisi basica; il pH risultante è acido se $K_a > K_b$, basico se $K_a < K_b$, neutro se $K_a = K_b$.
+- Sale da acido forte e base debole (per esempio $\mathrm{NH_4Cl}$, da HCl + $\mathrm{NH_3}$): il catione, acido coniugato della base debole, reagisce con l'acqua, $NH_4^+ + H_2O \rightleftharpoons NH_3 + H_3O^+$, secondo idrolisi acida, e il pH risultante è sempre acido. La costante di idrolisi si scrive $K_i = K_w/K_b$.
+- Sale da acido debole e base debole (per esempio $\mathrm{NH_4NO_2}$, da $\mathrm{HNO_2}$ + $\mathrm{NH_3}$): reagiscono entrambi gli ioni, il catione secondo idrolisi acida e l'anione secondo idrolisi basica; il pH risultante è acido se $K_a > K_b$, basico se $K_a < K_b$, neutro se $K_a = K_b$.
 
 :::formula{id="13.6" label="Relazione tra K_a, K_b e K_w di una coppia coniugata"}
 $$K_a \cdot K_b = K_w$$
@@ -312,9 +312,9 @@ $$\mathrm{pOH} = -\log(2,6 \times 10^{-4}) = 3,58, \qquad \mathrm{pH} = 14,00 - 
 Verifica: il pH è basico, come previsto per un sale di acido debole e base forte.
 :::
 
-**Acidi poliprotici.** Gli acidi con più di un protone ionizzabile sono detti poliprotici (diprotici se ne cedono due, triprotici se ne cedono tre); in soluzione dissociano un protone alla volta, e ciascuno stadio ha una propria costante di dissociazione. Per esempio l'acido fosforico H3PO4 presenta tre dissociazioni acide successive. Le costanti successive diminuiscono drasticamente,
+**Acidi poliprotici.** Gli acidi con più di un protone ionizzabile sono detti poliprotici (diprotici se ne cedono due, triprotici se ne cedono tre); in soluzione dissociano un protone alla volta, e ciascuno stadio ha una propria costante di dissociazione. Per esempio l'acido fosforico $\mathrm{H_3PO_4}$ presenta tre dissociazioni acide successive. Le costanti successive diminuiscono drasticamente,
 
-:::image{src="assets/5c26a08f-struttura-acido-fosforico.svg" alt="Struttura di Lewis dell'acido fosforico H3PO4, con un atomo di fosforo centrale legato a un ossigeno doppio e a tre gruppi OH, con doppietti solitari sugli ossigeni" caption="Fig. 13.4 — Struttura dell'acido fosforico H3PO4: i tre gruppi OH legati al fosforo portano ciascuno un protone ionizzabile, rimosso in tre dissociazioni acide successive."}
+:::image{src="assets/5c26a08f-struttura-acido-fosforico-r44dd10.svg" alt="Struttura di Lewis dell'acido fosforico H₃PO₄, con un atomo di fosforo centrale legato a un ossigeno doppio e a tre gruppi OH, con doppietti solitari sugli ossigeni" caption="Fig. 13.4 — Struttura dell'acido fosforico H₃PO₄: i tre gruppi OH legati al fosforo portano ciascuno un protone ionizzabile, rimosso in tre dissociazioni acide successive."}
 :::
 
 $$K_{a1} \gg K_{a2} \gg K_{a3},$$
@@ -322,7 +322,7 @@ $$K_{a1} \gg K_{a2} \gg K_{a3},$$
 perché è progressivamente più difficile rimuovere uno ione $H^+$ da una specie già carica negativamente. Quando due costanti successive differiscono di tre o quattro ordini di grandezza, il contributo delle dissociazioni successive alla prima può essere trascurato nel calcolo del pH: si usa quindi solo $K_{a1}$ e si tratta l'acido poliprotico come se fosse monoprotico per il calcolo di $\lbrack H_3O^+\rbrack $.
 
 :::mistake{id="13.5"}
-Confondere l'acido debole diprotico H2SO3 (dove la seconda dissociazione è trascurabile) con l'acido forte H2SO4, che è forte solo nella prima dissociazione (completa) ed è debole nella seconda. Questa seconda dissociazione è debole in quanto proprietà intrinseca dello ione HSO4^- alla data temperatura; il suo avanzamento è inoltre ulteriormente ridotto dallo ione comune H3O+ generato dalla prima dissociazione, ma non è questo l'effetto a renderla debole. Il pH complessivo dipende comunque dal contributo di entrambi gli equilibri.
+Confondere l'acido debole diprotico $\mathrm{H_2SO_3}$ (dove la seconda dissociazione è trascurabile) con l'acido forte $\mathrm{H_2SO_4}$, che è forte solo nella prima dissociazione (completa) ed è debole nella seconda. Questa seconda dissociazione è debole in quanto proprietà intrinseca dello ione $\mathrm{HSO_4^-}$ alla data temperatura; il suo avanzamento è inoltre ulteriormente ridotto dallo ione comune $\mathrm{H_3O^+}$ generato dalla prima dissociazione, ma non è questo l'effetto a renderla debole. Il pH complessivo dipende comunque dal contributo di entrambi gli equilibri.
 :::
 
 ## p4 | Tamponi, indicatori e titolazioni

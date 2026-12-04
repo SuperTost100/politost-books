@@ -110,7 +110,7 @@ Come per gli alcheni, la catena principale contiene il legame multiplo e la nume
 
 Il **benzene**, $\mathrm{C_6H_6}$, è il riferimento più semplice per gli idrocarburi aromatici. Nel suo anello gli elettroni $\pi$ sono delocalizzati; per questo la sua reattività differisce da quella di un alchene con doppi legami localizzati. Il nome **aromatico** descrive una struttura elettronica, non la presenza di un odore.
 
-:::image{src="assets/6f048226-anello-benzenico.svg" alt="Struttura ad anello del benzene, C6H6" caption="Fig. 17.2 — Benzene: i sei atomi di carbonio formano l'anello aromatico."}
+:::image{src="assets/6f048226-anello-benzenico-r85e005.svg" alt="Struttura ad anello del benzene, C₆H₆" caption="Fig. 17.2 — Benzene: i sei atomi di carbonio formano l'anello aromatico."}
 :::
 
 Per nominare i derivati più semplici si usa **benzene** come nome della struttura principale e si indica il sostituente: un gruppo metile dà **metilbenzene**, chiamato anche toluene. Con due sostituenti occorre indicarne le posizioni sull’anello; le coppie di posizioni $1, 2$, $1, 3$ e $1, 4$ sono dette rispettivamente **orto**, **meta** e **para**. La reazione caratteristica dell’anello è la **sostituzione elettrofila aromatica**, nella quale un elettrofilo prende il posto di un idrogeno e l’anello aromatico viene conservato. Un esempio è la nitrazione del benzene. Il gruppo laterale di un derivato, come il metile del toluene, può invece reagire in condizioni diverse per sostituzione radicalica.
@@ -189,7 +189,7 @@ Riconoscere e nominare $\mathrm{CH_3COOCH_2CH_3}$, distinguendolo da un etere e 
 4. **Verifica**. Non è un etere semplice, perché possiede $C{=}O$; non è un acido carbossilico, perché l'ossigeno singolarmente legato porta etile anziché idrogeno. La formula molecolare ricavata contando gli atomi è $\mathrm{C_4H_8O_2}$.
 :::
 
-:::image{src="assets/3925a881-etanoato-di-etile.svg" alt="Struttura dell'etanoato di etile: carbonile e ossigeno legato al gruppo etile (C4H8O2)" caption="Fig. 17.3 — Etanoato di etile: il gruppo estere comprende entrambi gli ossigeni e il carbonio del carbonile."}
+:::image{src="assets/3925a881-etanoato-di-etile-r0a317e.svg" alt="Struttura dell'etanoato di etile: carbonile e ossigeno legato al gruppo etile (C₄H₈O₂)" caption="Fig. 17.3 — Etanoato di etile: il gruppo estere comprende entrambi gli ossigeni e il carbonio del carbonile."}
 :::
 
 :::mistake{id="17.4"}

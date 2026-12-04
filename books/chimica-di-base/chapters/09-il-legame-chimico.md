@@ -30,7 +30,7 @@ Questa informazione permette di prevedere la formula di un composto ionico assum
 :::image{src="assets/a99cde2a-lewis-litio-fluoro-atomi-neutri.svg" alt="Simboli di Lewis di Li e F prima del trasferimento (LiF)" caption="Fig. 9.1 — Li e F con i rispettivi elettroni di valenza, prima del trasferimento elettronico"}
 :::
 
-:::image{src="assets/a99cde2a-lewis-litio-fluoro-ioni.svg" alt="Simboli di Lewis di Li+ e F- dopo il trasferimento (LiF)" caption="Fig. 9.2 — Li+ e F-, con gli elettroni di valenza riorganizzati dopo il trasferimento"}
+:::image{src="assets/a99cde2a-lewis-litio-fluoro-ioni-raa94c8.svg" alt="Simboli di Lewis di Li⁺ e F⁻ dopo il trasferimento (LiF)" caption="Fig. 9.2 — Li⁺ e F⁻, con gli elettroni di valenza riorganizzati dopo il trasferimento"}
 :::
 
 Una volta formatosi, lo ione negativo ha la configurazione del gas nobile successivo, quello positivo del gas nobile che lo precede.
@@ -118,7 +118,7 @@ Le proprietà macroscopiche dei composti ionici discendono direttamente da quest
 
 ## p3 | Legame covalente e strutture di Lewis
 
-Nel legame ionico un atomo cede elettroni e l'altro li acquista: la coppia di ioni risultante si tiene insieme per attrazione elettrostatica, come visto nella sezione precedente su [legame ionico ed energia reticolare](ref:chapter/9#p2). Esiste però un secondo modo, altrettanto importante, in cui due atomi possono legarsi: condividere una o più coppie di elettroni. Il legame covalente nasce quando due atomi si attraggono e si respingono tanto quanto basta per restare legati e condividere gli elettroni tra loro, elettroni che da quel momento appartengono contemporaneamente a entrambi gli atomi. Questo meccanismo spiega la formazione di molecole come H2, N2 o CO2, in cui nessun atomo cede completamente elettroni all'altro.
+Nel legame ionico un atomo cede elettroni e l'altro li acquista: la coppia di ioni risultante si tiene insieme per attrazione elettrostatica, come visto nella sezione precedente su [legame ionico ed energia reticolare](ref:chapter/9#p2). Esiste però un secondo modo, altrettanto importante, in cui due atomi possono legarsi: condividere una o più coppie di elettroni. Il legame covalente nasce quando due atomi si attraggono e si respingono tanto quanto basta per restare legati e condividere gli elettroni tra loro, elettroni che da quel momento appartengono contemporaneamente a entrambi gli atomi. Questo meccanismo spiega la formazione di molecole come $\mathrm{H_2}$, $\mathrm{N_2}$ o $\mathrm{CO_2}$, in cui nessun atomo cede completamente elettroni all'altro.
 
 ### Simboli di Lewis e regola dell'ottetto
 
@@ -157,7 +157,7 @@ Struttura di Lewis del trifluoruro di azoto $NF_3$.
 5. Verifica: la struttura ottenuta presenta 20 elettroni di non legame e 6 elettroni di legame, per un totale di 26 elettroni, in accordo con il calcolo iniziale.
 :::
 
-:::image{src="assets/385525d7-nf3-lewis.svg" alt="Struttura di Lewis di NF3 con azoto centrale legato a tre atomi di fluoro" caption="Fig. 9.3 — Struttura di Lewis del trifluoruro di azoto NF3: tre legami singoli N–F, una coppia solitaria sull'azoto e tre coppie solitarie su ciascun fluoro, per un totale di 26 elettroni."}
+:::image{src="assets/385525d7-nf3-lewis-r002d44.svg" alt="Struttura di Lewis di NF₃ con azoto centrale legato a tre atomi di fluoro" caption="Fig. 9.3 — Struttura di Lewis del trifluoruro di azoto NF₃: tre legami singoli N–F, una coppia solitaria sull'azoto e tre coppie solitarie su ciascun fluoro, per un totale di 26 elettroni."}
 :::
 
 Lo stesso procedimento si applica a uno ione poliatomico come il carbonato $CO_3^{2-}$: carbonio e ossigeno hanno rispettivamente 4 e 6 elettroni di valenza, e la carica $2-$ aggiunge 2 elettroni, per un totale di $4 + 6\cdot 3 + 2 = 24$ elettroni, distribuiti in 16 di non legame e 8 di legame.
@@ -198,7 +198,7 @@ Alcune regole vincolano le strutture limite ammissibili:
 Lo ione cianato $NCO^-$ ammette tre strutture limite con diversa distribuzione delle cariche formali. Una struttura va scartata perché presenta cariche formali più grandi e una carica positiva sull'ossigeno, l'atomo più elettronegativo del gruppo; delle due rimanenti, con cariche formali uguali in modulo, è da preferire quella che pone la carica $-1$ sull'ossigeno piuttosto che sull'azoto, in accordo con il criterio dell'elettronegatività.
 :::
 
-:::image{src="assets/385525d7-nco-lewis.svg" alt="Struttura di Lewis dello ione cianato con carica negativa sull'ossigeno (NCO^-)" caption="Fig. 9.4 — Una delle strutture limite dello ione cianato NCO⁻: il triplo legame N≡C e il legame singolo C–O collocano la carica negativa sull'ossigeno, l'atomo più elettronegativo, come richiesto dal criterio di preferenza."}
+:::image{src="assets/385525d7-nco-lewis-r5d4841.svg" alt="Struttura di Lewis dello ione cianato con carica negativa sull'ossigeno (NCO⁻)" caption="Fig. 9.4 — Una delle strutture limite dello ione cianato NCO⁻: il triplo legame N≡C e il legame singolo C–O collocano la carica negativa sull'ossigeno, l'atomo più elettronegativo, come richiesto dal criterio di preferenza."}
 :::
 
 ### Eccezioni alla regola dell'ottetto
@@ -209,7 +209,7 @@ La regola dell'ottetto descrive correttamente la maggior parte delle molecole de
 2. Specie con un numero dispari di elettroni: almeno un atomo non può completare l'ottetto, come in $\mathrm{NO}$ (11 elettroni di valenza).
 3. Gusci di valenza espansi (ottetto espanso): alcune strutture di Lewis di specie con un atomo centrale del terzo periodo o successivo rappresentano più di 8 elettroni attorno a tale atomo, come nello zolfo in $SF_6$ (12 elettroni) o nel fosforo in composti con 10 elettroni attorno al centro. L'ottetto espanso è un limite della rappresentazione di Lewis e non si spiega attribuendo la partecipazione di orbitali $d$.
 
-:::image{src="assets/385525d7-sf6-lewis.svg" alt="Struttura di Lewis di SF6 con zolfo centrale legato a sei atomi di fluoro" caption="Fig. 9.5 — Struttura di Lewis dell'esafluoruro di zolfo SF6: lo zolfo centrale è circondato da 12 elettroni, sei legami singoli con altrettanti atomi di fluoro, un caso tipico di ottetto espanso."}
+:::image{src="assets/385525d7-sf6-lewis-rfcf8c3.svg" alt="Struttura di Lewis di SF₆ con zolfo centrale legato a sei atomi di fluoro" caption="Fig. 9.5 — Struttura di Lewis dell'esafluoruro di zolfo SF₆: lo zolfo centrale è circondato da 12 elettroni, sei legami singoli con altrettanti atomi di fluoro, un caso tipico di ottetto espanso."}
 :::
 
 :::mistake{id="9.4"}
@@ -222,7 +222,7 @@ In alcuni composti la coppia di elettroni condivisa proviene interamente da uno 
 
 Per l'ammonio, gli elettroni di valenza totali sono $5 + 4 - 1 = 8$: la coppia solitaria dell'azoto forma il quarto legame N–H. La struttura risultante ha quattro legami singoli, nessuna coppia solitaria sull'azoto e carica formale $+1$ sull'azoto, mentre ciascun idrogeno ha carica formale $0$.
 
-:::image{src="assets/385525d7-ammonio-legame-dativo.svg" alt="Struttura di Lewis dello ione ammonio NH4+" caption="Fig. 9.6 — Struttura di Lewis dello ione ammonio: uno dei quattro legami N-H è dativo, ma una volta formato è indistinguibile dagli altri tre"}
+:::image{src="assets/385525d7-ammonio-legame-dativo-r720e31.svg" alt="Struttura di Lewis dello ione ammonio NH₄⁺" caption="Fig. 9.6 — Struttura di Lewis dello ione ammonio: uno dei quattro legami N-H è dativo, ma una volta formato è indistinguibile dagli altri tre"}
 :::
 
 Questo schema è generalizzato dalla teoria acido-base di Lewis, secondo cui un acido di Lewis è una specie che accetta una coppia di elettroni e una base di Lewis è una specie che la dona; il prodotto della loro reazione, che contiene il nuovo legame dativo, si chiama addotto, $A + :B \rightleftharpoons A!-!B$. Questa teoria, più generale di quella di Arrhenius già vista in [teorie acido-base e forza degli acidi](ref:chapter/13#p2), sarà ripresa quando si parlerà di complessi e di equilibri di coordinazione.
@@ -283,10 +283,10 @@ Un'altra convenzione diffusa suddivide $\Delta\chi$ in quattro fasce: legame cov
 I cloruri degli elementi del terzo periodo illustrano bene l'assenza di un confine netto tra legame ionico e covalente.
 
 1. **NaCl**, con $\Delta\chi = 2{,}1$, è un solido cristallino bianco con temperatura di fusione elevata e conducibilità elettrica elevata allo stato fuso o in soluzione: il legame è ionico.
-2. **MgCl2**, con $\Delta\chi = 1{,}8$, ha temperatura di fusione e conducibilità elettrica inferiori rispetto a NaCl, ma è ancora considerato ionico.
-3. **AlCl3**, con $\Delta\chi = 1{,}5$, ha legame covalente fortemente polare: non esiste un reticolo di cationi e anioni separati, ma strati estesi di atomi di Al e Cl legati tra loro da forti interazioni polari, mentre forze deboli tra gli strati spiegano la temperatura di fusione molto più bassa; la scarsa conducibilità elettrica allo stato fuso è coerente con la scarsità di ioni liberi.
+2. **$\mathrm{MgCl_2}$**, con $\Delta\chi = 1{,}8$, ha temperatura di fusione e conducibilità elettrica inferiori rispetto a NaCl, ma è ancora considerato ionico.
+3. **$\mathrm{AlCl_3}$**, con $\Delta\chi = 1{,}5$, ha legame covalente fortemente polare: non esiste un reticolo di cationi e anioni separati, ma strati estesi di atomi di Al e Cl legati tra loro da forti interazioni polari, mentre forze deboli tra gli strati spiegano la temperatura di fusione molto più bassa; la scarsa conducibilità elettrica allo stato fuso è coerente con la scarsità di ioni liberi.
 
-Si osservi come, al diminuire di $\Delta\chi$ lungo la serie NaCl $\to$ MgCl2 $\to$ AlCl3, le proprietà fisiche (temperatura di fusione, conducibilità) cambino con gradualità, senza un salto brusco nel punto in cui si passa, per convenzione, dalla classificazione "ionico" a quella "covalente polare".
+Si osservi come, al diminuire di $\Delta\chi$ lungo la serie NaCl $\to$ $\mathrm{MgCl_2}$ $\to$ $\mathrm{AlCl_3}$, le proprietà fisiche (temperatura di fusione, conducibilità) cambino con gradualità, senza un salto brusco nel punto in cui si passa, per convenzione, dalla classificazione "ionico" a quella "covalente polare".
 :::
 
 :::example{id="9.7"}
@@ -334,7 +334,7 @@ Per $\mathrm{NS}=3$ i gruppi si dispongono ai vertici di un triangolo equilatero
 
 Per $\mathrm{NS}=4$ i gruppi si dispongono ai vertici di un tetraedro: con quattro legami, geometria **tetraedrica** $\mathrm{AX_4}$, angolo $109{,}5°$ (esempio $\mathrm{CH_4}$); con tre legami e una coppia solitaria, geometria **trigonale piramidale** $\mathrm{AX_3E}$, angolo inferiore a $109{,}5°$ (in $\mathrm{NH_3}$ l'angolo misurato è $107{,}3°$); con due legami e due coppie solitarie, geometria **angolare** $\mathrm{AX_2E_2}$, angolo ancora minore (in $\mathrm{H_2O}$ l'angolo è $104{,}5°$).
 
-:::image{src="assets/76556b7d-struttura-nh3-vsepr.svg" alt="Struttura di Lewis di NH3 con tre legami N-H e una coppia solitaria sull'azoto" caption="Fig. 9.8 — Ammoniaca (NH3): struttura di Lewis AX3E con una coppia solitaria sull'azoto, responsabile della geometria trigonale piramidale e dell'angolo di legame di 107,3°, inferiore al valore tetraedrico ideale."}
+:::image{src="assets/76556b7d-struttura-nh3-vsepr-rf4b2ae.svg" alt="Struttura di Lewis di NH₃ con tre legami N-H e una coppia solitaria sull'azoto" caption="Fig. 9.8 — Ammoniaca (NH₃): struttura di Lewis AX3E con una coppia solitaria sull'azoto, responsabile della geometria trigonale piramidale e dell'angolo di legame di 107,3°, inferiore al valore tetraedrico ideale."}
 :::
 
 Per $\mathrm{NS}=5$ i gruppi di elettroni occupano i vertici di una bipiramide trigonale. Le geometrie molecolari corrispondenti sono **bipiramidale trigonale** $\mathrm{AX_5}$, **ad altalena** $\mathrm{AX_4E}$, **a T** $\mathrm{AX_3E_2}$ e **lineare** $\mathrm{AX_2E_3}$, rispettivamente con zero, una, due e tre coppie solitarie (esempi: $\mathrm{PCl_5}$, $\mathrm{SF_4}$, $\mathrm{BrF_3}$ e $\mathrm{I_3^-}$).
@@ -363,7 +363,7 @@ Determinare geometria e angolo di legame del difluoruro di zolfo $\mathrm{SF_2}$
 4. *Verifica*: $m=2$ (due atomi $\mathrm{F}$ legati a $\mathrm{S}$) e $n=2$ (due coppie solitarie su $\mathrm{S}$), quindi $\mathrm{NS}=4$ e la designazione è $\mathrm{AX_2E_2}$. La geometria è **angolare**, con angolo di legame inferiore a $109{,}5°$, analogamente a $\mathrm{H_2O}$.
 :::
 
-:::image{src="assets/76556b7d-struttura-sf2-vsepr.svg" alt="Struttura di Lewis di SF2 con due legami S-F e due coppie solitarie su S" caption="Fig. 9.10 — Difluoruro di zolfo (SF2): struttura di Lewis con le due coppie solitarie sull'atomo di zolfo che determinano la geometria angolare AX2E2."}
+:::image{src="assets/76556b7d-struttura-sf2-vsepr-rd038d7.svg" alt="Struttura di Lewis di SF₂ con due legami S-F e due coppie solitarie su S" caption="Fig. 9.10 — Difluoruro di zolfo (SF₂): struttura di Lewis con le due coppie solitarie sull'atomo di zolfo che determinano la geometria angolare AX2E2."}
 :::
 
 ### Polarità molecolare
@@ -435,14 +435,14 @@ Dal numero di legami che un atomo forma, letto direttamente dalla struttura di L
 
 Poiché un legame doppio contiene un legame $\pi$ più debole oltre al legame $\sigma$, la sua energia è maggiore di quella di un singolo legame semplice ma inferiore al doppio dell'energia di due legami semplici; lo stesso vale, in proporzione, per il legame triplo rispetto a tre legami semplici.
 
-:::image{src="assets/1eaecf81-etene-struttura.svg" alt="Struttura dell'etilene H2C=CH2 con il doppio legame carbonio-carbonio (C2H4)" caption="Fig. 9.11 — Etilene (H2C=CH2): il doppio legame C=C è formato da un legame sigma e un legame pi greco; gli orbitali p paralleli che formano il legame pi impediscono la libera rotazione attorno a tale legame."}
+:::image{src="assets/1eaecf81-etene-struttura-rb89ce0.svg" alt="Struttura dell'etilene H₂C=CH₂ con il doppio legame carbonio-carbonio (C₂H₄)" caption="Fig. 9.11 — Etilene (H₂C=CH₂): il doppio legame C=C è formato da un legame sigma e un legame pi greco; gli orbitali p paralleli che formano il legame pi impediscono la libera rotazione attorno a tale legame."}
 :::
 
-Un esempio biatomico utile per fissare le idee è il fluoro F2, in cui i due atomi condividono un singolo legame $\sigma$ formato dalla sovrapposizione frontale di due orbitali 2p lungo l'asse di legame, con i lobi dello stesso segno orientati l'uno verso l'altro in modo da rinforzare la funzione d'onda tra i nuclei.
+Un esempio biatomico utile per fissare le idee è il fluoro $\mathrm{F_2}$, in cui i due atomi condividono un singolo legame $\sigma$ formato dalla sovrapposizione frontale di due orbitali 2p lungo l'asse di legame, con i lobi dello stesso segno orientati l'uno verso l'altro in modo da rinforzare la funzione d'onda tra i nuclei.
 
 ### L'ibridazione degli orbitali atomici
 
-La teoria VB, nella sua forma più semplice, prevede che gli atomi usino direttamente gli orbitali atomici s, p e d per formare legami; ma questo non basta a spiegare molte geometrie osservate. Il carbonio nel metano, ad esempio, ha configurazione $\lbrack \mathrm{He}\rbrack \,2s^2\,2p^2$: avendo solo due elettroni spaiati nei due orbitali 2p occupati singolarmente, dovrebbe formare solo due legami equivalenti, mentre in CH4 si osservano sperimentalmente quattro legami C–H identici e una geometria tetraedrica.
+La teoria VB, nella sua forma più semplice, prevede che gli atomi usino direttamente gli orbitali atomici s, p e d per formare legami; ma questo non basta a spiegare molte geometrie osservate. Il carbonio nel metano, ad esempio, ha configurazione $\lbrack \mathrm{He}\rbrack \,2s^2\,2p^2$: avendo solo due elettroni spaiati nei due orbitali 2p occupati singolarmente, dovrebbe formare solo due legami equivalenti, mentre in $\mathrm{CH_4}$ si osservano sperimentalmente quattro legami C–H identici e una geometria tetraedrica.
 
 Pauling risolse il problema introducendo il concetto di **ibridazione**.
 
@@ -459,14 +459,14 @@ L'ibridazione riguarda solo gli orbitali di valenza con energie non troppo diver
 
 Le tre ibridazioni fondamentali, che coinvolgono solo orbitali s e p, sono le seguenti.
 
-- **Ibridazione $sp^3$**: un orbitale s e tre orbitali p si combinano per dare quattro orbitali ibridi $sp^3$, orientati verso i vertici di un tetraedro, con angolo di $109{,}5°$ tra loro; è l'ibridazione tipica della geometria tetraedrica, come nel carbonio del metano CH4, che forma quattro legami covalenti semplici. Quando sull'atomo centrale sono presenti coppie solitarie, ciascuna occupa un orbitale ibrido, come in NH3 e H2O.
-- **Ibridazione $sp^2$**: un orbitale s e due orbitali p si combinano per dare tre orbitali ibridi $sp^2$, disposti su un piano a $120°$ l'uno dall'altro (geometria trigonale planare); l'orbitale p non ibridato resta perpendicolare a tale piano e viene usato per formare un legame $\pi$. È il caso del boro in BF3 e del carbonio unito da un legame doppio, come nell'etene H2C=CH2.
-- **Ibridazione $sp$**: un orbitale s e un orbitale p si combinano per dare due orbitali ibridi $sp$, disposti a $180°$ (geometria lineare); i due orbitali p non ibridati restano perpendicolari sia alla retta di ibridazione sia tra loro, e formano fino a due legami $\pi$. È il caso del berillio in BeCl2 e del carbonio nell'anidride carbonica CO2 e nei composti con un legame triplo C$\equiv$C, come l'etino HC$\equiv$CH.
+- **Ibridazione $sp^3$**: un orbitale s e tre orbitali p si combinano per dare quattro orbitali ibridi $sp^3$, orientati verso i vertici di un tetraedro, con angolo di $109{,}5°$ tra loro; è l'ibridazione tipica della geometria tetraedrica, come nel carbonio del metano $\mathrm{CH_4}$, che forma quattro legami covalenti semplici. Quando sull'atomo centrale sono presenti coppie solitarie, ciascuna occupa un orbitale ibrido, come in $\mathrm{NH_3}$ e $\mathrm{H_2O}$.
+- **Ibridazione $sp^2$**: un orbitale s e due orbitali p si combinano per dare tre orbitali ibridi $sp^2$, disposti su un piano a $120°$ l'uno dall'altro (geometria trigonale planare); l'orbitale p non ibridato resta perpendicolare a tale piano e viene usato per formare un legame $\pi$. È il caso del boro in $\mathrm{BF_3}$ e del carbonio unito da un legame doppio, come nell'etene $\mathrm{H_2C=CH_2}$.
+- **Ibridazione $sp$**: un orbitale s e un orbitale p si combinano per dare due orbitali ibridi $sp$, disposti a $180°$ (geometria lineare); i due orbitali p non ibridati restano perpendicolari sia alla retta di ibridazione sia tra loro, e formano fino a due legami $\pi$. È il caso del berillio in $\mathrm{BeCl_2}$ e del carbonio nell'anidride carbonica $\mathrm{CO_2}$ e nei composti con un legame triplo C$\equiv$C, come l'etino HC$\equiv$CH.
 
-Nel modello elementare, le geometrie a cinque o sei direzioni previste dalla VSEPR sono spesso associate alle etichette $sp^3d$ e $sp^3d^2$. Queste etichette descrivono la geometria e non implicano che gli orbitali d partecipino letteralmente all’ibridazione; per molecole come PCl5 e SF6, il modello non va interpretato come occupazione significativa di orbitali d.
+Nel modello elementare, le geometrie a cinque o sei direzioni previste dalla VSEPR sono spesso associate alle etichette $sp^3d$ e $sp^3d^2$. Queste etichette descrivono la geometria e non implicano che gli orbitali d partecipino letteralmente all’ibridazione; per molecole come $\mathrm{PCl_5}$ e $\mathrm{SF_6}$, il modello non va interpretato come occupazione significativa di orbitali d.
 
-- **Etichetta $sp^3d$**: nel modello geometrico elementare corrisponde a cinque direzioni disposte ai vertici di una bipiramide trigonale, come in PCl5.
-- **Etichetta $sp^3d^2$**: nel modello geometrico elementare corrisponde a sei direzioni disposte ai vertici di un ottaedro, come in SF6.
+- **Etichetta $sp^3d$**: nel modello geometrico elementare corrisponde a cinque direzioni disposte ai vertici di una bipiramide trigonale, come in $\mathrm{PCl_5}$.
+- **Etichetta $sp^3d^2$**: nel modello geometrico elementare corrisponde a sei direzioni disposte ai vertici di un ottaedro, come in $\mathrm{SF_6}$.
 
 :::formula{id="9.9" label="Numero di orbitali ibridi coerente con il numero sterico"}
 $$\text{numero di orbitali ibridi} = NS = (\text{legami } \sigma \text{ dell'atomo centrale}) + (\text{coppie solitarie})$$
@@ -483,9 +483,9 @@ Per assegnare l'ibridazione di un atomo centrale si segue una procedura in tre p
 3. Si sommano i legami $\sigma$ e le coppie solitarie per ottenere il numero sterico $NS$, quindi si associa l’etichetta corrispondente secondo la convenzione del modello elementare: tre legami (senza coppie solitarie) corrispondono a $sp^2$, cinque legami più una coppia solitaria (totale sei) a $sp^3d^2$, e così via.
 
 :::example{id="9.9"}
-Si assegni l'ibridazione del carbonio in etene H2C=CH2 e in etino HC$\equiv$CH, e si discutano i legami $\sigma$ e $\pi$ presenti.
+Si assegni l'ibridazione del carbonio in etene $\mathrm{H_2C=CH_2}$ e in etino HC$\equiv$CH, e si discutano i legami $\sigma$ e $\pi$ presenti.
 
-*Dati.* Le molecole H2C=CH2 (etene) e HC$\equiv$CH (etino), con geometrie VSEPR note: trigonale planare per ogni carbonio dell'etene, lineare per ogni carbonio dell'etino.
+*Dati.* Le molecole $\mathrm{H_2C=CH_2}$ (etene) e HC$\equiv$CH (etino), con geometrie VSEPR note: trigonale planare per ogni carbonio dell'etene, lineare per ogni carbonio dell'etino.
 
 *Strategia.* Si contano i legami $\sigma$ e le coppie solitarie su ciascun atomo di carbonio per ottenere $NS$, quindi si individua l'ibridazione e si separano i legami $\sigma$ dai $\pi$.
 
@@ -500,7 +500,7 @@ Nell'etino, ciascun atomo di C è legato a un solo atomo di H e a un atomo di C 
 Un errore frequente è contare un legame doppio o triplo come due o tre legami $\sigma$ nel calcolo del numero sterico: in realtà un legame multiplo contribuisce sempre con un solo legame $\sigma$ (quello lungo la congiungente i nuclei), mentre i legami $\pi$ aggiuntivi non vanno contati nel numero sterico, perché non modificano la geometria delle direzioni di legame attorno all'atomo centrale, ma solo la rigidità e la forza del legame. Un secondo errore comune è assegnare l’etichetta $sp^3d$ a un atomo del secondo periodo, per esempio ipotizzandola per l’azoto: gli elementi del secondo periodo non hanno orbitali d di valenza energeticamente accessibili, quindi non possono espandere l’ottetto né partecipare a un’ibridazione con orbitali d, coerentemente con quanto visto per le eccezioni all’ottetto in [legame covalente e strutture di Lewis](ref:chapter/9#p3).
 :::
 
-La teoria del legame di valenza, pur fornendo un quadro intuitivo ed efficace per prevedere geometrie e distinguere legami $\sigma$ e $\pi$, non fornisce le energie di legame e ha difficoltà a spiegare le proprietà magnetiche di molecole semplici, come il paramagnetismo sperimentale di O2: questi limiti motivano l'introduzione della teoria degli orbitali molecolari nella sezione successiva.
+La teoria del legame di valenza, pur fornendo un quadro intuitivo ed efficace per prevedere geometrie e distinguere legami $\sigma$ e $\pi$, non fornisce le energie di legame e ha difficoltà a spiegare le proprietà magnetiche di molecole semplici, come il paramagnetismo sperimentale di $\mathrm{O_2}$: questi limiti motivano l'introduzione della teoria degli orbitali molecolari nella sezione successiva.
 
 ## p7 | Orbitali molecolari
 
@@ -528,7 +528,7 @@ Si distinguono tre tipi di orbitale molecolare.
 
 Gli orbitali molecolari con simmetria cilindrica rispetto all'asse internucleare si chiamano $\sigma$; quelli con un piano nodale che contiene l'asse di legame si chiamano $\pi$. Per H$_2$, ad esempio, la combinazione dei due orbitali $1s$ genera l'orbitale legante $\sigma_{1s}$ e l'orbitale antilegante $\sigma_{1s}^{*}$. Gli orbitali $p$ possono combinarsi "di testa", generando $\sigma_{2p}$ e $\sigma_{2p}^{*}$, oppure "di fianco", generando $\pi_{2p}$ e $\pi_{2p}^{*}$.
 
-:::image{src="assets/ed866874-mo-diagramma-h2.svg" alt="Diagramma a tre colonne con l'orbitale 1s dell'atomo di idrogeno a sinistra e a destra e, al centro, gli orbitali molecolari σ_1s (pieno) e σ*_1s (vuoto) collegati da linee tratteggiate agli orbitali atomici di partenza" caption="Fig. 9.12 — Diagramma degli orbitali molecolari di H2: gli orbitali 1s dei due atomi si combinano per dare l'orbitale di legame σ₁ₛ, occupato da 2 elettroni, e l'orbitale di antilegame σ*₁ₛ, vuoto."}
+:::image{src="assets/ed866874-mo-diagramma-h2-rf9e4bd.svg" alt="Diagramma a tre colonne con l'orbitale 1s dell'atomo di idrogeno a sinistra e a destra e, al centro, gli orbitali molecolari σ_1s (pieno) e σ*_1s (vuoto) collegati da linee tratteggiate agli orbitali atomici di partenza" caption="Fig. 9.12 — Diagramma degli orbitali molecolari di H₂: gli orbitali 1s dei due atomi si combinano per dare l'orbitale di legame σ₁ₛ, occupato da 2 elettroni, e l'orbitale di antilegame σ*₁ₛ, vuoto."}
 :::
 
 Il riempimento degli orbitali molecolari segue le stesse regole viste per gli atomi: principio di Aufbau, regola di Hund e principio di esclusione di Pauli, applicate al diagramma degli MO ordinati per energia crescente. La configurazione elettronica molecolare si scrive indicando il simbolo di ogni orbitale molecolare con, come esponente, il numero di elettroni che lo occupano; per H$_2$ si scrive $(\sigma_{1s})^2$. L'ultimo orbitale occupato a energia più alta si chiama HOMO (*Highest Occupied Molecular Orbital*), il primo orbitale vuoto a energia più bassa si chiama LUMO (*Lowest Unoccupied Molecular Orbital*).
@@ -569,7 +569,7 @@ Per gli elementi più leggeri (B, C, N), invece, gli orbitali molecolari $\sigma
 
 Questa distinzione non è un dettaglio accessorio: applicando i due ordinamenti si vede che B$_2$ e O$_2$ sono paramagnetici, mentre C$_2$, N$_2$ e F$_2$ sono diamagnetici. In B$_2$, con 6 elettroni di valenza, l'ordinamento energetico è $\text{energia crescente} \rightarrow \text{B}_2: \; \sigma_{2s} < \sigma_{2s}^{*} < \pi_{2p} < \sigma_{2p} < \pi_{2p}^{*} < \sigma_{2p}^{*}$. Il riempimento è $(\sigma_{2s})^2(\sigma_{2s}^{*})^2(\pi_{2p})^2$: per la regola di Hund, i due elettroni occupano separatamente i due orbitali $\pi_{2p}$ degeneri, con spin paralleli. In O$_2$, con 12 elettroni di valenza, l'ordinamento energetico è $\text{energia crescente} \rightarrow \text{O}_2: \; \sigma_{2s} < \sigma_{2s}^{*} < \sigma_{2p} < \pi_{2p} < \pi_{2p}^{*} < \sigma_{2p}^{*}$. Il riempimento è $(\sigma_{2s})^2(\sigma_{2s}^{*})^2(\sigma_{2p})^2(\pi_{2p})^4(\pi_{2p}^{*})^2$: i due elettroni occupano separatamente i due orbitali $\pi_{2p}^{*}$ degeneri, con spin paralleli. In entrambi i casi restano elettroni spaiati. Per costruire ciascun diagramma si dispongono i livelli in ordine di energia crescente, si rappresenta ogni orbitale con una casella e si inseriscono gli elettroni come frecce; gli orbitali $\pi$ degeneri si rappresentano con due caselle allo stesso livello. Per B$_2$: $\sigma_{2s}\,\lbrack \uparrow\downarrow\rbrack  < \sigma_{2s}^{*}\,\lbrack \uparrow\downarrow\rbrack  < \pi_{2p}\,\lbrack \uparrow\rbrack \,\lbrack \uparrow\rbrack  < \sigma_{2p}\,\lbrack \ \rbrack  < \pi_{2p}^{*}\,\lbrack \ \rbrack \lbrack \ \rbrack  < \sigma_{2p}^{*}\,\lbrack \ \rbrack $. Per O$_2$: $\sigma_{2s}\,\lbrack \uparrow\downarrow\rbrack  < \sigma_{2s}^{*}\,\lbrack \uparrow\downarrow\rbrack  < \sigma_{2p}\,\lbrack \uparrow\downarrow\rbrack  < \pi_{2p}\,\lbrack \uparrow\downarrow\rbrack \,\lbrack \uparrow\downarrow\rbrack  < \pi_{2p}^{*}\,\lbrack \uparrow\rbrack \,\lbrack \uparrow\rbrack  < \sigma_{2p}^{*}\,\lbrack \ \rbrack $.
 
-:::image{src="assets/ed866874-mo-diagramma-b2.svg" alt="Diagramma a colonna singola con i livelli σ2s, σ2s*, π2p, σ2p, π2p*, σ2p* in ordine di energia crescente; σ2s e σ2s* pieni con due elettroni appaiati, π2p con un elettrone spaiato in ciascuna delle due caselle degeneri, gli altri livelli vuoti" caption="Fig. 9.13 — Diagramma MO di B2 con l'ordinamento tipico degli elementi leggeri del secondo periodo: σ2s < σ2s* < π2p < σ2p < π2p* < σ2p*. I due elettroni in π2p occupano separatamente i due orbitali degeneri, con spin paralleli, rendendo B2 paramagnetico."}
+:::image{src="assets/ed866874-mo-diagramma-b2-r966dd0.svg" alt="Diagramma a colonna singola con i livelli σ2s, σ2s*, π2p, σ2p, π2p*, σ2p* in ordine di energia crescente; σ2s e σ2s* pieni con due elettroni appaiati, π2p con un elettrone spaiato in ciascuna delle due caselle degeneri, gli altri livelli vuoti" caption="Fig. 9.13 — Diagramma MO di B₂ con l'ordinamento tipico degli elementi leggeri del secondo periodo: σ2s < σ2s* < π2p < σ2p < π2p* < σ2p*. I due elettroni in π2p occupano separatamente i due orbitali degeneri, con spin paralleli, rendendo B₂ paramagnetico."}
 :::
 
 ### Proprietà magnetiche: paramagnetismo e diamagnetismo
@@ -589,7 +589,7 @@ Il risultato è coerente con il doppio legame O=O previsto anche dalla struttura
 4. Verifica e conclusione: i 2 elettroni spaiati nei $\pi_{2p}^{*}$ rendono O$_2$ paramagnetico, in accordo con l'osservazione sperimentale e in contrasto con la previsione (errata) di diamagnetismo data dalla struttura di Lewis, che mostra tutti gli elettroni appaiati in due doppietti di legame.
 :::
 
-:::image{src="assets/ed866874-mo-diagramma-o2.svg" alt="Diagramma a colonna singola con i livelli σ2s, σ2s*, σ2p, π2p, π2p*, σ2p* in ordine di energia crescente; tutti pieni tranne σ2p* vuoto, con π2p* che mostra un elettrone spaiato in ciascuna delle due caselle degeneri" caption="Fig. 9.14 — Diagramma MO di O2 con l'ordinamento tipico degli elementi pesanti del secondo periodo: σ2s < σ2s* < σ2p < π2p < π2p* < σ2p*. I due elettroni spaiati in π2p* (regola di Hund) rendono O2 paramagnetico, con ordine di legame OL = 2."}
+:::image{src="assets/ed866874-mo-diagramma-o2-r2dc8c1.svg" alt="Diagramma a colonna singola con i livelli σ2s, σ2s*, σ2p, π2p, π2p*, σ2p* in ordine di energia crescente; tutti pieni tranne σ2p* vuoto, con π2p* che mostra un elettrone spaiato in ciascuna delle due caselle degeneri" caption="Fig. 9.14 — Diagramma MO di O₂ con l'ordinamento tipico degli elementi pesanti del secondo periodo: σ2s < σ2s* < σ2p < π2p < π2p* < σ2p*. I due elettroni spaiati in π2p* (regola di Hund) rendono O₂ paramagnetico, con ordine di legame OL = 2."}
 :::
 
 :::mistake{id="9.9"}

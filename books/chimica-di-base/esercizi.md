@@ -2796,28 +2796,34 @@ Calcola prima $\Delta G^\circ$ con unità coerenti e ricava $K$ dalla relazione 
 :::solution
 Si converte l'entropia in $\mathrm{kJ\,mol^{-1}\,K^{-1}}$: $\Delta S^\circ=0{,}1758\,\mathrm{kJ\,mol^{-1}\,K^{-1}}$. Pertanto
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \Delta G^\circ&=\Delta H^\circ-T\Delta S^\circ\\
 &=57{,}2-(298)(0{,}1758)\\
 &=4{,}81\,\mathrm{kJ\,mol^{-1}}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 La costante di equilibrio si calcola usando le energie in joule:
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 K&=\exp\left(-\frac{\Delta G^\circ}{RT}\right)\\
 &=\exp\left(-\frac{4812}{(8{,}314)(298)}\right)\\
 &\approx0{,}143.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Per $Q=0{,}100$,
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \Delta G&=\Delta G^\circ+RT\ln Q\\
 &=4812+(8{,}314)(298)\ln(0{,}100)\\
 &\approx-893\,\mathrm{J\,mol^{-1}}\\
 &=-0{,}893\,\mathrm{kJ\,mol^{-1}}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Poiché $\Delta G<0$, procede spontaneamente la reazione nel verso diretto, verso la formazione di $\mathrm{NO_2}$, fino all'equilibrio. Il risultato è coerente anche con $Q<K$.
 :::
