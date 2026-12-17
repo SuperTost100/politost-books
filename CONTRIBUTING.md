@@ -68,7 +68,7 @@ Analisi Matematica 1, Analisi Matematica 2, Chimica di base and Fisica 1 are wri
 
 You can still fix these books with a pull request, as for any book. The `builder-sync` step of CI then fails, because the folder no longer matches its `.builder.json`, and a maintainer carries your fix into the builder and publishes the book again on your branch. You don't need to do anything else, and the packed book for the preview is still attached to the run.
 
-The `builder-sync` step fails a pull request that changes a file of a book with a `.builder.json` so that it no longer matches, or that changes one of these books while it has no `.builder.json` yet (its `ptsb.json` names the builder as producer). Books written by hand, such as `books/esempio`, are not affected, and changing `cover.svg` alone is fine, because the cover belongs to this repository.
+The `builder-sync` step fails a pull request that changes a file of a book with a `.builder.json` so that it no longer matches, or that changes one of these books while it has no `.builder.json` yet (its `ptsb.json` names the builder as producer). Deleting or renaming the folder of one of these books fails too. Books written by hand, such as `books/esempio`, are not affected, and changing `cover.svg` alone is fine, because the cover belongs to this repository and isn't packed, so it needs no new version either.
 
 ### For maintainers
 

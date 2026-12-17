@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { packBook } from '@politost/content-core';
-import { BOOKS_DIR, COVER_FILE, changedBooks, collectFiles, git, listBooks, readOptions } from './books.ts';
+import { BOOKS_DIR, COVER_FILE, changedBooks, collectFiles, git, lastChange, listBooks, readOptions } from './books.ts';
 import { writePages, type BookPages } from './pages.ts';
 
 const DIST = 'dist';
@@ -25,15 +25,6 @@ if (git('rev-parse', '--is-shallow-repository') === 'true') {
 
 rmSync(DIST, { recursive: true, force: true });
 mkdirSync(join(DIST, 'books'), { recursive: true });
-
-/**
- * The last commit that touched the book, so a rebuild of the same version gives the same bytes.
- * A book not committed yet, while you preview it locally, gets the current time.
- */
-function lastChange(folder: string): string {
-  const date = git('log', '-1', '--format=%cI', '--', join(BOOKS_DIR, folder));
-  return (date ? new Date(date) : new Date()).toISOString();
-}
 
 const library: BookPages[] = [];
 const entries = [];
