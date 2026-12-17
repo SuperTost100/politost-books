@@ -3,24 +3,17 @@
  * match it file by file. With --base, a book this PR changes that came from the builder (its
  * ptsb.json names the builder as producer, here or on the base) must have one: its content is
  * fixed in politost-smartbook-builder and published from there, so the next export keeps the fix.
- * Books the PR does not touch are not read, and books written by hand, such as books/esempio,
- * pass. The cover is the repo's.
+ * A PR that deletes or renames one of these books fails too. Books the PR does not touch are not
+ * read, and books written by hand, such as books/esempio, pass. The cover is the repo's.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { BOOKS_DIR, BUILDER_MANIFEST, COVER_FILE, annotate, backportHint, builderSyncErrors, collectFiles, git, listBooks, madeByBuilder, readBuilderManifest, readOptions } from './books.ts';
+import { BOOKS_DIR, BUILDER_MANIFEST, annotate, backportHint, builderSyncErrors, changedBooks, collectFiles, listBooks, madeByBuilder, readBuilderManifest, readOptions } from './books.ts';
 
 const options = readOptions();
-// The books this PR changes, leaving out a change to the cover alone.
-const changed = options.base
-  ? new Set(
-      git('diff', '--name-only', '--no-renames', `${options.base}...HEAD`, '--', BOOKS_DIR)
-        .split('\n')
-        .filter((path) => path && path.split('/')[2] !== COVER_FILE)
-        .map((path) => path.split('/')[1]),
-    )
-  : null;
+// The books this PR changes, deleted ones included. A change to the cover alone doesn't count.
+const changed = options.base ? changedBooks(options.base, true) : null;
 let failed = 0;
 
 function builderBook(folder: string): boolean {
@@ -35,7 +28,15 @@ function builderBook(folder: string): boolean {
 }
 
 // With --base only the books this PR changes are read; on main every book is.
-for (const folder of listBooks().filter((name) => !changed || changed.has(name))) {
+for (const folder of changed ? [...changed].sort() : listBooks()) {
+  if (!existsSync(join(BOOKS_DIR, folder))) {
+    // A deleted (or renamed) book: only the builder may unpublish one of its books.
+    if (builderBook(folder)) {
+      annotate('error', join(BOOKS_DIR, folder), `this PR deletes books/${folder}, which the builder publishes. ${backportHint(folder)}`);
+      failed++;
+    }
+    continue;
+  }
   const manifestPath = join(BOOKS_DIR, folder, BUILDER_MANIFEST);
   let files, manifest;
   try {
