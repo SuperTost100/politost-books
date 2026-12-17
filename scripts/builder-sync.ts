@@ -37,8 +37,9 @@ function builderBook(folder: string): boolean {
 // With --base only the books this PR changes are read; on main every book is.
 for (const folder of listBooks().filter((name) => !changed || changed.has(name))) {
   const manifestPath = join(BOOKS_DIR, folder, BUILDER_MANIFEST);
-  let manifest;
+  let files, manifest;
   try {
+    files = collectFiles(folder); // First, so nothing below reads through a symlink.
     manifest = readBuilderManifest(folder);
   } catch (err) {
     annotate('error', manifestPath, (err as Error).message);
@@ -52,7 +53,7 @@ for (const folder of listBooks().filter((name) => !changed || changed.has(name))
     }
     continue;
   }
-  const errors = builderSyncErrors(collectFiles(folder), manifest);
+  const errors = builderSyncErrors(files, manifest);
   for (const message of errors) {
     const file = message.split(' ')[0];
     annotate('error', join(BOOKS_DIR, folder, file), `hand edit in books/${folder}: ${message}. ${backportHint(folder, manifest.projectId)}`);

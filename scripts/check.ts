@@ -36,6 +36,16 @@ for (const folder of books) {
   const errors: string[] = [];
   const fail = (message: string) => errors.push(message);
 
+  // First, so nothing below reads through a symlink.
+  let files: Record<string, Uint8Array>;
+  try {
+    files = collectFiles(folder);
+  } catch (err) {
+    annotate('error', join(BOOKS_DIR, folder), (err as Error).message);
+    failed++;
+    continue;
+  }
+
   if (!existsSync(configPath)) {
     annotate('error', configPath, 'smartbook.json is missing');
     failed++;
@@ -63,7 +73,7 @@ for (const folder of books) {
   }
 
   try {
-    const { bundle } = packBook(collectFiles(folder));
+    const { bundle } = packBook(files);
     for (const warning of bundle.warnings) annotate('warning', configPath, warning);
   } catch (err) {
     for (const line of (err as Error).message.split('\n')) fail(line);

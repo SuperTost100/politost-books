@@ -1,7 +1,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { builderSyncErrors, compareSemver, isSemver, madeByBuilder } from './books.ts';
+import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { builderSyncErrors, collectFiles, compareSemver, isSemver, madeByBuilder } from './books.ts';
 
 test('isSemver accepts MAJOR.MINOR.PATCH with optional prerelease', () => {
   assert.ok(isSemver('1.0.0'));
@@ -37,4 +40,36 @@ test('madeByBuilder reads the producer of ptsb.json', () => {
   assert.ok(!madeByBuilder('{}'));
   assert.ok(!madeByBuilder('not json'));
   assert.ok(!madeByBuilder(null));
+});
+
+test('collectFiles refuses a symlink anywhere in a book folder', () => {
+  const root = mkdtempSync(join(tmpdir(), 'books-'));
+  const secret = join(root, 'secret.txt');
+  writeFileSync(secret, 'build machine secret');
+  const book = (name: string) => {
+    mkdirSync(join(root, name, 'assets'), { recursive: true });
+    writeFileSync(join(root, name, 'smartbook.json'), '{}');
+    return join(root, name);
+  };
+  try {
+    book('clean');
+    assert.deepEqual(Object.keys(collectFiles('clean', root)), ['smartbook.json']);
+
+    symlinkSync(secret, join(book('asset'), 'assets', 'leak.png'));
+    assert.throws(() => collectFiles('asset', root), /asset\/assets\/leak\.png is a symlink/);
+
+    symlinkSync(secret, join(book('cover'), 'cover.svg'));
+    assert.throws(() => collectFiles('cover', root), /cover\/cover\.svg is a symlink/);
+
+    symlinkSync(secret, join(book('dotfile'), '.builder.json'));
+    assert.throws(() => collectFiles('dotfile', root), /dotfile\/\.builder\.json is a symlink/);
+
+    symlinkSync(join(book('dir'), 'assets'), join(root, 'dir', 'more'));
+    assert.throws(() => collectFiles('dir', root), /dir\/more is a symlink/);
+
+    symlinkSync(book('target'), join(root, 'linked'));
+    assert.throws(() => collectFiles('linked', root), /linked is a symlink/);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
 });
