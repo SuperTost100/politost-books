@@ -33,7 +33,7 @@ Rules this repo adds on top of the spec:
 - **Raise `version` whenever you change a book.** A typo fix is a patch (`1.0.0` to `1.0.1`), a new chapter is a minor (`1.1.0`). Readers keep the version they downloaded until the catalog lists a higher one, so an unchanged version means nobody sees your fix.
 - **Public books only.** Leave `access` out or set it to `public`.
 - **`authors`** lists the people to credit, in display order.
-- **Size limits.** The packed book must stay under 50 MB, with no file over 5 MB and at most 200 files. The reader refuses anything bigger.
+- **Size limits.** The packed book must stay under 50 MB, with no file over 5 MB and at most 200 files. Images can be up to 2 MB each and 20 MB in total. The reader refuses anything bigger.
 
 ## Check and preview
 

@@ -1,3 +1,5 @@
-# Every book needs a review from the repo owner until books have their own maintainers.
+# The repo owner reviews every book until books have their own maintainers. This is a convention:
+# the ruleset doesn't require code owner review yet. Add a pull_request rule with
+# require_code_owner_review before a per-book maintainer gets write access.
 # Add a line per book, e.g.: /books/analisi-1/ @author
 * @SuperTost100
