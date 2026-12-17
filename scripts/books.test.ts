@@ -92,6 +92,7 @@ function inRepo(body: (commit: (date: string, files: Record<string, string | nul
   run(['init', '-q', '-b', 'main']);
   run(['config', 'user.email', 'test@example.com']);
   run(['config', 'user.name', 'test']);
+  run(['config', 'commit.gpgsign', 'false']);
   const commit = (date: string, files: Record<string, string | null>) => {
     for (const [path, text] of Object.entries(files)) {
       if (text === null) rmSync(join(dir, path), { recursive: true });
