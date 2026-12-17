@@ -106,19 +106,19 @@ function refuseSymlink(path: string): void {
 export function collectFiles(folder: string, booksDir = BOOKS_DIR): Record<string, Uint8Array> {
   const root = join(booksDir, folder);
   const out: Record<string, Uint8Array> = {};
-  const walk = (dir: string) => {
+  // Folders left out of the result (dotfolders, a folder named like the cover) are still walked for symlinks.
+  const walk = (dir: string, keep: boolean) => {
     for (const name of readdirSync(dir)) {
       const full = join(dir, name);
       refuseSymlink(full);
-      if (name.startsWith('.')) continue;
       const rel = relative(root, full).replace(/\\/g, '/');
-      if (rel === COVER_FILE) continue;
-      if (statSync(full).isDirectory()) walk(full);
-      else out[rel] = new Uint8Array(readFileSync(full));
+      const keepThis = keep && !name.startsWith('.') && rel !== COVER_FILE;
+      if (statSync(full).isDirectory()) walk(full, keepThis);
+      else if (keepThis) out[rel] = new Uint8Array(readFileSync(full));
     }
   };
   refuseSymlink(root);
-  walk(root);
+  walk(root, true);
   return out;
 }
 

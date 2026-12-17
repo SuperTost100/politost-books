@@ -67,6 +67,14 @@ test('collectFiles refuses a symlink anywhere in a book folder', () => {
     symlinkSync(join(book('dir'), 'assets'), join(root, 'dir', 'more'));
     assert.throws(() => collectFiles('dir', root), /dir\/more is a symlink/);
 
+    mkdirSync(join(book('dotdir'), '.cache'));
+    symlinkSync(secret, join(root, 'dotdir', '.cache', 'leak'));
+    assert.throws(() => collectFiles('dotdir', root), /dotdir\/\.cache\/leak is a symlink/);
+
+    mkdirSync(join(book('coverdir'), 'cover.svg'));
+    symlinkSync(secret, join(root, 'coverdir', 'cover.svg', 'leak'));
+    assert.throws(() => collectFiles('coverdir', root), /coverdir\/cover\.svg\/leak is a symlink/);
+
     symlinkSync(book('target'), join(root, 'linked'));
     assert.throws(() => collectFiles('linked', root), /linked is a symlink/);
   } finally {
