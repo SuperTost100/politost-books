@@ -1,6 +1,6 @@
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { existsSync, lstatSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { parseArgs } from 'node:util';
 
@@ -91,21 +91,34 @@ export function changedBooks(base: string): Set<string> {
   return new Set(out.split('\n').filter(Boolean).map((path) => path.split('/')[1]));
 }
 
-/** The files of one book, keyed by path inside its folder. Dotfiles and the cover stay out. */
-export function collectFiles(folder: string): Record<string, Uint8Array> {
-  const root = join(BOOKS_DIR, folder);
+/**
+ * Throw when the path is a symlink. Git keeps a symlink from a pull request as it is, and reading
+ * through it would pack and publish whatever file of the build machine it points to.
+ */
+function refuseSymlink(path: string): void {
+  if (lstatSync(path).isSymbolicLink()) throw new Error(`${path.replace(/\\/g, '/')} is a symlink: commit the file itself`);
+}
+
+/**
+ * The files of one book, keyed by path inside its folder. Dotfiles and the cover stay out. Throws
+ * when the folder or anything in it, dotfiles and the cover included, is a symlink.
+ */
+export function collectFiles(folder: string, booksDir = BOOKS_DIR): Record<string, Uint8Array> {
+  const root = join(booksDir, folder);
   const out: Record<string, Uint8Array> = {};
-  const walk = (dir: string) => {
+  // Folders left out of the result (dotfolders, a folder named like the cover) are still walked for symlinks.
+  const walk = (dir: string, keep: boolean) => {
     for (const name of readdirSync(dir)) {
-      if (name.startsWith('.')) continue;
       const full = join(dir, name);
+      refuseSymlink(full);
       const rel = relative(root, full).replace(/\\/g, '/');
-      if (rel === COVER_FILE) continue;
-      if (statSync(full).isDirectory()) walk(full);
-      else out[rel] = new Uint8Array(readFileSync(full));
+      const keepThis = keep && !name.startsWith('.') && rel !== COVER_FILE;
+      if (statSync(full).isDirectory()) walk(full, keepThis);
+      else if (keepThis) out[rel] = new Uint8Array(readFileSync(full));
     }
   };
-  walk(root);
+  refuseSymlink(root);
+  walk(root, true);
   return out;
 }
 
