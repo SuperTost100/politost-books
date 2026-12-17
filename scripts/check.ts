@@ -16,6 +16,7 @@ import {
   listBooks,
   readOptions,
 } from './books.ts';
+import { bookSvgErrors } from './svg.ts';
 
 const options = readOptions();
 const changed = options.base ? changedBooks(options.base) : null;
@@ -71,6 +72,8 @@ for (const folder of books) {
       fail(`this PR changes the book, so version must go above ${previous} (found ${config.version}). Readers keep the old copy otherwise`);
     }
   }
+
+  for (const message of bookSvgErrors(folder, files)) fail(message);
 
   try {
     const { bundle } = packBook(files);
