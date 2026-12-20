@@ -63,6 +63,10 @@ test('svgErrors refuses CSS that loads through escapes or image-set()', () => {
   assert.notDeepEqual(check(svg('<g><?xml-stylesheet href="https://evil.example/x.css"?></g>')), []);
 });
 
-test('svgErrors keeps a backslash in text and labels, where it loads nothing', () => {
-  assert.deepEqual(check(svg('<text aria-label="\\alpha">\\alpha</text>')), []);
+test('svgErrors refuses a CSS escape in a presentation attribute, which CSS parses', () => {
+  assert.notDeepEqual(check(svg('<rect fill="\\75 rl(https://tracker.example/x.svg#p)"/>')), []);
+});
+
+test('svgErrors keeps a backslash in text, where it loads nothing', () => {
+  assert.deepEqual(check(svg('<text>\\alpha</text>')), []);
 });

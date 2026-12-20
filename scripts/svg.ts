@@ -49,7 +49,7 @@ export function svgErrors(bytes: Uint8Array): string[] {
       errors.add(`has a <${el.tagName}> element, which a book image can't contain: export it as a plain SVG`);
       continue;
     }
-    if (name === 'style') checkCss(el.textContent ?? '', '<style>', errors, true);
+    if (name === 'style') checkCss(el.textContent ?? '', '<style>', errors);
     for (const attr of Array.from(el.attributes)) {
       const attrName = attr.localName.toLowerCase();
       const value = attr.value.trim();
@@ -57,7 +57,7 @@ export function svgErrors(bytes: Uint8Array): string[] {
       else if (attrName === 'href') {
         const raster = (name === 'image' || name === 'feImage') && RASTER_DATA_URL.test(value);
         if (!value.startsWith('#') && !raster) errors.add(`links outside the file (${attr.name}="${value.slice(0, 60)}")`);
-      } else checkCss(value, `${attr.name}=`, errors, attrName === 'style');
+      } else checkCss(value, `${attr.name}=`, errors);
     }
   }
   return [...errors];
@@ -65,11 +65,11 @@ export function svgErrors(bytes: Uint8Array): string[] {
 
 /**
  * Refuse CSS that loads anything: an @import, an image-set(), or a url() that isn't a #reference
- * inside the file. In a stylesheet (`<style>` or `style=`) a backslash is refused too, because CSS
- * escapes can spell any of these without the letters the patterns look for.
+ * inside the file. A backslash is refused too, because CSS escapes can spell any of these without
+ * the letters the patterns look for, and presentation attributes such as fill are parsed as CSS.
  */
-function checkCss(css: string, where: string, errors: Set<string>, stylesheet: boolean): void {
-  if (stylesheet && css.includes('\\')) errors.add(`has a CSS escape (\\) in ${where}`);
+function checkCss(css: string, where: string, errors: Set<string>): void {
+  if (css.includes('\\')) errors.add(`has a CSS escape (\\) in ${where}`);
   if (/@import|image-set\(/i.test(css)) errors.add(`loads a stylesheet or image in ${where}`);
   for (const match of css.matchAll(/url\(\s*(['"]?)(.*?)\1\s*\)/gi)) {
     if (!match[2].startsWith('#')) errors.add(`loads ${match[2].slice(0, 60)} in ${where}`);
