@@ -87,11 +87,13 @@ test('collectFiles refuses a symlink anywhere in a book folder', () => {
  * A throwaway git repo with books/, as the cwd while `body` runs. Git variables that name another
  * repo (set when the tests run from a git hook) are cleared meanwhile, so nothing writes to it.
  */
+const GIT_REPO_VARS = ['GIT_DIR', 'GIT_WORK_TREE', 'GIT_INDEX_FILE', 'GIT_COMMON_DIR', 'GIT_OBJECT_DIRECTORY'];
+
 function inRepo(body: (commit: (date: string, files: Record<string, string | null>) => void) => void) {
   const dir = mkdtempSync(join(tmpdir(), 'books-git-'));
   const cwd = process.cwd();
   const saved: Record<string, string | undefined> = {};
-  for (const name of ['GIT_DIR', 'GIT_WORK_TREE', 'GIT_INDEX_FILE', 'GIT_COMMON_DIR', 'GIT_OBJECT_DIRECTORY']) {
+  for (const name of GIT_REPO_VARS) {
     saved[name] = process.env[name];
     delete process.env[name];
   }
@@ -101,6 +103,7 @@ function inRepo(body: (commit: (date: string, files: Record<string, string | nul
   run(['config', 'user.email', 'test@example.com']);
   run(['config', 'user.name', 'test']);
   run(['config', 'commit.gpgsign', 'false']);
+  run(['config', 'tag.gpgsign', 'false']);
   const commit = (date: string, files: Record<string, string | null>) => {
     for (const [path, text] of Object.entries(files)) {
       if (text === null) rmSync(join(dir, path), { recursive: true });
@@ -145,7 +148,10 @@ test('changedBooks counts what goes into the package, and a deleted or renamed b
 
 test('inRepo ignores a GIT_DIR inherited from a git hook', () => {
   const outer = mkdtempSync(join(tmpdir(), 'books-outer-'));
-  execFileSync('git', ['init', '-q', outer]);
+  const env = { ...process.env };
+  for (const name of GIT_REPO_VARS) delete env[name];
+  execFileSync('git', ['init', '-q', outer], { env });
+  const inherited = process.env.GIT_DIR;
   process.env.GIT_DIR = join(outer, '.git');
   try {
     inRepo((commit) => {
@@ -155,7 +161,8 @@ test('inRepo ignores a GIT_DIR inherited from a git hook', () => {
     assert.equal(process.env.GIT_DIR, join(outer, '.git'));
     assert.throws(() => execFileSync('git', ['-C', outer, 'config', '--local', 'user.email'], { stdio: 'pipe' }));
   } finally {
-    delete process.env.GIT_DIR;
+    if (inherited === undefined) delete process.env.GIT_DIR;
+    else process.env.GIT_DIR = inherited;
     rmSync(outer, { recursive: true, force: true });
   }
 });
