@@ -8,14 +8,20 @@ on:
 permissions:
   contents: read
 
+# A new push to a PR cancels its running check. Each push to main gets its own group, so none is
+# cancelled, not even one waiting in the queue.
+concurrency:
+  group: ci-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # the version-bump rule and build.ts read git history
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
@@ -34,7 +40,7 @@ jobs:
       - name: Pack every book
         if: github.event_name == 'push'
         run: npm run build
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: github.event_name == 'pull_request'
         with:
           name: preview-packages
