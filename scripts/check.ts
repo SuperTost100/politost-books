@@ -16,6 +16,7 @@ import {
   listBooks,
   readOptions,
 } from './books.ts';
+import { bookSvgErrors } from './svg.ts';
 
 const options = readOptions();
 const changed = options.base ? changedBooks(options.base) : null;
@@ -70,6 +71,12 @@ for (const folder of books) {
     if (previous && isSemver(previous) && compareSemver(config.version, previous) <= 0) {
       fail(`this PR changes the book, so version must go above ${previous} (found ${config.version}). Readers keep the old copy otherwise`);
     }
+  }
+
+  try {
+    for (const message of bookSvgErrors(folder, files)) fail(message);
+  } catch (err) {
+    fail(`an SVG can't be checked: ${(err as Error).message}`);
   }
 
   try {

@@ -34,6 +34,7 @@ Rules this repo adds on top of the spec:
 - **Public books only.** Leave `access` out or set it to `public`.
 - **`authors`** lists the people to credit, in display order.
 - **Size limits.** The packed book must stay under 50 MB, with no file over 5 MB and at most 200 files. Images can be up to 2 MB each and 20 MB in total. The reader refuses anything bigger.
+- **Plain files only.** No symlinks anywhere in the book folder. SVG images and `cover.svg` may only draw: no scripts, event handlers, links, animations, `foreignObject` or anything loaded from outside the file. Export them as plain SVG, because editor metadata (Inkscape, Illustrator) is refused too.
 
 ## Check and preview
 

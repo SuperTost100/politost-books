@@ -10,12 +10,17 @@
   Cache-Control: public, max-age=31536000, immutable
   Content-Type: application/octet-stream
 
+# A book's images and cover open as documents of this origin when someone follows their link,
+# so they get a policy that runs no script and loads nothing from outside. The reader's Worker
+# reads the HTML and Markdown under /pages on the server, so this header never reaches its pages.
 /pages/*
   Cache-Control: public, max-age=31536000, immutable
+  Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:
 
 /covers/*
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=86400
+  Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:
 
 # The books are indexed at politost.it/reader, not here. This host only serves files.
 /*

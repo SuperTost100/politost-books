@@ -8,6 +8,7 @@ import { join } from 'node:path';
 import { packBook } from '@politost/content-core';
 import { BOOKS_DIR, COVER_FILE, changedBooks, collectFiles, git, lastChange, listBooks, readOptions } from './books.ts';
 import { writePages, type BookPages } from './pages.ts';
+import { bookSvgErrors } from './svg.ts';
 
 const DIST = 'dist';
 const READER_URL = 'https://politost.it/reader';
@@ -29,7 +30,11 @@ mkdirSync(join(DIST, 'books'), { recursive: true });
 const library: BookPages[] = [];
 const entries = [];
 for (const folder of books) {
-  const { bytes, bundle } = packBook(collectFiles(folder), {
+  const files = collectFiles(folder);
+  // check.ts refuses these on the pull request. Refuse them here too, so nothing unsafe is ever published.
+  const unsafe = bookSvgErrors(folder, files);
+  if (unsafe.length) throw new Error(`books/${folder}: ${unsafe.join('; ')}`);
+  const { bytes, bundle } = packBook(files, {
     createdAt: lastChange(folder),
     producer: 'politost-books',
   });
