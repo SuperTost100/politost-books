@@ -64,15 +64,27 @@ export function svgErrors(bytes: Uint8Array): string[] {
 }
 
 /**
- * Refuse CSS that loads anything: an @import, an image-set(), or a url() that isn't a #reference
- * inside the file. A backslash is refused too, because CSS escapes can spell any of these without
- * the letters the patterns look for, and presentation attributes such as fill are parsed as CSS.
+ * Refuse CSS that loads anything: an @import, an image-set(), or a url() or src() that doesn't
+ * point at a #reference inside the file. A backslash and a comment are refused too, because CSS
+ * escapes can spell any of these without the letters looked for, and a comment can sit between
+ * the parts of a url(). Presentation attributes such as fill are parsed as CSS as well.
+ * The scan is linear, so a long run of "url(" costs no more than its length.
  */
 function checkCss(css: string, where: string, errors: Set<string>): void {
   if (css.includes('\\')) errors.add(`has a CSS escape (\\) in ${where}`);
+  if (css.includes('/*')) errors.add(`has a CSS comment in ${where}`);
   if (/@import|image-set\(/i.test(css)) errors.add(`loads a stylesheet or image in ${where}`);
-  for (const match of css.matchAll(/url\(\s*(['"]?)(.*?)\1\s*\)/gi)) {
-    if (!match[2].startsWith('#')) errors.add(`loads ${match[2].slice(0, 60)} in ${where}`);
+  const lower = css.toLowerCase();
+  for (const fn of ['url(', 'src(']) {
+    for (let at = lower.indexOf(fn); at !== -1; at = lower.indexOf(fn, at + fn.length)) {
+      let i = at + fn.length;
+      while (i < css.length && /\s/.test(css[i])) i++;
+      if (css[i] === '"' || css[i] === "'") i++;
+      if (css[i] !== '#') {
+        errors.add(`loads ${css.slice(at, at + 60).replace(/\s+/g, ' ')} in ${where}`);
+        break;
+      }
+    }
   }
 }
 

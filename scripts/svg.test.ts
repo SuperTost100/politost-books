@@ -70,3 +70,17 @@ test('svgErrors refuses a CSS escape in a presentation attribute, which CSS pars
 test('svgErrors keeps a backslash in text, where it loads nothing', () => {
   assert.deepEqual(check(svg('<text>\\alpha</text>')), []);
 });
+
+test('svgErrors refuses url() split by a newline or a comment', () => {
+  assert.notDeepEqual(check(svg('<style>rect { fill: url("https://tracker.example/p.svg#p"\n/**/); }</style>')), []);
+  assert.notDeepEqual(check(svg('<rect fill="url(&#10;https://tracker.example/p.svg#p)"/>')), []);
+  assert.notDeepEqual(check(svg('<rect fill="url(/**/\'https://tracker.example/p.svg#p\')"/>')), []);
+  assert.notDeepEqual(check(svg('<rect fill="src(\'https://tracker.example/p.png\')"/>')), []);
+  assert.deepEqual(check(svg('<rect fill="url(\n  \'#g\'\n)"/>')), []);
+});
+
+test('svgErrors stays fast on a long run of url( openings', () => {
+  const start = performance.now();
+  check(svg(`<rect fill="${'url('.repeat(16000)}"/>`));
+  assert.ok(performance.now() - start < 300, `took ${Math.round(performance.now() - start)} ms`);
+});

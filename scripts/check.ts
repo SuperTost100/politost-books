@@ -73,7 +73,11 @@ for (const folder of books) {
     }
   }
 
-  for (const message of bookSvgErrors(folder, files)) fail(message);
+  try {
+    for (const message of bookSvgErrors(folder, files)) fail(message);
+  } catch (err) {
+    fail(`an SVG can't be checked: ${(err as Error).message}`);
+  }
 
   try {
     const { bundle } = packBook(files);
