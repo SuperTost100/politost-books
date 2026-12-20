@@ -84,3 +84,7 @@ test('svgErrors stays fast on a long run of url( openings', () => {
   check(svg(`<rect fill="${'url('.repeat(16000)}"/>`));
   assert.ok(performance.now() - start < 300, `took ${Math.round(performance.now() - start)} ms`);
 });
+
+test('svgErrors refuses xml:base, which could move a #reference outside the file', () => {
+  assert.notDeepEqual(check(svg('<image href="#x"/>', ' xml:base="https://tracker.example/pixel.svg"')), []);
+});

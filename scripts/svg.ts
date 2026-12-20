@@ -15,6 +15,7 @@ import { JSDOM } from 'jsdom';
 import { BOOKS_DIR, COVER_FILE } from './books.ts';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
+const XML_NS = 'http://www.w3.org/XML/1998/namespace';
 
 /** SVG elements that only draw. Scripts, links, foreignObject and animations are not on it. */
 const ALLOWED_ELEMENTS = new Set([
@@ -54,6 +55,7 @@ export function svgErrors(bytes: Uint8Array): string[] {
       const attrName = attr.localName.toLowerCase();
       const value = attr.value.trim();
       if (attrName.startsWith('on')) errors.add(`has an event handler (${attr.name})`);
+      else if (attrName === 'base' && attr.namespaceURI === XML_NS) errors.add('has xml:base, which can point #references outside the file');
       else if (attrName === 'href') {
         const raster = (name === 'image' || name === 'feImage') && RASTER_DATA_URL.test(value);
         if (!value.startsWith('#') && !raster) errors.add(`links outside the file (${attr.name}="${value.slice(0, 60)}")`);
