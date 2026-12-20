@@ -85,10 +85,35 @@ export function builderSyncErrors(files: Record<string, Uint8Array>, manifest: {
   return errors;
 }
 
-/** Book folders with a file added, changed or removed since `base`. */
-export function changedBooks(base: string): Set<string> {
-  const out = git('diff', '--name-only', `${base}...HEAD`, '--', BOOKS_DIR);
-  return new Set(out.split('\n').filter(Boolean).map((path) => path.split('/')[1]));
+/**
+ * Book folders with a packed file added, changed or removed since `base`, a folder deleted or
+ * renamed included. The cover and dotfiles are not packed, so a change to them alone doesn't count,
+ * unless `withDotfiles` is set: then only the cover is left out.
+ */
+export function changedBooks(base: string, withDotfiles = false): Set<string> {
+  const out = git('diff', '--name-only', '--no-renames', `${base}...HEAD`, '--', BOOKS_DIR);
+  const books = new Set<string>();
+  for (const path of out.split('\n').filter(Boolean)) {
+    const [, folder, ...rest] = path.split('/');
+    // A file right under books/, such as a README, and hidden folders are not books (see listBooks).
+    if (!rest.length || folder.startsWith('.')) continue;
+    if (rest.join('/') === COVER_FILE) continue;
+    if (!withDotfiles && rest.some((part) => part.startsWith('.'))) continue;
+    books.add(folder);
+  }
+  return books;
+}
+
+/**
+ * The date of the last commit that changed a packed file of the book (not the cover or a dotfile),
+ * so a rebuild of the same version gives the same bytes. A book not committed yet, while you
+ * preview it locally, gets the current time.
+ */
+export function lastChange(folder: string): string {
+  const root = `${BOOKS_DIR}/${folder}`;
+  // In a pathspec * also matches /, so the last one leaves out dotfiles at any depth.
+  const date = git('log', '-1', '--format=%cI', '--', root, `:(exclude)${root}/${COVER_FILE}`, `:(exclude)${root}/.*`, `:(exclude)${root}/*/.*`);
+  return (date ? new Date(date) : new Date()).toISOString();
 }
 
 /**
