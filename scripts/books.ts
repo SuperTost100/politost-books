@@ -95,6 +95,8 @@ export function changedBooks(base: string, withDotfiles = false): Set<string> {
   const books = new Set<string>();
   for (const path of out.split('\n').filter(Boolean)) {
     const [, folder, ...rest] = path.split('/');
+    // A file right under books/, such as a README, and hidden folders are not books (see listBooks).
+    if (!rest.length || folder.startsWith('.')) continue;
     if (rest.join('/') === COVER_FILE) continue;
     if (!withDotfiles && rest.some((part) => part.startsWith('.'))) continue;
     books.add(folder);

@@ -83,10 +83,18 @@ test('collectFiles refuses a symlink anywhere in a book folder', () => {
   }
 });
 
-/** A throwaway git repo with books/, as the cwd while `body` runs. */
+/**
+ * A throwaway git repo with books/, as the cwd while `body` runs. Git variables that name another
+ * repo (set when the tests run from a git hook) are cleared meanwhile, so nothing writes to it.
+ */
 function inRepo(body: (commit: (date: string, files: Record<string, string | null>) => void) => void) {
   const dir = mkdtempSync(join(tmpdir(), 'books-git-'));
   const cwd = process.cwd();
+  const saved: Record<string, string | undefined> = {};
+  for (const name of ['GIT_DIR', 'GIT_WORK_TREE', 'GIT_INDEX_FILE', 'GIT_COMMON_DIR', 'GIT_OBJECT_DIRECTORY']) {
+    saved[name] = process.env[name];
+    delete process.env[name];
+  }
   const run = (args: string[], date?: string) =>
     execFileSync('git', args, { cwd: dir, env: { ...process.env, GIT_AUTHOR_DATE: date, GIT_COMMITTER_DATE: date } });
   run(['init', '-q', '-b', 'main']);
@@ -110,6 +118,7 @@ function inRepo(body: (commit: (date: string, files: Record<string, string | nul
   } finally {
     process.chdir(cwd);
     rmSync(dir, { recursive: true, force: true });
+    for (const [name, value] of Object.entries(saved)) if (value !== undefined) process.env[name] = value;
   }
 }
 
@@ -124,12 +133,31 @@ test('changedBooks counts what goes into the package, and a deleted or renamed b
       'books/dotfile/assets/.DS_Store': 'x',
       'books/chapter/chapters/01.md': 'changed',
       'books/deleted': null,
+      'books/README.md': 'not a book',
+      'books/.gitkeep': '',
     });
     execFileSync('git', ['mv', 'books/renamed', 'books/moved']);
     execFileSync('git', ['commit', '-q', '-m', 'rename']);
     assert.deepEqual([...changedBooks('base')].sort(), ['chapter', 'deleted', 'moved', 'renamed']);
     assert.deepEqual([...changedBooks('base', true)].sort(), ['chapter', 'deleted', 'dotfile', 'moved', 'renamed']);
   });
+});
+
+test('inRepo ignores a GIT_DIR inherited from a git hook', () => {
+  const outer = mkdtempSync(join(tmpdir(), 'books-outer-'));
+  execFileSync('git', ['init', '-q', outer]);
+  process.env.GIT_DIR = join(outer, '.git');
+  try {
+    inRepo((commit) => {
+      commit('2026-01-01T00:00:00Z', { 'books/a/smartbook.json': '{}' });
+      assert.equal(lastChange('a'), '2026-01-01T00:00:00.000Z');
+    });
+    assert.equal(process.env.GIT_DIR, join(outer, '.git'));
+    assert.throws(() => execFileSync('git', ['-C', outer, 'config', '--local', 'user.email'], { stdio: 'pipe' }));
+  } finally {
+    delete process.env.GIT_DIR;
+    rmSync(outer, { recursive: true, force: true });
+  }
 });
 
 test('lastChange dates a book by the files that go into the package', () => {
