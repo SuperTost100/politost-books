@@ -195,6 +195,13 @@ function blockHtml(ctx: Context, block: ContentBlock): string {
   }
 }
 
+/**
+ * Escape the brackets in the JSON of each image marker. content-core looks for links in the whole paragraph,
+ * so the open bracket of a caption such as "su ]0,1[" would swallow the text up to the next link.
+ */
+const escapeImageBrackets = (content: string) =>
+  content.replace(/<!--IMAGE:.*?-->/g, (marker) => marker.replaceAll('[', '\\u005b').replaceAll(']', '\\u005d'));
+
 const flow = (ctx: Context, content: string) =>
   `<div class="content-flow sb-prose">${blocks(ctx, parseContentBlocks(preprocessContent(content)))}</div>`;
 
@@ -268,7 +275,13 @@ function chapterMarkdown(ctx: Context, chapter: Chapter, bookTitle: string, url:
   const absolute = (href: string) => (href.startsWith('/') ? `https://politost.it${href}` : href);
   const body = chapter.paragraphs
     .map((para, i) => {
+      // Links first: a `[` in a formula or a caption would otherwise start a link label.
       const text = para.content
+        .replace(/\{\{formula:([\d.]+)\}\}/g, (_, id: string) => `(${id})`)
+        .replace(/\[([^\]]+)\]\(ref:([^)]+)\)/g, (_, label: string, ref: string) => {
+          const href = refHref(ctx, ref);
+          return href ? `[${label}](${absolute(href)})` : label;
+        })
         .replace(/<!--FORMULA:([\d.]+)-->/g, (_, id: string) => {
           const f = ctx.formulas.get(id);
           return f ? `**(${f.id}) ${f.label}**\n\n${f.latex}` : '';
@@ -280,11 +293,6 @@ function chapterMarkdown(ctx: Context, chapter: Chapter, bookTitle: string, url:
           } catch {
             return '';
           }
-        })
-        .replace(/\{\{formula:([\d.]+)\}\}/g, (_, id: string) => `(${id})`)
-        .replace(/\[([^\]]+)\]\(ref:([^)]+)\)/g, (_, label: string, ref: string) => {
-          const href = refHref(ctx, ref);
-          return href ? `[${label}](${absolute(href)})` : label;
         });
       return `## ${chapter.meta.number}.${i + 1} ${para.title}\n\n${boxesToMarkdown(text).trim()}`;
     })
@@ -376,6 +384,7 @@ export async function writePages(dist: string, bundle: PtsbBundle, updated: stri
   const chapters = config.chapters.map((meta) => {
     const parsed = parseChapterMarkdown(bundle.chapterFiles[meta.file] ?? '', meta.number);
     parsed.meta = meta;
+    for (const para of parsed.paragraphs) para.content = escapeImageBrackets(para.content);
     return parsed;
   });
   const formulas = buildFormulaIndex(chapters);

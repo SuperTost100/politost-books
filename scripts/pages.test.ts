@@ -123,12 +123,12 @@ Passi.
 :::proof
 \`\`\`\``;
 
-/** The esempio book with its second chapter's first paragraph replaced by BOXES. */
-async function renderBoxes() {
+/** The esempio book with its second chapter's first paragraph replaced by `content`. */
+async function renderParagraph(content: string) {
   const dist = mkdtempSync(join(tmpdir(), 'pages-'));
   try {
     const bundle = parsePtsbEntries(collectFiles('esempio'));
-    bundle.chapterFiles['02-nel-libro.md'] = `---\nchapter: 2\ntitle: Cosa trovi nel libro\n---\n\n## p1 | Scatole\n\n${BOXES}\n`;
+    bundle.chapterFiles['02-nel-libro.md'] = `---\nchapter: 2\ntitle: Cosa trovi nel libro\n---\n\n## p1 | Prova\n\n${content}\n`;
     const book = await writePages(dist, bundle, '2026-10-13T00:00:00.000Z', false);
     const read = (ext: string) => readFileSync(join(dist, book.folder, `capitolo/nel-libro.${ext}`), 'utf-8');
     return { html: read('html'), md: read('md') };
@@ -138,7 +138,7 @@ async function renderBoxes() {
 }
 
 test('a chapter page holds its boxes, with proofs and solutions in collapsed blocks', async () => {
-  const { html } = await renderBoxes();
+  const { html } = await renderParagraph(BOXES);
   assert.match(html, /<div class="sb-box sb-box--tinted" data-box="definition" data-tone="definition" id="definizione-2\.7">/);
   assert.match(html, /Definizione <span class="sb-box-num">2\.7<\/span>/);
   assert.match(html, /<span class="sb-box-name">Limite di <span class="katex">/);
@@ -149,13 +149,20 @@ test('a chapter page holds its boxes, with proofs and solutions in collapsed blo
 });
 
 test('the Markdown copy turns boxes into quotes that start with their label', async () => {
-  const { md } = await renderBoxes();
+  const { md } = await renderParagraph(BOXES);
   assert.match(md, /^> \*\*Definizione 2\.7\*\* · Limite di \$f\$\n>\n> Corpo della definizione\.\n\n/m);
   assert.match(md, /^> \*\*Lemma 2\.8\*\* · di Prova\n>\n> Enunciato del lemma\.\n>\n> \$\$x\^2\$\$\n\n> \*\*Dimostrazione\*\*\n>\n> Passi della dimostrazione\.\n\n/m);
   assert.match(md, /^> \*\*Esempio 2\.9\*\*\n>\n> Risolvi \$2x = 6\$\.\n>\n> \*\*Svolgimento\*\*\n>\n> Si divide per 2\.\n\n```\n:::definition\n```\n\nTesto dopo\.$/m);
   assert.match(md, /^> \*\*Osservazione 2\.10\*\*\n>\n> Corpo\.\n\nAttaccato alla scatola\.$/m);
   assert.match(md, /^> Enunciato\.\n>\n> \*\*Svolgimento\*\*\n>\n> Passi\.$/m);
   assert.match(md, /^````\n```\n:::proof\n````$/m);
+});
+
+test('a caption with an open interval keeps its text and does not swallow the next link', async () => {
+  const { html, md } = await renderParagraph(':::image{src="assets/cosa-trovi.svg" alt="Schema" caption="Fig. 2.1 — f su ]0,1[ senza massimo"}\n:::\n\nVedi il [primo capitolo](ref:chapter/1#p2).');
+  assert.match(html, /<figcaption>Fig\. 2\.1 — f su \]0,1\[ senza massimo<\/figcaption>/);
+  assert.match(html, /Vedi il <a href="\/reader\/libro\/esempio\/capitolo\/benvenuto#p2">primo capitolo<\/a>\./);
+  assert.match(md, /\*Fig\. 2\.1 — f su \]0,1\[ senza massimo\*\n\nVedi il \[primo capitolo\]\(https:\/\/politost\.it\/reader\/libro\/esempio\/capitolo\/benvenuto#p2\)\./);
 });
 
 test('plainText drops markup and reads inline TeX as words', () => {
