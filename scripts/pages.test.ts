@@ -104,7 +104,24 @@ Si divide per 2.
 :::definition
 \`\`\`
 
-Testo dopo.`;
+Testo dopo.
+
+:::remark{data-id="9" id="2.10"}
+Corpo.
+:::
+Attaccato alla scatola.
+
+:::example{id="2.11"}
+Enunciato.
+:::solution
+Passi.
+:::
+:::
+
+\`\`\`\`
+\`\`\`
+:::proof
+\`\`\`\``;
 
 /** The esempio book with its second chapter's first paragraph replaced by BOXES. */
 async function renderBoxes() {
@@ -128,7 +145,7 @@ test('a chapter page holds its boxes, with proofs and solutions in collapsed blo
   assert.match(html, /id="teorema-2\.8"[\s\S]*Lemma <span class="sb-box-num">2\.8<\/span>[\s\S]*Enunciato del lemma\.[\s\S]*<details class="sb-box-fold" data-fold="proof"><summary[^>]*><span class="sb-box-word">Dimostrazione<\/span>[\s\S]*Passi della dimostrazione\.[\s\S]*<\/details>/);
   assert.match(html, /id="esempio-2\.9"[\s\S]*Risolvi[\s\S]*<details class="sb-box-fold" data-fold="solution"><summary[^>]*><span class="sb-box-word">Svolgimento<\/span>[\s\S]*Si divide per 2\.[\s\S]*<\/details>/);
   assert.ok(html.indexOf('Testo prima.') < html.indexOf('Corpo della definizione.') && html.indexOf('Si divide per 2.') < html.indexOf('Testo dopo.'));
-  assert.equal(html.match(/:::/g)?.length, 1, 'only the one inside the code block');
+  assert.equal(html.match(/:::/g)?.length, 2, 'only those inside the code blocks');
 });
 
 test('the Markdown copy turns boxes into quotes that start with their label', async () => {
@@ -136,6 +153,9 @@ test('the Markdown copy turns boxes into quotes that start with their label', as
   assert.match(md, /^> \*\*Definizione 2\.7\*\* · Limite di \$f\$\n>\n> Corpo della definizione\.\n\n/m);
   assert.match(md, /^> \*\*Lemma 2\.8\*\* · di Prova\n>\n> Enunciato del lemma\.\n>\n> \$\$x\^2\$\$\n\n> \*\*Dimostrazione\*\*\n>\n> Passi della dimostrazione\.\n\n/m);
   assert.match(md, /^> \*\*Esempio 2\.9\*\*\n>\n> Risolvi \$2x = 6\$\.\n>\n> \*\*Svolgimento\*\*\n>\n> Si divide per 2\.\n\n```\n:::definition\n```\n\nTesto dopo\.$/m);
+  assert.match(md, /^> \*\*Osservazione 2\.10\*\*\n>\n> Corpo\.\n\nAttaccato alla scatola\.$/m);
+  assert.match(md, /^> Enunciato\.\n>\n> \*\*Svolgimento\*\*\n>\n> Passi\.$/m);
+  assert.match(md, /^````\n```\n:::proof\n````$/m);
 });
 
 test('plainText drops markup and reads inline TeX as words', () => {

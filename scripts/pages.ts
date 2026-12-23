@@ -238,18 +238,24 @@ export function describe(text: string, max = 155): string {
 function boxesToMarkdown(text: string): string {
   const out: string[] = [];
   let depth = 0; // 1 inside a box, 2 inside the solution of an example
-  let code = false;
-  for (const line of text.split('\n')) {
-    if (/^\s*(```|~~~)/.test(line)) code = !code;
+  let code = ''; // the fence that opened the current code block: only a bare one at least as long closes it
+  const lines = text.split('\n');
+  for (const [i, line] of lines.entries()) {
+    const fence = /^\s*(`{3,}|~{3,})/.exec(line)?.[1];
+    if (fence && !code) code = fence;
+    else if (fence?.startsWith(code) && line.trim() === fence) code = '';
     const [, name, attrs = ''] = (!code && /^:::([a-z]+)(?:\{(.*)\})?\s*$/.exec(line)) || [];
     if (name === 'solution' || (name && name in BOX_WORDS)) {
-      const value = (key: string) => new RegExp(`\\b${key}="([^"]*)"`).exec(attrs)?.[1];
+      const value = (key: string) => new RegExp(`(?:^|\\s)${key}="([^"]*)"`).exec(attrs)?.[1];
       const word = name === 'solution' ? SOLUTION_WORD : BOX_WORDS[(value('kind') ?? name) as keyof typeof BOX_WORDS];
       const label = `**${[word, value('id')].filter(Boolean).join(' ')}**${value('title') ? ` · ${value('title')}` : ''}`;
+      // Blank lines around a label and after a box, or Markdown joins them to the paragraph next to them.
+      if (depth > 0 && out.at(-1) !== '>') out.push('>');
       depth += 1;
       out.push(`> ${label}`, '>');
     } else if (depth > 0 && !code && /^:::\s*$/.test(line)) {
       depth -= 1;
+      if (depth === 0 && lines[i + 1]?.trim()) out.push('');
     } else {
       out.push(depth > 0 ? `> ${line}`.trimEnd() : line);
     }
