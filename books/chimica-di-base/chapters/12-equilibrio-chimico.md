@@ -384,6 +384,7 @@ Si consideri l'equilibrio $\mathrm{2\,NO_2(g) \rightleftharpoons N_2O_4(g)}$ a $
 $$Q_c(t_+) = \frac{c_{\mathrm{N_2O_4}}(t_+)}{c_{\mathrm{NO_2}}(t_+)^2} = \frac{19{,}72}{0{,}40^2} = 123{,}3\ \mathrm{M^{-1}}.$$
 
 Poiché $Q_c(t_+) = 123{,}3\ \mathrm{M^{-1}} < K_c = 246{,}5\ \mathrm{M^{-1}}$, il sistema non è più all'equilibrio e, per quanto visto nella verifica quantitativa dello spostamento, la reazione deve procedere verso destra, formando ulteriore $\mathrm{N_2O_4}$.
+
 4. *Verifica qualitativa con Le Châtelier.* La reazione passa da due moli di gas (reagenti) a una mole di gas (prodotto), cioè $\Delta n = 1 - 2 = -1 < 0$. Una diminuzione di volume (aumento di pressione) deve spostare l'equilibrio verso il membro con il minor numero di moli gassose, cioè verso $\mathrm{N_2O_4}$: la previsione qualitativa di Le Châtelier è quindi coerente con il calcolo quantitativo di $Q_c$ rispetto a $K_c$.
 
 Impostando lo schema IVE a partire da $c_{\mathrm{NO_2}}(t_+) = 0{,}40\ \mathrm{M}$ e $c_{\mathrm{N_2O_4}}(t_+) = 19{,}72\ \mathrm{M}$, con variazione $-2x$ e $+x$ rispettivamente, e risolvendo $K_c = (19{,}72+x)/(0{,}40-2x)^2 = 246{,}5$, si trova all'equilibrio $\lbrack \mathrm{NO_2}\rbrack  \approx 0{,}283\ \mathrm{M}$ e $\lbrack \mathrm{N_2O_4}\rbrack  \approx 19{,}78\ \mathrm{M}$: il numero totale di moli (cioè $10{,}03\ \mathrm{mol}$ dopo la compressione, in $0{,}500\ \mathrm{L}$) è effettivamente diminuito rispetto alle $10{,}06\ \mathrm{mol}$ di partenza, confermando lo spostamento verso i prodotti previsto da Le Châtelier.

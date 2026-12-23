@@ -418,9 +418,11 @@ Si vogliono confrontare la pressione prevista dal modello ideale e quella previs
 3. Calcolo del modello ideale:
 
 $\displaystyle P_{\text{ideale}} = \frac{nRT}{V} = \frac{(1{,}00)(0{,}08206)(273{,}15)}{1{,}00} = 22{,}41\ \text{atm}$
+
 4. Calcolo del modello di van der Waals:
 
 $\displaystyle P_{\text{reale}} = \frac{nRT}{V - nb} - \frac{n^2 a}{V^2} = \frac{22,41}{1,00 - 0,0427} - \frac{3,59}{(1,00)^2} = 23,41 - 3,59 = 19,8\ \text{atm}$
+
 5. Verifica: il valore reale è circa il $12\%$ inferiore a quello ideale, in accordo con il fatto che, a questa densità elevata ($1\ \text{mol}$ in $1\ \text{L}$), le attrazioni intermolecolari del $\text{CO}_2$ pesano più del covolume e fanno sì che $Z < 1$, come previsto dal grafico del fattore di comprimibilità.
 :::
 

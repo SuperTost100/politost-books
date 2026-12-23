@@ -188,7 +188,7 @@ In particolare, per un grave lanciato verso l'alto a partire dal suolo ($h_0 = 0
 
 Le formule seguenti valgono per un lancio verso l'alto, cioè per $v_0 > 0$: in tal caso la quota è massima quando la velocità si annulla, perché in quell'istante $z(t)$ ha derivata nulla ed è un punto di massimo (l'accelerazione, negativa, garantisce che non si tratti di un minimo). Imponendo $v(t_{\max}) = v_0 - g t_{\max} = 0$ si ottiene l'istante di quota massima, e sostituendolo nella legge oraria si ottiene la quota massima stessa. Se invece $v_0 \le 0$ (corpo lasciato cadere o lanciato verso il basso), la velocità non si annulla mai durante il moto successivo al lancio: il corpo scende fin dall'istante iniziale, e la quota massima durante il volo è semplicemente la quota di partenza, $z_{\max} = h_0$, raggiunta a $t = 0$.
 
-:::formula{id="2.11" label="Istante e valore della quota massima (per $v_0>0$)"}
+:::formula{id="2.11" label="Istante e valore della quota massima (per v₀ > 0)"}
 $$t_{\max} = \frac{v_0}{g}, \qquad z_{\max} = z(t_{\max}) = h_0 + \frac{v_0^2}{2g} \qquad (v_0 > 0)$$
 :::
 
@@ -683,7 +683,7 @@ $$\Delta\theta = \theta_f - \theta_i = \frac{\omega_f^2 - \omega_i^2}{2\alpha},$
 
 con $\alpha$ accelerazione angolare costante e diversa da zero: l'analogia con il moto rettilineo è completa, con lo spazio sostituito dall'angolo e la velocità dalla velocità angolare. Se invece $\alpha = 0$ il moto è circolare uniforme e questa formula perde significato, perché si avrebbe una divisione per zero: in tal caso si usa semplicemente $\Delta\theta = \omega\,\Delta t$, coerente con le leggi orarie del moto circolare uniforme già viste.
 
-:::formula{id="2.45" label="Relazione tra velocità angolari e angolo percorso (per $\alpha \neq 0$)"}
+:::formula{id="2.45" label="Relazione tra velocità angolari e angolo percorso (per α ≠ 0)"}
 $$\Delta\theta = \frac{\omega_f^2 - \omega_i^2}{2\alpha}, \qquad \alpha \neq 0$$
 :::
 

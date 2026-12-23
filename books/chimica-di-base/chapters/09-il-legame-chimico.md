@@ -586,6 +586,7 @@ Si vuole determinare la configurazione MO, l'ordine di legame e il comportamento
 $$OL = \frac{1}{2}\big[(2+2+4) - (2+2)\big] = \frac{8-4}{2} = 2$$
 
 Il risultato è coerente con il doppio legame O=O previsto anche dalla struttura di Lewis.
+
 4. Verifica e conclusione: i 2 elettroni spaiati nei $\pi_{2p}^{*}$ rendono O$_2$ paramagnetico, in accordo con l'osservazione sperimentale e in contrasto con la previsione (errata) di diamagnetismo data dalla struttura di Lewis, che mostra tutti gli elettroni appaiati in due doppietti di legame.
 :::
 
