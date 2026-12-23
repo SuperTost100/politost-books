@@ -4,6 +4,7 @@
  */
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { JSDOM } from 'jsdom';
 import { packBook } from '@politost/content-core';
 import {
   BOOKS_DIR,
@@ -17,6 +18,9 @@ import {
   readOptions,
 } from './books.ts';
 import { bookSvgErrors } from './svg.ts';
+
+// content-core parses each SVG with DOMParser, which needs a window. Node has none.
+(globalThis as { window?: unknown }).window ??= new JSDOM('').window;
 
 const options = readOptions();
 const changed = options.base ? changedBooks(options.base) : null;
