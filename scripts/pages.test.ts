@@ -76,8 +76,71 @@ test('exercise pages keep hints and solutions in collapsed blocks', async () => 
   }
 });
 
+const BOXES = `Testo prima.
+
+:::definition{id="2.7" title="Limite di $f$"}
+Corpo della definizione.
+:::
+
+:::theorem{kind="lemma" id="2.8" title="di Prova"}
+Enunciato del lemma.
+
+$$x^2$$
+:::
+
+:::proof
+Passi della dimostrazione.
+:::
+
+:::example{id="2.9"}
+Risolvi $2x = 6$.
+
+:::solution
+Si divide per 2.
+:::
+:::
+
+\`\`\`
+:::definition
+\`\`\`
+
+Testo dopo.`;
+
+/** The esempio book with its second chapter's first paragraph replaced by BOXES. */
+async function renderBoxes() {
+  const dist = mkdtempSync(join(tmpdir(), 'pages-'));
+  try {
+    const bundle = parsePtsbEntries(collectFiles('esempio'));
+    bundle.chapterFiles['02-nel-libro.md'] = `---\nchapter: 2\ntitle: Cosa trovi nel libro\n---\n\n## p1 | Scatole\n\n${BOXES}\n`;
+    const book = await writePages(dist, bundle, '2026-10-13T00:00:00.000Z', false);
+    const read = (ext: string) => readFileSync(join(dist, book.folder, `capitolo/nel-libro.${ext}`), 'utf-8');
+    return { html: read('html'), md: read('md') };
+  } finally {
+    rmSync(dist, { recursive: true, force: true });
+  }
+}
+
+test('a chapter page holds its boxes, with proofs and solutions in collapsed blocks', async () => {
+  const { html } = await renderBoxes();
+  assert.match(html, /<div class="sb-box sb-box--tinted" data-box="definition" data-tone="definition" id="definizione-2\.7">/);
+  assert.match(html, /Definizione <span class="sb-box-num">2\.7<\/span>/);
+  assert.match(html, /<span class="sb-box-name">Limite di <span class="katex">/);
+  assert.match(html, /id="teorema-2\.8"[\s\S]*Lemma <span class="sb-box-num">2\.8<\/span>[\s\S]*Enunciato del lemma\.[\s\S]*<details class="sb-box-fold" data-fold="proof"><summary[^>]*><span class="sb-box-word">Dimostrazione<\/span>[\s\S]*Passi della dimostrazione\.[\s\S]*<\/details>/);
+  assert.match(html, /id="esempio-2\.9"[\s\S]*Risolvi[\s\S]*<details class="sb-box-fold" data-fold="solution"><summary[^>]*><span class="sb-box-word">Svolgimento<\/span>[\s\S]*Si divide per 2\.[\s\S]*<\/details>/);
+  assert.ok(html.indexOf('Testo prima.') < html.indexOf('Corpo della definizione.') && html.indexOf('Si divide per 2.') < html.indexOf('Testo dopo.'));
+  assert.equal(html.match(/:::/g)?.length, 1, 'only the one inside the code block');
+});
+
+test('the Markdown copy turns boxes into quotes that start with their label', async () => {
+  const { md } = await renderBoxes();
+  assert.match(md, /^> \*\*Definizione 2\.7\*\* · Limite di \$f\$\n>\n> Corpo della definizione\.\n\n/m);
+  assert.match(md, /^> \*\*Lemma 2\.8\*\* · di Prova\n>\n> Enunciato del lemma\.\n>\n> \$\$x\^2\$\$\n\n> \*\*Dimostrazione\*\*\n>\n> Passi della dimostrazione\.\n\n/m);
+  assert.match(md, /^> \*\*Esempio 2\.9\*\*\n>\n> Risolvi \$2x = 6\$\.\n>\n> \*\*Svolgimento\*\*\n>\n> Si divide per 2\.\n\n```\n:::definition\n```\n\nTesto dopo\.$/m);
+});
+
 test('plainText drops markup and reads inline TeX as words', () => {
   assert.equal(plainText('Marco fa $120\\,\\text{km}$ in **due** ore, vedi {{formula:2.1}}.'), 'Marco fa 120 km in due ore, vedi (2.1).');
+  assert.equal(plainText(':::definition{id="1.1"}\nUn corpo.\n:::'), 'Un corpo.');
   assert.equal(plainText('Il [capitolo 3](ref:chapter/3#p1) e $$x^2$$ basta.'), 'Il capitolo 3 e basta.');
 });
 
