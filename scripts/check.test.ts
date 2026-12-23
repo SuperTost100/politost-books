@@ -20,7 +20,7 @@ Si divide per 2: $x = 3$.
 :::`;
 
 /** Run check.ts the way CI does, in a folder that holds only this book. */
-function checkBook(specVersion: string) {
+function checkBook(specVersion: string, extra: Record<string, string> = {}) {
   const root = mkdtempSync(join(tmpdir(), 'check-'));
   const files: Record<string, string> = {
     'smartbook.json': JSON.stringify({
@@ -36,6 +36,7 @@ function checkBook(specVersion: string) {
     }),
     'chapters/01-uno.md': `---\nchapter: 1\ntitle: Uno\n---\n\n## p1 | Primo\n\n${CHAPTER}\n`,
     'assets/retta.svg': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><path d="M0 0L10 10"/></svg>',
+    ...extra,
   };
   try {
     for (const [path, text] of Object.entries(files)) {
@@ -55,6 +56,14 @@ test('check accepts a book with a folded solution and an SVG image', () => {
   assert.equal(status, 0, output);
   assert.match(output, /^ok {2}prova@1\.0\.0$/m);
   assert.doesNotMatch(output, /::warning/);
+});
+
+test('check accepts a book with its own licence file, and refuses any other file the reader never reads', () => {
+  const licensed = checkBook('1.5', { LICENSE: 'CC BY 4.0' });
+  assert.equal(licensed.status, 0, licensed.output);
+  const notes = checkBook('1.5', { 'appunti.txt': 'da rivedere' });
+  assert.equal(notes.status, 1, notes.output);
+  assert.match(notes.output, /::error .*appunti\.txt/);
 });
 
 test('check refuses a folded solution in a book that declares an older format', () => {

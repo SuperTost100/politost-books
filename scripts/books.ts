@@ -147,6 +147,20 @@ export function collectFiles(folder: string, booksDir = BOOKS_DIR): Record<strin
   return out;
 }
 
+/**
+ * Take a book's own licence (LICENSE, LICENCE.md, ...) out of its files. It replaces the repository's
+ * CC BY-SA 4.0, and packBook refuses it because the reader never reads it, so build.ts publishes it
+ * next to the book's pages instead.
+ */
+export function splitLicense(files: Record<string, Uint8Array>): { packed: Record<string, Uint8Array>; license: Record<string, Uint8Array> } {
+  const isLicense = ([path]: [string, Uint8Array]) => /^LICEN[CS]E[^/]*$/i.test(path);
+  const entries = Object.entries(files);
+  return {
+    packed: Object.fromEntries(entries.filter((entry) => !isLicense(entry))),
+    license: Object.fromEntries(entries.filter(isLicense)),
+  };
+}
+
 const SEMVER_RE = /^(\d+)\.(\d+)\.(\d+)(?:-([0-9A-Za-z.-]+))?(?:\+[0-9A-Za-z.-]+)?$/;
 
 export function isSemver(value: unknown): value is string {

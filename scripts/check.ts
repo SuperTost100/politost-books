@@ -16,6 +16,7 @@ import {
   isSemver,
   listBooks,
   readOptions,
+  splitLicense,
 } from './books.ts';
 import { bookSvgErrors } from './svg.ts';
 
@@ -84,7 +85,7 @@ for (const folder of books) {
   }
 
   try {
-    const { bundle } = packBook(files);
+    const { bundle } = packBook(splitLicense(files).packed);
     for (const warning of bundle.warnings) annotate('warning', configPath, warning);
   } catch (err) {
     for (const line of (err as Error).message.split('\n')) fail(line);

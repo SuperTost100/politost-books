@@ -3,10 +3,10 @@
  * the reader fetches. Run `npm run check` first: this script trusts the books it packs.
  */
 import { createHash } from 'node:crypto';
-import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { packBook } from '@politost/content-core';
-import { BOOKS_DIR, COVER_FILE, changedBooks, collectFiles, git, lastChange, listBooks, readOptions } from './books.ts';
+import { BOOKS_DIR, COVER_FILE, changedBooks, collectFiles, git, lastChange, listBooks, readOptions, splitLicense } from './books.ts';
 import { writePages, type BookPages } from './pages.ts';
 import { bookSvgErrors } from './svg.ts';
 
@@ -34,16 +34,16 @@ for (const folder of books) {
   // check.ts refuses these on the pull request. Refuse them here too, so nothing unsafe is ever published.
   const unsafe = bookSvgErrors(folder, files);
   if (unsafe.length) throw new Error(`books/${folder}: ${unsafe.join('; ')}`);
-  const { bytes, bundle } = packBook(files, {
+  const { packed, license } = splitLicense(files);
+  const { bytes, bundle } = packBook(packed, {
     createdAt: lastChange(folder),
     producer: 'politost-books',
   });
   const { config } = bundle;
   const file = `books/${config.id}@${config.version}.ptsb`;
   writeFileSync(join(DIST, file), bytes);
-  // A LICENSE file in the book's folder replaces the repository's CC BY-SA 4.0.
-  const ownLicense = readdirSync(join(BOOKS_DIR, folder)).some((name) => /^LICEN[CS]E/i.test(name));
-  const pages = await writePages(DIST, bundle, lastChange(folder), ownLicense);
+  const pages = await writePages(DIST, bundle, lastChange(folder), Object.keys(license).length > 0);
+  for (const [name, text] of Object.entries(license)) writeFileSync(join(DIST, pages.folder, name), text);
   library.push(pages);
 
   let cover: string | undefined;
