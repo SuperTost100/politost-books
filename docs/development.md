@@ -15,7 +15,8 @@ dist/
 ├── pages/esempio@1.0.2/          # the book as HTML for the reader's Worker
 │   ├── capitolo/<chapter>.html   # plus <chapter>.md for agents that ask for Markdown
 │   ├── formulario.html, esercizi.html, esami.html
-│   └── assets/                   # the book's images
+│   ├── assets/                   # the book's images
+│   └── LICENSE                   # only for books with their own licence
 ├── index.html                    # the list at books.politost.it
 └── _headers                      # CORS and caching for Cloudflare Pages
 ```

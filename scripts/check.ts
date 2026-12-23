@@ -4,6 +4,7 @@
  */
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { JSDOM } from 'jsdom';
 import { packBook } from '@politost/content-core';
 import {
   BOOKS_DIR,
@@ -15,8 +16,12 @@ import {
   isSemver,
   listBooks,
   readOptions,
+  splitLicense,
 } from './books.ts';
 import { bookSvgErrors } from './svg.ts';
+
+// content-core parses each SVG with DOMParser, which needs a window. Node has none.
+(globalThis as { window?: unknown }).window ??= new JSDOM('').window;
 
 const options = readOptions();
 const changed = options.base ? changedBooks(options.base) : null;
@@ -80,7 +85,7 @@ for (const folder of books) {
   }
 
   try {
-    const { bundle } = packBook(files);
+    const { bundle } = packBook(splitLicense(files).packed);
     for (const warning of bundle.warnings) annotate('warning', configPath, warning);
   } catch (err) {
     for (const line of (err as Error).message.split('\n')) fail(line);
