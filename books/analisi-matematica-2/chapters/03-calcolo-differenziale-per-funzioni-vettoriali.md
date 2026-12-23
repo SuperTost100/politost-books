@@ -98,12 +98,18 @@ L'idea è applicare a ogni componente il teorema di Lagrange lungo il segmento d
 Sia $\mathbf{f}:\mathbb{R}^2\to\mathbb{R}^3$, $\mathbf{f}(x,y)=(x^2y,\; x+\sin y,\; e^{xy})$.
 
 1. **Jacobiana.** Le componenti sono $f_1=x^2y$, $f_2=x+\sin y$, $f_3=e^{xy}$, quindi la matrice è $3\times2$:
-$\displaystyle J\mathbf{f}(x,y)=\begin{pmatrix}2xy & x^2\\ 1 & \cos y\\ y\,e^{xy} & x\,e^{xy}\end{pmatrix}.$
+
+   $$J\mathbf{f}(x,y)=\begin{pmatrix}2xy & x^2\\ 1 & \cos y\\ y\,e^{xy} & x\,e^{xy}\end{pmatrix}.$$
+
 2. **Differenziabilità.** Tutte le entrate sono continue su $\mathbb{R}^2$, quindi $\mathbf{f}\in C^1(\mathbb{R}^2)$ e, per il differenziale totale, $\mathbf{f}$ è differenziabile in ogni punto.
 3. **Linearizzazione in $\mathbf{x}_0=(1,0)$.** Si ha $\mathbf{f}(1,0)=(0,1,1)$ e
-$\displaystyle J\mathbf{f}(1,0)=\begin{pmatrix}0&1\\1&1\\0&1\end{pmatrix}.$
-Con $\Delta\mathbf{x}=(x-1,\,y)$:
-$\displaystyle \mathbf{f}(x,y)\approx\begin{pmatrix}0\\1\\1\end{pmatrix}+\begin{pmatrix}y\\ (x-1)+y\\ y\end{pmatrix}=\begin{pmatrix}y\\ x+y\\ 1+y\end{pmatrix}.$
+
+   $$J\mathbf{f}(1,0)=\begin{pmatrix}0&1\\1&1\\0&1\end{pmatrix}.$$
+
+   Con $\Delta\mathbf{x}=(x-1,\,y)$:
+
+   $$\mathbf{f}(x,y)\approx\begin{pmatrix}0\\1\\1\end{pmatrix}+\begin{pmatrix}y\\ (x-1)+y\\ y\end{pmatrix}=\begin{pmatrix}y\\ x+y\\ 1+y\end{pmatrix}.$$
+
 4. **Lipschitzianità.** Sia ora $\mathbf{g}(x,y)=(\sin(x+y),\cos x)$. Le derivate parziali sono $\cos(x+y)$, $\cos(x+y)$, $-\sin x$, $0$, tutte di modulo al più $1$. Con $M=1$, $n=m=2$ e $R=\mathbb{R}^2$ (convesso), $\mathbf{g}$ è lipschitziana con $L=\sqrt{4}\cdot1=2$.
 
 :::mistake{id="3.1"}
@@ -307,13 +313,18 @@ In forma mnemonica si scrive $\dfrac{\partial z_i}{\partial x_j}=\sum_k \dfrac{\
 Tre casi particolari ricorrono spesso.
 
 - Se $\mathbf{f}=(f_1,f_2):\mathbb{R}^2\to\mathbb{R}^2$ e $g:\mathbb{R}^2\to\mathbb{R}$ sono differenziabili e $h=g\circ\mathbf{f}$, allora $\nabla h(\mathbf{x})=\nabla g(\mathbf{f}(\mathbf{x}))\,J\mathbf{f}(\mathbf{x})$, con il gradiente come vettore riga. Posto $u=f_1(x,y)$ e $v=f_2(x,y)$, le componenti sono
-$\displaystyle \frac{\partial h}{\partial x}=\frac{\partial g}{\partial u}\frac{\partial f_1}{\partial x}+\frac{\partial g}{\partial v}\frac{\partial f_2}{\partial x},\qquad \frac{\partial h}{\partial y}=\frac{\partial g}{\partial u}\frac{\partial f_1}{\partial y}+\frac{\partial g}{\partial v}\frac{\partial f_2}{\partial y},$
-con $g$ derivata in $(u,v)$ e $f_1,f_2$ in $(x,y)$.
+
+  $$\frac{\partial h}{\partial x}=\frac{\partial g}{\partial u}\frac{\partial f_1}{\partial x}+\frac{\partial g}{\partial v}\frac{\partial f_2}{\partial x},\qquad \frac{\partial h}{\partial y}=\frac{\partial g}{\partial u}\frac{\partial f_1}{\partial y}+\frac{\partial g}{\partial v}\frac{\partial f_2}{\partial y},$$
+
+  con $g$ derivata in $(u,v)$ e $f_1,f_2$ in $(x,y)$.
 - Se $\varphi$ è derivabile e $f:\mathbb{R}^2\to\mathbb{R}$ è differenziabile, la funzione $h(x)=f(x,\varphi(x))$ è derivabile e
-$\displaystyle h'(x)=\frac{\partial f}{\partial x}(x,\varphi(x))+\frac{\partial f}{\partial y}(x,\varphi(x))\,\varphi'(x).$
-Basta applicare il teorema con $\boldsymbol{\Phi}(x)=(x,\varphi(x))$. Quando la funzione dipende da una sola variabile, la derivata parziale si scrive come derivata ordinaria.
+
+  $$h'(x)=\frac{\partial f}{\partial x}(x,\varphi(x))+\frac{\partial f}{\partial y}(x,\varphi(x))\,\varphi'(x).$$
+
+  Basta applicare il teorema con $\boldsymbol{\Phi}(x)=(x,\varphi(x))$. Quando la funzione dipende da una sola variabile, la derivata parziale si scrive come derivata ordinaria.
 - Se $\mathbf{f}$ è invertibile in un intorno di $\mathbf{x}_0$, differenziabile in $\mathbf{x}_0$ con $J\mathbf{f}(\mathbf{x}_0)$ non singolare, e $\mathbf{f}^{-1}$ è differenziabile in $\mathbf{y}_0=\mathbf{f}(\mathbf{x}_0)$, applicando la regola a $\mathbf{f}^{-1}\circ\mathbf{f}=\mathrm{id}$ si ottiene
-$\displaystyle J(\mathbf{f}^{-1})(\mathbf{y}_0)=\bigl(J\mathbf{f}(\mathbf{x}_0)\bigr)^{-1}.$
+
+  $$J(\mathbf{f}^{-1})(\mathbf{y}_0)=\bigl(J\mathbf{f}(\mathbf{x}_0)\bigr)^{-1}.$$
 
 ### Funzioni ristrette a una curva
 
@@ -339,7 +350,8 @@ Sia $f(x,y,z)=xyz$ e $\boldsymbol{\gamma}(t)=(t,\,t^2,\,e^t)$. Calcoliamo $h'(t)
 1. Il gradiente è $\nabla f(x,y,z)=(yz,\ xz,\ xy)$, quindi $\nabla f(\boldsymbol{\gamma}(t))=(t^2e^t,\ te^t,\ t^3)$.
 2. La derivata della curva è $\boldsymbol{\gamma}'(t)=(1,\ 2t,\ e^t)$.
 3. Il prodotto scalare dà
-$\displaystyle h'(t)=t^2e^t\cdot 1+te^t\cdot 2t+t^3\cdot e^t=3t^2e^t+t^3e^t.$
+
+   $$h'(t)=t^2e^t\cdot 1+te^t\cdot 2t+t^3\cdot e^t=3t^2e^t+t^3e^t.$$
 
 Verifica diretta: $h(t)=t\cdot t^2\cdot e^t=t^3e^t$, da cui $h'(t)=3t^2e^t+t^3e^t$.
 :::
@@ -354,11 +366,15 @@ $$
 Calcoliamo $J\mathbf{h}(1,1,0)$ per $\mathbf{h}=\mathbf{f}\circ\mathbf{g}:\mathbb{R}^3\to\mathbb{R}^2$.
 
 1. Le jacobiane sono
-$\displaystyle J\mathbf{f}(x,y)=\begin{pmatrix}2\cos(2x+y)&\cos(2x+y)\\ e^{x+2y}&2e^{x+2y}\end{pmatrix},\qquad J\mathbf{g}(u,v,z)=\begin{pmatrix}1&4v&9z^2\\ 2u&-2&0\end{pmatrix}.$
+
+   $$J\mathbf{f}(x,y)=\begin{pmatrix}2\cos(2x+y)&\cos(2x+y)\\ e^{x+2y}&2e^{x+2y}\end{pmatrix},\qquad J\mathbf{g}(u,v,z)=\begin{pmatrix}1&4v&9z^2\\ 2u&-2&0\end{pmatrix}.$$
+
 2. Il punto intermedio è $\mathbf{g}(1,1,0)=(1+2+0,\ 1-2)=(3,-1)$.
 3. In $(3,-1)$ vale $2x+y=5$ e $x+2y=1$, quindi $J\mathbf{f}(3,-1)=\begin{pmatrix}2\cos5&\cos5\\ e&2e\end{pmatrix}$, mentre $J\mathbf{g}(1,1,0)=\begin{pmatrix}1&4&0\\2&-2&0\end{pmatrix}$.
 4. Il prodotto è una matrice $2\times3$:
-$\displaystyle J\mathbf{h}(1,1,0)=\begin{pmatrix}2\cos5&\cos5\\ e&2e\end{pmatrix}\begin{pmatrix}1&4&0\\2&-2&0\end{pmatrix}=\begin{pmatrix}4\cos5&6\cos5&0\\5e&0&0\end{pmatrix}.$
+
+   $$J\mathbf{h}(1,1,0)=\begin{pmatrix}2\cos5&\cos5\\ e&2e\end{pmatrix}\begin{pmatrix}1&4&0\\2&-2&0\end{pmatrix}=\begin{pmatrix}4\cos5&6\cos5&0\\5e&0&0\end{pmatrix}.$$
+
 :::
 
 :::mistake{id="3.4"}
@@ -741,12 +757,18 @@ Poiché $\boldsymbol{\nu}\cdot\mathbf{k}=1>0$, punta sempre verso l'alto. Sostit
 Si ruoti attorno all'asse $z$ l'arco $\boldsymbol{\gamma}(t)=(4-t^2,0,t)$, $t\in[-1,1]$. Si vogliono la normale e il piano tangente nel punto $P_0=(0,4,0)$.
 
 1. Parametrizzazione, da {{formula:3.23}} con $\gamma_1(u)=4-u^2$ e $\gamma_3(u)=u$:
-$\displaystyle \boldsymbol{\sigma}(u,v)=\bigl((4-u^2)\cos v,\;(4-u^2)\sin v,\;u\bigr),\quad (u,v)\in[-1,1]\times[0,2\pi].$
+
+   $$\boldsymbol{\sigma}(u,v)=\bigl((4-u^2)\cos v,\;(4-u^2)\sin v,\;u\bigr),\quad (u,v)\in[-1,1]\times[0,2\pi].$$
+
 2. Derivate parziali:
-$\displaystyle \boldsymbol{\sigma}_u=(-2u\cos v,\,-2u\sin v,\,1),\qquad \boldsymbol{\sigma}_v=\bigl(-(4-u^2)\sin v,\,(4-u^2)\cos v,\,0\bigr).$
+
+   $$\boldsymbol{\sigma}_u=(-2u\cos v,\,-2u\sin v,\,1),\qquad \boldsymbol{\sigma}_v=\bigl(-(4-u^2)\sin v,\,(4-u^2)\cos v,\,0\bigr).$$
+
 3. Prodotto vettoriale. La prima componente è $\sigma_{u,2}\sigma_{v,3}-\sigma_{u,3}\sigma_{v,2}=-(4-u^2)\cos v$, la seconda è $-(4-u^2)\sin v$, la terza è $-2u(4-u^2)(\cos^2 v+\sin^2 v)$. Dunque
-$\displaystyle \boldsymbol{\nu}(u,v)=-(4-u^2)\,(\cos v,\;\sin v,\;2u).$
-Poiché $4-u^2\ge3$, si ha $\boldsymbol{\nu}\neq\mathbf{0}$ e la parametrizzazione è regolare.
+
+   $$\boldsymbol{\nu}(u,v)=-(4-u^2)\,(\cos v,\;\sin v,\;2u).$$
+
+   Poiché $4-u^2\ge3$, si ha $\boldsymbol{\nu}\neq\mathbf{0}$ e la parametrizzazione è regolare.
 4. Il punto $P_0=(0,4,0)$ corrisponde a $4-u^2=4$, $u=0$, $v=\pi/2$. Quindi $\boldsymbol{\nu}(0,\pi/2)=-4(0,1,0)=(0,-4,0)$.
 5. Piano tangente: $(0,-4,0)\cdot(x,\,y-4,\,z)=0$, cioè $y=4$. Il risultato è coerente: a quota $0$ la superficie è la circonferenza di raggio $4$, tangente in $(0,4,0)$ alla retta $y=4$, e il piano contiene anche la direzione $z$.
 :::

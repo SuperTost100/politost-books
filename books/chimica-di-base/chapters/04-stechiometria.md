@@ -33,7 +33,7 @@ Calcolare la percentuale in massa di idrogeno nel glucosio, $C_6H_{12}O_6$.
 2. Strategia: applicare {{formula:4.1}} con l'elemento idrogeno.
 3. Calcolo:
 
-$$\%H = \frac{12 \cdot 1,01}{180,18} \cdot 100 = 6,73\%$$
+   $$\%H = \frac{12 \cdot 1,01}{180,18} \cdot 100 = 6,73\%$$
 
 4. Verifica: la somma delle percentuali di C, H e O nel glucosio deve dare 100%; il valore trovato per H (6,73%) è coerente con l'ordine di grandezza atteso, essendo l'idrogeno l'elemento più leggero presente in grande quantità relativa.
 :::
@@ -65,9 +65,9 @@ Un composto ionico contiene 0,21 mol di zinco, 0,14 mol di fosforo e 0,56 mol di
 2. Strategia: dividere ogni valore per il più piccolo, poi eliminare eventuali frazioni.
 3. Calcolo:
 
-$$\text{Zn}: \frac{0,21}{0,14} = 1,5 \qquad \text{P}: \frac{0,14}{0,14} = 1 \qquad \text{O}: \frac{0,56}{0,14} = 4,0$$
+   $$\text{Zn}: \frac{0,21}{0,14} = 1,5 \qquad \text{P}: \frac{0,14}{0,14} = 1 \qquad \text{O}: \frac{0,56}{0,14} = 4,0$$
 
-Il pedice dello zinco (1,5) non è intero; moltiplicando tutti i pedici per 2 si ottengono numeri interi.
+   Il pedice dello zinco (1,5) non è intero; moltiplicando tutti i pedici per 2 si ottengono numeri interi.
 
 4. Verifica: $\text{Zn}_3\text{P}_2\text{O}_8$ è la formula minima, ed è elettricamente coerente con ioni $\mathrm{Zn^{2+}}$ e $\mathrm{PO_4^{3-}}$ (fosfato di zinco).
 :::
@@ -91,7 +91,7 @@ Un composto contiene 5,9% di H e 94,0% di O; la massa molecolare sperimentale è
 2. Strategia: ricavare prima la formula minima, poi applicare il fattore $f$.
 3. Calcolo: $n_H = 5,9/1,01 \approx 5,9$ mol, $n_O = 94,0/16,00 \approx 5,9$ mol; il rapporto è 1:1, quindi la formula minima è HO, con $MM_{\text{formula minima}} = 1,01 + 16,00 = 17,01$ g/mol. Il fattore è
 
-$$f = \frac{34,10}{17,01} \approx 2$$
+   $$f = \frac{34,10}{17,01} \approx 2$$
 
 4. Verifica: moltiplicando i pedici di HO per 2 si ottiene la formula molecolare $\mathrm{H_2O_2}$, perossido di idrogeno, coerente con la massa molecolare data.
 :::
@@ -112,13 +112,13 @@ Quando il composto incognito contiene carbonio e idrogeno, ed eventualmente un t
 2. Strategia: ricavare le moli di C e H dalle moli di $\mathrm{CO_2}$ e $\mathrm{H_2O}$, ottenere la massa di O per differenza, calcolare i pedici e infine la formula molecolare con il fattore $f$.
 3. Calcolo:
 
-$$n_{CO_2} = \frac{1,50}{44,01} = 3,40 \times 10^{-2}\ \text{mol} = n_C$$
+   $$n_{CO_2} = \frac{1,50}{44,01} = 3,40 \times 10^{-2}\ \text{mol} = n_C$$
 
-$$n_{H_2O} = \frac{0,410}{18,02} = 2,28 \times 10^{-2}\ \text{mol} \;\Rightarrow\; n_H = 4,55 \times 10^{-2}\ \text{mol}$$
+   $$n_{H_2O} = \frac{0,410}{18,02} = 2,28 \times 10^{-2}\ \text{mol} \;\Rightarrow\; n_H = 4,55 \times 10^{-2}\ \text{mol}$$
 
-Le masse corrispondenti sono $m_C = 0,408$ g e $m_H = 4,60 \times 10^{-2}$ g; per differenza $m_O = 1,000 - 0,408 - 0,0460 = 0,546$ g, da cui $n_O = 0,546/16,00 = 3,41 \times 10^{-2}$ mol.
+   Le masse corrispondenti sono $m_C = 0,408$ g e $m_H = 4,60 \times 10^{-2}$ g; per differenza $m_O = 1,000 - 0,408 - 0,0460 = 0,546$ g, da cui $n_O = 0,546/16,00 = 3,41 \times 10^{-2}$ mol.
 
-Dividendo per il più piccolo valore ($3,40 \times 10^{-2}$ mol) si ottengono i pedici $C:1$, $H:1,34$, $O:1$; moltiplicando per 3 si eliminano le frazioni e si ottiene la formula minima $\mathrm{C_3H_4O_3}$, con $MM = 88,07$ g/mol.
+   Dividendo per il più piccolo valore ($3,40 \times 10^{-2}$ mol) si ottengono i pedici $C:1$, $H:1,34$, $O:1$; moltiplicando per 3 si eliminano le frazioni e si ottiene la formula minima $\mathrm{C_3H_4O_3}$, con $MM = 88,07$ g/mol.
 
 4. Verifica: il fattore $f = 176,12/88,07 \approx 2$ dà la formula molecolare $\mathrm{C_6H_8O_6}$, che è effettivamente la formula della vitamina C, l'acido ascorbico.
 :::
@@ -180,7 +180,7 @@ Si bilanci la reazione di combustione completa dell'ottano, $C_8H_{18}$, che pro
 - *Strategia*: si bilanciano prima il carbonio, poi l'idrogeno, e infine l'ossigeno per ultimo, come richiede la regola generale.
 - *Calcolo*. Si parte dall'equazione non bilanciata:
 
-$$C_8H_{18} + O_2 \rightarrow CO_2 + H_2O$$
+  $$C_8H_{18} + O_2 \rightarrow CO_2 + H_2O$$
 
 Si bilancia il carbonio ponendo 8 davanti a $CO_2$ (gli 8 atomi di C dell'ottano devono comparire in 8 molecole di $CO_2$):
 
@@ -355,17 +355,17 @@ Per calcolare la resa teorica si procede esattamente come nei calcoli stechiomet
 
 3. Calcolo. L'equazione bilanciata è
 
-$$SiO_2 + 3\,C \to SiC + 2\,CO$$
+   $$SiO_2 + 3\,C \to SiC + 2\,CO$$
 
-$$n_{SiO_2} = \frac{100{,}0 \times 10^3 \text{ g}}{60{,}09 \text{ g/mol}} = 1{,}664 \times 10^3 \text{ mol}$$
+   $$n_{SiO_2} = \frac{100{,}0 \times 10^3 \text{ g}}{60{,}09 \text{ g/mol}} = 1{,}664 \times 10^3 \text{ mol}$$
 
-Poiché il rapporto molare SiO$_2$ : SiC è $1:1$,
+   Poiché il rapporto molare SiO$_2$ : SiC è $1:1$,
 
-$$n_{SiC,\,teoriche} = 1{,}664 \times 10^3 \text{ mol}$$
+   $$n_{SiC,\,teoriche} = 1{,}664 \times 10^3 \text{ mol}$$
 
-$$n_{SiC,\,reali} = \frac{51{,}4 \times 10^3 \text{ g}}{40{,}1 \text{ g/mol}} = 1{,}282 \times 10^3 \text{ mol}$$
+   $$n_{SiC,\,reali} = \frac{51{,}4 \times 10^3 \text{ g}}{40{,}1 \text{ g/mol}} = 1{,}282 \times 10^3 \text{ mol}$$
 
-$$\eta = \frac{1{,}282 \times 10^3 \text{ mol}}{1{,}664 \times 10^3 \text{ mol}} \times 100 = 77{,}0\%$$
+   $$\eta = \frac{1{,}282 \times 10^3 \text{ mol}}{1{,}664 \times 10^3 \text{ mol}} \times 100 = 77{,}0\%$$
 
 4. Verifica: $\eta$ è compresa tra 0 e 100, come deve essere per una resa percentuale; il risultato è riportato con tre cifre significative, coerentemente con i dati di partenza.
 :::
@@ -391,11 +391,11 @@ Una reazione ha resa nota del 77,0%. Si vogliono produrre 2,00 kg di carburo di 
 
 3. Calcolo:
 
-$$\text{resa teorica} = \frac{2{,}00 \times 10^3 \text{ g}}{77{,}0} \times 100 = 2{,}597 \times 10^3 \text{ g di SiC}$$
+   $$\text{resa teorica} = \frac{2{,}00 \times 10^3 \text{ g}}{77{,}0} \times 100 = 2{,}597 \times 10^3 \text{ g di SiC}$$
 
-$$n_{SiC,\,teoriche} = \frac{2{,}597 \times 10^3 \text{ g}}{40{,}1 \text{ g/mol}} = 64{,}76 \text{ mol}$$
+   $$n_{SiC,\,teoriche} = \frac{2{,}597 \times 10^3 \text{ g}}{40{,}1 \text{ g/mol}} = 64{,}76 \text{ mol}$$
 
-$$n_{SiO_2} = n_{SiC,\,teoriche} = 64{,}76 \text{ mol} \qquad m_{SiO_2} = 64{,}76 \times 60{,}09 = 3{,}89 \times 10^3 \text{ g} = 3{,}89 \text{ kg}$$
+   $$n_{SiO_2} = n_{SiC,\,teoriche} = 64{,}76 \text{ mol} \qquad m_{SiO_2} = 64{,}76 \times 60{,}09 = 3{,}89 \times 10^3 \text{ g} = 3{,}89 \text{ kg}$$
 
 4. Verifica: applicando all'indietro la resa del 77,0% alla resa teorica trovata si riottiene $2{,}00 \times 10^3$ g, coerentemente con il dato di partenza.
 :::

@@ -1275,19 +1275,19 @@ Bilancia prima gli elementi diversi da idrogeno e ossigeno; per la combustione l
 :::solution
 1. Bilanciando carbonio e idrogeno si ottiene
 
-$$\mathrm{C_2H_5OH + 3O_2 \rightarrow 2CO_2 + 3H_2O}$$
+   $$\mathrm{C_2H_5OH + 3O_2 \rightarrow 2CO_2 + 3H_2O}$$
 
-È una combustione e una reazione di ossidoriduzione.
+   È una combustione e una reazione di ossidoriduzione.
 
 2. Il cloro forma sia $\mathrm{Cl^-}$ sia $\mathrm{ClO^-}$:
 
-$$\mathrm{Cl_2 + 2NaOH \rightarrow NaCl + NaClO + H_2O}$$
+   $$\mathrm{Cl_2 + 2NaOH \rightarrow NaCl + NaClO + H_2O}$$
 
-È una disproporzione, quindi una reazione di ossidoriduzione.
+   È una disproporzione, quindi una reazione di ossidoriduzione.
 
 3. L'ossido anfotero reagisce con l'acido formando sale e acqua:
 
-$$\mathrm{Al_2O_3 + 6HCl \rightarrow 2AlCl_3 + 3H_2O}$$
+   $$\mathrm{Al_2O_3 + 6HCl \rightarrow 2AlCl_3 + 3H_2O}$$
 
 È una reazione acido-base.
 :::

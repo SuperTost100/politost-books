@@ -492,7 +492,9 @@ Questo concorda con.
 *Convergenza puntuale.* $f$ è continua su $\mathbb R$ (i valori $f(\pm\pi)=\pi^2$ coincidono) e regolare a tratti. Per il criterio globale la serie converge a $f(x)$ per ogni $x$.
 
 - Per $x=\pi$, $\cos k\pi=(-1)^k$ e
-  $\displaystyle \pi^2=\frac{\pi^2}{3}+4\sum_{k=1}^\infty\frac{(-1)^k(-1)^k}{k^2}\ \Longrightarrow\ \sum_{k=1}^\infty\frac1{k^2}=\frac{\pi^2}{6}.$
+
+  $$\pi^2=\frac{\pi^2}{3}+4\sum_{k=1}^\infty\frac{(-1)^k(-1)^k}{k^2}\ \Longrightarrow\ \sum_{k=1}^\infty\frac1{k^2}=\frac{\pi^2}{6}.$$
+
 - Per $x=0$, $0=\dfrac{\pi^2}{3}+4\sum\dfrac{(-1)^k}{k^2}$, da cui $\sum_{k=1}^\infty\dfrac{(-1)^{k+1}}{k^2}=\dfrac{\pi^2}{12}$.
 
 *Verifica con la forma esponenziale.* Per il dente di sega $f(x)=x$ si ha $|c_k|=\frac1{|k|}$ (si veda [Forma esponenziale](ref:chapter/8#p4)). Da {{formula:8.15}} segue $\frac{2\pi^3}{3}=2\pi\cdot2\sum_{k\ge1}\frac1{k^2}$, di nuovo $\frac{\pi^2}{6}$. Con la forma reale: $b_k=\frac{2(-1)^{k+1}}{k}$ e $\int_{-\pi}^{\pi}x^2dx=\frac{2\pi^3}{3}=4\pi\sum\frac1{k^2}$.

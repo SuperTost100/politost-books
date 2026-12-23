@@ -34,32 +34,30 @@ $$
 
 1. Si ha che
 
-$$
-\begin{aligned}
-\int_0^6 g(x)\,dx
-&=\int_0^3\left(\frac{3}{10}-\frac{3}{1+x^2}\right)\,dx
-+\int_3^6 2(x\log 3-x\log x)\,dx\\
-&=\left[\frac{3}{10}x-3\arctan x\right]_0^3
-+\int_3^6 2x\log 3\,dx-\int_3^6 2x\log x\,dx.
-\end{aligned}
-$$
+   $$
+   \begin{aligned}
+   \int_0^6 g(x)\,dx
+   &=\int_0^3\left(\frac{3}{10}-\frac{3}{1+x^2}\right)\,dx
+   +\int_3^6 2(x\log 3-x\log x)\,dx\\
+   &=\left[\frac{3}{10}x-3\arctan x\right]_0^3
+   +\int_3^6 2x\log 3\,dx-\int_3^6 2x\log x\,dx.
+   \end{aligned}
+   $$
 
-Integrando per parti l’ultimo integrale si ottiene
+   Integrando per parti l’ultimo integrale si ottiene
 
-$$
-\begin{aligned}
-\int_0^6 g(x)\,dx
-&=\frac{9}{10}-3\arctan 3+\log 3\left[x^2\right]_3^6-\left[x^2\log x\right]_3^6+\int_3^6 x\,dx\\
-&=\frac{9}{10}-3\arctan 3+27\log 3-36\log 6+9\log 3+\frac{27}{2}\\
-&=\frac{72}{5}-3\arctan 3-36\log 2.
-\end{aligned}
-$$
+   $$
+   \begin{aligned}
+   \int_0^6 g(x)\,dx
+   &=\frac{9}{10}-3\arctan 3+\log 3\left[x^2\right]_3^6-\left[x^2\log x\right]_3^6+\int_3^6 x\,dx\\
+   &=\frac{9}{10}-3\arctan 3+27\log 3-36\log 6+9\log 3+\frac{27}{2}\\
+   &=\frac{72}{5}-3\arctan 3-36\log 2.
+   \end{aligned}
+   $$
 
 2. La funzione $g$ è continua in ogni $x\neq 3$. Controlliamo in $x=3$. Si ha che
 
-$$
-g(3)=\lim_{x\to 3^-}g(x)=0=\lim_{x\to 3^+}g(x).
-$$
+   $$g(3)=\lim_{x\to 3^-}g(x)=0=\lim_{x\to 3^+}g(x).$$
 
 Quindi $g$ è continua anche in $x=3$. In particolare $g$ è continua in $\lbrack 0,6\rbrack $. Per il Teorema della media integrale esiste $c\in[0,6]$ tale che $g(c)$ è uguale alla media integrale di $g$ su $\lbrack 0,6\rbrack $.
 :::
@@ -262,19 +260,15 @@ $$
 
 1) Si ha $f_0(-2)=-2$ (convenendo, come di consueto, che la funzione $(x-x_0)^0$ sia uguale a $1$ anche in $x=x_0$), mentre $f_k(-2)=-3$ per $k\geq1$. Quindi
 
-$$
-\lim_{x\to-2^+} f_k(x)=f_k(-2)=\lim_{x\to-2^-}f_k(x)=-3
-$$
+   $$\lim_{x\to-2^+} f_k(x)=f_k(-2)=\lim_{x\to-2^-}f_k(x)=-3$$
 
-per $k\geq1$. Per $k=0$, invece, il limite sinistro vale $-2$, mentre il limite destro vale $-3\neq f_0(-2)$. La funzione è dunque continua in $x=-2$ se e solo se $k\geq1$. Altrove la funzione è continua perché composizione di funzioni elementari continue.
+   per $k\geq1$. Per $k=0$, invece, il limite sinistro vale $-2$, mentre il limite destro vale $-3\neq f_0(-2)$. La funzione è dunque continua in $x=-2$ se e solo se $k\geq1$. Altrove la funzione è continua perché composizione di funzioni elementari continue.
 
 2) Per $k\geq1$ si ha che $f'_k(x)=k(x+2)^{k-1}$ se $x<-2$. Ricordando il punto b), ne segue facilmente che
 
-$$
-\lim_{x\to-2^+} f'_k(x)=0=\lim_{x\to-2^-}f'_k(x)
-$$
+   $$\lim_{x\to-2^+} f'_k(x)=0=\lim_{x\to-2^-}f'_k(x)$$
 
-(e la funzione è derivabile in $x=-2$) se e solo se $k\geq2$ e $f'_k(-2)=0$. In particolare, il limite di cui sopra garantisce anche la continuità della derivata in $x=-2$. Siccome altrove la derivata è continua perché composizione di funzioni elementari continue, se ne conclude che $f_k$ è di classe $C^1$ per ogni $k\geq2$.
+   (e la funzione è derivabile in $x=-2$) se e solo se $k\geq2$ e $f'_k(-2)=0$. In particolare, il limite di cui sopra garantisce anche la continuità della derivata in $x=-2$. Siccome altrove la derivata è continua perché composizione di funzioni elementari continue, se ne conclude che $f_k$ è di classe $C^1$ per ogni $k\geq2$.
 :::
 :::
 
@@ -352,23 +346,17 @@ c)
 
 1. Poiché per ogni $t\in\mathbb{R}$ si ha $-1\le\cos t\le1$ e $a_n>0$ per ogni $n\ge2$, si ha:
 
-$$
-\frac{1}{a_n}(2e-1)\le\frac{1}{a_n}(2e+\cos n\pi)\le\frac{1}{a_n}(2e+1).
-$$
+   $$\frac{1}{a_n}(2e-1)\le\frac{1}{a_n}(2e+\cos n\pi)\le\frac{1}{a_n}(2e+1).$$
 
-Poiché
+   Poiché
 
-$$
-\lim_{n\to\infty}\frac{1}{n\log n}(2e-1)=\lim_{n\to\infty}\frac{1}{n\log n}(2e+1)=0,
-$$
+   $$\lim_{n\to\infty}\frac{1}{n\log n}(2e-1)=\lim_{n\to\infty}\frac{1}{n\log n}(2e+1)=0,$$
 
-per il secondo teorema del confronto anche $\lim_{n\to\infty}\frac{1}{a_n}(2e+\cos n\pi)=0$.
+   per il secondo teorema del confronto anche $\lim_{n\to\infty}\frac{1}{a_n}(2e+\cos n\pi)=0$.
 
 2. Poiché $\cos n\pi=(-1)^n$, si deve considerare la successione
 
-$$
-b_n=a_n(-1+\cos n\pi)=n\log n\bigl(-1+(-1)^n\bigr).
-$$
+   $$b_n=a_n(-1+\cos n\pi)=n\log n\bigl(-1+(-1)^n\bigr).$$
 
 Per ogni $n=2k$, con $n\ge2$, si ha che $b_n=b_{2k}=0$. Per ogni $n=2k+1$, con $n\ge3$, si ha che $b_n=b_{2k+1}=-2(2k+1)\log(2k+1)$ e quindi
 
@@ -804,21 +792,15 @@ $$
 
 1. Sia $f$ una funzione integrabile su un intervallo chiuso $\lbrack a,b\rbrack $, con $a<b$; siano
 
-$$
-i=\inf\{f(x):x\in[a,b]\}\quad\text{e}\quad s=\sup\{f(x):x\in[a,b]\}.
-$$
+   $$i=\inf\{f(x):x\in[a,b]\}\quad\text{e}\quad s=\sup\{f(x):x\in[a,b]\}.$$
 
    Allora
 
-$$
-i\leq\frac{1}{b-a}\int_a^b f(x)\,dx\leq s.
-$$
+   $$i\leq\frac{1}{b-a}\int_a^b f(x)\,dx\leq s.$$
 
 2. Sia $f$ una funzione continua su un intervallo chiuso $\lbrack a,b\rbrack $, con $a<b$. Allora esiste $c\in[a,b]$ tale che
 
-$$
-f(c)=\frac{1}{b-a}\int_a^b f(x)\,dx.
-$$
+   $$f(c)=\frac{1}{b-a}\int_a^b f(x)\,dx.$$
 
 **b)** Poiché $e^{-x^2}\leq 1$ per ogni $x\in\mathbb{R}$, per la monotonia dell’integrale si ha
 
@@ -1105,9 +1087,7 @@ Le proprietà degli integrali ci garantiscono che:
 - Se $g(x)\ge 0$ su $\lbrack a,b\rbrack $, allora $\displaystyle\int_a^b g(x)\,dx\ge 0$.
 - Se $g(x)\ge\frac{g(0)}{2}$ su $\lbrack -\delta,\delta\rbrack $, allora
 
-$$
-\int_{-\delta}^{\delta}g(x)\,dx\ge\int_{-\delta}^{\delta}\frac{g(0)}{2}\,dx=2\delta\cdot\frac{g(0)}{2}=\delta g(0).
-$$
+  $$\int_{-\delta}^{\delta}g(x)\,dx\ge\int_{-\delta}^{\delta}\frac{g(0)}{2}\,dx=2\delta\cdot\frac{g(0)}{2}=\delta g(0).$$
 
 Utilizzando poi la proprietà di additività rispetto al dominio, si ha che
 
@@ -1617,15 +1597,11 @@ al variare del parametro $\alpha \in \mathbb{R}$.
 
 - $f \sim h$ per $x \to x_0$ se
 
-$$
-\lim_{x\to x_0}\frac{f(x)}{h(x)}=1.
-$$
+  $$\lim_{x\to x_0}\frac{f(x)}{h(x)}=1.$$
 
 - $g=o(h)$ per $x \to x_0$ se
 
-$$
-\lim_{x\to x_0}\frac{g(x)}{h(x)}=0.
-$$
+  $$\lim_{x\to x_0}\frac{g(x)}{h(x)}=0.$$
 
 (b) Si ha
 
@@ -2828,9 +2804,13 @@ $$
 Si dice che
 
 - l’integrale $\int_2^{+\infty} g(x)\,dx$ è convergente se esiste
-  $\displaystyle \lim_{t\to+\infty}F(t)=\lim_{t\to+\infty}\int_2^t g(x)\,dx=\ell\in\mathbb{R};$
+
+  $$\lim_{t\to+\infty}F(t)=\lim_{t\to+\infty}\int_2^t g(x)\,dx=\ell\in\mathbb{R};$$
+
 - l’integrale $\int_2^{+\infty} g(x)\,dx$ è divergente se
-  $\displaystyle \lim_{t\to+\infty}F(t)=+\infty\quad\text{oppure}\quad\lim_{t\to+\infty}F(t)=-\infty;$
+
+  $$\lim_{t\to+\infty}F(t)=+\infty\quad\text{oppure}\quad\lim_{t\to+\infty}F(t)=-\infty;$$
+
 - l’integrale $\int_2^{+\infty} g(x)\,dx$ è indeterminato se non esiste $\lim_{t\to+\infty}F(t)$.
 
 Per studiare il comportamento di questo integrale possiamo utilizzare almeno due metodi diversi.

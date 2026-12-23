@@ -337,11 +337,11 @@ Studiamo il segno del rapporto incrementale vicino a $x_0$, sapendo che per $x_0
 
 - Se $x > x_0$: allora $x - x_0 > 0$ e $f(x)-f(x_0) \le 0$, quindi
 
-$$\frac{f(x)-f(x_0)}{x-x_0} \le 0 \implies \lim_{x\to x_0^+} \frac{f(x)-f(x_0)}{x-x_0} \le 0.$$
+  $$\frac{f(x)-f(x_0)}{x-x_0} \le 0 \implies \lim_{x\to x_0^+} \frac{f(x)-f(x_0)}{x-x_0} \le 0.$$
 
 - Se $x < x_0$: allora $x - x_0 < 0$ e $f(x)-f(x_0) \le 0$, quindi
 
-$$\frac{f(x)-f(x_0)}{x-x_0} \ge 0 \implies \lim_{x\to x_0^-} \frac{f(x)-f(x_0)}{x-x_0} \ge 0.$$
+  $$\frac{f(x)-f(x_0)}{x-x_0} \ge 0 \implies \lim_{x\to x_0^-} \frac{f(x)-f(x_0)}{x-x_0} \ge 0.$$
 
 Poiché $f$ è derivabile in $x_0$, i due limiti unilateri coincidono entrambi con $f'(x_0)$; dalle due disuguaglianze segue $f'(x_0) \le 0$ e $f'(x_0) \ge 0$ simultaneamente, dunque $f'(x_0) = 0$. $\square$
 :::

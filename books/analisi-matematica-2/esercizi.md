@@ -19,9 +19,9 @@ Ricorda le formule di duplicazione $\cos2\theta=\cos^2\theta-\sin^2\theta$ e $\s
 :::solution
 1. Si ha
 
-$$G(r\cos\theta,r\sin\theta)=\left(r^2(\cos^2\theta-\sin^2\theta),\ 2r^2\sin\theta\cos\theta\right)=r^2(\cos2\theta,\ \sin2\theta).$$
+   $$G(r\cos\theta,r\sin\theta)=\left(r^2(\cos^2\theta-\sin^2\theta),\ 2r^2\sin\theta\cos\theta\right)=r^2(\cos2\theta,\ \sin2\theta).$$
 
-In forma polare, $G$ eleva al quadrato il modulo e raddoppia l'angolo.
+   In forma polare, $G$ eleva al quadrato il modulo e raddoppia l'angolo.
 
 2. Dato $(a,b)\neq(0,0)$, si scrive $(a,b)=\rho(\cos\varphi,\sin\varphi)$ con $\rho=\sqrt{a^2+b^2}>0$. L'equazione $G(x,y)=(a,b)$ equivale a $r^2=\rho$ e $2\theta=\varphi+2k\pi$, cioè $r=\sqrt\rho$ e $\theta=\varphi/2+k\pi$. Per $k$ pari e $k$ dispari si ottengono due soli punti distinti, opposti tra loro. Dunque ogni $(a,b)\neq(0,0)$ ha esattamente $2$ controimmagini, della forma $\pm(x_0,y_0)$. L'origine ha come unica controimmagine l'origine (infatti $r^2=0$). Quindi $G(\mathbb{R}^2)=\mathbb{R}^2$: la funzione è surgettiva ma non iniettiva.
 
@@ -104,21 +104,21 @@ La matrice è diagonale a blocchi: studia separatamente il blocco $1\times1$ e i
 :::solution
 1. Il polinomio caratteristico è il prodotto dei polinomi dei blocchi:
 
-$$\det(A-\lambda I)=(2-\lambda)\big[(3-\lambda)^2-1\big]=(2-\lambda)(2-\lambda)(4-\lambda).$$
+   $$\det(A-\lambda I)=(2-\lambda)\big[(3-\lambda)^2-1\big]=(2-\lambda)(2-\lambda)(4-\lambda).$$
 
-Gli autovalori sono $\lambda=2$ con molteplicità $2$ e $\lambda=4$ con molteplicità $1$.
+   Gli autovalori sono $\lambda=2$ con molteplicità $2$ e $\lambda=4$ con molteplicità $1$.
 
-Per $\lambda=4$: $(A-4I)\mathbf{v}=0$ dà $-2x=0$ e $-y+z=0$, quindi $\mathbf{v}=(0,1,1)$, normalizzato $\frac1{\sqrt2}(0,1,1)$.
+   Per $\lambda=4$: $(A-4I)\mathbf{v}=0$ dà $-2x=0$ e $-y+z=0$, quindi $\mathbf{v}=(0,1,1)$, normalizzato $\frac1{\sqrt2}(0,1,1)$.
 
-Per $\lambda=2$: $(A-2I)\mathbf{v}=0$ dà la sola equazione indipendente $y+z=0$, con $x$ libera. L'autospazio ha dimensione $2$ ed è generato da $(1,0,0)$ e $(0,1,-1)$, che sono già ortogonali. Normalizzando: $(1,0,0)$ e $\frac1{\sqrt2}(0,1,-1)$.
+   Per $\lambda=2$: $(A-2I)\mathbf{v}=0$ dà la sola equazione indipendente $y+z=0$, con $x$ libera. L'autospazio ha dimensione $2$ ed è generato da $(1,0,0)$ e $(0,1,-1)$, che sono già ortogonali. Normalizzando: $(1,0,0)$ e $\frac1{\sqrt2}(0,1,-1)$.
 
-La base ortonormale è $\{(1,0,0),\ \frac1{\sqrt2}(0,1,-1),\ \frac1{\sqrt2}(0,1,1)\}$, e tutti e tre i vettori sono ortogonali tra loro (anche con $(0,1,1)$).
+   La base ortonormale è $\{(1,0,0),\ \frac1{\sqrt2}(0,1,-1),\ \frac1{\sqrt2}(0,1,1)\}$, e tutti e tre i vettori sono ortogonali tra loro (anche con $(0,1,1)$).
 
 2. Gli autovalori $2,2,4$ sono tutti positivi, quindi $q$ è definita positiva. In coordinate $\mathbf{y}$ rispetto alla base ortonormale si ha $q=2y_1^2+2y_2^2+4y_3^2$.
 
 3. Con $\|\mathbf{x}\|=1$ si ha $y_1^2+y_2^2+y_3^2=1$, quindi
 
-$$q=2+2y_3^2\in[2,4].$$
+   $$q=2+2y_3^2\in[2,4].$$
 
 Il minimo è $2$, raggiunto per $y_3=0$ (autovettori relativi a $\lambda=2$), il massimo è $4$, raggiunto per $y_3=\pm1$, cioè in $\pm\frac1{\sqrt2}(0,1,1)$.
 :::
@@ -207,25 +207,25 @@ Scrivi $A=2I+N$: poiché $2I$ commuta con $N$, puoi usare la formula del binomio
 :::solution
 1. Si ha $\operatorname{tr}A=4$ e $\det A=3+1=4$, quindi $\det(A-\lambda I)=\lambda^2-4\lambda+4=(\lambda-2)^2$. L'unico autovalore è $\lambda=2$, con molteplicità algebrica $2$.
 
-L'autospazio è il nucleo di
+   L'autospazio è il nucleo di
 
-$$A-2I=\begin{pmatrix}1&1\\-1&-1\end{pmatrix},$$
+   $$A-2I=\begin{pmatrix}1&1\\-1&-1\end{pmatrix},$$
 
-che ha rango $1$ (le due righe sono proporzionali). Il nucleo è dato da $x+y=0$, quindi ha dimensione $1$, generato da $(1,-1)$. La molteplicità geometrica è $1<2$: $A$ non è diagonalizzabile.
+   che ha rango $1$ (le due righe sono proporzionali). Il nucleo è dato da $x+y=0$, quindi ha dimensione $1$, generato da $(1,-1)$. La molteplicità geometrica è $1<2$: $A$ non è diagonalizzabile.
 
 2. Con $N=A-2I$:
 
-$$N^2=\begin{pmatrix}1&1\\-1&-1\end{pmatrix}\begin{pmatrix}1&1\\-1&-1\end{pmatrix}=\begin{pmatrix}1-1&1-1\\-1+1&-1+1\end{pmatrix}=\begin{pmatrix}0&0\\0&0\end{pmatrix}.$$
+   $$N^2=\begin{pmatrix}1&1\\-1&-1\end{pmatrix}\begin{pmatrix}1&1\\-1&-1\end{pmatrix}=\begin{pmatrix}1-1&1-1\\-1+1&-1+1\end{pmatrix}=\begin{pmatrix}0&0\\0&0\end{pmatrix}.$$
 
-Poiché $A=2I+N$ e $2I$ commuta con $N$, per il binomio di Newton
+   Poiché $A=2I+N$ e $2I$ commuta con $N$, per il binomio di Newton
 
-$$A^n=\sum_{k=0}^n\binom nk(2I)^{n-k}N^k=2^nI+n\,2^{n-1}N,$$
+   $$A^n=\sum_{k=0}^n\binom nk(2I)^{n-k}N^k=2^nI+n\,2^{n-1}N,$$
 
-dato che $N^k=0$ per $k\ge2$. Verifica con $n=2$: $4I+4N=\begin{pmatrix}8&4\\-4&0\end{pmatrix}$, che coincide con il prodotto diretto $A\cdot A=\begin{pmatrix}9-1&3+1\\-3-1&-1+1\end{pmatrix}$.
+   dato che $N^k=0$ per $k\ge2$. Verifica con $n=2$: $4I+4N=\begin{pmatrix}8&4\\-4&0\end{pmatrix}$, che coincide con il prodotto diretto $A\cdot A=\begin{pmatrix}9-1&3+1\\-3-1&-1+1\end{pmatrix}$.
 
 3. Per $n=10$: $2^{10}=1024$ e $10\cdot2^9=5120$. Quindi
 
-$$A^{10}=1024\begin{pmatrix}1&0\\0&1\end{pmatrix}+5120\begin{pmatrix}1&1\\-1&-1\end{pmatrix}=\begin{pmatrix}6144&5120\\-5120&-4096\end{pmatrix}.$$
+   $$A^{10}=1024\begin{pmatrix}1&0\\0&1\end{pmatrix}+5120\begin{pmatrix}1&1\\-1&-1\end{pmatrix}=\begin{pmatrix}6144&5120\\-5120&-4096\end{pmatrix}.$$
 :::
 :::
 
@@ -4271,23 +4271,23 @@ Calcola $a_n=\frac2T\int_0^Tf(x)\cos\frac{2\pi nx}T\,dx$ e $b_n$ analogo sull'in
 :::solution
 1. Sia $\omega_n=\frac{2\pi n}{3}$. Si ha $a_0=\frac23\int_0^3x\,dx=3$ e, integrando per parti con $\sin(3\omega_n)=0$, $\cos(3\omega_n)=1$,
 
-$$a_n=\frac23\left[\frac{x\sin\omega_nx}{\omega_n}+\frac{\cos\omega_nx}{\omega_n^2}\right]_0^3=0,\qquad b_n=\frac23\left[-\frac{x\cos\omega_nx}{\omega_n}+\frac{\sin\omega_nx}{\omega_n^2}\right]_0^3=\frac23\cdot\left(-\frac{3}{\omega_n}\right)=-\frac3{\pi n}.$$
+   $$a_n=\frac23\left[\frac{x\sin\omega_nx}{\omega_n}+\frac{\cos\omega_nx}{\omega_n^2}\right]_0^3=0,\qquad b_n=\frac23\left[-\frac{x\cos\omega_nx}{\omega_n}+\frac{\sin\omega_nx}{\omega_n^2}\right]_0^3=\frac23\cdot\left(-\frac{3}{\omega_n}\right)=-\frac3{\pi n}.$$
 
-La serie è
+   La serie è
 
-$$S(x)=\frac32-\frac3\pi\sum_{n=1}^\infty\frac{1}{n}\sin\frac{2\pi nx}{3}.$$
+   $$S(x)=\frac32-\frac3\pi\sum_{n=1}^\infty\frac{1}{n}\sin\frac{2\pi nx}{3}.$$
 
-In $x=0$ (punto di salto: limite sinistro $3$, destro $0$) la somma è $S(0)=\frac32$, coerente con il fatto che ogni seno si annulla.
+   In $x=0$ (punto di salto: limite sinistro $3$, destro $0$) la somma è $S(0)=\frac32$, coerente con il fatto che ogni seno si annulla.
 
 2. In $x=\frac34$, $f$ è continua e $f=\frac34$; inoltre $\frac{2\pi n}{3}\cdot\frac34=\frac{n\pi}2$. Dunque
 
-$$\frac34=\frac32-\frac3\pi\sum\frac{\sin\frac{n\pi}{2}}{n}\quad\Longrightarrow\quad\sum_{n\ge1}\frac{\sin\frac{n\pi}2}{n}=\frac\pi4.$$
+   $$\frac34=\frac32-\frac3\pi\sum\frac{\sin\frac{n\pi}{2}}{n}\quad\Longrightarrow\quad\sum_{n\ge1}\frac{\sin\frac{n\pi}2}{n}=\frac\pi4.$$
 
-Con $n=2k+1$ e $\sin\frac{n\pi}{2}=(-1)^k$ si ottiene $\sum_{k\ge0}\frac{(-1)^k}{2k+1}=\frac\pi4$.
+   Con $n=2k+1$ e $\sin\frac{n\pi}{2}=(-1)^k$ si ottiene $\sum_{k\ge0}\frac{(-1)^k}{2k+1}=\frac\pi4$.
 
 3. $\frac2T\int_0^Tf^2dx=\frac23\int_0^3x^2dx=6$. Parseval:
 
-$$6=\frac{3^2}{2}+\sum_{n\ge1}\frac{9}{\pi^2n^2}\quad\Longrightarrow\quad\frac{9}{\pi^2}\sum\frac1{n^2}=\frac32\quad\Longrightarrow\quad\sum_{n\ge1}\frac1{n^2}=\frac{\pi^2}{6}.$$
+   $$6=\frac{3^2}{2}+\sum_{n\ge1}\frac{9}{\pi^2n^2}\quad\Longrightarrow\quad\frac{9}{\pi^2}\sum\frac1{n^2}=\frac32\quad\Longrightarrow\quad\sum_{n\ge1}\frac1{n^2}=\frac{\pi^2}{6}.$$
 :::
 :::
 
@@ -4336,15 +4336,15 @@ Ricostruisci $f$ su $(-\pi,0)$ per disparità. Per Parseval osserva che $\left(\
 :::solution
 1. Per disparità $f=0$ su $\left(-\frac\pi3,\frac\pi3\right)$, $f=1$ su $\left(\frac\pi3,\pi\right)$ e $f=-1$ su $\left(-\pi,-\frac\pi3\right)$. Con il teorema di convergenza puntuale:
 
-- $S(0)=0$;
-- in $\frac\pi3$ i limiti sono $0$ (sinistro) e $1$ (destro): $S\left(\frac\pi3\right)=\frac12$;
-- in $-\frac\pi3$ i limiti sono $-1$ e $0$: $S\left(-\frac\pi3\right)=-\frac12$;
-- in $\pi$ i limiti sono $1$ (sinistro) e $-1$ (destro, per periodicità): $S(\pi)=0$;
-- in $\frac{2\pi}3$ $f$ è continua: $S\left(\frac{2\pi}3\right)=1$.
+   - $S(0)=0$;
+   - in $\frac\pi3$ i limiti sono $0$ (sinistro) e $1$ (destro): $S\left(\frac\pi3\right)=\frac12$;
+   - in $-\frac\pi3$ i limiti sono $-1$ e $0$: $S\left(-\frac\pi3\right)=-\frac12$;
+   - in $\pi$ i limiti sono $1$ (sinistro) e $-1$ (destro, per periodicità): $S(\pi)=0$;
+   - in $\frac{2\pi}3$ $f$ è continua: $S\left(\frac{2\pi}3\right)=1$.
 
 2. $a_n=0$ e
 
-$$b_n=\frac2\pi\int_{\pi/3}^{\pi}\sin nx\,dx=\frac{2}{n\pi}\left(\cos\frac{n\pi}3-(-1)^n\right).$$
+   $$b_n=\frac2\pi\int_{\pi/3}^{\pi}\sin nx\,dx=\frac{2}{n\pi}\left(\cos\frac{n\pi}3-(-1)^n\right).$$
 
 Al variare di $n$ modulo $6$: per $n\equiv\pm1$ si ha $\cos\frac{n\pi}3=\frac12$ e $(-1)^n=-1$, differenza $\frac32$; per $n\equiv\pm2$ si ha $\cos\frac{n\pi}3=-\frac12$ e $(-1)^n=1$, differenza $-\frac32$; per $n\equiv3$ la differenza è $-1+1=0$; per $n\equiv0$ è $1-1=0$. Quindi $b_n^2=\frac{4}{n^2\pi^2}\cdot\frac94=\frac{9}{\pi^2n^2}$ se $3\nmid n$, altrimenti $b_n=0$.
 
@@ -4388,19 +4388,19 @@ Sostituisci $z=e^{ix}$ nella serie di Maclaurin dell'esponenziale e usa la conve
 :::solution
 1. Per la serie di Maclaurin dell'esponenziale, $e^{z}=\sum_{n\ge0}\frac{z^n}{n!}$, e per $z=e^{ix}$ si ha $g(x)=\sum_{n\ge0}\frac{e^{inx}}{n!}$. La serie converge totalmente in $\mathbb{R}$ (i termini hanno modulo $\frac1{n!}$), quindi si può integrare termine a termine:
 
-$$c_m=\frac1{2\pi}\int_{-\pi}^{\pi}g(x)e^{-imx}dx=\sum_{n\ge0}\frac1{n!}\cdot\frac1{2\pi}\int_{-\pi}^{\pi}e^{i(n-m)x}dx=\begin{cases}\frac1{m!}& m\ge0\\0&m<0.\end{cases}$$
+   $$c_m=\frac1{2\pi}\int_{-\pi}^{\pi}g(x)e^{-imx}dx=\sum_{n\ge0}\frac1{n!}\cdot\frac1{2\pi}\int_{-\pi}^{\pi}e^{i(n-m)x}dx=\begin{cases}\frac1{m!}& m\ge0\\0&m<0.\end{cases}$$
 
 2. Poiché $e^{e^{ix}}=e^{\cos x}e^{i\sin x}$, si ha $u=\operatorname{Re}g$ e quindi, prendendo la parte reale della serie,
 
-$$u(x)=\sum_{n=0}^\infty\frac{\cos nx}{n!}=1+\sum_{n\ge1}\frac{\cos nx}{n!},$$
+   $$u(x)=\sum_{n=0}^\infty\frac{\cos nx}{n!}=1+\sum_{n\ge1}\frac{\cos nx}{n!},$$
 
-cioè $a_0=2$, $a_n=\frac1{n!}$, $b_n=0$ (la serie converge totalmente, quindi è la serie di Fourier di $u$). Allora
+   cioè $a_0=2$, $a_n=\frac1{n!}$, $b_n=0$ (la serie converge totalmente, quindi è la serie di Fourier di $u$). Allora
 
-$$\int_{-\pi}^{\pi}u(x)\cos 3x\,dx=\pi a_3=\frac{\pi}{6}.$$
+   $$\int_{-\pi}^{\pi}u(x)\cos 3x\,dx=\pi a_3=\frac{\pi}{6}.$$
 
 3. Si ha $|g|^2=e^{2\operatorname{Re}e^{ix}}=e^{2\cos x}$. Per l'identità di Parseval in forma esponenziale
 
-$$\int_{-\pi}^{\pi}e^{2\cos x}dx=2\pi\sum_{n\ge0}\frac1{(n!)^2}.$$
+   $$\int_{-\pi}^{\pi}e^{2\cos x}dx=2\pi\sum_{n\ge0}\frac1{(n!)^2}.$$
 
 Controllo numerico: la serie vale circa $1+1+\frac14+\frac1{36}+\frac1{576}+\frac1{14400}+\dots\approx2{,}2796$.
 :::
@@ -4451,11 +4451,11 @@ La serie data è la serie di Fourier di $f$ (convergenza totale), con $\frac{a_0
 
 2. Per l'identità di Parseval {{formula:8.14}}
 
-$$\int_{-\pi}^{\pi}f^2dx=\pi\left(\frac{a_0^2}{2}+\sum_{n\ge1}a_n^2\right)=\pi\left(2+\sum_{n\ge1}4^{-n}\right)=\pi\left(2+\frac13\right)=\frac{7\pi}{3}.$$
+   $$\int_{-\pi}^{\pi}f^2dx=\pi\left(\frac{a_0^2}{2}+\sum_{n\ge1}a_n^2\right)=\pi\left(2+\sum_{n\ge1}4^{-n}\right)=\pi\left(2+\frac13\right)=\frac{7\pi}{3}.$$
 
 3. Vale $\frac12\left(1+\frac{3}{5-4\cos x}\right)=\frac{5-4\cos x+3}{2(5-4\cos x)}=\frac{4-2\cos x}{5-4\cos x}=f(x)$. Integrando su $\lbrack -\pi,\pi\rbrack $:
 
-$$2\pi=\frac12\left(2\pi+3I\right)\quad\Longrightarrow\quad I=\int_{-\pi}^{\pi}\frac{dx}{5-4\cos x}=\frac{2\pi}{3}.$$
+   $$2\pi=\frac12\left(2\pi+3I\right)\quad\Longrightarrow\quad I=\int_{-\pi}^{\pi}\frac{dx}{5-4\cos x}=\frac{2\pi}{3}.$$
 :::
 :::
 
@@ -4552,17 +4552,17 @@ Il polinomio caratteristico si fattorizza per raccolta: $\lambda^3-\lambda^2-\la
 :::solution
 1. Il polinomio caratteristico è $\lambda^3-\lambda^2-\lambda+1=(\lambda-1)(\lambda^2-1)=(\lambda-1)^2(\lambda+1)$. Radici: $1$ (doppia) e $-1$ (semplice). Quindi
 
-$$y(t)=(c_1+c_2t)e^t+c_3e^{-t}.$$
+   $$y(t)=(c_1+c_2t)e^t+c_3e^{-t}.$$
 
 2. Si ha $y'=(c_1+c_2+c_2t)e^t-c_3e^{-t}$ e $y''=(c_1+2c_2+c_2t)e^t+c_3e^{-t}$. Le condizioni iniziali danno
 
-$$c_1+c_3=1,\qquad c_1+c_2-c_3=0,\qquad c_1+2c_2+c_3=0.$$
+   $$c_1+c_3=1,\qquad c_1+c_2-c_3=0,\qquad c_1+2c_2+c_3=0.$$
 
-Sottraendo la prima dalla terza: $2c_2=-1$, $c_2=-\frac12$. Sommando la prima e la seconda: $2c_1+c_2=1$, quindi $c_1=\frac34$ e $c_3=\frac14$. Dunque
+   Sottraendo la prima dalla terza: $2c_2=-1$, $c_2=-\frac12$. Sommando la prima e la seconda: $2c_1+c_2=1$, quindi $c_1=\frac34$ e $c_3=\frac14$. Dunque
 
-$$y(t)=\left(\frac34-\frac t2\right)e^t+\frac14e^{-t}.$$
+   $$y(t)=\left(\frac34-\frac t2\right)e^t+\frac14e^{-t}.$$
 
-Verifica della seconda condizione: $\frac34-\frac12-\frac14=0$.
+   Verifica della seconda condizione: $\frac34-\frac12-\frac14=0$.
 
 3. Se $(c_1,c_2)\neq(0,0)$ il termine $(c_1+c_2t)e^t$ è illimitato per $t\to+\infty$, mentre $c_3e^{-t}$ è limitato. Perciò $y$ è limitata su $\lbrack 0,+\infty)$ se e solo se $c_1=c_2=0$, cioè $y=c_3e^{-t}$.
 :::
@@ -4643,11 +4643,11 @@ Gli autovalori della matrice sono immaginari puri: usa la parte reale e immagina
 :::solution
 1. La matrice è $A=\begin{pmatrix}0&1\\-4&0\end{pmatrix}$, con polinomio caratteristico $\lambda^2+4=0$, quindi $\lambda=\pm2i$. Equivalentemente, $x''=y'=-4x$, da cui $x=c_1\cos2t+c_2\sin2t$ e $y=x'=-2c_1\sin2t+2c_2\cos2t$.
 
-Le condizioni iniziali $x(0)=c_1=1$ e $y(0)=2c_2=0$ danno
+   Le condizioni iniziali $x(0)=c_1=1$ e $y(0)=2c_2=0$ danno
 
-$$x(t)=\cos2t,\qquad y(t)=-2\sin2t.$$
+   $$x(t)=\cos2t,\qquad y(t)=-2\sin2t.$$
 
-Verifica: $y'=-4\cos2t=-4x$.
+   Verifica: $y'=-4\cos2t=-4x$.
 
 2. Derivando, $\frac{d}{dt}\left(4x^2+y^2\right)=8xx'+2yy'=8xy+2y(-4x)=0$. Dunque la quantità è costante, uguale al valore in $t=0$: $4\cdot1+0=4$. Direttamente: $4\cos^22t+4\sin^22t=4$.
 :::
@@ -4764,9 +4764,9 @@ Nel punto 2 osserva che $\left|\frac{\partial f}{\partial y}\right|\le |x|$ è l
 :::solution
 1. Separando le variabili, $\frac{y'}{y^2}=1$, da cui $-\frac1y=x+c$. Da $y(0)=a$ si ha $c=-\frac1a$, quindi
 
-$$y(x)=\frac{a}{1-ax}.$$
+   $$y(x)=\frac{a}{1-ax}.$$
 
-L'intervallo massimale contenente $0$ è $\left(-\infty,\frac1a\right)$, e $y\to+\infty$ per $x\to\frac1a^-$: la soluzione esplode in tempo finito, benché $f(y)=y^2$ sia $C^1$ (solo localmente lipschitziana).
+   L'intervallo massimale contenente $0$ è $\left(-\infty,\frac1a\right)$, e $y\to+\infty$ per $x\to\frac1a^-$: la soluzione esplode in tempo finito, benché $f(y)=y^2$ sia $C^1$ (solo localmente lipschitziana).
 
 2. Qui $f(x,y)=x\sin y$ è $C^1$ e, per $|x|\le M$, $\left|\frac{\partial f}{\partial y}\right|=|x\cos y|\le M$: $f$ è globalmente lipschitziana in $y$ uniformemente su ogni striscia $\lbrack -M,M\rbrack \times\mathbb{R}$. Per il teorema di esistenza globale la soluzione è definita su $\lbrack -M,M\rbrack $ per ogni $M$, quindi su $\mathbb{R}$.
 

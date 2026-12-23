@@ -95,7 +95,7 @@ Un gas ha costante di Henry $k_H = 1,3 \times 10^{-3} \ \text{mol}/(\text{L}\cdo
 - Strategia: si applica direttamente {{formula:11.2}}, valida a temperatura costante.
 - Calcolo:
 
-$$c = k_H \, p_i = (1,3 \times 10^{-3} \ \text{mol}/(\text{L}\cdot\text{atm})) \times (0,80 \ \text{atm}) = 1,0 \times 10^{-3} \ \text{mol/L}.$$
+  $$c = k_H \, p_i = (1,3 \times 10^{-3} \ \text{mol}/(\text{L}\cdot\text{atm})) \times (0,80 \ \text{atm}) = 1,0 \times 10^{-3} \ \text{mol/L}.$$
 
 - Verifica: dimensionalmente $\lbrack \text{mol}/(\text{L}\cdot\text{atm})\rbrack  \times \lbrack \text{atm}\rbrack  = \lbrack \text{mol/L}\rbrack $, coerente con una concentrazione; il risultato ha due cifre significative, coerenti con i dati di partenza.
 :::
@@ -310,7 +310,9 @@ Alcuni testi definiscono invece $\Delta p = p_{\text{solvente}} - p_{\text{solve
 - Dati: $V_{\text{glicerolo}} = 10,0$ mL, $\rho_{\text{glicerolo}} = 1,26$ g/mL, $M_{\text{glicerolo}} = 92,09$ g/mol; $V_{\text{H}_2\text{O}} = 500$ mL, $\rho_{\text{H}_2\text{O}} = 0,988$ g/mL, $M_{\text{H}_2\text{O}} = 18,02$ g/mol; $p^0_{\text{H}_2\text{O}} = 92,5$ mmHg.
 - Strategia: ricavare le masse dalla densità, convertirle in moli, calcolare la frazione molare del soluto e applicare {{formula:11.8}}.
 - Calcolo:
-$\displaystyle \begin{aligned} m_{\text{C}_3\text{H}_8\text{O}_3} &= 10,0 \cdot 1,26 = 12,6\ \text{g}, \quad n_{\text{C}_3\text{H}_8\text{O}_3} = \frac{12,6}{92,09} = 0,137\ \text{mol} \\ m_{\text{H}_2\text{O}} &= 500 \cdot 0,988 = 494\ \text{g}, \quad n_{\text{H}_2\text{O}} = \frac{494}{18,02} = 27,4\ \text{mol} \\ x_{\text{C}_3\text{H}_8\text{O}_3} &= \frac{0,137}{0,137+27,4} = 4,97 \times 10^{-3} \\ \Delta p &= 4,97 \times 10^{-3} \cdot 92,5 = 0,460\ \text{mmHg} \end{aligned}$
+
+  $$\begin{aligned} m_{\text{C}_3\text{H}_8\text{O}_3} &= 10,0 \cdot 1,26 = 12,6\ \text{g}, \quad n_{\text{C}_3\text{H}_8\text{O}_3} = \frac{12,6}{92,09} = 0,137\ \text{mol} \\ m_{\text{H}_2\text{O}} &= 500 \cdot 0,988 = 494\ \text{g}, \quad n_{\text{H}_2\text{O}} = \frac{494}{18,02} = 27,4\ \text{mol} \\ x_{\text{C}_3\text{H}_8\text{O}_3} &= \frac{0,137}{0,137+27,4} = 4,97 \times 10^{-3} \\ \Delta p &= 4,97 \times 10^{-3} \cdot 92,5 = 0,460\ \text{mmHg} \end{aligned}$$
+
 - Verifica: $\Delta p$ è molto minore di $p^0$, come ci si aspetta per una soluzione diluita; le unità di $\Delta p$ coincidono con quelle di $p^0$.
 :::
 
@@ -337,9 +339,13 @@ $K_{cr}$ (o $K_{eb}$) dipende dalla natura del solvente e si misura in °C/m, ci
 
 - Strategia: calcolare moli e molalità del soluto, poi applicare entrambe le leggi.
 - Calcolo:
-$$n = \frac{1,00\times 10^3}{62,1} = 16,1\ \text{mol}, \qquad m' = \frac{16,1}{4,450} = 3,62\ \text{mol/kg}$$
-$$\Delta T_{eb} = 0,512 \cdot 3,62 = 1,85\ ^\circ\text{C} \ \Rightarrow \ T_{eb} = 100 + 1,85 = 101,85\ ^\circ\text{C}$$
-$$\Delta T_{cr} = 1,86 \cdot 3,62 = 6,73\ ^\circ\text{C} \ \Rightarrow \ T_{cong} = 0 - 6,73 = -6,73\ ^\circ\text{C}$$
+
+  $$n = \frac{1,00\times 10^3}{62,1} = 16,1\ \text{mol}, \qquad m' = \frac{16,1}{4,450} = 3,62\ \text{mol/kg}$$
+
+  $$\Delta T_{eb} = 0,512 \cdot 3,62 = 1,85\ ^\circ\text{C} \ \Rightarrow \ T_{eb} = 100 + 1,85 = 101,85\ ^\circ\text{C}$$
+
+  $$\Delta T_{cr} = 1,86 \cdot 3,62 = 6,73\ ^\circ\text{C} \ \Rightarrow \ T_{cong} = 0 - 6,73 = -6,73\ ^\circ\text{C}$$
+
 - Verifica: entrambi gli effetti vanno nella direzione prevista (ebollizione più alta, congelamento più basso).
 :::
 
@@ -367,8 +373,11 @@ Applicando una pressione esterna maggiore di $\pi$ sul lato più concentrato si 
 
 - Strategia: isolare $n_{\text{soluto}}$ da {{formula:11.11}}, poi dividere la massa nota per le moli trovate.
 - Calcolo:
-$\displaystyle n_{\text{soluto}} = \frac{\pi V}{RT} = \frac{(3{,}61/760)\cdot 1{,}50\times 10^{-3}}{0{,}08206 \cdot (5{,}00+273{,}15)} = 3{,}12\times 10^{-7}\ \text{mol}$
-$\displaystyle M = \frac{m}{n} = \frac{21,5\times 10^{-3}}{3,12\times 10^{-7}} = 6,89\times 10^{4}\ \text{g/mol}$
+
+  $$n_{\text{soluto}} = \frac{\pi V}{RT} = \frac{(3{,}61/760)\cdot 1{,}50\times 10^{-3}}{0{,}08206 \cdot (5{,}00+273{,}15)} = 3{,}12\times 10^{-7}\ \text{mol}$$
+
+  $$M = \frac{m}{n} = \frac{21,5\times 10^{-3}}{3,12\times 10^{-7}} = 6,89\times 10^{4}\ \text{g/mol}$$
+
 - Verifica: il valore è plausibile per una macromolecola proteica. Questo esempio mostra che, tra le proprietà colligative, la pressione osmotica è la più sensibile per determinare masse molari elevate, perché a parità di massa di soluto genera un effetto misurabile anche con pochissime moli.
 :::
 
@@ -401,9 +410,13 @@ Calcolare la massa di cloruro di calcio $\text{CaCl}_2$ ($M = 110,98$ g/mol) nec
 
 - Strategia: $\text{CaCl}_2$ è un sale, quindi un elettrolita forte ($\alpha=1$); dalla dissociazione $\text{CaCl}_2 \to \text{Ca}^{2+} + 2\text{Cl}^-$ si ha $\nu = 3$, e dunque $i = \nu = 3$.
 - Calcolo:
-$\displaystyle \Delta T_{cr} = T_{cong,\text{solvente}} - T_{cong,\text{soluzione}} = 0 - (-5,00) = 5,00\ ^\circ\text{C}$
-$\displaystyle m' = \frac{\Delta T_{cr}}{i \cdot K_{cr}} = \frac{5,00}{3 \cdot 1,86} = 0,896\ \text{mol/kg}$
-$\displaystyle n_{\text{CaCl}_2} = 0,896 \cdot 0,500 = 0,448\ \text{mol}, \qquad m_{\text{CaCl}_2} = 0,448 \cdot 110,98 = 49,7\ \text{g}$
+
+  $$\Delta T_{cr} = T_{cong,\text{solvente}} - T_{cong,\text{soluzione}} = 0 - (-5,00) = 5,00\ ^\circ\text{C}$$
+
+  $$m' = \frac{\Delta T_{cr}}{i \cdot K_{cr}} = \frac{5,00}{3 \cdot 1,86} = 0,896\ \text{mol/kg}$$
+
+  $$n_{\text{CaCl}_2} = 0,896 \cdot 0,500 = 0,448\ \text{mol}, \qquad m_{\text{CaCl}_2} = 0,448 \cdot 110,98 = 49,7\ \text{g}$$
+
 - Verifica: trascurare la dissociazione (usare $i=1$) avrebbe triplicato la massa calcolata rispetto a quella corretta, da cui l'importanza di identificare $\nu$ prima di procedere.
 :::
 

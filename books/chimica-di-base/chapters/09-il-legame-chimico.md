@@ -102,8 +102,10 @@ Determinare l'energia reticolare di $\text{LiF}(s)$ a partire dalla sua entalpia
 2. Strategia. Le quattro tappe più l'energia reticolare incognita devono sommarsi a $\Delta H_f^{0}(\text{LiF})$, secondo {{formula:9.3}}.
 
 3. Calcolo.
-$$-617\ \text{kJ} = 161 + 79{,}5 + 520 - 328 + \Delta H_{\text{reticolare}}$$
-$$\Delta H_{\text{reticolare}} = -617 - (161 + 79{,}5 + 520 - 328)\ \text{kJ} = -617 - 432{,}5\ \text{kJ} = -1049{,}5\ \text{kJ} \approx -1050\ \text{kJ/mol}$$
+
+   $$-617\ \text{kJ} = 161 + 79{,}5 + 520 - 328 + \Delta H_{\text{reticolare}}$$
+
+   $$\Delta H_{\text{reticolare}} = -617 - (161 + 79{,}5 + 520 - 328)\ \text{kJ} = -617 - 432{,}5\ \text{kJ} = -1049{,}5\ \text{kJ} \approx -1050\ \text{kJ/mol}$$
 
 4. Verifica. Il valore ottenuto coincide con quello riportato per LiF nella discussione dell'effetto della carica ionica, e il suo valore assoluto (circa 1050 kJ/mol) è molto maggiore di ciascuna delle quattro tappe intermedie: è l'energia reticolare, e non le singole tappe di ionizzazione, a dominare il bilancio energetico complessivo e a rendere esotermica la formazione del solido ionico in queste condizioni. Per valutare la spontaneità del processo occorre considerare anche il contributo entropico, nell'energia libera di Gibbs.
 :::
@@ -583,9 +585,9 @@ Si vuole determinare la configurazione MO, l'ordine di legame e il comportamento
 2. Strategia: riempire gli orbitali in ordine di energia crescente (Aufbau), applicando Pauli (massimo 2 elettroni per orbitale, spin opposti) e Hund (massima molteplicità nei $\pi_{2p}^{*}$ degeneri).
 3. Calcolo: la configurazione risultante è $(\sigma_{2s})^2(\sigma_{2s}^{*})^2(\sigma_{2p})^2(\pi_{2p})^4(\pi_{2p}^{*})^2$, con i due elettroni dei $\pi_{2p}^{*}$ spaiati per la regola di Hund, poiché i due orbitali $\pi_{2p}^{*}$ sono degeneri. L'ordine di legame si ottiene come segue.
 
-$$OL = \frac{1}{2}\big[(2+2+4) - (2+2)\big] = \frac{8-4}{2} = 2$$
+   $$OL = \frac{1}{2}\big[(2+2+4) - (2+2)\big] = \frac{8-4}{2} = 2$$
 
-Il risultato è coerente con il doppio legame O=O previsto anche dalla struttura di Lewis.
+   Il risultato è coerente con il doppio legame O=O previsto anche dalla struttura di Lewis.
 
 4. Verifica e conclusione: i 2 elettroni spaiati nei $\pi_{2p}^{*}$ rendono O$_2$ paramagnetico, in accordo con l'osservazione sperimentale e in contrasto con la previsione (errata) di diamagnetismo data dalla struttura di Lewis, che mostra tutti gli elettroni appaiati in due doppietti di legame.
 :::

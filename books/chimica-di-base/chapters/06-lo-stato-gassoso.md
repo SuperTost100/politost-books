@@ -175,9 +175,9 @@ Un campione gassoso occupa un volume di 2,00 L a 1,50 atm e 27 °C; la sua massa
 2. Strategia: si calcola prima la densità $\rho = m/V$, poi si applica la formula {{formula:6.7}} usando $R = 0,08206\ \text{L·atm/(mol·K)}$ e convertendo la temperatura in kelvin [(1.1)](ref:formula/1.1): $T = 27 + 273,15 = 300,15\ \text{K}$.
 3. Calcolo:
 
-$$\rho = \frac{4,20\ \text{g}}{2,00\ \text{L}} = 2,10\ \text{g/L}$$
+   $$\rho = \frac{4,20\ \text{g}}{2,00\ \text{L}} = 2,10\ \text{g/L}$$
 
-$$M = \frac{\rho \cdot R \cdot T}{P} = \frac{2,10 \cdot 0,08206 \cdot 300,15}{1,50} = 34,5\ \text{g/mol}$$
+   $$M = \frac{\rho \cdot R \cdot T}{P} = \frac{2,10 \cdot 0,08206 \cdot 300,15}{1,50} = 34,5\ \text{g/mol}$$
 
 4. Verifica: il valore è ragionevole per un gas leggero (confrontabile con $\text{H}_2\text{S}$, $M = 34,08\ \text{g/mol}$); sostituendo $M$, $P$, $T$ nella formula della densità si ritrova $\rho = 2,10\ \text{g/L}$, coerente con il dato di partenza.
 :::
@@ -232,11 +232,11 @@ Una miscela gassosa in un recipiente da 5,0 L, mantenuto a 45 °C, contiene 11,7
 2. Strategia: conviene calcolare direttamente le moli di azoto e applicare $p_i = n_i R T / V$, poiché non è richiesta la pressione totale della miscela. In alternativa si potrebbero calcolare le moli di tutti i componenti, la pressione totale con {{formula:6.8}} e poi usare {{formula:6.10}}: i due metodi sono equivalenti.
 3. Calcolo: le moli di azoto si ottengono con [(2.4)](ref:formula/2.4),
 
-$$n_{\text{N}_2} = \frac{7,28\ \text{g}}{28,00\ \text{g/mol}} = 0,260\ \text{mol}$$
+   $$n_{\text{N}_2} = \frac{7,28\ \text{g}}{28,00\ \text{g/mol}} = 0,260\ \text{mol}$$
 
-la temperatura assoluta è $T = 45 + 273,15 = 318,15\ \text{K}$, quindi
+   la temperatura assoluta è $T = 45 + 273,15 = 318,15\ \text{K}$, quindi
 
-$$p_{\text{N}_2} = \frac{n_{\text{N}_2} \cdot R \cdot T}{V} = \frac{0,260 \cdot 0,08206 \cdot 318,15}{5,0} = 1,4\ \text{atm}$$
+   $$p_{\text{N}_2} = \frac{n_{\text{N}_2} \cdot R \cdot T}{V} = \frac{0,260 \cdot 0,08206 \cdot 318,15}{5,0} = 1,4\ \text{atm}$$
 
 4. Verifica: le unità sono coerenti ($\text{mol} \cdot \text{L·atm/(mol·K)} \cdot \text{K} / \text{L} = \text{atm}$); il valore ottenuto è una frazione plausibile della pressione totale della miscela, che risulterebbe più alta includendo anche idrogeno e anidride carbonica.
 :::
@@ -343,9 +343,13 @@ Una reazione ha $E_a = 50{,}0$ kJ/mol. Di quanto cambia il fattore di Boltzmann 
 1. Dati: $E_a=50\,000$ J/mol, $T_1=300$ K, $T_2=310$ K.
 2. Strategia: si calcola il fattore di Boltzmann $f$ alle due temperature e si fa il rapporto.
 3. Calcolo:
-$\displaystyle \frac{E_a}{RT_1}=\frac{50\,000}{8{,}314\cdot 300}=20{,}046\ \Rightarrow\ f_1=e^{-20{,}046}=1{,}97\times10^{-9}$
-$\displaystyle \frac{E_a}{RT_2}=\frac{50\,000}{8{,}314\cdot 310}=19{,}400\ \Rightarrow\ f_2=e^{-19{,}400}=3{,}76\times10^{-9}$
-$\displaystyle \frac{f_2}{f_1}=e^{0{,}646}\approx 1{,}91$
+
+   $$\frac{E_a}{RT_1}=\frac{50\,000}{8{,}314\cdot 300}=20{,}046\ \Rightarrow\ f_1=e^{-20{,}046}=1{,}97\times10^{-9}$$
+
+   $$\frac{E_a}{RT_2}=\frac{50\,000}{8{,}314\cdot 310}=19{,}400\ \Rightarrow\ f_2=e^{-19{,}400}=3{,}76\times10^{-9}$$
+
+   $$\frac{f_2}{f_1}=e^{0{,}646}\approx 1{,}91$$
+
 4. Verifica: il fattore di Boltzmann associato alla soglia quasi raddoppia.
 :::
 
@@ -417,11 +421,11 @@ Si vogliono confrontare la pressione prevista dal modello ideale e quella previs
 2. Strategia: si calcola $P$ con $PV = nRT$ e, separatamente, con {{formula:6.16}} risolta per $P$.
 3. Calcolo del modello ideale:
 
-$\displaystyle P_{\text{ideale}} = \frac{nRT}{V} = \frac{(1{,}00)(0{,}08206)(273{,}15)}{1{,}00} = 22{,}41\ \text{atm}$
+   $$P_{\text{ideale}} = \frac{nRT}{V} = \frac{(1{,}00)(0{,}08206)(273{,}15)}{1{,}00} = 22{,}41\ \text{atm}$$
 
 4. Calcolo del modello di van der Waals:
 
-$\displaystyle P_{\text{reale}} = \frac{nRT}{V - nb} - \frac{n^2 a}{V^2} = \frac{22,41}{1,00 - 0,0427} - \frac{3,59}{(1,00)^2} = 23,41 - 3,59 = 19,8\ \text{atm}$
+   $$P_{\text{reale}} = \frac{nRT}{V - nb} - \frac{n^2 a}{V^2} = \frac{22,41}{1,00 - 0,0427} - \frac{3,59}{(1,00)^2} = 23,41 - 3,59 = 19,8\ \text{atm}$$
 
 5. Verifica: il valore reale è circa il $12\%$ inferiore a quello ideale, in accordo con il fatto che, a questa densità elevata ($1\ \text{mol}$ in $1\ \text{L}$), le attrazioni intermolecolari del $\text{CO}_2$ pesano più del covolume e fanno sì che $Z < 1$, come previsto dal grafico del fattore di comprimibilità.
 :::

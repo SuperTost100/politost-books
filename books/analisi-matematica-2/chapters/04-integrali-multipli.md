@@ -97,11 +97,16 @@ Vale sullo stesso rettangolo $B=\lbrack a,b\rbrack \times[c,d]$; il fattore $f_1
 Calcoliamo $\iint_B x\cos(xy)\,dx\,dy$ con $B=\lbrack 1,2\rbrack \times[0,\pi]$. La funzione è continua, quindi sono lecite entrambe le riduzioni. Scegliamo quella con $y$ all'interno.
 
 1. Scriviamo l'integrale iterato:
-$\displaystyle \iint_B x\cos(xy)\,dx\,dy=\int_1^2\left(\int_0^\pi x\cos(xy)\,dy\right)dx.$
+
+   $$\iint_B x\cos(xy)\,dx\,dy=\int_1^2\left(\int_0^\pi x\cos(xy)\,dy\right)dx.$$
+
 2. Nell'integrale interno $x$ è costante e $\frac{d}{dy}\sin(xy)=x\cos(xy)$, quindi
-$\displaystyle \int_0^\pi x\cos(xy)\,dy=\Big[\sin(xy)\Big]_{y=0}^{y=\pi}=\sin(\pi x).$
+
+   $$\int_0^\pi x\cos(xy)\,dy=\Big[\sin(xy)\Big]_{y=0}^{y=\pi}=\sin(\pi x).$$
+
 3. Resta
-$\displaystyle \int_1^2\sin(\pi x)\,dx=\left[-\frac{\cos(\pi x)}{\pi}\right]_1^2=-\frac{1}{\pi}-\frac{1}{\pi}=-\frac{2}{\pi}.$
+
+   $$\int_1^2\sin(\pi x)\,dx=\left[-\frac{\cos(\pi x)}{\pi}\right]_1^2=-\frac{1}{\pi}-\frac{1}{\pi}=-\frac{2}{\pi}.$$
 
 Il segno negativo è coerente: su $(1,2)$ si ha $\sin\pi x<0$. Con l'ordine opposto, integrando prima in $x$, servirebbe l'integrazione per parti, con calcoli molto più lunghi.
 :::
@@ -332,11 +337,17 @@ Si calcoli $\displaystyle\iint_\Omega (x^2-y^2)\log\big(1+(x+y)^4\big)\,dx\,dy$ 
 
 1. L'integranda è continua e limitata su $\Omega$, quindi l'integrale esiste. Poiché $x^2-y^2=(x-y)(x+y)$ e compare $x+y$, conviene porre $u=x+y$, $v=x-y$.
 2. Si inverte: $x=\dfrac{u+v}{2}$, $y=\dfrac{u-v}{2}$, con matrice
-$\displaystyle A=\begin{pmatrix}1/2&1/2\\1/2&-1/2\end{pmatrix},\qquad |\det A|=\frac12.$
+
+   $$A=\begin{pmatrix}1/2&1/2\\1/2&-1/2\end{pmatrix},\qquad |\det A|=\frac12.$$
+
 3. Si trasformano le condizioni sul dominio. $x>0$ diventa $u+v>0$, cioè $v>-u$. $y>0$ diventa $v<u$. $y<2-x$ diventa $x+y<2$, cioè $u<2$. Dunque
-$\displaystyle \Omega'=\{(u,v):0<u<2,\ -u<v<u\}.$
+
+   $$\Omega'=\{(u,v):0<u<2,\ -u<v<u\}.$$
+
 4. Si applica la formula {{formula:4.8}}, con $x^2-y^2=uv$:
-$\displaystyle \iint_\Omega\ldots=\frac12\iint_{\Omega'}uv\log(1+u^4)\,du\,dv=\frac12\int_0^2\left(\int_{-u}^{u}v\,dv\right)u\log(1+u^4)\,du.$
+
+   $$\iint_\Omega\ldots=\frac12\iint_{\Omega'}uv\log(1+u^4)\,du\,dv=\frac12\int_0^2\left(\int_{-u}^{u}v\,dv\right)u\log(1+u^4)\,du.$$
+
 5. L'integrale interno vale $\left[\dfrac{v^2}{2}\right]_{-u}^{u}=0$, quindi l'integrale richiesto è $0$.
 :::
 
@@ -363,7 +374,9 @@ Si calcoli $\displaystyle\iint_\Omega\frac{y}{x^2+y^2}\,dx\,dy$ con $\Omega=\{1\
 1. Il dominio è un settore di corona circolare centrato nell'origine: la scelta naturale è quella delle coordinate polari.
 2. Si traducono le condizioni: $1\le x^2+y^2\le4$ diventa $1\le r\le2$ e $y\ge0$ diventa $\sin\theta\ge0$, cioè $0\le\theta\le\pi$. Quindi $\Omega'=\lbrack 1,2\rbrack \times[0,\pi]$.
 3. Si sostituisce, ricordando il fattore $r$:
-$\displaystyle \iint_\Omega\frac{y}{x^2+y^2}\,dx\,dy=\iint_{\Omega'}\frac{r\sin\theta}{r^2}\,r\,dr\,d\theta=\int_1^2 dr\int_0^\pi\sin\theta\,d\theta.$
+
+   $$\iint_\Omega\frac{y}{x^2+y^2}\,dx\,dy=\iint_{\Omega'}\frac{r\sin\theta}{r^2}\,r\,dr\,d\theta=\int_1^2 dr\int_0^\pi\sin\theta\,d\theta.$$
+
 4. Il fattore $r$ si semplifica con il denominatore: $\displaystyle\int_1^2dr=1$ e $\displaystyle\int_0^\pi\sin\theta\,d\theta=2$. Il valore dell'integrale è $2$.
 :::
 
@@ -373,7 +386,9 @@ Si calcoli $\displaystyle\iint_\Omega x\,dx\,dy$ con $\Omega=\{x^2+y^2\le 2x\}$.
 1. Completando il quadrato, $(x-1)^2+y^2\le1$ è il cerchio di centro $(1,0)$ e raggio $1$. Si può usare il centro $(1,0)$, ma il dominio passa per l'origine e conviene lasciare il centro in $(0,0)$.
 2. Con $x=r\cos\theta$, $y=r\sin\theta$ la condizione diventa $r^2\le2r\cos\theta$, cioè $0\le r\le2\cos\theta$. Poiché serve $\cos\theta\ge0$, si ha $\theta\in[-\pi/2,\pi/2]$. Il dominio $\Omega'$ è normale rispetto all'asse $\theta$, ma non è un rettangolo.
 3. Si integra:
-$\displaystyle \iint_\Omega x\,dx\,dy=\int_{-\pi/2}^{\pi/2}\left(\int_0^{2\cos\theta}r\cos\theta\cdot r\,dr\right)d\theta=\int_{-\pi/2}^{\pi/2}\cos\theta\,\frac{8\cos^3\theta}{3}\,d\theta=\frac83\int_{-\pi/2}^{\pi/2}\cos^4\theta\,d\theta.$
+
+   $$\iint_\Omega x\,dx\,dy=\int_{-\pi/2}^{\pi/2}\left(\int_0^{2\cos\theta}r\cos\theta\cdot r\,dr\right)d\theta=\int_{-\pi/2}^{\pi/2}\cos\theta\,\frac{8\cos^3\theta}{3}\,d\theta=\frac83\int_{-\pi/2}^{\pi/2}\cos^4\theta\,d\theta.$$
+
 4. Poiché $\displaystyle\int_{-\pi/2}^{\pi/2}\cos^4\theta\,d\theta=\frac{3\pi}{8}$, il risultato è $\pi$.
 
 Controllo: il baricentro del cerchio ha ascissa $1$ e l'area è $\pi$, quindi $\iint_\Omega x=1\cdot\pi$.

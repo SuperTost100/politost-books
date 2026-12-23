@@ -116,21 +116,21 @@ Si vuole calcolare l'accelerazione di gravità a una quota $H = 120$ km sopra la
 
 - Controllo dimensionale della prima formula
 
-$$\lbrack a\rbrack  = \lbrack G\rbrack \frac{\lbrack M\rbrack }{\lbrack r\rbrack ^2} = \frac{\text{m}^3}{\text{kg}\,\text{s}^2}\cdot\frac{\text{kg}}{\text{m}^2} = \frac{\text{m}}{\text{s}^2}$$
+  $$\lbrack a\rbrack  = \lbrack G\rbrack \frac{\lbrack M\rbrack }{\lbrack r\rbrack ^2} = \frac{\text{m}^3}{\text{kg}\,\text{s}^2}\cdot\frac{\text{kg}}{\text{m}^2} = \frac{\text{m}}{\text{s}^2}$$
 
-compatibile con un'accelerazione.
+  compatibile con un'accelerazione.
 
 - Controllo della seconda formula
 
-$$\lbrack a\rbrack  = \lbrack G\rbrack \frac{\lbrack M\rbrack }{\lbrack r\rbrack } = \frac{\text{m}^3}{\text{kg}\,\text{s}^2}\cdot\frac{\text{kg}}{\text{m}} = \frac{\text{m}^2}{\text{s}^2}$$
+  $$\lbrack a\rbrack  = \lbrack G\rbrack \frac{\lbrack M\rbrack }{\lbrack r\rbrack } = \frac{\text{m}^3}{\text{kg}\,\text{s}^2}\cdot\frac{\text{kg}}{\text{m}} = \frac{\text{m}^2}{\text{s}^2}$$
 
-che non è un'accelerazione.
+  che non è un'accelerazione.
 
 - Conclusione: poiché un'accelerazione deve avere dimensione $\text{m/s}^2$, la formula corretta è $a = GM/r^2$.
 
 - Numeri: sostituendo i valori si ottiene
 
-$$a = \frac{GM}{r^2} = \frac{6{,}67\cdot 10^{-11}\cdot 0{,}64\cdot 10^{24}}{(3{,}49\cdot 10^{6})^2} \approx 3{,}5\ \text{m/s}^2$$
+  $$a = \frac{GM}{r^2} = \frac{6{,}67\cdot 10^{-11}\cdot 0{,}64\cdot 10^{24}}{(3{,}49\cdot 10^{6})^2} \approx 3{,}5\ \text{m/s}^2$$
 
 - Controllo: l'ordine di grandezza è ragionevole, essendo inferiore all'accelerazione di gravità terrestre, come ci si attende per un pianeta più piccolo della Terra.
 :::

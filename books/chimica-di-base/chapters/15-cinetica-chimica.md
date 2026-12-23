@@ -127,7 +127,7 @@ A $25\ ^\circ\mathrm{C}$, lo ioduro di idrogeno si decompone con legge speriment
 2. **Strategia.** La legge data è di secondo ordine rispetto a $\mathrm{HI}$; si isola $t$ in {{formula:15.5}}.
 3. **Calcolo.** Si sostituiscono i valori mantenendo le cifre intermedie:
 
-$$t=\frac{1}{k}\left(\frac{1}{\lbrack \mathrm{HI}\rbrack _t}-\frac{1}{\lbrack \mathrm{HI}\rbrack _0}\right)=\frac{1}{2,4\times10^{-21}}\left(\frac{1}{0,0090}-\frac{1}{0,010}\right)\ \mathrm{s}=4,6\times10^{21}\ \mathrm{s}.$$
+   $$t=\frac{1}{k}\left(\frac{1}{\lbrack \mathrm{HI}\rbrack _t}-\frac{1}{\lbrack \mathrm{HI}\rbrack _0}\right)=\frac{1}{2,4\times10^{-21}}\left(\frac{1}{0,0090}-\frac{1}{0,010}\right)\ \mathrm{s}=4,6\times10^{21}\ \mathrm{s}.$$
 
 4. **Verifica.** $kt$ ha unità $\mathrm{L/mol}$, come la differenza fra i reciproci delle concentrazioni; inoltre $\lbrack \mathrm{HI}\rbrack _t<\lbrack \mathrm{HI}\rbrack _0$ rende il tempo positivo.
 :::
@@ -187,13 +187,13 @@ Per una reazione si misura $k_1 = 3{,}0 \times 10^{-4}\ \text{s}^{-1}$ a $T_1 = 
 2. Strategia: si usa la forma a due punti dell'equazione di Arrhenius, risolta per $E_a$ {{formula:15.8}}.
 3. Calcolo:
 
-$$
-\begin{aligned}
-\ln\frac{k_2}{k_1} &= \ln\frac{2{,}4\times10^{-3}}{3{,}0\times10^{-4}} = \ln(8{,}0) = 2{,}08 \\
-\frac{1}{T_2}-\frac{1}{T_1} &= \frac{1}{320}-\frac{1}{300} = -2{,}08\times10^{-4}\ \text{K}^{-1} \\
-E_a &= -R\cdot\frac{\ln(k_2/k_1)}{\frac{1}{T_2}-\frac{1}{T_1}} = -8{,}314\cdot\frac{2{,}08}{-2{,}08\times10^{-4}} \approx 8{,}3\times10^{4}\ \text{J/mol} = 83\ \text{kJ/mol}
-\end{aligned}
-$$
+   $$
+   \begin{aligned}
+   \ln\frac{k_2}{k_1} &= \ln\frac{2{,}4\times10^{-3}}{3{,}0\times10^{-4}} = \ln(8{,}0) = 2{,}08 \\
+   \frac{1}{T_2}-\frac{1}{T_1} &= \frac{1}{320}-\frac{1}{300} = -2{,}08\times10^{-4}\ \text{K}^{-1} \\
+   E_a &= -R\cdot\frac{\ln(k_2/k_1)}{\frac{1}{T_2}-\frac{1}{T_1}} = -8{,}314\cdot\frac{2{,}08}{-2{,}08\times10^{-4}} \approx 8{,}3\times10^{4}\ \text{J/mol} = 83\ \text{kJ/mol}
+   \end{aligned}
+   $$
 
 4. Verifica: il risultato ha segno positivo, come deve essere per $E_a$; l'ordine di grandezza (decine-centinaia di kJ/mol) è tipico delle reazioni in fase gassosa o in soluzione.
 :::

@@ -253,19 +253,19 @@ Supponiamo ora $f, g: \lbrack a,b\rbrack  \to \mathbb{R}$ integrabili e $\alpha,
 
 1. **Linearità:**
 
-$$\int_a^b \big(\alpha f(x) + \beta g(x)\big)\,dx = \alpha \int_a^b f(x)\,dx + \beta \int_a^b g(x)\,dx.$$
+   $$\int_a^b \big(\alpha f(x) + \beta g(x)\big)\,dx = \alpha \int_a^b f(x)\,dx + \beta \int_a^b g(x)\,dx.$$
 
 2. **Positività:** se $f(x) \geq 0$ per ogni $x \in \lbrack a,b\rbrack $, allora $\int_a^b f(x)\,dx \geq 0$.
 3. **Monotonia:** se $f(x) \leq g(x)$ per ogni $x \in \lbrack a,b\rbrack $, allora $\int_a^b f(x)\,dx \leq \int_a^b g(x)\,dx$.
 4. **Modulo:** se $|f|$ è integrabile (cosa che segue automaticamente dall'integrabilità di $f$), allora
 
-$$\left| \int_a^b f(x)\,dx \right| \leq \int_a^b |f(x)|\,dx.$$
+   $$\left| \int_a^b f(x)\,dx \right| \leq \int_a^b |f(x)|\,dx.$$
 
 5. **Additività rispetto al punto medio:** per ogni $c \in \lbrack a,b\rbrack $,
 
-$$\int_a^b f(x)\,dx = \int_a^c f(x)\,dx + \int_c^b f(x)\,dx,$$
+   $$\int_a^b f(x)\,dx = \int_a^c f(x)\,dx + \int_c^b f(x)\,dx,$$
 
-e, viceversa, se $f$ è integrabile su $\lbrack a,c\rbrack $ e su $\lbrack c,b\rbrack $ separatamente allora è integrabile su $\lbrack a,b\rbrack $. Inoltre se $f$ è integrabile su $\lbrack a,b\rbrack $, la sua restrizione a ogni sottointervallo $\lbrack c,d\rbrack  \subseteq \lbrack a,b\rbrack $ è integrabile.
+   e, viceversa, se $f$ è integrabile su $\lbrack a,c\rbrack $ e su $\lbrack c,b\rbrack $ separatamente allora è integrabile su $\lbrack a,b\rbrack $. Inoltre se $f$ è integrabile su $\lbrack a,b\rbrack $, la sua restrizione a ogni sottointervallo $\lbrack c,d\rbrack  \subseteq \lbrack a,b\rbrack $ è integrabile.
 
 :::formula{id="9.11" label="Proprietà dell'integrale definito"}
 $$\begin{aligned} &\int_a^b (\alpha f + \beta g)\,dx = \alpha \int_a^b f\,dx + \beta \int_a^b g\,dx \\ &\left|\int_a^b f\,dx\right| \leq \int_a^b |f|\,dx \\ &\int_a^b f\,dx = \int_a^c f\,dx + \int_c^b f\,dx \quad \forall c \in \lbrack a,b\rbrack  \end{aligned}$$

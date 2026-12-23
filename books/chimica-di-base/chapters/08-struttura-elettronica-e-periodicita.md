@@ -94,11 +94,11 @@ Una superficie di sodio viene illuminata con luce di lunghezza d'onda $\lambda =
 
 3. *Calcolo.*
 
-$$\nu = \frac{c}{\lambda} = \frac{2,998 \times 10^{8}\ \text{m/s}}{4,00 \times 10^{-7}\ \text{m}} = 7,495 \times 10^{14}\ \text{Hz}$$
+   $$\nu = \frac{c}{\lambda} = \frac{2,998 \times 10^{8}\ \text{m/s}}{4,00 \times 10^{-7}\ \text{m}} = 7,495 \times 10^{14}\ \text{Hz}$$
 
-$$E_{\text{fotone}} = h\nu = (6,626 \times 10^{-34}\ \text{J·s})(7,495 \times 10^{14}\ \text{s}^{-1}) = 4,968 \times 10^{-19}\ \text{J}$$
+   $$E_{\text{fotone}} = h\nu = (6,626 \times 10^{-34}\ \text{J·s})(7,495 \times 10^{14}\ \text{s}^{-1}) = 4,968 \times 10^{-19}\ \text{J}$$
 
-$$E_{\text{mole}} = E_{\text{fotone}} \cdot N_A = (4,968 \times 10^{-19}\ \text{J})(6,022 \times 10^{23}\ \text{mol}^{-1}) = 2,992 \times 10^{5}\ \text{J/mol} = 299,2\ \text{kJ/mol}$$
+   $$E_{\text{mole}} = E_{\text{fotone}} \cdot N_A = (4,968 \times 10^{-19}\ \text{J})(6,022 \times 10^{23}\ \text{mol}^{-1}) = 2,992 \times 10^{5}\ \text{J/mol} = 299,2\ \text{kJ/mol}$$
 
 4. *Verifica.* L'ordine di grandezza è quello tipico dei fotoni di luce visibile ($10^{-19}\ \text{J}$ per fotone, poche centinaia di kJ/mol su scala molare), confrontabile con le energie di legame chimico: non a caso la luce visibile e ultravioletta può indurre reazioni fotochimiche, mentre le onde radio, molto meno energetiche, non lo possono.
 :::
@@ -147,11 +147,11 @@ Si vuole calcolare la lunghezza d'onda della riga emessa dalla transizione $n_2 
 
 3. Calcolo:
 
-$\displaystyle \frac{1}{\lambda} = R_{\mathrm H}\left(\frac{1}{2^2}-\frac{1}{4^2}\right) = R_{\mathrm H}\left(0,2500 - 0,0625\right) = R_{\mathrm H} \cdot 0,1875$
+   $$\frac{1}{\lambda} = R_{\mathrm H}\left(\frac{1}{2^2}-\frac{1}{4^2}\right) = R_{\mathrm H}\left(0,2500 - 0,0625\right) = R_{\mathrm H} \cdot 0,1875$$
 
-$\displaystyle \frac{1}{\lambda} = 1,097 \times 10^{7}\ \text{m}^{-1} \times 0,1875 = 2,057 \times 10^{6}\ \text{m}^{-1}$
+   $$\frac{1}{\lambda} = 1,097 \times 10^{7}\ \text{m}^{-1} \times 0,1875 = 2,057 \times 10^{6}\ \text{m}^{-1}$$
 
-$\displaystyle \lambda = \frac{1}{2,057 \times 10^{6}\ \text{m}^{-1}} = 4,86 \times 10^{-7}\ \text{m} = 486\ \text{nm}$
+   $$\lambda = \frac{1}{2,057 \times 10^{6}\ \text{m}^{-1}} = 4,86 \times 10^{-7}\ \text{m} = 486\ \text{nm}$$
 
 4. Verifica: il valore ottenuto, 486 nm, cade nella regione del visibile (azzurro-verde) e appartiene alla serie di Balmer poiché $n_1 = 2$, coerentemente con la riga sperimentale della serie riportata nelle tabelle spettroscopiche.
 :::
@@ -190,11 +190,11 @@ Si vuole trovare la lunghezza d'onda del fotone emesso quando l'elettrone dell'a
 
 3. Calcolo:
 
-$\displaystyle \Delta E = R_h\left(\frac{1}{2^2}-\frac{1}{3^2}\right) = 2,18 \times 10^{-18}\ \text{J} \times 0,13889 = 3,028 \times 10^{-19}\ \text{J}$
+   $$\Delta E = R_h\left(\frac{1}{2^2}-\frac{1}{3^2}\right) = 2,18 \times 10^{-18}\ \text{J} \times 0,13889 = 3,028 \times 10^{-19}\ \text{J}$$
 
-$\displaystyle \nu = \frac{\Delta E}{h} = \frac{3,028 \times 10^{-19}}{6,626 \times 10^{-34}} = 4,570 \times 10^{14}\ \text{Hz}$
+   $$\nu = \frac{\Delta E}{h} = \frac{3,028 \times 10^{-19}}{6,626 \times 10^{-34}} = 4,570 \times 10^{14}\ \text{Hz}$$
 
-$\displaystyle \lambda = \frac{c}{\nu} = \frac{2,998 \times 10^{8}}{4,570 \times 10^{14}} = 6,560 \times 10^{-7}\ \text{m} = 656,0\ \text{nm}$
+   $$\lambda = \frac{c}{\nu} = \frac{2,998 \times 10^{8}}{4,570 \times 10^{14}} = 6,560 \times 10^{-7}\ \text{m} = 656,0\ \text{nm}$$
 
 4. Verifica: 656 nm è nel rosso, in accordo con l'osservazione sperimentale che la transizione $n=3 \to n=2$ produce la riga rossa della serie di Balmer (656 nm), mentre un salto più ampio come $n=5 \to n=2$ produce un fotone di energia maggiore e lunghezza d'onda minore (luce blu-violetto, $\lambda = 434\ \text{nm}$).
 :::
@@ -238,12 +238,12 @@ Calcolare la lunghezza d'onda di de Broglie di un elettrone ($m_e = 9,109 \times
 2. *Strategia*: si applica {{formula:8.7}} con $p = mv$.
 3. *Calcolo*:
 
-$$
-\begin{aligned}
-p &= (9,109 \times 10^{-31}\ \text{kg})(2,2 \times 10^6\ \text{m/s}) = 2,0 \times 10^{-24}\ \text{kg·m/s} \\
-\lambda &= \frac{6,626 \times 10^{-34}\ \text{J·s}}{2,0 \times 10^{-24}\ \text{kg·m/s}} \approx 3,3 \times 10^{-10}\ \text{m}
-\end{aligned}
-$$
+   $$
+   \begin{aligned}
+   p &= (9,109 \times 10^{-31}\ \text{kg})(2,2 \times 10^6\ \text{m/s}) = 2,0 \times 10^{-24}\ \text{kg·m/s} \\
+   \lambda &= \frac{6,626 \times 10^{-34}\ \text{J·s}}{2,0 \times 10^{-24}\ \text{kg·m/s}} \approx 3,3 \times 10^{-10}\ \text{m}
+   \end{aligned}
+   $$
 
 4. *Verifica*: questo valore, dell'ordine di $10^{-10}$ m, è confrontabile con le distanze interatomiche in un cristallo, motivo per cui un fascio di elettroni viene diffratto da un reticolo cristallino esattamente come i raggi X.
 :::

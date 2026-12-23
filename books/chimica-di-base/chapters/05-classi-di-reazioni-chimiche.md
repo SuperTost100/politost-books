@@ -215,15 +215,15 @@ Si faccia reagire nitrato d'argento con cromato di sodio, entrambi in soluzione 
 
 1. *Equazione molecolare*, con tutti gli stati di aggregazione indicati come richiesto dalle convenzioni di scrittura delle equazioni chimiche (vedi [Equazioni chimiche e bilanciamento](ref:chapter/4#p3)):
 
-$$2\,\mathrm{AgNO_{3(aq)}} + \mathrm{Na_2CrO_{4(aq)}} \to \mathrm{Ag_2CrO_{4(s)}} + 2\,\mathrm{NaNO_{3(aq)}}$$
+   $$2\,\mathrm{AgNO_{3(aq)}} + \mathrm{Na_2CrO_{4(aq)}} \to \mathrm{Ag_2CrO_{4(s)}} + 2\,\mathrm{NaNO_{3(aq)}}$$
 
 2. *Equazione ionica completa*: $\mathrm{AgNO_3}$ e $\mathrm{Na_2CrO_4}$ sono entrambi elettroliti forti solubili, quindi si scrivono dissociati; il precipitato $\mathrm{Ag_2CrO_4}$ resta invece in forma di unità formula, perché è un solido:
 
-$$2\,\mathrm{Ag^+_{(aq)}} + 2\,\mathrm{NO_3^-}_{(aq)} + 2\,\mathrm{Na^+_{(aq)}} + \mathrm{CrO_4^{2-}}_{(aq)} \to \mathrm{Ag_2CrO_{4(s)}} + 2\,\mathrm{Na^+_{(aq)}} + 2\,\mathrm{NO_3^-}_{(aq)}$$
+   $$2\,\mathrm{Ag^+_{(aq)}} + 2\,\mathrm{NO_3^-}_{(aq)} + 2\,\mathrm{Na^+_{(aq)}} + \mathrm{CrO_4^{2-}}_{(aq)} \to \mathrm{Ag_2CrO_{4(s)}} + 2\,\mathrm{Na^+_{(aq)}} + 2\,\mathrm{NO_3^-}_{(aq)}$$
 
 3. *Equazione ionica netta*: gli ioni $\mathrm{Na^+}$ e $\mathrm{NO_3^-}$ compaiono identici, nella stessa quantità, sia a sinistra sia a destra, quindi sono spettatori e si eliminano:
 
-$$2\,\mathrm{Ag^+_{(aq)}} + \mathrm{CrO_4^{2-}}_{(aq)} \to \mathrm{Ag_2CrO_{4(s)}}$$
+   $$2\,\mathrm{Ag^+_{(aq)}} + \mathrm{CrO_4^{2-}}_{(aq)} \to \mathrm{Ag_2CrO_{4(s)}}$$
 
 4. *Verifica*: la carica totale a sinistra è $2(+1) + (-2) = 0$, uguale alla carica del prodotto neutro $\mathrm{Ag_2CrO_4}$; gli atomi di Ag, Cr e O sono bilanciati, come richiesto dalla legge di conservazione della massa.
 :::
@@ -312,11 +312,11 @@ Si vuole determinare la molarità di una soluzione di HCl sapendo che 25,00 mL d
 2. Strategia: HCl e NaOH sono entrambi monoprotici e reagiscono in rapporto 1:1 secondo $HCl + NaOH \rightarrow NaCl + H_2O$; al punto di equivalenza vale {{formula:5.6}}.
 3. Calcolo delle moli di base:
 
-$$n_{base} = M_{base} \cdot V_{base} = 0{,}100\ \text{mol/L} \times 0{,}03120\ \text{L} = 3{,}120 \times 10^{-3}\ \text{mol}$$
+   $$n_{base} = M_{base} \cdot V_{base} = 0{,}100\ \text{mol/L} \times 0{,}03120\ \text{L} = 3{,}120 \times 10^{-3}\ \text{mol}$$
 
-Poiché il rapporto stechiometrico è 1:1, $n_{acido} = n_{base} = 3{,}120 \times 10^{-3}\ \text{mol}$. Da qui
+   Poiché il rapporto stechiometrico è 1:1, $n_{acido} = n_{base} = 3{,}120 \times 10^{-3}\ \text{mol}$. Da qui
 
-$$M_{acido} = \frac{n_{acido}}{V_{acido}} = \frac{3{,}120 \times 10^{-3}\ \text{mol}}{0{,}02500\ \text{L}} = 0{,}1248\ \text{mol/L}$$
+   $$M_{acido} = \frac{n_{acido}}{V_{acido}} = \frac{3{,}120 \times 10^{-3}\ \text{mol}}{0{,}02500\ \text{L}} = 0{,}1248\ \text{mol/L}$$
 
 4. Verifica: con tre cifre significative, $M_{acido} \approx 0{,}125\ \text{M}$; sostituendo nella formula di equivalenza, $0{,}125 \times 25{,}00 = 3{,}13$ e $0{,}100 \times 31{,}20 = 3{,}12$, valori coerenti entro l'arrotondamento.
 :::
@@ -481,7 +481,7 @@ La formula si ricava contando gli atomi: $x$ atomi di C danno $x$ molecole di $\
 2. Strategia: si bilanciano C, H e infine O.
 3. Calcolo: C dà $8\,\mathrm{CO_2}$; H dà $18/2 = 9\,\mathrm{H_2O}$; O richiede $(16 + 9)/2 = 25/2$ molecole di $\mathrm{O_2}$. Moltiplicando per 2:
 
-$$\mathrm{2\,C_8H_{18} + 25\,O_2 \to 16\,CO_2 + 18\,H_2O}$$
+   $$\mathrm{2\,C_8H_{18} + 25\,O_2 \to 16\,CO_2 + 18\,H_2O}$$
 
 4. Verifica: a sinistra 16 C, 36 H, 50 O; a destra 16 C, 36 H, $32+18 = 50$ O.
 :::

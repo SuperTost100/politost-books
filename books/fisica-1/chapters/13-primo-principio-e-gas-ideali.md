@@ -472,19 +472,19 @@ Si considerano $N$ molecole puntiformi di massa $m$ in un cubo di lato $L$ e vol
 1. Una molecola con componente della velocità $v_x$ urta la parete. L'urto è elastico, quindi $v_x\to -v_x$ mentre $v_y$ e $v_z$ non cambiano. La molecola subisce la variazione di quantità di moto $-2mv_x$ e la parete riceve l'impulso $2mv_x$.
 2. Trascurando gli urti intermolecolari durante il tragitto tra due urti contro la stessa parete, la molecola raggiunge la parete opposta e torna sulla stessa parete dopo il tempo $\Delta t = 2L/v_x$. La forza media esercitata da quella molecola è
 
-$$F_i = \frac{2mv_{x,i}}{2L/v_{x,i}} = \frac{m\,v_{x,i}^2}{L}.$$
+   $$F_i = \frac{2mv_{x,i}}{2L/v_{x,i}} = \frac{m\,v_{x,i}^2}{L}.$$
 
 3. Sommando su tutte le molecole e dividendo per l'area $L^2$ della parete si ottiene
 
-$$p = \frac{F}{L^2} = \frac{m}{L^3}\sum_{i=1}^{N}v_{x,i}^2 = \frac{m}{V}\sum_{i=1}^{N}v_{x,i}^2 = \frac{Nm}{V}\,\overline{v_x^2}.$$
+   $$p = \frac{F}{L^2} = \frac{m}{L^3}\sum_{i=1}^{N}v_{x,i}^2 = \frac{m}{V}\sum_{i=1}^{N}v_{x,i}^2 = \frac{Nm}{V}\,\overline{v_x^2}.$$
 
 4. L'isotropia vale per la distribuzione delle velocità, non per ogni singola molecola: nessuna direzione è privilegiata, quindi $\overline{v_x^2}=\overline{v_y^2}=\overline{v_z^2}$. Poiché $\overline{v^2}=\overline{v_x^2}+\overline{v_y^2}+\overline{v_z^2}$, risulta $\overline{v_x^2}=\overline{v^2}/3$ e quindi
 
-$$pV = \frac{1}{3}Nm\,\overline{v^2} = \frac{2}{3}N\,\overline{\tfrac{1}{2}mv^2} = \frac{2}{3}N\bar{K}.$$
+   $$pV = \frac{1}{3}Nm\,\overline{v^2} = \frac{2}{3}N\,\overline{\tfrac{1}{2}mv^2} = \frac{2}{3}N\bar{K}.$$
 
 5. Confrontando con $pV = nRT = Nk_BT$ si ricava
 
-$$\bar{K} = \frac{3}{2}k_BT.$$
+   $$\bar{K} = \frac{3}{2}k_BT.$$
 
 :::
 

@@ -221,7 +221,9 @@ Per controllare la differenziabilità in $\mathbf{x}_0$ con la definizione si pr
 
 1. si calcolano le derivate parziali in $\mathbf{x}_0$ (spesso dalla definizione di limite del rapporto incrementale, se il punto è singolare) e si forma $\nabla f(\mathbf{x}_0)$;
 2. si scrive il limite
-$\displaystyle \lim_{\mathbf{x}\to\mathbf{x}_0}\frac{f(\mathbf{x})-f(\mathbf{x}_0)-\nabla f(\mathbf{x}_0)\cdot(\mathbf{x}-\mathbf{x}_0)}{\|\mathbf{x}-\mathbf{x}_0\|};$
+
+   $$\lim_{\mathbf{x}\to\mathbf{x}_0}\frac{f(\mathbf{x})-f(\mathbf{x}_0)-\nabla f(\mathbf{x}_0)\cdot(\mathbf{x}-\mathbf{x}_0)}{\|\mathbf{x}-\mathbf{x}_0\|};$$
+
 3. si mostra che vale $0$ (differenziabile) oppure che è diverso da $0$ o non esiste (non differenziabile).
 
 :::example{id="2.8"}
@@ -419,7 +421,9 @@ Sia $f(x,y)=x\sin(x+2y)$.
 2. Derivate pure: $f_{xx}=\cos(x+2y)+\cos(x+2y)-x\sin(x+2y)=2\cos(x+2y)-x\sin(x+2y)$ e $f_{yy}=-4x\sin(x+2y)$.
 3. Derivata mista: derivando $f_x$ rispetto a $y$ si ha $2\cos(x+2y)-2x\sin(x+2y)$. Derivando $f_y$ rispetto a $x$ si ottiene $2\cos(x+2y)-2x\sin(x+2y)$. Le due espressioni coincidono, come atteso perché $f\in C^\infty(\mathbb{R}^2)$.
 4. Nell'origine: $f_{xx}(0,0)=2$, $f_{xy}(0,0)=2$, $f_{yy}(0,0)=0$, quindi
-$\displaystyle Hf(\mathbf{0})=\begin{pmatrix}2&2\\2&0\end{pmatrix}.$
+
+   $$Hf(\mathbf{0})=\begin{pmatrix}2&2\\2&0\end{pmatrix}.$$
+
 :::
 
 :::example{id="2.13" title="forma quadratica"}
