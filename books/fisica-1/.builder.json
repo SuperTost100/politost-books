@@ -1,8 +1,8 @@
 {
   "projectId": "18f4e4b5-a587-47a5-96e6-02bad03740e8",
-  "exportId": "bb8ac7e1-e07a-4ef7-8127-deccc06410e0",
-  "exportedAt": "2026-12-02T08:14:32.379Z",
-  "builderVersion": "0.7.0-alpha",
+  "exportId": "64bf76a1-12bf-4e26-af43-1ecd8fd339f8",
+  "exportedAt": "2026-12-23T17:48:27.672Z",
+  "builderVersion": "0.8.0-alpha",
   "files": {
     "assets/0033b32f-profilo-velocita-laminare.svg": "2b664d01c55c5886f6846ef335ede7ac3f61fa8acb7679afdea231145fd3c7a5",
     "assets/0033b32f-resistenza-lineare-quadratica.svg": "ce844147573c66f15b51014352e49ec2adfc9314da5529d446ef0c4b014c920d",
@@ -96,7 +96,7 @@
     "assets/f80b27f5-densita-lineare-asta.svg": "c81a98aee49ff066da28b1cef623de802a51948bd63a225e322ac5a8ca8250b0",
     "assets/f88aee69-angolo-aderenza-piano-inclinato.svg": "f0de9154ba4f8771cf12030b706efcee29b26e7cf2b35a1e7b075283b77f972f",
     "chapters/01-misure-e-vettori.md": "6bc359c391a746a3d9a287bf423d1f76275e3ab1b91875204fe567fd11c847b1",
-    "chapters/02-cinematica-del-punto.md": "e9178201d33008ae46fafa8b311bcefe48b42b24b6ac134b26d0a624a7646da0",
+    "chapters/02-cinematica-del-punto.md": "c6a9a23d9ee2d4e3f3e629092f00b14683f08e2136e83752f4e5eb3a4488f258",
     "chapters/03-dinamica-del-punto.md": "fc782552e28b697b3c079f6e245544a04490f8a9f3d48a2cdb3b80a19e6f8181",
     "chapters/04-lavoro-ed-energia.md": "1b4cc148d6b07c03d08f51f2cfc2caa5d72960b4ee30b8e72aefd8b0d11f5943",
     "chapters/05-momento-angolare.md": "0b886a7303d84974d1778b73e1521781e5c0aa45a25974f9874239fc5500cb73",
@@ -112,8 +112,8 @@
     "esami.md": "6361d705d548a33ddd3806f2760e36d3a637ec39676eba29b6135efcb65bf248",
     "esercizi.md": "9c7059c655780c93d72ce268b80913fd7639d60236b2d51d8ea02eee23612741",
     "grafici.json": "e2f39157cce11790d7c20c544fc7ec68095ea557b0dad4bd87058a0f7470e463",
-    "ptsb.json": "e23304beb2826291a2df379736e19f46c7d89cf7ae7de3d4d88358cf8a4a1608",
-    "smartbook.json": "680d9ee9518e1a8f4d415b29913d8ef926091a49c85c468114e791e809b68278"
+    "ptsb.json": "8a8ddafbeb480465eaacdebee931727fb431c5e7f1520f90b0272d1bd7f55728",
+    "smartbook.json": "6a2bb1f65ecb231931f77f3906bd2a680a628308bdb53504ff76a69f0b6fb5bd"
   },
   "findings": [],
   "exercises": {

@@ -146,6 +146,7 @@ $$
 $$
 
 l'escursione è $12{,}03 - 11{,}99 = 0{,}04\ \mathrm{g}$, mentre l'errore assoluto rispetto al valore certificato è $|12{,}01 - 12{,}50| = 0{,}49\ \mathrm{g}$.
+
 4. Verifica e conclusione: le quattro misure sono molto vicine tra loro (escursione piccola), quindi la serie è precisa; tuttavia la media $12{,}01\ \mathrm{g}$ è lontana dal valore certificato $12{,}50\ \mathrm{g}$ (errore assoluto $0{,}49\ \mathrm{g}$), quindi la serie non è accurata, compatibilmente con la presenza di un errore sistematico (per esempio una bilancia non tarata).
 :::
 
