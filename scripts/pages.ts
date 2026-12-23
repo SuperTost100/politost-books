@@ -22,6 +22,7 @@ import {
   preprocessContent,
   renderFormulaLatex,
   renderNumberedFormulaHtml,
+  type BoxBlock,
   type Chapter,
   type ContentBlock,
   type Exercise,
@@ -120,6 +121,46 @@ function blocks(ctx: Context, list: ContentBlock[]): string {
   return list.map((block) => blockHtml(ctx, block)).join('\n');
 }
 
+/** The reader's words for each kind of box (src/lib/boxes.ts in politost-smartbook). */
+const BOX_WORDS = {
+  definition: 'Definizione',
+  theorem: 'Teorema',
+  proposition: 'Proposizione',
+  corollary: 'Corollario',
+  lemma: 'Lemma',
+  proof: 'Dimostrazione',
+  example: 'Esempio',
+  mistake: 'Errore tipico',
+  remark: 'Osservazione',
+} as const;
+const SOLUTION_WORD = 'Svolgimento';
+/** The prefix of a box's element id. The theorem kinds share one, because they share their numbering. */
+const BOX_ID_PREFIX = { definition: 'definizione', theorem: 'teorema', example: 'esempio', mistake: 'errore', remark: 'osservazione' } as const;
+
+/** A box with the class names the reader's stylesheet uses. Proofs and solutions are collapsed, as in the reader. */
+function boxHtml(ctx: Context, box: BoxBlock): string {
+  const fold = (kind: 'proof' | 'solution', content: Pick<BoxBlock, 'title' | 'blocks'>) => {
+    const word = kind === 'proof' ? BOX_WORDS.proof : SOLUTION_WORD;
+    const title = content.title ? ` <span class="sb-box-fold-qual">${inline(ctx, content.title)}</span>` : '';
+    return `<details class="sb-box-fold" data-fold="${kind}"><summary class="sb-box-fold-toggle"><span class="sb-box-word">${word}</span>${title}<span class="sb-box-chev" aria-hidden="true">▾</span></summary><div class="sb-box-fold-body">${blocks(ctx, content.blocks)}</div></details>`;
+  };
+  const tone = box.box === 'definition' || box.box === 'theorem' || box.box === 'mistake' ? box.box : 'plain';
+  const look = `${tone === 'definition' || tone === 'theorem' ? 'sb-box--tinted' : 'sb-box--line'}${box.proof || box.solution ? ' has-fold' : ''}`;
+  const open = `<div class="sb-box ${look}" data-box="${box.box}" data-tone="${tone}"`;
+  if (box.box === 'proof') return `${open}>${fold('proof', box)}</div>`;
+  const id = box.id ? ` id="${BOX_ID_PREFIX[box.box]}-${attr(box.id)}"` : '';
+  const number = box.id ? ` <span class="sb-box-num">${escapeHtml(box.id)}</span>` : '';
+  const title = box.title ? ` <span class="sb-box-sep" aria-hidden="true">·</span> <span class="sb-box-name">${inline(ctx, box.title)}</span>` : '';
+  return [
+    `${open}${id}>`,
+    `<div class="sb-box-main"><div class="sb-box-head"><span class="sb-box-label">${BOX_WORDS[box.kind ?? box.box]}${number}</span>${title}</div>`,
+    `<div class="sb-box-body">${blocks(ctx, box.blocks)}</div></div>`,
+    box.proof ? fold('proof', box.proof) : '',
+    box.solution ? fold('solution', box.solution) : '',
+    '</div>',
+  ].join('');
+}
+
 function blockHtml(ctx: Context, block: ContentBlock): string {
   switch (block.type) {
     case 'heading':
@@ -149,8 +190,17 @@ function blockHtml(ctx: Context, block: ContentBlock): string {
       const caption = block.caption ? `<figcaption>${escapeHtml(block.caption)}</figcaption>` : '';
       return `<figure class="sb-figure"><img src="${attr(`${ctx.base}${block.src}`)}" alt="${attr(block.alt)}" loading="lazy">${caption}</figure>`;
     }
+    case 'box':
+      return boxHtml(ctx, block);
   }
 }
+
+/**
+ * Escape the brackets in the JSON of each image marker. content-core looks for links in the whole paragraph,
+ * so the open bracket of a caption such as "su ]0,1[" would swallow the text up to the next link.
+ */
+const escapeImageBrackets = (content: string) =>
+  content.replace(/<!--IMAGE:.*?-->/g, (marker) => marker.replaceAll('[', '\\u005b').replaceAll(']', '\\u005d'));
 
 const flow = (ctx: Context, content: string) =>
   `<div class="content-flow sb-prose">${blocks(ctx, parseContentBlocks(preprocessContent(content)))}</div>`;
@@ -172,6 +222,7 @@ function plainTex(tex: string): string {
 export function plainText(content: string): string {
   return preprocessContent(content)
     .replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/^:::.*$/gm, ' ')
     .replace(/\$\$([\s\S]*?)\$\$/g, ' ')
     .replace(/\$([^$\n]+)\$/g, (_, tex: string) => plainTex(tex))
     .replace(/\[\[hover:([\d.]+)\]\]/g, '($1)')
@@ -190,12 +241,47 @@ export function describe(text: string, max = 155): string {
   return `${cut.slice(0, Math.max(cut.lastIndexOf(' '), max / 2)).replace(/[,;:.\s]+$/, '')}…`;
 }
 
+/** Boxes as Markdown quotes that start with their label, such as `> **Teorema 1.2** · di Weierstrass`. */
+function boxesToMarkdown(text: string): string {
+  const out: string[] = [];
+  let depth = 0; // 1 inside a box, 2 inside the solution of an example
+  let code = ''; // the fence that opened the current code block: only a bare one at least as long closes it
+  const lines = text.split('\n');
+  for (const [i, line] of lines.entries()) {
+    const fence = /^\s*(`{3,}|~{3,})/.exec(line)?.[1];
+    if (fence && !code) code = fence;
+    else if (fence?.startsWith(code) && line.trim() === fence) code = '';
+    const [, name, attrs = ''] = (!code && /^:::([a-z]+)(?:\{(.*)\})?\s*$/.exec(line)) || [];
+    if (name === 'solution' || (name && name in BOX_WORDS)) {
+      const value = (key: string) => new RegExp(`(?:^|\\s)${key}="([^"]*)"`).exec(attrs)?.[1];
+      const word = name === 'solution' ? SOLUTION_WORD : BOX_WORDS[(value('kind') ?? name) as keyof typeof BOX_WORDS];
+      const label = `**${[word, value('id')].filter(Boolean).join(' ')}**${value('title') ? ` · ${value('title')}` : ''}`;
+      // Blank lines around a label and after a box, or Markdown joins them to the paragraph next to them.
+      if (depth > 0 && out.at(-1) !== '>') out.push('>');
+      depth += 1;
+      out.push(`> ${label}`, '>');
+    } else if (depth > 0 && !code && /^:::\s*$/.test(line)) {
+      depth -= 1;
+      if (depth === 0 && lines[i + 1]?.trim()) out.push('');
+    } else {
+      out.push(depth > 0 ? `> ${line}`.trimEnd() : line);
+    }
+  }
+  return out.join('\n');
+}
+
 /** The Markdown copy of a chapter: its source, with the reader's own syntax turned into plain Markdown. */
 function chapterMarkdown(ctx: Context, chapter: Chapter, bookTitle: string, url: string): string {
   const absolute = (href: string) => (href.startsWith('/') ? `https://politost.it${href}` : href);
   const body = chapter.paragraphs
     .map((para, i) => {
+      // Links first: a `[` in a formula or a caption would otherwise start a link label.
       const text = para.content
+        .replace(/\{\{formula:([\d.]+)\}\}/g, (_, id: string) => `(${id})`)
+        .replace(/\[([^\]]+)\]\(ref:([^)]+)\)/g, (_, label: string, ref: string) => {
+          const href = refHref(ctx, ref);
+          return href ? `[${label}](${absolute(href)})` : label;
+        })
         .replace(/<!--FORMULA:([\d.]+)-->/g, (_, id: string) => {
           const f = ctx.formulas.get(id);
           return f ? `**(${f.id}) ${f.label}**\n\n${f.latex}` : '';
@@ -207,13 +293,8 @@ function chapterMarkdown(ctx: Context, chapter: Chapter, bookTitle: string, url:
           } catch {
             return '';
           }
-        })
-        .replace(/\{\{formula:([\d.]+)\}\}/g, (_, id: string) => `(${id})`)
-        .replace(/\[([^\]]+)\]\(ref:([^)]+)\)/g, (_, label: string, ref: string) => {
-          const href = refHref(ctx, ref);
-          return href ? `[${label}](${absolute(href)})` : label;
         });
-      return `## ${chapter.meta.number}.${i + 1} ${para.title}\n\n${text.trim()}`;
+      return `## ${chapter.meta.number}.${i + 1} ${para.title}\n\n${boxesToMarkdown(text).trim()}`;
     })
     .join('\n\n');
   return `---\ntitle: ${JSON.stringify(`${chapter.meta.number}. ${chapter.meta.title} · ${bookTitle}`)}\nurl: ${JSON.stringify(url)}\nlanguage: "it"\n---\n\n# ${chapter.meta.number}. ${chapter.meta.title}\n\n${body}\n`;
@@ -303,6 +384,7 @@ export async function writePages(dist: string, bundle: PtsbBundle, updated: stri
   const chapters = config.chapters.map((meta) => {
     const parsed = parseChapterMarkdown(bundle.chapterFiles[meta.file] ?? '', meta.number);
     parsed.meta = meta;
+    for (const para of parsed.paragraphs) para.content = escapeImageBrackets(para.content);
     return parsed;
   });
   const formulas = buildFormulaIndex(chapters);
