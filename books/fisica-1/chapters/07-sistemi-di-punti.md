@@ -106,7 +106,7 @@ $$\vec{M}^{(I)} = -\sum_{i<j} \vec{r}_{i,j} \times \vec{F}_{i,j} = \vec{0}$$
 
 :::
 
-:::image{src="assets/406232d1-centralita-forze-interne-ref0c30.svg" alt="Diagramma vettoriale con un polo O e due punti P_i e P_j: i vettori posizione r_i e r_j partono da O, il vettore r_ij congiunge P_i a P_j ed è la retta d'azione delle forze interne centrali F_ij e F_ji." caption="Fig. 7.1 — Punti Pᵢ e Pⱼ rispetto a un polo O: i vettori posizione rᵢ e rⱼ individuano i due punti, mentre rᵢⱼ congiunge Pᵢ a Pⱼ. Se la forza interna Fᵢⱼ è centrale, cioè diretta lungo la stessa retta di rᵢⱼ, il prodotto vettoriale rᵢⱼ × Fᵢⱼ è nullo: per questo il momento della coppia interna si annulla."}
+:::image{src="assets/406232d1-centralita-forze-interne-ra247af.svg" alt="Diagramma vettoriale con un polo O e due punti P_i e P_j: i vettori posizione r_i e r_j partono da O, il vettore r_ij congiunge P_i a P_j ed è la retta d'azione delle forze interne centrali F_ij e F_ji." caption="Fig. 7.1 — Punti Pᵢ e Pⱼ rispetto a un polo O: i vettori posizione rᵢ e rⱼ individuano i due punti, mentre rᵢⱼ congiunge Pᵢ a Pⱼ. Se la forza interna Fᵢⱼ è centrale, cioè diretta lungo la stessa retta di rᵢⱼ, il prodotto vettoriale rᵢⱼ × Fᵢⱼ è nullo: per questo il momento della coppia interna si annulla."}
 :::
 
 Questo risultato è alla base della **seconda equazione cardinale**, già incontrata per il punto materiale nella sezione sul [momento angolare del punto](ref:chapter/5#p3) e che per un sistema di punti, con polo $O$ fisso in un riferimento inerziale, diventa
@@ -221,7 +221,7 @@ $$y_{CM} = \frac{0,6 \text{ kg} \cdot 2 \text{ m} + 0,3 \text{ kg} \cdot 0 \text
 
 Il punto $(1,77; 0,31) \text{ m}$ cade all'interno del triangolo individuato dalle tre masse, come ci si attende dal fatto che il centro di massa è una media pesata delle posizioni. Il controllo dimensionale è immediato: ogni termine ha le dimensioni di $\text{kg} \cdot \text{m}$ al numeratore e $\text{kg}$ al denominatore, da cui $x_{CM}, y_{CM}$ risultano in metri.
 
-:::image{src="assets/f80b27f5-centro-massa-tre-particelle.svg" alt="Punti m1, m2, m3 nel piano xy con il centro di massa calcolato al loro interno" caption="Fig. 7.2 — Posizione delle tre particelle e del centro di massa nell'esempio svolto"}
+:::image{src="assets/f80b27f5-centro-massa-tre-particelle-rb20dbe.svg" alt="Punti m1, m2, m3 nel piano xy con il centro di massa calcolato al loro interno" caption="Fig. 7.2 — Posizione delle tre particelle e del centro di massa nell'esempio svolto"}
 :::
 
 ### Esempio svolto: asta omogenea e asta a densità variabile

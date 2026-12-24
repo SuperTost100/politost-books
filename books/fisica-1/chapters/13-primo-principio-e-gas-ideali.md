@@ -263,7 +263,7 @@ usando $p_A$ in bar e $V_A$ in litri senza conversione. L'errore produce due dif
 
 Le quattro trasformazioni quasi-statiche fondamentali — isocora, isobara, isoterma, adiabatica — sono già state definite nella sezione su [Sistemi termodinamici ed equilibrio](ref:chapter/12#p2); qui le applichiamo al gas ideale per calcolare esplicitamente $Q$, $W$ e $\Delta U$. Nel piano di Clapeyron $(V,p)$ una trasformazione isoterma è un ramo di iperbole, un'isobara un segmento orizzontale e un'isocora un segmento verticale; una trasformazione che attraversa stati di equilibrio è rappresentata da una curva continua, mentre una trasformazione che passa per stati di non equilibrio si disegna con una linea tratteggiata. In ogni caso vale il primo principio $\Delta U = Q - W$ con la convenzione di segno già fissata, e per il gas ideale l'energia interna dipende solo dalla temperatura, qualunque sia la trasformazione. In generale, se $c_V$ varia con $T$, la variazione di energia interna va calcolata con $\Delta U = n\int_{T_A}^{T_B} c_V(T)\,dT$; nelle applicazioni che seguono assumiamo, come è usuale in questo contesto, che $c_V$ (e quindi anche $c_p$ e $\gamma = c_p/c_V$) siano costanti nell'intervallo di temperatura considerato, cosicché si possa scrivere semplicemente $\Delta U = n c_V \Delta T$; questa stessa ipotesi è necessaria per integrare l'equazione delle adiabatiche reversibili e ottenere $T V^{\gamma-1} = \text{costante}$.
 
-:::image{src="assets/282f2feb-clapeyron-isocora-isobara-isoterma.svg" alt="Tre curve nel piano V-p passanti per lo stesso punto A: un'iperbole per l'isoterma, una retta orizzontale per l'isobara, una retta verticale per l'isocora" caption="Fig. 13.3 — Nel piano di Clapeyron, a partire dallo stesso stato A: l'isoterma è un ramo di iperbole (p proporzionale a 1/V), l'isobara una retta orizzontale e l'isocora una retta verticale"}
+:::image{src="assets/282f2feb-clapeyron-isocora-isobara-isoterma-raf6e6d.svg" alt="Tre curve nel piano V-p passanti per lo stesso punto A: un'iperbole per l'isoterma, una retta orizzontale per l'isobara, una retta verticale per l'isocora" caption="Fig. 13.3 — Nel piano di Clapeyron, a partire dallo stesso stato A: l'isoterma è un ramo di iperbole (p proporzionale a 1/V), l'isobara una retta orizzontale e l'isocora una retta verticale"}
 :::
 
 ### Isocore, isobare, isoterme
@@ -357,7 +357,7 @@ $$p\,V^{\gamma} = \text{costante}, \qquad T\,p^{\frac{1-\gamma}{\gamma}} = \text
 
 Nel piano $(V,p)$ una curva adiabatica reversibile è più inclinata di un'isoterma passante per lo stesso punto, perché $\gamma>1$: a parità di espansione, la pressione cala più rapidamente lungo l'adiabatica.
 
-:::image{src="assets/282f2feb-isoterma-vs-adiabatica-r6993d8.svg" alt="Confronto fra una curva isoterma e una curva adiabatica reversibile nel piano V-p, uscenti dallo stesso punto" caption="Fig. 13.4 — Isoterma ($p$ proporzionale a $1/V$) e adiabatica reversibile ($p$ proporzionale a $1/V^{\gamma}$) a partire dallo stesso stato iniziale: l'adiabatica è più inclinata perché $\gamma > 1$"}
+:::image{src="assets/282f2feb-isoterma-vs-adiabatica-rc077d4.svg" alt="Confronto fra una curva isoterma e una curva adiabatica reversibile nel piano V-p, uscenti dallo stesso punto" caption="Fig. 13.4 — Isoterma ($p$ proporzionale a $1/V$) e adiabatica reversibile ($p$ proporzionale a $1/V^{\gamma}$) a partire dallo stesso stato iniziale: l'adiabatica è più inclinata perché $\gamma > 1$"}
 :::
 
 Il lavoro in un'adiabatica reversibile si ottiene direttamente da $W=-\Delta U$:

@@ -331,7 +331,7 @@ Nel caso più generale di rototraslazione (il corpo non ruota attorno a un asse 
 
 **Schema e scelta del riferimento.** Il centro di massa del sistema coincide con il centro dell'asta e si muove solidalmente alla piattaforma con velocità $v_0$; nel riferimento del centro di massa i due punti compiono un moto circolare uniforme di raggio $R$ con velocità angolare $\omega$.
 
-:::image{src="assets/55a26821-konig-piattaforma-schema-rb17d7e.svg" alt="Due masse agli estremi di un'asta che ruota attorno al suo centro, il quale trasla con velocità v0" caption="Fig. 8.2 — Configurazione del sistema nel riferimento del centro di massa: le due masse $m$, agli estremi dell'asta di lunghezza $2R = 0{,}40\,\mathrm{m}$, ruotano con velocità angolare $\omega = 10\,\mathrm{s^{-1}}$ attorno al centro; il centro di massa trasla rispetto al laboratorio con velocità $v_0 = 0{,}8\,\mathrm{m/s}$."}
+:::image{src="assets/55a26821-konig-piattaforma-schema-r0e54a7.svg" alt="Due masse agli estremi di un'asta che ruota attorno al suo centro, il quale trasla con velocità v0" caption="Fig. 8.2 — Configurazione del sistema nel riferimento del centro di massa: le due masse $m$, agli estremi dell'asta di lunghezza $2R = 0{,}40\,\mathrm{m}$, ruotano con velocità angolare $\omega = 10\,\mathrm{s^{-1}}$ attorno al centro; il centro di massa trasla rispetto al laboratorio con velocità $v_0 = 0{,}8\,\mathrm{m/s}$."}
 :::
 
 **Equazioni.** Per il secondo teorema di König, [(7.19)](ref:formula/7.19),

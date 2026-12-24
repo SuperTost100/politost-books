@@ -55,7 +55,7 @@ pari all'area compresa fra la curva della trasformazione e l'asse dei volumi; se
 
 Un punto cruciale per riconoscere a vista le trasformazioni di un ciclo è che, a parità di punto di partenza, le adiabatiche reversibili hanno pendenza maggiore delle isoterme nel piano $(V,p)$, poiché $\gamma = c_p/c_V > 1$: le isoterme soddisfano $pV=\text{cost}$, le adiabatiche $pV^\gamma=\text{cost}$.
 
-:::image{src="assets/2ca43188-isoterma-adiabatica-pendenza-ra74151.svg" alt="Due curve nel piano V-p che si incontrano in un punto comune, con l'adiabatica più inclinata dell'isoterma" caption="Fig. 14.1 — Confronto tra un'isoterma reversibile e un'adiabatica reversibile che passano per lo stesso punto nel piano (V,p)"}
+:::image{src="assets/2ca43188-isoterma-adiabatica-pendenza-r6333f4.svg" alt="Due curve nel piano V-p che si incontrano in un punto comune, con l'adiabatica più inclinata dell'isoterma" caption="Fig. 14.1 — Confronto tra un'isoterma reversibile e un'adiabatica reversibile che passano per lo stesso punto nel piano (V,p)"}
 :::
 
 ### Il ciclo di Carnot
@@ -648,7 +648,7 @@ $$Q_{rev} = \int_A^B T\,dS$$
 
 e in un ciclo reversibile l'area racchiusa è la somma algebrica dei calori scambiati, positiva se il ciclo è percorso in senso orario; essendo un ciclo ($\Delta U=0$), quella stessa area rappresenta anche il lavoro compiuto, in perfetta analogia con il ruolo dell'area nel piano $(V,p)$. In questo diagramma un'isoterma reversibile è un segmento orizzontale e un'adiabatica reversibile è un segmento verticale (coerentemente con $\Delta S = 0$), mentre una trasformazione isocora o isobara reversibile è rappresentata da una curva crescente con la temperatura, come illustrato nella figura seguente.
 
-:::image{src="assets/b7b57303-diagramma-s-t-isoterma-isocora.svg" alt="Diagramma entropia-temperatura con una retta orizzontale (isoterma) e una curva crescente (isocora) che partono dallo stesso punto" caption="Fig. 14.7 — Andamento qualitativo di un'isoterma reversibile e di una trasformazione isocora reversibile nel piano (S, T), a partire dallo stesso stato iniziale."}
+:::image{src="assets/b7b57303-diagramma-s-t-isoterma-isocora-ra5487d.svg" alt="Diagramma entropia-temperatura con una retta orizzontale (isoterma) e una curva crescente (isocora) che partono dallo stesso punto" caption="Fig. 14.7 — Andamento qualitativo di un'isoterma reversibile e di una trasformazione isocora reversibile nel piano (S, T), a partire dallo stesso stato iniziale."}
 :::
 
 :::mistake{id="14.8"}

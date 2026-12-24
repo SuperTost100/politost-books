@@ -221,7 +221,7 @@ $$
 La somma è $3+\frac14+\frac{16}{5}=\frac{129}{20}$, come prima. Il risultato non dipende dall'ordine, ma il lavoro sì.
 :::
 
-:::image{src="assets/be3365e1-dominio-verticali-orizzontali.svg" alt="Regione compresa tra la retta y = 2x e la parabola y = 3 - x² per x tra 0 e 1" caption="Fig. 4.2 — Regione dell'esempio: tra y = 2x (sotto) e y = 3 − x² (sopra), con 0 ≤ x ≤ 1. Il vertice destro (1, 2) è il punto in cui le due curve si incontrano."}
+:::image{src="assets/be3365e1-dominio-verticali-orizzontali-ree592e.svg" alt="Regione Ω compresa tra la retta y = 2x e la parabola y = 3 - x² per x tra 0 e 1, chiusa a sinistra dal segmento x = 0 e a destra dal punto (1, 2)" caption="Fig. 4.2 — Regione dell'esempio: tra y = 2x (sotto) e y = 3 − x² (sopra), con 0 ≤ x ≤ 1. Il vertice destro (1, 2) è il punto in cui le due curve si incontrano."}
 :::
 
 :::mistake{id="4.2"}
