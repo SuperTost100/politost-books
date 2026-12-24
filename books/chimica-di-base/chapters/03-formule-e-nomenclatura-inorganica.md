@@ -231,7 +231,7 @@ Sono **composti binari** (due soli elementi):
 6. idruri covalenti;
 7. sali binari.
 
-   Sono **composti ternari** (tre elementi):
+Sono **composti ternari** (tre elementi):
 
 8. idrossidi, che si ottengono formalmente dalla reazione di un ossido basico con acqua;
 9. ossiacidi, che si ottengono formalmente dalla reazione di un ossido acido con acqua;

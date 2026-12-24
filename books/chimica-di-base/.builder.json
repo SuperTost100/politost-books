@@ -1,7 +1,7 @@
 {
   "projectId": "fdf37a45-aa49-4187-86d5-f26d83a8db74",
-  "exportId": "cb549517-2f54-47f2-916a-893701642240",
-  "exportedAt": "2026-12-23T23:08:18.281Z",
+  "exportId": "0870fc69-1db4-41f0-a031-3d071d4b9e96",
+  "exportedAt": "2026-12-24T01:33:40.969Z",
   "builderVersion": "0.8.0-alpha",
   "files": {
     "assets/0001dc9b-energia-combustione.svg": "7f3eb2bc64003ca6ad2f755b959bd490819df64a8b2d7223c9bfe862cdcb082a",
@@ -104,7 +104,7 @@
     "assets/impaccamento-compatto.png": "f00cf7de7eabea80d305a406bb8010edb388728be6e3212407167e210e5fb572",
     "chapters/01-materia-misure-e-metodo-scientifico.md": "06bf3c9688cbdd10607c5aa85966af9f84a18046c13f82550e0bd40d26eee641",
     "chapters/02-atomi-elementi-e-mole.md": "9482ef326a7f47b79801174e9ade69626aa089fb1823171bd194b33cdac3e831",
-    "chapters/03-formule-e-nomenclatura-inorganica.md": "aec68d77b21801c036f1690f691971750fd1d7d6ee3d76ac572a41ee1d21b67e",
+    "chapters/03-formule-e-nomenclatura-inorganica.md": "bc5bb6d132940126457097fa36209f133bd2336512e79e832469d0e8cba91152",
     "chapters/04-stechiometria.md": "09d315f3db508e7937472d3d24141464a77e4ea22a9be1b5968a7e95e6278d07",
     "chapters/05-classi-di-reazioni-chimiche.md": "1d3c12d527953783899c0804b01bb49d4a14a29f9bb354028fd3dcf6cd384c2a",
     "chapters/06-lo-stato-gassoso.md": "a253cd5e5d8dc3de2c0c88687bb3f831d0762f82847cb5c568914c1fb2c2c747",
@@ -122,7 +122,7 @@
     "esami.md": "e3f3a6f62c4980f6b497dfd90db2c2877772faac0592501e0adadcbbb2a914e7",
     "esercizi.md": "c6bdf43dc1cf47fa4ce3bc77fb3c39772bc130791d1f2932fcbed7c35d974eb1",
     "grafici.json": "db46bab99b65360ae30584ac64b1cb3b876e5a027a09608a5b6eb628cdee27e3",
-    "ptsb.json": "9f506e5dbb7a6e66f94881680d07e7ce9ee8e08d0d2c9c844bd8cd827eb36ea3",
+    "ptsb.json": "e9251efa2bedc082d18fa37f1c77163808202f0e965188afaa09d17e86b6e579",
     "smartbook.json": "b6aa9a4f206a9c63af6f97775581207edaa0a452249c347d70f684f8acb68477"
   },
   "findings": [],
