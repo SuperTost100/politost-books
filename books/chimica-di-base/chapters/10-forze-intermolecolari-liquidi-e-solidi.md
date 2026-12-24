@@ -110,14 +110,14 @@ La pressione di vapore dell'etanolo è 115 mmHg a 34,9 °C e la sua entalpia di 
 2. Strategia: si usa la forma a due punti di {{formula:10.2}} per ricavare $T_2$.
 3. Calcolo:
 
-$$
-\begin{aligned}
-\ln\frac{760}{115} &= -\frac{38\,600}{8,314}\left(\frac{1}{T_2}-\frac{1}{308,05}\right)\\
-1,8884 &= -4642,8\left(\frac{1}{T_2}-3,2462\times10^{-3}\right)\\
-\frac{1}{T_2} &= 3,2462\times10^{-3} - 4,0674\times10^{-4} = 2,8395\times10^{-3} \text{ K}^{-1}\\
-T_2 &= 352,2 \text{ K} = 79,0\ °\text{C}
-\end{aligned}
-$$
+   $$
+   \begin{aligned}
+   \ln\frac{760}{115} &= -\frac{38\,600}{8,314}\left(\frac{1}{T_2}-\frac{1}{308,05}\right)\\
+   1,8884 &= -4642,8\left(\frac{1}{T_2}-3,2462\times10^{-3}\right)\\
+   \frac{1}{T_2} &= 3,2462\times10^{-3} - 4,0674\times10^{-4} = 2,8395\times10^{-3} \text{ K}^{-1}\\
+   T_2 &= 352,2 \text{ K} = 79,0\ °\text{C}
+   \end{aligned}
+   $$
 
 4. Verifica: il punto normale di ebollizione misurato dell'etanolo è $78,4\ °\text{C}$; il risultato si discosta di circa $0,6\ °\text{C}$, uno scarto compatibile con l'ipotesi di $\Delta H_{vap}$ costante nell'intervallo di temperatura.
 :::
@@ -173,16 +173,16 @@ Calcolare il calore necessario per portare 1,00 mol di ghiaccio da $-20,0\ °\te
 2. Strategia: si somma il calore di ciascun tratto, scaldamento del ghiaccio, fusione, scaldamento dell'acqua, vaporizzazione, scaldamento del vapore.
 3. Calcolo:
 
-$$
-\begin{aligned}
-q_1 &= m\,c_{ghiaccio}\,\Delta T = 18,02 \times 2,09 \times 20,0 = 753 \text{ J}\\
-q_2 &= n\,\Delta H_{fus} = 1,00 \times 6010 = 6010 \text{ J}\\
-q_3 &= m\,c_{acqua}\,\Delta T = 18,02 \times 4,18 \times 100,0 = 7534 \text{ J}\\
-q_4 &= n\,\Delta H_{vap} = 1,00 \times 40\,700 = 40\,700 \text{ J}\\
-q_5 &= m\,c_{vapore}\,\Delta T = 18,02 \times 2,03 \times 20,0 = 732 \text{ J}\\
-q_{tot} &= q_1+q_2+q_3+q_4+q_5 \approx 55\,700 \text{ J} = 55,7 \text{ kJ}
-\end{aligned}
-$$
+   $$
+   \begin{aligned}
+   q_1 &= m\,c_{ghiaccio}\,\Delta T = 18,02 \times 2,09 \times 20,0 = 753 \text{ J}\\
+   q_2 &= n\,\Delta H_{fus} = 1,00 \times 6010 = 6010 \text{ J}\\
+   q_3 &= m\,c_{acqua}\,\Delta T = 18,02 \times 4,18 \times 100,0 = 7534 \text{ J}\\
+   q_4 &= n\,\Delta H_{vap} = 1,00 \times 40\,700 = 40\,700 \text{ J}\\
+   q_5 &= m\,c_{vapore}\,\Delta T = 18,02 \times 2,03 \times 20,0 = 732 \text{ J}\\
+   q_{tot} &= q_1+q_2+q_3+q_4+q_5 \approx 55\,700 \text{ J} = 55,7 \text{ kJ}
+   \end{aligned}
+   $$
 
 4. Verifica: il contributo dominante è la vaporizzazione ($q_4$), coerente con il fatto che $\Delta H_{vap} \gg \Delta H_{fus}$ per l'acqua a causa dei numerosi legami a idrogeno da rompere; il risultato ha senso di grandezza per 1 mole di acqua.
 :::
@@ -273,7 +273,7 @@ Il ferro a temperatura ambiente cristallizza in una cella cubica a corpo centrat
 
 3. *Calcolo*:
 
-$$V_{\text{corr}} = f \cdot V_{\text{molare}} = 0,68 \times 7,09\ \text{cm}^3/\text{mol} = 4,82\ \text{cm}^3/\text{mol}$$
+   $$V_{\text{corr}} = f \cdot V_{\text{molare}} = 0,68 \times 7,09\ \text{cm}^3/\text{mol} = 4,82\ \text{cm}^3/\text{mol}$$
 
 4. *Verifica*: $V_{\text{corr}} < V_{\text{molare}}$, come deve essere perché una parte del volume molare apparente è vuoto; il valore di $V_{\text{corr}}$, diviso per il volume di un singolo atomo di Fe (noto da misure di raggio atomico), permette poi di risalire al numero di Avogadro.
 :::

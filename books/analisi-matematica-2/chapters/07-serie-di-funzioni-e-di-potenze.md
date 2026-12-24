@@ -195,7 +195,9 @@ Sia $A \subseteq \mathbb{R}$.
 2. La serie **converge assolutamente** in $A$ se per ogni $x \in A$ converge la serie numerica $\sum_{k=0}^{\infty} |f_k(x)|$.
 3. La serie **converge uniformemente** in $A$ a $s$ se $s_n \rightrightarrows s$ in $A$, cioè $\|s_n - s\|_{\infty,A} = \sup_{x\in A}|s_n(x) - s(x)| \to 0$.
 4. La serie **converge totalmente** in $A$ se le funzioni $f_k$ sono limitate in $A$ e converge la serie numerica
-$\displaystyle \sum_{k=0}^{\infty} \|f_k\|_{\infty,A} = \sum_{k=0}^{\infty} \sup_{x\in A} |f_k(x)|.$
+
+   $$\sum_{k=0}^{\infty} \|f_k\|_{\infty,A} = \sum_{k=0}^{\infty} \sup_{x\in A} |f_k(x)|.$$
+
 :::
 
 L'insieme di convergenza puntuale si trova con i criteri per le serie numeriche, trattando $x$ come parametro. Per le serie di segno qualunque si usano i criteri visti in [Serie di segno qualunque](ref:chapter/6#p5). Per quella uniforme occorre invece stimare $\sup_x |s(x)-s_n(x)|$, cioè il resto, in tutto l'insieme $A$ considerato.
@@ -346,7 +348,8 @@ Per una serie centrata in $x_0$ le possibilità sono tre.
 - $R=0$: la serie converge solo in $x_0$.
 - $R=+\infty$: la serie converge in ogni $x\in\mathbb{R}$.
 - $0<R<+\infty$: l'insieme di convergenza $A$ soddisfa
-$\displaystyle \{x : |x-x_0|<R\}\subseteq A\subseteq \{x : |x-x_0|\le R\}.$
+
+  $$\{x : |x-x_0|<R\}\subseteq A\subseteq \{x : |x-x_0|\le R\}.$$
 
 Dentro l'intervallo $(x_0-R,x_0+R)$ la convergenza è assoluta. Fuori dall'intervallo $\lbrack x_0-R,x_0+R\rbrack $ la serie non converge. Nei due estremi $x_0\pm R$ può succedere di tutto, e va studiato caso per caso.
 
@@ -364,8 +367,10 @@ Sono due esempi tipici.
 
 - La serie $\sum_{k=0}^\infty k\,x^k$ ha $R=1$, perché $\sqrt[k]{k}\to 1$.
 - Per $\sum_{k=0}^\infty \frac{k!}{k^k}x^k$ si ha
-$\displaystyle \frac{|a_{k+1}|}{|a_k|}=\frac{(k+1)!}{(k+1)^{k+1}}\cdot\frac{k^k}{k!}=\left(\frac{k}{k+1}\right)^k=\left(1+\frac1k\right)^{-k}\to e^{-1},$
-quindi $R=e$.
+
+  $$\frac{|a_{k+1}|}{|a_k|}=\frac{(k+1)!}{(k+1)^{k+1}}\cdot\frac{k^k}{k!}=\left(\frac{k}{k+1}\right)^k=\left(1+\frac1k\right)^{-k}\to e^{-1},$$
+
+  quindi $R=e$.
 
 **Serie lacunari.** Quando infiniti coefficienti sono nulli, il limite di $|a_{k+1}|/|a_k|$ non ha senso e la formula non si applica. Nella serie $\sum_{k=0}^\infty x^{k!}$ gli unici coefficienti non nulli sono quelli di indice $k!$. Si applica allora direttamente il criterio del rapporto numerico ai termini $x^{k!}$:
 
@@ -451,11 +456,16 @@ Calcoliamo $S(x)=\sum_{k=1}^\infty k^2x^k$ per $|x|<1$.
 
 1. Per $x=0$ la somma vale $0$. Sia $x\ne 0$ con $|x|<1$.
 2. Si parte da $\sum_{k=0}^\infty x^k=\frac1{1-x}$ e si deriva termine a termine due volte:
-$\displaystyle \sum_{k=1}^\infty kx^{k-1}=\frac1{(1-x)^2},\qquad \sum_{k=2}^\infty k(k-1)x^{k-2}=\frac2{(1-x)^3}.$
+
+   $$\sum_{k=1}^\infty kx^{k-1}=\frac1{(1-x)^2},\qquad \sum_{k=2}^\infty k(k-1)x^{k-2}=\frac2{(1-x)^3}.$$
+
 3. Nella seconda serie si cambia indice ponendo $j=k-1$, così che parta da $j=1$ e compaia $x^{j-1}$. Poi si scrive $j(j+1)=j^2+j$ e si usa di nuovo la prima formula:
-$\displaystyle \frac{2}{(1-x)^3}=\sum_{j=1}^\infty j(j+1)x^{j-1}=\sum_{j=1}^\infty j^2x^{j-1}+\sum_{j=1}^\infty jx^{j-1}=\frac1x\,S(x)+\frac1{(1-x)^2}.$
+
+   $$\frac{2}{(1-x)^3}=\sum_{j=1}^\infty j(j+1)x^{j-1}=\sum_{j=1}^\infty j^2x^{j-1}+\sum_{j=1}^\infty jx^{j-1}=\frac1x\,S(x)+\frac1{(1-x)^2}.$$
+
 4. Si isola $S(x)$:
-$\displaystyle S(x)=\frac{2x}{(1-x)^3}-\frac{x}{(1-x)^2}=\frac{2x-x(1-x)}{(1-x)^3}=\frac{x^2+x}{(1-x)^3}.$
+
+   $$S(x)=\frac{2x}{(1-x)^3}-\frac{x}{(1-x)^2}=\frac{2x-x(1-x)}{(1-x)^3}=\frac{x^2+x}{(1-x)^3}.$$
 
 Come controllo, in $x=\tfrac12$ si ottiene $\sum k^2/2^k=\frac{1/4+1/2}{1/8}=6$.
 :::

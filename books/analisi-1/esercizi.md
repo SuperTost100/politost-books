@@ -1514,8 +1514,13 @@ $$\cos x = 1-\frac{x^2}{2}+\frac{x^4}{24}+o(x^4)$$
 
 da {{formula:8.2}}. Sottraendo:
 
-$$f(x)=\left(1+\frac{x^2}{2}-\frac{x^4}{8}\right)-\left(1-\frac{x^2}{2}+\frac{x^4}{24}\right)+o(x^4)$$
-$$=x^2-\frac{x^4}{8}-\frac{x^4}{24}+o(x^4)=x^2-\frac{x^4}{6}+o(x^4).$$
+$$
+f(x)=\left(1+\frac{x^2}{2}-\frac{x^4}{8}\right)-\left(1-\frac{x^2}{2}+\frac{x^4}{24}\right)+o(x^4)
+$$
+
+$$
+=x^2-\frac{x^4}{8}-\frac{x^4}{24}+o(x^4)=x^2-\frac{x^4}{6}+o(x^4).
+$$
 
 Il termine di grado più basso non nullo è $x^2$, quindi per {{formula:6.10}} $f(x)$ è infinitesima di ordine $2$ rispetto a $\varphi(x)=x$, con parte principale $x^2$. In formule,
 

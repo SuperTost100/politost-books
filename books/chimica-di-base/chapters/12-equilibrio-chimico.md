@@ -168,7 +168,7 @@ Scrivere il quoziente di reazione per la decomposizione del pentossido di diazot
 2. *Strategia*: si applica la definizione, con i prodotti al numeratore e i reagenti al denominatore, ciascuno elevato al proprio coefficiente stechiometrico.
 3. *Calcolo*:
 
-$$Q_c = \frac{\lbrack NO_2\rbrack ^4 \cdot \lbrack O_2\rbrack }{\lbrack N_2O_5\rbrack ^2}$$
+   $$Q_c = \frac{\lbrack NO_2\rbrack ^4 \cdot \lbrack O_2\rbrack }{\lbrack N_2O_5\rbrack ^2}$$
 
 4. *Verifica*: gli esponenti (4, 1, 2) coincidono con i coefficienti stechiometrici bilanciati, e tutte le specie sono gassose, quindi compaiono tutte nell'espressione.
 :::
@@ -227,27 +227,27 @@ Calcolare le concentrazioni di tutte le specie all'equilibrio.
 2. *Strategia*: poiché si forniscono dati sullo stato iniziale e si chiede lo stato di equilibrio, si costruisce uno schema ICE in termini di molarità.
 3. *Calcolo*. Le concentrazioni iniziali sono
 
-$$c_{CO}(0) = c_{H_2O}(0) = \frac{0{,}250}{125 \times 10^{-3}} = 2{,}00\ \text{M}$$
+   $$c_{CO}(0) = c_{H_2O}(0) = \frac{0{,}250}{125 \times 10^{-3}} = 2{,}00\ \text{M}$$
 
-Lo schema ICE, con tutti i coefficienti stechiometrici pari a 1, è:
+   Lo schema ICE, con tutti i coefficienti stechiometrici pari a 1, è:
 
-- Iniziale: $c_{CO}(0) = 2{,}00$; $c_{H_2O}(0) = 2{,}00$; $c_{CO_2}(0) = 0$; $c_{H_2}(0) = 0$
-- Variazione: $-x$; $-x$; $+x$; $+x$
-- Equilibrio: $\lbrack CO\rbrack  = 2{,}00 - x$; $\lbrack H_2O\rbrack  = 2{,}00 - x$; $\lbrack CO_2\rbrack  = x$; $\lbrack H_2\rbrack  = x$
+   - Iniziale: $c_{CO}(0) = 2{,}00$; $c_{H_2O}(0) = 2{,}00$; $c_{CO_2}(0) = 0$; $c_{H_2}(0) = 0$
+   - Variazione: $-x$; $-x$; $+x$; $+x$
+   - Equilibrio: $\lbrack CO\rbrack  = 2{,}00 - x$; $\lbrack H_2O\rbrack  = 2{,}00 - x$; $\lbrack CO_2\rbrack  = x$; $\lbrack H_2\rbrack  = x$
 
-Sostituendo nell'espressione di $K_c$:
+   Sostituendo nell'espressione di $K_c$:
 
-$$K_c = \frac{\lbrack CO_2\rbrack \cdot[H_2]}{\lbrack CO\rbrack \cdot[H_2O]} \;\Rightarrow\; 1{,}56 = \frac{x \cdot x}{(2{,}00-x)\cdot(2{,}00-x)}$$
+   $$K_c = \frac{\lbrack CO_2\rbrack \cdot[H_2]}{\lbrack CO\rbrack \cdot[H_2O]} \;\Rightarrow\; 1{,}56 = \frac{x \cdot x}{(2{,}00-x)\cdot(2{,}00-x)}$$
 
-che si riduce all'equazione di secondo grado
+   che si riduce all'equazione di secondo grado
 
-$$0{,}56\,x^2 - 6{,}24\,x + 6{,}24 = 0$$
+   $$0{,}56\,x^2 - 6{,}24\,x + 6{,}24 = 0$$
 
-le cui radici sono $x_1 = 10{,}0$ e $x_2 = 1{,}1107$.
+   le cui radici sono $x_1 = 10{,}0$ e $x_2 = 1{,}1107$.
 
 4. *Verifica*. La radice $x_1 = 10{,}0$ va scartata perché priva di significato fisico: sottraendola dalla concentrazione iniziale di $2{,}00\ \text{M}$ si otterrebbe una concentrazione negativa di CO e $H_2O$, il che è impossibile. Si accetta quindi $x_2 = 1{,}1107$, da cui
 
-$$\lbrack CO\rbrack  = \lbrack H_2O\rbrack  = 2{,}00 - 1{,}1107 = 0{,}889\ \text{M}, \qquad \lbrack CO_2\rbrack  = \lbrack H_2\rbrack  = 1{,}11\ \text{M}$$
+   $$\lbrack CO\rbrack  = \lbrack H_2O\rbrack  = 2{,}00 - 1{,}1107 = 0{,}889\ \text{M}, \qquad \lbrack CO_2\rbrack  = \lbrack H_2\rbrack  = 1{,}11\ \text{M}$$
 
 :::
 
@@ -284,11 +284,11 @@ Se all'equilibrio la molarità di HI è $0{,}078\ \text{M}$, calcolare $K_c$.
 2. *Strategia*: si calcola la concentrazione iniziale di HI, si costruisce lo schema ICE con la variazione $-2x$ per HI (coefficiente 2) e $+x$ per $H_2$ e $I_2$, si determina $x$ dal confronto tra concentrazione iniziale e concentrazione di equilibrio nota, infine si sostituisce nell'espressione di $K_c$.
 3. *Calcolo*:
 
-$$\lbrack HI\rbrack _0 = \frac{0{,}200\ \text{mol}}{2{,}00\ \text{L}} = 0{,}100\ \text{M}$$
+   $$\lbrack HI\rbrack _0 = \frac{0{,}200\ \text{mol}}{2{,}00\ \text{L}} = 0{,}100\ \text{M}$$
 
-Dallo schema ICE, $\lbrack HI\rbrack _{eq} = \lbrack HI\rbrack _0 - 2x = 0{,}078\ \text{M}$, da cui $2x = 0{,}100 - 0{,}078 = 0{,}022\ \text{M}$ e quindi $x = 0{,}011\ \text{M}$. Allora $\lbrack H_2\rbrack _{eq} = \lbrack I_2\rbrack _{eq} = x = 0{,}011\ \text{M}$, e
+   Dallo schema ICE, $\lbrack HI\rbrack _{eq} = \lbrack HI\rbrack _0 - 2x = 0{,}078\ \text{M}$, da cui $2x = 0{,}100 - 0{,}078 = 0{,}022\ \text{M}$ e quindi $x = 0{,}011\ \text{M}$. Allora $\lbrack H_2\rbrack _{eq} = \lbrack I_2\rbrack _{eq} = x = 0{,}011\ \text{M}$, e
 
-$$K_c = \frac{\lbrack H_2\rbrack \cdot[I_2]}{\lbrack HI\rbrack ^2} = \frac{(0{,}011)(0{,}011)}{(0{,}078)^2} = 0{,}020$$
+   $$K_c = \frac{\lbrack H_2\rbrack \cdot[I_2]}{\lbrack HI\rbrack ^2} = \frac{(0{,}011)(0{,}011)}{(0{,}078)^2} = 0{,}020$$
 
 4. *Verifica*: il risultato coincide con il valore riportato come riferimento per questo tipo di esercizio, ed è adimensionale per coerenza con il fatto che il numero di moli gassose di prodotti e reagenti è lo stesso (2 su entrambi i lati).
 :::
@@ -381,9 +381,9 @@ Si consideri l'equilibrio $\mathrm{2\,NO_2(g) \rightleftharpoons N_2O_4(g)}$ a $
 2. *Strategia.* Poiché il volume viene dimezzato a temperatura costante, per la legge di Boyle la pressione totale raddoppia e con essa, essendo $c = n/V$, raddoppiano anche tutte le concentrazioni. Si calcolano le nuove concentrazioni dopo la compressione e si confronta il quoziente $Q_c$ risultante con $K_c$ per prevedere il verso della reazione.
 3. *Calcolo.* Dopo la compressione: $c_{\mathrm{NO_2}}(t_+) = 0{,}20\ \mathrm{mol}/0{,}500\ \mathrm{L} = 0{,}40\ \mathrm{M}$ e $c_{\mathrm{N_2O_4}}(t_+) = 9{,}86\ \mathrm{mol}/0{,}500\ \mathrm{L} = 19{,}72\ \mathrm{M}$. Il quoziente di reazione immediatamente dopo la compressione vale
 
-$$Q_c(t_+) = \frac{c_{\mathrm{N_2O_4}}(t_+)}{c_{\mathrm{NO_2}}(t_+)^2} = \frac{19{,}72}{0{,}40^2} = 123{,}3\ \mathrm{M^{-1}}.$$
+   $$Q_c(t_+) = \frac{c_{\mathrm{N_2O_4}}(t_+)}{c_{\mathrm{NO_2}}(t_+)^2} = \frac{19{,}72}{0{,}40^2} = 123{,}3\ \mathrm{M^{-1}}.$$
 
-Poiché $Q_c(t_+) = 123{,}3\ \mathrm{M^{-1}} < K_c = 246{,}5\ \mathrm{M^{-1}}$, il sistema non è più all'equilibrio e, per quanto visto nella verifica quantitativa dello spostamento, la reazione deve procedere verso destra, formando ulteriore $\mathrm{N_2O_4}$.
+   Poiché $Q_c(t_+) = 123{,}3\ \mathrm{M^{-1}} < K_c = 246{,}5\ \mathrm{M^{-1}}$, il sistema non è più all'equilibrio e, per quanto visto nella verifica quantitativa dello spostamento, la reazione deve procedere verso destra, formando ulteriore $\mathrm{N_2O_4}$.
 
 4. *Verifica qualitativa con Le Châtelier.* La reazione passa da due moli di gas (reagenti) a una mole di gas (prodotto), cioè $\Delta n = 1 - 2 = -1 < 0$. Una diminuzione di volume (aumento di pressione) deve spostare l'equilibrio verso il membro con il minor numero di moli gassose, cioè verso $\mathrm{N_2O_4}$: la previsione qualitativa di Le Châtelier è quindi coerente con il calcolo quantitativo di $Q_c$ rispetto a $K_c$.
 

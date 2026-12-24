@@ -53,9 +53,7 @@ Un composto puro contiene, in massa, il 5,9 % di H e il 94,0 % di O; la sua mass
 2. *Strategia*: si convertono le masse in moli, si trova il rapporto minimo tra gli atomi (formula minima), quindi si confronta la massa molare della formula minima con quella sperimentale per ottenere il fattore moltiplicativo.
 3. *Calcolo*: le moli di H sono $5{,}9\ \mathrm{g} / 1{,}008\ \mathrm{g/mol} \approx 5{,}9$ mol; le moli di O sono $94{,}0\ \mathrm{g} / 16{,}00\ \mathrm{g/mol} \approx 5{,}87$ mol. Dividendo entrambe per il valore più piccolo si ottiene un rapporto $\mathrm{H{:}O} \approx 1{:}1$, da cui la formula minima $\mathrm{HO}$, con massa molare $M_{\text{formula minima}} \approx 17{,}01\ \mathrm{g/mol}$. Il fattore è
 
-$$
-f = \frac{34{,}10}{17{,}01} \approx 2
-$$
+   $$f = \frac{34{,}10}{17{,}01} \approx 2$$
 
 4. *Verifica*: moltiplicando per 2 gli indici della formula minima si ottiene la formula molecolare $\mathrm{H_2O_2}$, coerente con la massa molare data.
 :::

@@ -71,8 +71,10 @@ Un'equazione del tipo $y'=g(t)\,h(y)$, con $g$ continua e $h$ di classe $C^1$, s
 
 1. Ogni zero $y_*$ di $h$ dà la soluzione costante $y\equiv y_*$.
 2. Dove $h(y)\neq 0$ si separano le variabili:
-$\displaystyle \int\frac{dy}{h(y)}=\int g(t)\,dt$
-Si ricava poi $y$ in funzione di $t$.
+
+   $$\int\frac{dy}{h(y)}=\int g(t)\,dt$$
+
+   Si ricava poi $y$ in funzione di $t$.
 
 :::example{id="9.2"}
 Risolviamo $y'=t\,y^2$, $y(0)=1$.
@@ -80,7 +82,9 @@ Risolviamo $y'=t\,y^2$, $y(0)=1$.
 1. La soluzione costante $y=0$ non è accettabile, perché non soddisfa $y(0)=1$.
 2. Per $y\neq0$ si ha $\int y^{-2}\,dy=\int t\,dt$, cioè $-\dfrac1y=\dfrac{t^2}{2}+c$.
 3. Da $y(0)=1$ segue $-1=c$, quindi
-$\displaystyle y(t)=\frac{1}{1-\frac{t^2}{2}}=\frac{2}{2-t^2}$
+
+   $$y(t)=\frac{1}{1-\frac{t^2}{2}}=\frac{2}{2-t^2}$$
+
 4. Questa funzione è soluzione solo nell'intervallo $(-\sqrt2,\sqrt2)$, che contiene $t_0=0$. Agli estremi diverge.
 :::
 

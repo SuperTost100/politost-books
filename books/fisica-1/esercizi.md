@@ -13,11 +13,16 @@ Usa il prodotto scalare in componenti e la relazione tra prodotto scalare, modul
 
 :::solution
 Il prodotto scalare è {{formula:1.8}}:
-$\displaystyle \vec{a}\cdot\vec{b}=1\cdot3+2\cdot4=11.$
+
+$$\vec{a}\cdot\vec{b}=1\cdot3+2\cdot4=11.$$
+
 I moduli sono
-$\displaystyle |\vec{a}|=\sqrt{1^2+2^2}=\sqrt{5},\qquad |\vec{b}|=\sqrt{3^2+4^2}=5.$
+
+$$|\vec{a}|=\sqrt{1^2+2^2}=\sqrt{5},\qquad |\vec{b}|=\sqrt{3^2+4^2}=5.$$
+
 Per la definizione di prodotto scalare {{formula:1.7}}, si ha $\vec{a}\cdot\vec{b}=|\vec{a}||\vec{b}|\cos\theta$. Pertanto
-$\displaystyle \cos\theta=\frac{11}{5\sqrt{5}}.$
+
+$$\cos\theta=\frac{11}{5\sqrt{5}}.$$
 :::
 :::
 
@@ -31,9 +36,13 @@ Calcola il modulo con le componenti cartesiane; dividi poi ciascuna componente p
 
 :::solution
 Il modulo è {{formula:1.5}}:
-$\displaystyle |\vec{v}|=\sqrt{(-3)^2+4^2}=5.$
+
+$$|\vec{v}|=\sqrt{(-3)^2+4^2}=5.$$
+
 Il versore concorde con $\vec{v}$ si ottiene dividendo il vettore per il suo modulo:
-$\displaystyle \hat{v}=\frac{\vec{v}}{|\vec{v}|}=\left(-\frac{3}{5},\frac{4}{5}\right).$
+
+$$\hat{v}=\frac{\vec{v}}{|\vec{v}|}=\left(-\frac{3}{5},\frac{4}{5}\right).$$
+
 Il suo modulo è $\sqrt{(3/5)^2+(4/5)^2}=1$, come richiesto.
 :::
 :::

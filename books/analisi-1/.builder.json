@@ -1,8 +1,8 @@
 {
   "projectId": "00005efd-1d6a-448d-9385-82e8792d72e8",
-  "exportId": "a4541409-cdb7-46cd-9e53-50eb7ccbb5cc",
-  "exportedAt": "2026-12-04T13:32:00.945Z",
-  "builderVersion": "0.7.1-alpha",
+  "exportId": "5216d388-9f7f-4169-b26b-d4ad138e02cd",
+  "exportedAt": "2026-12-23T23:08:01.813Z",
+  "builderVersion": "0.8.0-alpha",
   "files": {
     "assets/085f8d30-soluzione-cauchy-esponenziale.svg": "c933587387217d3f86cad50f97eba854cda13e740c8f6aa2eaa6bfb2b6d122e9",
     "assets/122916aa-grafico-valore-assoluto.svg": "15758025511fbc6c4c8d93131325e3abbb5ab1aa53b859e33efb2ae23f03dcde",
@@ -54,17 +54,17 @@
     "chapters/03-funzioni-reali.md": "78c96ab8dab2b23886d8bd17656740c96f01335b883ba6251fcd3e4cd1681964",
     "chapters/04-limiti-e-successioni.md": "d3bd655d74b67a7c888b5850e7be3862081d6df2ae1a8b221e5fec887560cdf9",
     "chapters/05-continuita.md": "0ddde25e3c314c9567e557d47fdb5adf241fbd459c2fc761d3213ba8f4f33ed6",
-    "chapters/06-limiti-notevoli-e-confronto-asintotico.md": "80ea8361dbf707214b96264fdeb19ed4799db036bb18d2ebe914f74661ec257e",
-    "chapters/07-calcolo-differenziale.md": "301c508a07ca36d25efaeb1e75e28c6142ab34ae151e02aae4101bbaa3574862",
-    "chapters/08-taylor-e-studio-di-funzione.md": "b95881cde3ad8aeea34d2c79c39f6ad48126c558592bb5ab72f6ca5158e39d43",
-    "chapters/09-calcolo-integrale.md": "331c5e0b46683f06d11ca230945bd10cfc21e21731803a200207f71fceb7ff87",
+    "chapters/06-limiti-notevoli-e-confronto-asintotico.md": "0188cb2003cd81cbf71812ddc8189c03e2dcfad9df73168acc8c37581838804f",
+    "chapters/07-calcolo-differenziale.md": "377fc2581106b7503afbc904e01707ea69bb1b951ddf18436636232e15478b2d",
+    "chapters/08-taylor-e-studio-di-funzione.md": "c580a686fd545dd0453987dcb096ef7dbae6cbb35ad183cb1d49bc12b1d9a45d",
+    "chapters/09-calcolo-integrale.md": "647ad711c8b10b8ae99c960a3a0260adc2a98cc9b9785cc9b66fb43208d46475",
     "chapters/10-integrali-impropri.md": "9efa7cda062645cb2c28ce243efe848731c20b2b13b20ef0f141fbd4768f0a89",
     "chapters/11-equazioni-differenziali.md": "4364c1a0aa1a80672e2d62ee8c9dd64ecf513c199a3242f0f8c0371c4003363f",
-    "esami.md": "93113d59504083c828785bec1bb453e36e47b31ec580b123c0e9a74f587f99f6",
-    "esercizi.md": "534ad52ff054c64741f59488e39a6760f1d031bba639e01ac725b74d850d31a3",
+    "esami.md": "c7b03b062c37c7d96a8a407c5da94c2d759ca37f3c97b725d21d0f168a883b2e",
+    "esercizi.md": "294b610cd902a334a90259b5b7e30acfb2803452f8f8d1c5bd99533d0ce3ba5a",
     "grafici.json": "d63682167fa4be55b258131370b0bd148d149b8e9776f91419ea45efbce55cf2",
-    "ptsb.json": "f3ed0d9a573aa5258ed231eeb0ec8af758af2da7cfae9f8888a7ffd9ec6c92a4",
-    "smartbook.json": "d0528473fa92b573a35266febd8d052563b200d6439b09932f6a3436f81a6a02"
+    "ptsb.json": "03b06f849ed6fc1470965b340ebb5b4de10208978e7a36e6ef006bb01bbe8c54",
+    "smartbook.json": "362d242619e7ca210a78fecd973e29d2e14fc101d144332047815827634cee49"
   },
   "findings": [
     "major unicode-math chapters/02-numeri-complessi.md: ## p5 | Polinomi ed equazioni in ℂ"

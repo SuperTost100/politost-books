@@ -88,9 +88,7 @@ Si vuole esprimere una densità di $4{,}79\ \mathrm{g/cm^3}$ (selenio) calcoland
 2. Strategia: si usa $\rho = m/V$, quindi $m = \rho \cdot V$; l'analisi dimensionale conferma che $\mathrm{g/cm^3} \cdot \mathrm{cm^3} = \mathrm{g}$.
 3. Calcolo:
 
-$$
-m = 4{,}79\ \frac{\mathrm{g}}{\mathrm{cm^3}} \times 6{,}5\ \mathrm{cm^3} = 31{,}135\ \mathrm{g}
-$$
+   $$m = 4{,}79\ \frac{\mathrm{g}}{\mathrm{cm^3}} \times 6{,}5\ \mathrm{cm^3} = 31{,}135\ \mathrm{g}$$
 
 4. Verifica e cifre significative: il dato con meno cifre significative ($6{,}5$) ne ha due, quindi il risultato va arrotondato a $31\ \mathrm{g}$.
 :::
@@ -141,11 +139,9 @@ Quattro pesate successive di uno stesso campione danno i valori $12{,}01\ \mathr
 2. Strategia: calcolare la media come valore attendibile, l'escursione come differenza tra massimo e minimo, poi l'errore assoluto come scarto della media dal valore di riferimento, per valutare l'accuratezza.
 3. Calcolo: la media è
 
-$$
-\bar{m} = \frac{12{,}01 + 12{,}03 + 11{,}99 + 12{,}02}{4}\ \mathrm{g} = 12{,}0125\ \mathrm{g} \approx 12{,}01\ \mathrm{g}
-$$
+   $$\bar{m} = \frac{12{,}01 + 12{,}03 + 11{,}99 + 12{,}02}{4}\ \mathrm{g} = 12{,}0125\ \mathrm{g} \approx 12{,}01\ \mathrm{g}$$
 
-l'escursione è $12{,}03 - 11{,}99 = 0{,}04\ \mathrm{g}$, mentre l'errore assoluto rispetto al valore certificato è $|12{,}01 - 12{,}50| = 0{,}49\ \mathrm{g}$.
+   l'escursione è $12{,}03 - 11{,}99 = 0{,}04\ \mathrm{g}$, mentre l'errore assoluto rispetto al valore certificato è $|12{,}01 - 12{,}50| = 0{,}49\ \mathrm{g}$.
 
 4. Verifica e conclusione: le quattro misure sono molto vicine tra loro (escursione piccola), quindi la serie è precisa; tuttavia la media $12{,}01\ \mathrm{g}$ è lontana dal valore certificato $12{,}50\ \mathrm{g}$ (errore assoluto $0{,}49\ \mathrm{g}$), quindi la serie non è accurata, compatibilmente con la presenza di un errore sistematico (per esempio una bilancia non tarata).
 :::

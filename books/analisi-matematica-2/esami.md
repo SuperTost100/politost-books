@@ -76,7 +76,7 @@ I punti sono $\left(\pm\sqrt{\frac{\sqrt{17}-1}{2}},\ \frac{\sqrt{17}-1}{2}\righ
 - $\sqrt{y-x^2}=0$ equivale a $y=x^2$; con la condizione $x^2+y^2<4$, cioè $x^4+x^2<4$, ossia $x^2<\frac{\sqrt{17}-1}{2}$. Si ottiene l'arco di parabola $y=x^2$ con $|x|<\sqrt{\frac{\sqrt{17}-1}{2}}$.
 - $\ln(4-x^2-y^2)=0$ equivale a $x^2+y^2=3$. Insieme alla condizione $y\ge x^2$, l'equazione della circonferenza implica $y^2+y-3\ge 0$, cioè $y\ge y_0=\frac{\sqrt{13}-1}{2}$. Si ottiene l'arco della circonferenza di raggio $\sqrt3$ con $y\ge y_0$. Gli estremi dell'arco sono inclusi nell'insieme e sono i punti di intersezione con la parabola:
 
-$$\left(\pm\sqrt{3-y_0^2},\ y_0\right).$$
+  $$\left(\pm\sqrt{3-y_0^2},\ y_0\right).$$
 
 L'insieme di livello è l'unione dei due archi.
 :::

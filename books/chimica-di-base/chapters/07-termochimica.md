@@ -79,7 +79,9 @@ La produzione di idrogeno gassoso fa aumentare il volume del sistema, spingendo 
 1. *Dati.* Reazione a pressione costante $P = 1{,}00\ \text{atm}$; si forma un gas che provoca un aumento di volume $\Delta V > 0$; il calore ceduto dal sistema all'ambiente durante la reazione (esotermica) è $q = -150\ \text{J}$ (valore assegnato per l'esercizio) e il lavoro di espansione calcolato è $w = -50\ \text{J}$.
 2. *Strategia.* Poiché il sistema (i reagenti e i prodotti nel recipiente) non scambia materia con l'ambiente ma solo energia, è un sistema chiuso, e si applica {{formula:7.1}}.
 3. *Calcolo.*
-$\displaystyle \Delta U = q + w = (-150\ \text{J}) + (-50\ \text{J}) = -200\ \text{J}.$
+
+   $$\Delta U = q + w = (-150\ \text{J}) + (-50\ \text{J}) = -200\ \text{J}.$$
+
 4. *Verifica.* Il segno negativo di $\Delta U$ è coerente con una reazione esotermica che compie anche lavoro di espansione sull'ambiente: il sistema perde energia su entrambi i canali, quindi l'energia interna complessiva diminuisce, in accordo con il primo principio.
 :::
 
@@ -317,7 +319,7 @@ Si vuole calcolare il calore necessario per scaldare una lamina di rame di massa
 2. Strategia: si usa [(1.8)](ref:formula/1.8) nella forma $q = \Delta T \cdot m \cdot c$. Poiché la formula coinvolge una differenza di temperatura e non una temperatura assoluta, non è necessario convertire i gradi Celsius in kelvin: la scala Celsius e quella Kelvin hanno la stessa ampiezza di grado, quindi $\Delta T$ ha lo stesso valore numerico in entrambe.
 3. Calcolo:
 
-$$q = (300 - 25,0) \cdot 125 \cdot 0,387 \ \text{J} = 1,33 \times 10^4 \ \text{J}$$
+   $$q = (300 - 25,0) \cdot 125 \cdot 0,387 \ \text{J} = 1,33 \times 10^4 \ \text{J}$$
 
 4. Verifica: il segno di $q$ è positivo, coerente con un riscaldamento (calore entrante nel sistema); l'ordine di grandezza (decine di kJ per decine di grammi riscaldati di oltre 200 K) è ragionevole.
 

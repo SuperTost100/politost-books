@@ -1,7 +1,7 @@
 {
   "projectId": "18f4e4b5-a587-47a5-96e6-02bad03740e8",
-  "exportId": "64bf76a1-12bf-4e26-af43-1ecd8fd339f8",
-  "exportedAt": "2026-12-23T17:48:27.672Z",
+  "exportId": "d3cfe169-431d-452a-9693-4f0d1e8efa33",
+  "exportedAt": "2026-12-23T23:08:10.230Z",
   "builderVersion": "0.8.0-alpha",
   "files": {
     "assets/0033b32f-profilo-velocita-laminare.svg": "2b664d01c55c5886f6846ef335ede7ac3f61fa8acb7679afdea231145fd3c7a5",
@@ -95,7 +95,7 @@
     "assets/f80b27f5-centro-massa-tre-particelle.svg": "31b0be5ca72bc15b92eb0cff02337fa5dfdfa96e5ee9fb3df7c458c5c0e8d859",
     "assets/f80b27f5-densita-lineare-asta.svg": "c81a98aee49ff066da28b1cef623de802a51948bd63a225e322ac5a8ca8250b0",
     "assets/f88aee69-angolo-aderenza-piano-inclinato.svg": "f0de9154ba4f8771cf12030b706efcee29b26e7cf2b35a1e7b075283b77f972f",
-    "chapters/01-misure-e-vettori.md": "6bc359c391a746a3d9a287bf423d1f76275e3ab1b91875204fe567fd11c847b1",
+    "chapters/01-misure-e-vettori.md": "9608c257017c92b19af48de147b747920f9bc8d903b617ad68021cfcf4c5bc4c",
     "chapters/02-cinematica-del-punto.md": "c6a9a23d9ee2d4e3f3e629092f00b14683f08e2136e83752f4e5eb3a4488f258",
     "chapters/03-dinamica-del-punto.md": "fc782552e28b697b3c079f6e245544a04490f8a9f3d48a2cdb3b80a19e6f8181",
     "chapters/04-lavoro-ed-energia.md": "1b4cc148d6b07c03d08f51f2cfc2caa5d72960b4ee30b8e72aefd8b0d11f5943",
@@ -107,13 +107,13 @@
     "chapters/10-gravitazione-ed-elettrostatica.md": "59c5535875b27ef0970847aed630b81742f5bfcb9c6bbc3c2331ae1c079741f2",
     "chapters/11-meccanica-dei-fluidi.md": "80f552b1025e55f0f478a2b34bc189fbcde7490b63e98c2b9ca7d4cda2f70605",
     "chapters/12-temperatura-e-calore.md": "d505039fbfbdce057ff2ecfc1131c513a9e5a957c25f12d267c129f96a2a4ed8",
-    "chapters/13-primo-principio-e-gas-ideali.md": "6a5b2c858aeba8f69318291bd62471e72f4aeee21bea7bf63648d591c21dccb7",
+    "chapters/13-primo-principio-e-gas-ideali.md": "d597a84780e172d8ee0b5fcbe42090c9b122a13af1bffddfcba9fed1ba5b8f03",
     "chapters/14-secondo-principio-ed-entropia.md": "4ce532dd80f0bf67a172cdfa85f640f8cb8b696b84cff5422f27a83dded38f55",
-    "esami.md": "6361d705d548a33ddd3806f2760e36d3a637ec39676eba29b6135efcb65bf248",
-    "esercizi.md": "9c7059c655780c93d72ce268b80913fd7639d60236b2d51d8ea02eee23612741",
+    "esami.md": "96adffb784affa16e0611c4a6e7a4cdb0f4bb12309426ef1a25d49b653726f7c",
+    "esercizi.md": "d0e768e459501dd7d69d7d1554e57639ac75fdcbe0031b201c038cb68000d794",
     "grafici.json": "e2f39157cce11790d7c20c544fc7ec68095ea557b0dad4bd87058a0f7470e463",
-    "ptsb.json": "8a8ddafbeb480465eaacdebee931727fb431c5e7f1520f90b0272d1bd7f55728",
-    "smartbook.json": "6a2bb1f65ecb231931f77f3906bd2a680a628308bdb53504ff76a69f0b6fb5bd"
+    "ptsb.json": "10c93d920f74ba3f98f33dda4db289d2952d3a2376168a129dd55195c355d388",
+    "smartbook.json": "f7739f47d59a6f2c2d8899034239bbd0a95b5fb3d09e2e5b94de8349a00bfced"
   },
   "findings": [],
   "exercises": {

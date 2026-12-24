@@ -163,9 +163,9 @@ Se si immergono chiodi di ferro in $\mathrm{HCl}$ si osserva effervescenza: il g
 2. *Strategia*: scriviamo le semireazioni (vedi [Reazioni di ossidoriduzione](ref:chapter/5#p5)).
 3. *Calcolo*:
 
-$$\begin{aligned}\mathrm{Fe}&\to \mathrm{Fe^{2+}}+2e^- &&\text{(ossidazione, Fe è il riducente)}\\ 2\,\mathrm{H^+}+2e^-&\to \mathrm{H_2} &&\text{(riduzione, } \mathrm{H^+} \text{ è l'ossidante)}\end{aligned}$$
+   $$\begin{aligned}\mathrm{Fe}&\to \mathrm{Fe^{2+}}+2e^- &&\text{(ossidazione, Fe è il riducente)}\\ 2\,\mathrm{H^+}+2e^-&\to \mathrm{H_2} &&\text{(riduzione, } \mathrm{H^+} \text{ è l'ossidante)}\end{aligned}$$
 
-La somma dà $\mathrm{Fe+2\,H^+\to Fe^{2+}+H_2}$, cioè in forma molecolare $\mathrm{Fe+2\,HCl\to FeCl_2+H_2}$.
+   La somma dà $\mathrm{Fe+2\,H^+\to Fe^{2+}+H_2}$, cioè in forma molecolare $\mathrm{Fe+2\,HCl\to FeCl_2+H_2}$.
 
 4. *Verifica*: $E^\circ(\mathrm{Fe^{2+}/Fe})$ è negativo, quindi $E^\circ_{\text{cella}}>0$ e la reazione è spontanea, coerente con l'osservazione.
 :::
@@ -198,11 +198,11 @@ In tutti questi casi non si sviluppa idrogeno: il gas che si forma contiene azot
 2. *Elettroni*: il minimo comune multiplo di 2 e 3 è 6, quindi si moltiplica la prima per 3 e la seconda per 2.
 3. *Somma*:
 
-$$3\,\mathrm{Cu}+2\,\mathrm{NO_3^-}+8\,\mathrm{H^+}\to 3\,\mathrm{Cu^{2+}}+2\,\mathrm{NO}+4\,\mathrm{H_2O}$$
+   $$3\,\mathrm{Cu}+2\,\mathrm{NO_3^-}+8\,\mathrm{H^+}\to 3\,\mathrm{Cu^{2+}}+2\,\mathrm{NO}+4\,\mathrm{H_2O}$$
 
 4. *Forma molecolare*: servono $6$ ioni nitrato come controioni dei $3\,\mathrm{Cu^{2+}}$. Si aggiungono $6\,\mathrm{NO_3^-}$ a entrambi i membri, e gli $8\,\mathrm{H^+}$ con gli $8\,\mathrm{NO_3^-}$ danno $8\,\mathrm{HNO_3}$:
 
-$$3\,\mathrm{Cu}+8\,\mathrm{HNO_3}\to 3\,\mathrm{Cu(NO_3)_2}+2\,\mathrm{NO}+4\,\mathrm{H_2O}$$
+   $$3\,\mathrm{Cu}+8\,\mathrm{HNO_3}\to 3\,\mathrm{Cu(NO_3)_2}+2\,\mathrm{NO}+4\,\mathrm{H_2O}$$
 
 5. *Verifica*: a sinistra e a destra ci sono 3 Cu, 8 H, 8 N, 24 O, e la carica è nulla.
 :::

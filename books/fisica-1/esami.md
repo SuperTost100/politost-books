@@ -24,33 +24,33 @@ Si calcoli
 
 1. Analizzando i due punti e le forze agenti su di essi si determinano le accelerazioni
 
-$$a_1=g\sin\theta-\mu_1g\cos\theta=1.51\ \frac{\mathrm{m}}{\mathrm{s}^2}$$
+   $$a_1=g\sin\theta-\mu_1g\cos\theta=1.51\ \frac{\mathrm{m}}{\mathrm{s}^2}$$
 
-$$a_2=g\sin\theta-\mu_2g\cos\theta=3.20\ \frac{\mathrm{m}}{\mathrm{s}^2}$$
+   $$a_2=g\sin\theta-\mu_2g\cos\theta=3.20\ \frac{\mathrm{m}}{\mathrm{s}^2}$$
 
-I due punti materiali scendono lungo il piano con moto uniformemente accelerato e l’urto si svolgerà quando avranno percorso lo stesso spazio
+   I due punti materiali scendono lungo il piano con moto uniformemente accelerato e l’urto si svolgerà quando avranno percorso lo stesso spazio
 
-$$\frac{1}{2}a_1t^2+d=\frac{1}{2}a_2t^2\;\rightarrow\;t=\sqrt{\frac{2d}{a_2-a_1}}=1.09\ \mathrm{s}$$
+   $$\frac{1}{2}a_1t^2+d=\frac{1}{2}a_2t^2\;\rightarrow\;t=\sqrt{\frac{2d}{a_2-a_1}}=1.09\ \mathrm{s}$$
 
-Urtano restando attaccati, quindi in modo completamente anelastico; possiamo pertanto scrivere
+   Urtano restando attaccati, quindi in modo completamente anelastico; possiamo pertanto scrivere
 
-$$m_1a_1t+m_2a_2t=(m_1+m_2)v$$
+   $$m_1a_1t+m_2a_2t=(m_1+m_2)v$$
 
-da cui si ottiene $v\approx 2.56\ \frac{\mathrm{m}}{\mathrm{s}}$.
+   da cui si ottiene $v\approx 2.56\ \frac{\mathrm{m}}{\mathrm{s}}$.
 
 2. La variazione di energia cinetica durante l’urto è data da
 
-$$\Delta E_k=E_{k,\mathrm{fin}}-E_{k,\mathrm{in}}=\frac{1}{2}(m_1+m_2)v^2-\frac{1}{2}\left[m_1(a_1t)^2+m_2(a_2t)^2\right]$$
+   $$\Delta E_k=E_{k,\mathrm{fin}}-E_{k,\mathrm{in}}=\frac{1}{2}(m_1+m_2)v^2-\frac{1}{2}\left[m_1(a_1t)^2+m_2(a_2t)^2\right]$$
 
-Calcolando i due termini con valori non arrotondati si ottiene
+   Calcolando i due termini con valori non arrotondati si ottiene
 
-$$E_{k,\mathrm{fin}}\approx 13{,}1\,\mathrm{J},\qquad E_{k,\mathrm{in}}\approx 14{,}8\,\mathrm{J},\qquad \Delta E_k\approx -1{,}70\,\mathrm{J}$$
+   $$E_{k,\mathrm{fin}}\approx 13{,}1\,\mathrm{J},\qquad E_{k,\mathrm{in}}\approx 14{,}8\,\mathrm{J},\qquad \Delta E_k\approx -1{,}70\,\mathrm{J}$$
 
 3. La forza elastica esercitata dalla molla sul sistema è pari a
 
-$$ (m_1+m_2)gh+E_{k,\mathrm{fin}}=\frac{1}{2}k\Delta x^2\;\rightarrow\;\Delta x=\sqrt{\frac{2}{k}(2mgh+E_{k,\mathrm{fin}})}=1.21\ \mathrm{m}$$
+   $$(m_1+m_2)gh+E_{k,\mathrm{fin}}=\frac{1}{2}k\Delta x^2\;\rightarrow\;\Delta x=\sqrt{\frac{2}{k}(2mgh+E_{k,\mathrm{fin}})}=1.21\ \mathrm{m}$$
 
-$$\rightarrow F_{\mathrm{el}}=-k\Delta x=-60.5\ \mathrm{N}$$
+   $$\rightarrow F_{\mathrm{el}}=-k\Delta x=-60.5\ \mathrm{N}$$
 :::
 :::
 
@@ -154,25 +154,25 @@ Un punto materiale di massa $m_1=0.1\,\text{kg}$ si muove lungo una guida scabra
 :::solution
 1. Il lavoro dell’attrito lungo i due tratti della guida vale $-\mu_d m_1 g(x_1\cos\theta+x_2)$. Il bilancio dell’energia meccanica dà
 
-$$\frac{1}{2}m_1v_0^2+m_1gx_1\sin\theta-\mu_d m_1g(x_1\cos\theta+x_2)=\frac{1}{2}m_1v_1^2.$$
+   $$\frac{1}{2}m_1v_0^2+m_1gx_1\sin\theta-\mu_d m_1g(x_1\cos\theta+x_2)=\frac{1}{2}m_1v_1^2.$$
 
-Quindi
+   Quindi
 
-$$v_1=\sqrt{v_0^2+2g\left[x_1\sin\theta-\mu_d(x_1\cos\theta+x_2)\right]}=4.06\,\text{m/s}.$$
+   $$v_1=\sqrt{v_0^2+2g\left[x_1\sin\theta-\mu_d(x_1\cos\theta+x_2)\right]}=4.06\,\text{m/s}.$$
 
 2. Si sceglie positivo il verso antiorario, cioè il verso del momento angolare finale. Rispetto al centro dell’asta, il momento angolare iniziale dell’asta è $-I_a\omega$; quello della particella è $m_1v_1d/2$. Dopo l’urto, asta e particella ruotano insieme, con momento d’inerzia $I_a+m_1d^2/4$. La conservazione del momento angolare si scrive
 
-$$I_a\omega-m_1v_1\frac{d}{2}=-\left(I_a+m_1\frac{d^2}{4}\right)\omega',$$
+   $$I_a\omega-m_1v_1\frac{d}{2}=-\left(I_a+m_1\frac{d^2}{4}\right)\omega',$$
 
-con $I_a=m_{\text{asta}}d^2/12$. Sostituendo i valori si ottiene
+   con $I_a=m_{\text{asta}}d^2/12$. Sostituendo i valori si ottiene
 
-$$\omega'=0.394\,\text{rad/s},$$
+   $$\omega'=0.394\,\text{rad/s},$$
 
-in senso antiorario.
+   in senso antiorario.
 
 3. Subito prima dell’urto la quantità di moto della particella è $p_i=m_1v_1=0.406\,\text{kg\,m/s}$ lungo $+x$. Subito dopo, la particella ruota con l’asta e la sua velocità è diretta lungo $+x$, perciò $p_f=m_1\omega'd/2=0.00985\,\text{kg\,m/s}$ lungo $+x$. L’impulso ricevuto dall’asse è opposto alla variazione della quantità di moto della particella:
 
-$$J_{\text{asse}}=-(p_f-p_i)=0.396\,\text{N\,s}.$$
+   $$J_{\text{asse}}=-(p_f-p_i)=0.396\,\text{N\,s}.$$
 
 È diretto lungo la guida, nel verso $+x$, cioè nel verso del moto iniziale della particella.
 :::
@@ -569,21 +569,25 @@ Per muoversi di puro rotolamento, la sfera e il cilindro subiranno una forza d�
 
 Scriviamo ora le equazioni delle forze e dei momenti per la sfera, il cilindro e la carrucola:
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 T_1 - m_1 g \sin\theta - f_{s1} &= m_1 a \\
 f_{s1} R_1 &= I_1 \alpha_1 = I_1 \frac{a}{R_1} \\
 m_2 g \sin\theta - T_2 - f_{s2} &= m_2 a \\
 f_{s2} R_2 &= I_2 \alpha_2 = I_2 \frac{a}{R_2} \\
 (T_2 - T_1)r &= I_c \alpha_p = I_c \frac{a}{r}
-\end{aligned}$$
+\end{aligned}
+$$
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 f_{s1} &= \frac{1}{2}m_1 a \\
 f_{s2} &= \frac{2}{5}m_2 a \\
 T_1 &= m_1 g \sin\theta + \frac{3}{2}m_1 a \\
 T_2 &= m_2 g \sin\theta - \frac{7}{5}m_2 a \\
 m_2 g \sin\theta - \frac{7}{5}m_2 a - m_1 g \sin\theta - \frac{3}{2}m_1 a &= \frac{1}{2}M_p a
-\end{aligned}$$
+\end{aligned}
+$$
 
 $$a = \frac{m_2-m_1}{\frac{7}{5}m_2 + \frac{3}{2}m_1 + \frac{1}{2}M_p}g\sin\theta = -0.86\ \text{m/s}^2$$
 
@@ -666,7 +670,8 @@ Indichiamo con $a$ l’accelerazione iniziale e la consideriamo verso destra, as
 
 Per muoversi di puro rotolamento, la sfera e il cilindro subiranno una forza d’attrito statico $f_s$ con il piano inclinato, diretta in direzione opposta all'accelerazione del centro di massa (all'istante iniziale, cioè allo spostamento traslazionale). Scriviamo le equazioni delle forze e dei momenti per la sfera, il cilindro e la carrucola:
 
-$$\left\{
+$$
+\left\{
 \begin{aligned}
 T_1 - m_1 g \sin\theta - f_{s1} &= m_1 a \\
 f_{s1}R_1 &= I_1\alpha_1 = I_1\frac{a}{R_1} \\
@@ -674,11 +679,13 @@ m_2 g\sin\theta - T_2 - f_{s2} &= m_2 a \\
 f_{s2}R_2 &= I_2\alpha_2 = I_2\frac{a}{R_2} \\
 (T_2-T_1)r &= I_p\alpha_p = I_p\frac{a}{r}
 \end{aligned}
-\right.$$ 
+\right.
+$$
 
 Da cui si ricava:
 
-$$\left\{
+$$
+\left\{
 \begin{aligned}
 f_{s1} &= \frac{1}{2}m_1a \\
 f_{s2} &= \frac{2}{5}m_2a \\
@@ -686,7 +693,8 @@ T_1 &= m_1g\sin\theta + \frac{3}{2}m_1a \\
 T_2 &= m_2g\sin\theta - \frac{7}{5}m_2a \\
 m_2g\sin\theta - \frac{7}{5}m_2a - m_1g\sin\theta - \frac{3}{2}m_1a &= \frac{1}{2}M_pa
 \end{aligned}
-\right.$$ 
+\right.
+$$
 
 $$a = \frac{(m_2-m_1)}{\left(\frac{7}{5}m_2+\frac{3}{2}m_1+\frac{1}{2}M_p\right)}\,g\sin\theta = 1.05\,\text{m/s}^2$$
 
@@ -1320,25 +1328,25 @@ Momento d’inerzia dell’asta rispetto all’asse passante per il centro: $I =
 :::solution
 1. Consideriamo l’estremo colpito sul semiasse $+y$ e usiamo componenti con segno. La conservazione del momento angolare rispetto al centro dell’asta dà
 
-$$-mv\frac{L}{2}=I\omega-mv'_x\frac{L}{2}$$
+   $$-mv\frac{L}{2}=I\omega-mv'_x\frac{L}{2}$$
 
-Da cui
+   Da cui
 
-$$\omega=-\frac{6m(v-v'_x)}{ML}=-1{,}25\ \text{rad/s}$$
+   $$\omega=-\frac{6m(v-v'_x)}{ML}=-1{,}25\ \text{rad/s}$$
 
-Se viene colpito l’estremo sul semiasse $-y$, il verso della rotazione è opposto.
+   Se viene colpito l’estremo sul semiasse $-y$, il verso della rotazione è opposto.
 
 2. L’impulso trasmesso dall’asta al vincolo è opposto alla variazione della quantità di moto della particella:
 
-$$\mathbf{J}=-\Delta\mathbf{p}=m(\mathbf{v}-\mathbf{v}')=+2{,}5\,\mathbf{u}_x\ \text{N·s}$$
+   $$\mathbf{J}=-\Delta\mathbf{p}=m(\mathbf{v}-\mathbf{v}')=+2{,}5\,\mathbf{u}_x\ \text{N·s}$$
 
-Quindi $J_x=+2{,}5\ \text{N·s}$ e $J_y=0$. La reazione impulsiva del vincolo sull’asta ha verso opposto, con componente $x$ pari a $-2{,}5\ \text{N·s}$.
+   Quindi $J_x=+2{,}5\ \text{N·s}$ e $J_y=0$. La reazione impulsiva del vincolo sull’asta ha verso opposto, con componente $x$ pari a $-2{,}5\ \text{N·s}$.
 
 3. Per l’urto elastico, le equazioni di conservazione del momento angolare e dell’energia cinetica sono
 
-$$-mv\frac{L}{2}=I\omega''-mv''_x\frac{L}{2}$$
+   $$-mv\frac{L}{2}=I\omega''-mv''_x\frac{L}{2}$$
 
-$$\frac{1}{2}mv^2=\frac{1}{2}m(v''_x)^2+\frac{1}{2}I(\omega'')^2$$
+   $$\frac{1}{2}mv^2=\frac{1}{2}m(v''_x)^2+\frac{1}{2}I(\omega'')^2$$
 
 La soluzione dà
 

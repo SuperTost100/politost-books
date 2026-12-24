@@ -762,7 +762,9 @@ Calcoliamo $\oint\mathbf{F}\cdot\boldsymbol\tau\,ds$ per $\mathbf{F}=(-x^2y,\;xy
 1. Il campo è $C^1$ su $\mathbb{R}^2$ e la circonferenza è $\partial^+\Omega$ con $\Omega$ il disco $x^2+y^2<4$: le ipotesi sono verificate.
 2. $\dfrac{\partial F_2}{\partial x}-\dfrac{\partial F_1}{\partial y}=y^2-(-x^2)=x^2+y^2$.
 3. In coordinate polari:
-$\displaystyle \iint_\Omega (x^2+y^2)\,dx\,dy=\int_0^{2\pi}\!\!\int_0^2 r^2\cdot r\,dr\,d\theta=2\pi\cdot\frac{2^4}{4}=8\pi.$
+
+   $$\iint_\Omega (x^2+y^2)\,dx\,dy=\int_0^{2\pi}\!\!\int_0^2 r^2\cdot r\,dr\,d\theta=2\pi\cdot\frac{2^4}{4}=8\pi.$$
+
 :::
 
 Il calcolo diretto con la parametrizzazione richiederebbe di integrare prodotti di seni e coseni di grado quattro: Green è molto più rapido.
@@ -790,8 +792,10 @@ Vale anche in $\mathbb{R}^2$ con $\iint_\Omega\operatorname{div}\mathbf{F}\,dx\,
 
 1. Se la superficie $\Sigma$ è già il bordo completo di un solido $\Omega$, si calcola $\iiint_\Omega\operatorname{div}\mathbf{F}$.
 2. Se $\Sigma$ è solo una parte del bordo, si **chiude** con una o più superfici semplici (di solito dischi piani) $B_i$, tali che $\Sigma\cup\bigcup B_i=\partial\Omega$. Poi
-$\displaystyle \iint_\Sigma\mathbf{F}\cdot\mathbf{n}\,d\sigma=\iiint_\Omega\operatorname{div}\mathbf{F}\,dx\,dy\,dz-\sum_i\iint_{B_i}\mathbf{F}\cdot\mathbf{n}\,d\sigma,$
-dove su ogni $B_i$ la normale è quella **esterna a $\Omega$**.
+
+   $$\iint_\Sigma\mathbf{F}\cdot\mathbf{n}\,d\sigma=\iiint_\Omega\operatorname{div}\mathbf{F}\,dx\,dy\,dz-\sum_i\iint_{B_i}\mathbf{F}\cdot\mathbf{n}\,d\sigma,$$
+
+   dove su ogni $B_i$ la normale è quella **esterna a $\Omega$**.
 3. Se $\operatorname{div}\mathbf{F}=0$, il flusso totale è nullo e il flusso su $\Sigma$ è l'opposto di quello sulle chiusure.
 
 :::example{id="5.19"}
@@ -799,8 +803,10 @@ Calcoliamo il flusso di $\mathbf{F}=(x,y,z)$ attraverso la calotta $\Sigma:\ z=x
 
 1. $\Sigma$ è il bordo laterale del solido $\Omega=\{x^2+y^2<z<1\}$. Lo chiudiamo con il disco $B:\ z=1,\ x^2+y^2\le1$, con normale $\mathbf{n}=\mathbf{k}$.
 2. $\operatorname{div}\mathbf{F}=3$. Il volume di $\Omega$ è
-$\displaystyle \iint_{x^2+y^2<1}(1-r^2)\,dx\,dy=2\pi\int_0^1(1-r^2)r\,dr=\frac{\pi}{2},$
-quindi $\iiint_\Omega\operatorname{div}\mathbf{F}=\dfrac{3\pi}{2}$.
+
+   $$\iint_{x^2+y^2<1}(1-r^2)\,dx\,dy=2\pi\int_0^1(1-r^2)r\,dr=\frac{\pi}{2},$$
+
+   quindi $\iiint_\Omega\operatorname{div}\mathbf{F}=\dfrac{3\pi}{2}$.
 3. Su $B$: $\mathbf{F}\cdot\mathbf{n}=z=1$, quindi $\iint_B\mathbf{F}\cdot\mathbf{n}\,d\sigma=\pi$.
 4. Perciò $\displaystyle\iint_\Sigma\mathbf{F}\cdot\mathbf{n}\,d\sigma=\frac{3\pi}{2}-\pi=\frac{\pi}{2}$.
 

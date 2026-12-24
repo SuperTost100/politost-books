@@ -321,7 +321,9 @@ Studiare $\sum_{k=0}^{\infty}\frac{k+3}{2k^2+5}$.
 1. I termini sono positivi.
 2. Per $k$ grande il numeratore si comporta come $k$ e il denominatore come $2k^2$, quindi $a_k\approx\frac{1}{2k}$. Scegliamo $b_k=\frac1k$.
 3. Calcoliamo il rapporto:
-$\displaystyle \frac{a_k}{b_k}=\frac{k(k+3)}{2k^2+5}\longrightarrow\frac12\in(0,+\infty).$
+
+   $$\frac{a_k}{b_k}=\frac{k(k+3)}{2k^2+5}\longrightarrow\frac12\in(0,+\infty).$$
+
 4. Per il confronto asintotico la serie ha il carattere di $\sum\frac1k$, cioè diverge.
 :::
 
@@ -363,7 +365,9 @@ Studiare $\sum_{k=0}^{\infty}\frac{k}{3^k}$.
 
 1. Il termine generale è $a_k=\frac{k}{3^k}$, quindi $a_{k+1}=\frac{k+1}{3^{k+1}}$.
 2. Calcoliamo il rapporto:
-$\displaystyle \frac{a_{k+1}}{a_k}=\frac{1}{3}\cdot\frac{k+1}{k}\longrightarrow\frac13<1.$
+
+   $$\frac{a_{k+1}}{a_k}=\frac{1}{3}\cdot\frac{k+1}{k}\longrightarrow\frac13<1.$$
+
 3. Per il criterio del rapporto la serie converge.
 :::
 
@@ -371,7 +375,9 @@ $\displaystyle \frac{a_{k+1}}{a_k}=\frac{1}{3}\cdot\frac{k+1}{k}\longrightarrow\
 Studiare $\sum_{k=0}^{\infty}\frac{2^k}{k!}$.
 
 1. Con $a_k=\frac{2^k}{k!}$ si ha
-$\displaystyle \frac{a_{k+1}}{a_k}=\frac{2^{k+1}}{(k+1)!}\cdot\frac{k!}{2^k}=\frac{2}{k+1}\to0<1.$
+
+   $$\frac{a_{k+1}}{a_k}=\frac{2^{k+1}}{(k+1)!}\cdot\frac{k!}{2^k}=\frac{2}{k+1}\to0<1.$$
+
 2. La serie converge.
 :::
 
@@ -402,7 +408,9 @@ Studiare $\sum_{k=1}^{\infty}\frac{1}{k^k}$.
 Studiare $\sum_{k=1}^{\infty}\left(\frac{k}{k+1}\right)^{k^2}$.
 
 1. Calcoliamo la radice $k$-esima:
-$\displaystyle \sqrt[k]{a_k}=\left(\frac{k}{k+1}\right)^{k}=\frac{1}{\left(1+\frac1k\right)^k}.$
+
+   $$\sqrt[k]{a_k}=\left(\frac{k}{k+1}\right)^{k}=\frac{1}{\left(1+\frac1k\right)^k}.$$
+
 2. Per il limite notevole di $e$, il denominatore tende a $e$, quindi $\sqrt[k]{a_k}\to\frac1e<1$.
 3. La serie converge.
 :::
@@ -481,8 +489,10 @@ Si ha $b_k=\dfrac{k}{k^2+3}>0$ e la serie è a segni alterni.
 
 1. Condizione 1: $b_k\sim \dfrac1k\to 0$.
 2. Condizione 2: il limite da solo non basta, bisogna provare la decrescita. Si pone $f(x)=\dfrac{x}{x^2+3}$ e si calcola
-$\displaystyle f'(x)=\frac{(x^2+3)-2x^2}{(x^2+3)^2}=\frac{3-x^2}{(x^2+3)^2}<0 \quad\text{per } x>\sqrt3 .$
-Quindi $f$ è decrescente su $(\sqrt3,+\infty)$ e $b_{k+1}<b_k$ per ogni $k\ge 2$.
+
+   $$f'(x)=\frac{(x^2+3)-2x^2}{(x^2+3)^2}=\frac{3-x^2}{(x^2+3)^2}<0 \quad\text{per } x>\sqrt3 .$$
+
+   Quindi $f$ è decrescente su $(\sqrt3,+\infty)$ e $b_{k+1}<b_k$ per ogni $k\ge 2$.
 3. Entrambe le ipotesi valgono (la decrescita vale da $k=2$ in poi, e il carattere non cambia modificando un numero finito di termini), perciò la serie converge per Leibniz.
 :::
 

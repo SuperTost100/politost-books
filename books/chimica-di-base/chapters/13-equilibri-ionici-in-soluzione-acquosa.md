@@ -107,9 +107,7 @@ La forza di un acido dipende dalla sua capacità di donare un protone, che a liv
 - lungo un periodo, la forza dell'idracido aumenta con l'elettronegatività di E, perché E più elettronegativo attrae la densità elettronica allontanandola da H, rendendo il legame H–E più polare e il protone più facilmente ceduto (HCl è più forte di H$_2$S);
 - lungo un gruppo, la forza dell'idracido aumenta al crescere delle dimensioni di E, perché il legame H–E diventa più lungo e quindi più debole, favorendo il rilascio del protone; questo spiega la tendenza
 
-$$
-HF \ll HCl < HBr < HI
-$$
+  $$HF \ll HCl < HBr < HI$$
 
 :::image{src="assets/6bdeb43f-idracidi-forza-periodica.svg" alt="Tavola periodica con il gruppo degli alogeni evidenziato e due frecce di tendenza per la forza degli idracidi" caption="Fig. 13.2 — Andamento della forza degli idracidi H–E: lungo un periodo aumenta con l'elettronegatività di E, lungo il gruppo 17 aumenta con le dimensioni di E (HF << HCl < HBr < HI)"}
 :::
@@ -368,7 +366,7 @@ Si titolano $25{,}0\,\mathrm{mL}$ di $CH_3COOH$ $0{,}100\,\mathrm{mol/L}$ con $N
 
 3. **Calcolo.** Dopo $10{,}0\,\mathrm{mL}$, $n_{OH^-}=0{,}100\times0{,}0100=1{,}00\times10^{-3}\,\mathrm{mol}$. Restano $n_{HA}=1{,}50\times10^{-3}\,\mathrm{mol}$ e si formano $n_{A^-}=1{,}00\times10^{-3}\,\mathrm{mol}$. Pertanto $pK_a=4{,}745$ e $pH=4{,}745+\log(1{,}00/1{,}50)=4{,}57$. A metà equivalenza, dopo $12{,}5\,\mathrm{mL}$, le moli delle due specie sono uguali e $pH=pK_a=4{,}74$.
 
-All'equivalenza il volume totale è $50{,}0\,\mathrm{mL}$ e $\lbrack A^-\rbrack \simeq(2{,}50\times10^{-3})/0{,}0500=0{,}0500\,\mathrm{mol/L}$. Per $A^-_{(aq)}+H_2O_{(l)}\rightleftharpoons HA_{(aq)}+OH^-_{(aq)}$, si ha $K_b=K_w/K_a=5{,}56\times10^{-10}$. Se $x=\lbrack OH^-\rbrack $, l'approssimazione $x\ll0{,}0500\,\mathrm{mol/L}$ dà $x\simeq\sqrt{K_b\,0{,}0500}=5{,}27\times10^{-6}\,\mathrm{mol/L}$. Quindi $pOH=5{,}28$ e $pH=14{,}00-5{,}28=8{,}72$.
+   All'equivalenza il volume totale è $50{,}0\,\mathrm{mL}$ e $\lbrack A^-\rbrack \simeq(2{,}50\times10^{-3})/0{,}0500=0{,}0500\,\mathrm{mol/L}$. Per $A^-_{(aq)}+H_2O_{(l)}\rightleftharpoons HA_{(aq)}+OH^-_{(aq)}$, si ha $K_b=K_w/K_a=5{,}56\times10^{-10}$. Se $x=\lbrack OH^-\rbrack $, l'approssimazione $x\ll0{,}0500\,\mathrm{mol/L}$ dà $x\simeq\sqrt{K_b\,0{,}0500}=5{,}27\times10^{-6}\,\mathrm{mol/L}$. Quindi $pOH=5{,}28$ e $pH=14{,}00-5{,}28=8{,}72$.
 
 4. **Verifica.** Il rapporto $x/0{,}0500=1{,}05\times10^{-4}$ conferma l'approssimazione usata per l'idrolisi. Il $pH$ equivalente è maggiore di $7$, coerentemente con la presenza della base coniugata dell'acido debole.
 
