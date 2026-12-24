@@ -1,10 +1,10 @@
 {
   "projectId": "00005efd-1d6a-448d-9385-82e8792d72e8",
-  "exportId": "5216d388-9f7f-4169-b26b-d4ad138e02cd",
-  "exportedAt": "2026-12-23T23:08:01.813Z",
+  "exportId": "a7d3891b-0e38-4b87-8af6-70869b5be638",
+  "exportedAt": "2026-12-24T11:13:13.346Z",
   "builderVersion": "0.8.0-alpha",
   "files": {
-    "assets/085f8d30-soluzione-cauchy-esponenziale.svg": "c933587387217d3f86cad50f97eba854cda13e740c8f6aa2eaa6bfb2b6d122e9",
+    "assets/085f8d30-soluzione-cauchy-esponenziale-r617fd8.svg": "c933587387217d3f86cad50f97eba854cda13e740c8f6aa2eaa6bfb2b6d122e9",
     "assets/122916aa-grafico-valore-assoluto.svg": "15758025511fbc6c4c8d93131325e3abbb5ab1aa53b859e33efb2ae23f03dcde",
     "assets/1636db53-teorema-di-lagrange.svg": "538127df4d7b344b9240e5832088468f2f5e7032d03a183fdb3f4a859fd8e18a",
     "assets/1636db53-teorema-di-rolle.svg": "4325ad150e9939e7bfd17be3dc7931dc53b251a9377f4c2122da593d0416638e",
@@ -17,7 +17,7 @@
     "assets/3f43c0d3-teorema-zeri-bisezione.svg": "9256ff3a8250089790eaa31e71aacb16a74f4c664b89962a5b66afeba05940a2",
     "assets/4890567d-discontinuita-eliminabile.svg": "5a319b2a2c443d1c5edd3adc728d5cd49f7f4903942efa3df3c8b2aa3b76fc4f",
     "assets/4890567d-discontinuita-seconda-specie.svg": "f4d13407cced40c1ab919834959fe27b8403750160a04bfd531d360a42ab673b",
-    "assets/4b1d9574-secante-a-tangente.svg": "148c91fa4d887cc5e66ce505df05c97b4bffe90573e414c9eeac2ecada943178",
+    "assets/4b1d9574-secante-a-tangente-r36d174.svg": "148c91fa4d887cc5e66ce505df05c97b4bffe90573e414c9eeac2ecada943178",
     "assets/4b1d9574-valore-assoluto-angoloso.svg": "d9b91d9af5b939ee45aaee3e3b31a7e9bae76f7821ecd9a4e2ad0900bc22ab7b",
     "assets/593627ec-cuspide-radice-valore-assoluto.svg": "2f33b74175efc309c91aa65bd451d6ea123c1c92b491399c42bedd70473a7954",
     "assets/593627ec-punto-angoloso-valore-assoluto.svg": "bca8e4e4045cf6083fc44fb81ec51bb4e82a7dfa35474b5a85f407646b7d806f",
@@ -54,17 +54,17 @@
     "chapters/03-funzioni-reali.md": "78c96ab8dab2b23886d8bd17656740c96f01335b883ba6251fcd3e4cd1681964",
     "chapters/04-limiti-e-successioni.md": "d3bd655d74b67a7c888b5850e7be3862081d6df2ae1a8b221e5fec887560cdf9",
     "chapters/05-continuita.md": "0ddde25e3c314c9567e557d47fdb5adf241fbd459c2fc761d3213ba8f4f33ed6",
-    "chapters/06-limiti-notevoli-e-confronto-asintotico.md": "0188cb2003cd81cbf71812ddc8189c03e2dcfad9df73168acc8c37581838804f",
-    "chapters/07-calcolo-differenziale.md": "377fc2581106b7503afbc904e01707ea69bb1b951ddf18436636232e15478b2d",
+    "chapters/06-limiti-notevoli-e-confronto-asintotico.md": "6790be0d840ee66357bb5fac81020bb4860f633ab4fda7379a190d6cbb51d5ee",
+    "chapters/07-calcolo-differenziale.md": "33ed336515692f8d1c58e273e5d8dd993dd07aecfde6d40cb0ebee0504471ed2",
     "chapters/08-taylor-e-studio-di-funzione.md": "c580a686fd545dd0453987dcb096ef7dbae6cbb35ad183cb1d49bc12b1d9a45d",
     "chapters/09-calcolo-integrale.md": "647ad711c8b10b8ae99c960a3a0260adc2a98cc9b9785cc9b66fb43208d46475",
-    "chapters/10-integrali-impropri.md": "9efa7cda062645cb2c28ce243efe848731c20b2b13b20ef0f141fbd4768f0a89",
-    "chapters/11-equazioni-differenziali.md": "4364c1a0aa1a80672e2d62ee8c9dd64ecf513c199a3242f0f8c0371c4003363f",
+    "chapters/10-integrali-impropri.md": "dce0782db742114af70ce3b35ae936d3414875909296bf93735ba9a328c92d26",
+    "chapters/11-equazioni-differenziali.md": "2f66cf15374d3bf4e6e2767022ff4f0253fc029abd955d3ba72d00db6a353db6",
     "esami.md": "c7b03b062c37c7d96a8a407c5da94c2d759ca37f3c97b725d21d0f168a883b2e",
     "esercizi.md": "294b610cd902a334a90259b5b7e30acfb2803452f8f8d1c5bd99533d0ce3ba5a",
     "grafici.json": "d63682167fa4be55b258131370b0bd148d149b8e9776f91419ea45efbce55cf2",
-    "ptsb.json": "03b06f849ed6fc1470965b340ebb5b4de10208978e7a36e6ef006bb01bbe8c54",
-    "smartbook.json": "362d242619e7ca210a78fecd973e29d2e14fc101d144332047815827634cee49"
+    "ptsb.json": "322bc656a388a7fd0deb1e082b31db996e08c5f028a1cb108a0bc1843d15fddc",
+    "smartbook.json": "f203846e88c2bc42535de4747c2e776652262cb933091a911ed79382db582c8e"
   },
   "findings": [
     "major unicode-math chapters/02-numeri-complessi.md: ## p5 | Polinomi ed equazioni in ℂ"

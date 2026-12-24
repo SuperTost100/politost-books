@@ -50,7 +50,7 @@ mentre $y_B = L = 20\ \text{m}$. Il controllo dimensionale è immediato: $\lbrac
 :::image{src="assets/77388cff-profilo-velocita-corrente-fiume.svg" alt="Grafico a campana della velocità della corrente in funzione della distanza dalla sponda di partenza" caption="Fig. 6.1 — Velocità di trascinamento della corrente v(y) = λy(L−y) lungo la larghezza del fiume: nulla alle due sponde, massima a metà"}
 :::
 
-:::image{src="assets/77388cff-traiettoria-nuotatore-fiume.svg" alt="Curva della posizione x in funzione di y per il nuotatore che attraversa il fiume" caption="Fig. 6.2 — Traiettoria del nuotatore nel piano xy: la deriva x(y) dovuta alla corrente, da A (y=0) a B (y=L=20 m, x_B ≈ 6,7 m)"}
+:::image{src="assets/77388cff-traiettoria-nuotatore-fiume-r48ccfe.svg" alt="Curva della posizione x in funzione di y per il nuotatore che attraversa il fiume" caption="Fig. 6.2 — Traiettoria del nuotatore nel piano $xy$: la deriva $x(y)$ dovuta alla corrente, da $A$ ($y=0$) a $B$ ($y=L=20\,\mathrm{m}$, $x_B \approx 6{,}7\,\mathrm{m}$)"}
 :::
 
 :::mistake{id="6.1"}

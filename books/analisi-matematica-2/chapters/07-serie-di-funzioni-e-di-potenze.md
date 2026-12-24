@@ -504,7 +504,7 @@ Le ridotte della serie sono i polinomi di Taylor $s_n(x)=T_{n,x_0}f(x)$ (si veda
 
 Scrivere la serie di Taylor richiede soltanto che $f$ abbia derivate di ogni ordine in $x_0$. Questo non basta. La funzione $f(x)=e^{-1/x^2}$ per $x\neq0$, con $f(0)=0$, è di classe $C^\infty$ su $\mathbb{R}$ e ha $f^{(k)}(0)=0$ per ogni $k$. La sua serie di Maclaurin è quindi identicamente nulla e non rappresenta $f$ in nessun intorno dell'origine.
 
-:::image{src="assets/14ee7127-controesempio-e-meno-uno-su-x2.svg" alt="Grafico di e^(-1/x²) e della funzione nulla" caption="Fig. 7.4 — La funzione e^(-1/x²) è piattissima in 0 ma non nulla fuori dall'origine: la sua serie di Maclaurin è la funzione nulla (tratteggiata)."}
+:::image{src="assets/14ee7127-controesempio-e-meno-uno-su-x2-rc9df2f.svg" alt="Grafico di e^(-1/x²) e della funzione nulla" caption="Fig. 7.4 — La funzione $e^{-1/x^2}$ è piattissima in $0$ ma non nulla fuori dall'origine: la sua serie di Maclaurin è la funzione nulla (tratteggiata)."}
 :::
 
 ### Un criterio di analiticità
@@ -527,7 +527,7 @@ Il caso più usato è quello delle **derivate equilimitate**: se $|f^{(k)}(x)|\l
 
 Il criterio delle derivate equilimitate si applica a $e^x$, perché $|f^{(k)}|=e^x\le e^{\delta}$ su $(-\delta,\delta)$ e $\delta$ è arbitrario. Si applica anche a $\sin x$ e $\cos x$, che hanno $M=1$. Si ottengono così gli sviluppi di Maclaurin seguenti.
 
-:::formula{id="7.6" label="Serie di Maclaurin di e^x"}
+:::formula{id="7.6" label="Serie di Maclaurin di $e^x$"}
 $$e^x=\sum_{k=0}^{\infty}\frac{x^k}{k!},\qquad \forall x\in\mathbb{R}$$
 :::
 

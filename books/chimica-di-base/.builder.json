@@ -1,7 +1,7 @@
 {
   "projectId": "fdf37a45-aa49-4187-86d5-f26d83a8db74",
-  "exportId": "0870fc69-1db4-41f0-a031-3d071d4b9e96",
-  "exportedAt": "2026-12-24T01:33:40.969Z",
+  "exportId": "1c17dd91-fba5-4dfc-a98e-c0dfa63b55e0",
+  "exportedAt": "2026-12-24T11:15:07.557Z",
   "builderVersion": "0.8.0-alpha",
   "files": {
     "assets/0001dc9b-energia-combustione.svg": "7f3eb2bc64003ca6ad2f755b959bd490819df64a8b2d7223c9bfe862cdcb082a",
@@ -98,7 +98,7 @@
     "assets/f55cd940-ciclo-hess-metano-r764ae1.svg": "5adc73361c22d520e6f183de8ace2373279cb2d4e5a207ea66c3e614ee681530",
     "assets/f977c3df-diagramma-entalpia-caco3-r7d80c5.svg": "e4128237b86d9c006f9e2009fbc4ebdfc8f298a02ee72abcaad9f0b591d19492",
     "assets/f977c3df-struttura-n2o4-rd6e091.svg": "9c7582d4b6883eea4a0afa591f3bf1931eb67d26fb37f0d0acd91147772e43ae",
-    "assets/fc091c84-legge-di-henry-plot.svg": "d009630c1dbad4968adf78af2ab750883503c01634be142f50cf06712884c933",
+    "assets/fc091c84-legge-di-henry-plot-r9ac2c5.svg": "d009630c1dbad4968adf78af2ab750883503c01634be142f50cf06712884c933",
     "assets/fd3fd294-cella-redox-fe-h-rc071a8.svg": "5a26917c62c5beb7fb99af607f05121148506e735e54cc4e4a4e4f9190c6586c",
     "assets/geometrie-vsepr.png": "01d4a97552adad187432417f553ba617a3f794f712f251f5287154f4c650abb8",
     "assets/impaccamento-compatto.png": "f00cf7de7eabea80d305a406bb8010edb388728be6e3212407167e210e5fb572",
@@ -112,9 +112,9 @@
     "chapters/08-struttura-elettronica-e-periodicita.md": "ab9b83dcf8632dc122715e5597d0d7d7d988644708cd77d89a9bb68049f2d8f8",
     "chapters/09-il-legame-chimico.md": "60842c536fba61f27757817a18104dd08c2e9a877063d7ef314b8fbb90675bfd",
     "chapters/10-forze-intermolecolari-liquidi-e-solidi.md": "d38e2a9a618d1d41d7b036652522f053aa4191b5e6e2fb7a75d7e2395116f41e",
-    "chapters/11-le-soluzioni.md": "f6c93310bf6041fa96ea37e400103acff49714bf68062a93bd4664b216f828fb",
-    "chapters/12-equilibrio-chimico.md": "7e11a191460edae2819d580239a9cdd34825dc6b3f96b4667a3c94f95eefb7f8",
-    "chapters/13-equilibri-ionici-in-soluzione-acquosa.md": "0cf01c2733c25ad1d3831c36ee5fc8de192f0f466b6386c660263419ca94b2c7",
+    "chapters/11-le-soluzioni.md": "a238a541f1c3bf2da9df439476d0de512ab11edf71855d060c782934ea04b2d8",
+    "chapters/12-equilibrio-chimico.md": "5330432442dc2eedc7a086978f66f9292e28dd907929f6728a697b3eeca76daf",
+    "chapters/13-equilibri-ionici-in-soluzione-acquosa.md": "2cba16268dbafae77aaa5b3eddc8adbf95fd2f7d0e184f0cc5eab2379b77130a",
     "chapters/14-entropia-ed-energia-libera.md": "b936bd179a17301fed95bd6d9e7eca5becf4ddf43d6f083d745f03b753e91fa9",
     "chapters/15-cinetica-chimica.md": "db957ada65b4ba4c75e352da12b985d6d84a811935ff22d3c2d71baf1f16a513",
     "chapters/16-elettrochimica.md": "bc917b414c2b52adfbb1c79b3f60ce670c94205ad2c0a08b6ee042bf804712c2",
@@ -122,8 +122,8 @@
     "esami.md": "e3f3a6f62c4980f6b497dfd90db2c2877772faac0592501e0adadcbbb2a914e7",
     "esercizi.md": "c6bdf43dc1cf47fa4ce3bc77fb3c39772bc130791d1f2932fcbed7c35d974eb1",
     "grafici.json": "db46bab99b65360ae30584ac64b1cb3b876e5a027a09608a5b6eb628cdee27e3",
-    "ptsb.json": "e9251efa2bedc082d18fa37f1c77163808202f0e965188afaa09d17e86b6e579",
-    "smartbook.json": "b6aa9a4f206a9c63af6f97775581207edaa0a452249c347d70f684f8acb68477"
+    "ptsb.json": "8cd60c9a214753cd53f13c7bbc595de05189e43a879bf942e6cd97a4d3206957",
+    "smartbook.json": "2fbb88ec06c728a8c7b71aa78e85eca3ec658dc1e7f6820021c34a8f13de0777"
   },
   "findings": [],
   "exercises": {

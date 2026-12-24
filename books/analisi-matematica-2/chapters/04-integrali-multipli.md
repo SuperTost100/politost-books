@@ -699,7 +699,7 @@ $$
 Il risultato coincide con quello ottenuto con il teorema, che richiede un solo calcolo elementare.
 :::
 
-:::image{src="assets/b31d3416-pappo-triangolo-meridiano.svg" alt="Sezione meridiana triangolare nel piano yz con baricentro e asse z" caption="Fig. 4.6 — La sezione meridiana T (triangolo di vertici (1,1), (2,1), (1,3)) e il suo baricentro G: la distanza di G dall'asse z, y_G = 4/3, è il raggio della circonferenza che compare nel teorema di Pappo–Guldino."}
+:::image{src="assets/b31d3416-pappo-triangolo-meridiano-r9ae122.svg" alt="Sezione meridiana triangolare nel piano yz con baricentro e asse z" caption="Fig. 4.6 — La sezione meridiana $T$ (triangolo di vertici $(1,1)$, $(2,1)$, $(1,3)$) e il suo baricentro $G$: la distanza di $G$ dall'asse $z$, $y_G = 4/3$, è il raggio della circonferenza che compare nel teorema di Pappo–Guldino."}
 :::
 
 Un altro esempio è il toro, ottenuto ruotando il cerchio di raggio $R$ e centro a distanza $y_0>R$ dall'asse. Il baricentro del cerchio è il centro, quindi $\operatorname{vol}=2\pi y_0\cdot\pi R^2=2\pi^2y_0R^2$.

@@ -171,13 +171,13 @@ La divergenza manda $C^1(\Omega)^n$ in $C^0(\Omega)$. È la traccia della matric
 
 In $\mathbb{R}^3$ il rotore di $\mathbf{F}=(F_1,F_2,F_3)$ è il prodotto vettoriale $\nabla\wedge\mathbf{F}$, che si ricorda con il determinante simbolico:
 
-:::formula{id="3.7" label="Rotore in R^3"}
+:::formula{id="3.7" label="Rotore in $\mathbb R^3$"}
 $$\operatorname{rot}\mathbf{F}=\nabla\wedge\mathbf{F}=\begin{vmatrix}\mathbf{i}&\mathbf{j}&\mathbf{k}\\ \dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\ F_1&F_2&F_3\end{vmatrix}=\left(\frac{\partial F_3}{\partial y}-\frac{\partial F_2}{\partial z}\right)\mathbf{i}+\left(\frac{\partial F_1}{\partial z}-\frac{\partial F_3}{\partial x}\right)\mathbf{j}+\left(\frac{\partial F_2}{\partial x}-\frac{\partial F_1}{\partial y}\right)\mathbf{k}$$
 :::
 
 In $\mathbb{R}^2$ il rotore è un numero, cioè la sola componente lungo $\mathbf{k}$ del rotore del campo $(F_1,F_2,0)$:
 
-:::formula{id="3.8" label="Rotore in R^2"}
+:::formula{id="3.8" label="Rotore in $\mathbb R^2$"}
 $$\operatorname{rot}\mathbf{F}=\frac{\partial F_2}{\partial x}-\frac{\partial F_1}{\partial y}$$
 :::
 
@@ -299,7 +299,7 @@ $$J(\mathbf{g}\circ\mathbf{f})(\mathbf{x}_0)=J\mathbf{g}(\mathbf{y}_0)\,J\mathbf
 
 Le dimensioni sono compatibili: $J\mathbf{f}(\mathbf{x}_0)$ è $m\times n$, $J\mathbf{g}(\mathbf{y}_0)$ è $p\times m$, quindi il prodotto è $p\times n$, come deve essere per $J\mathbf{h}(\mathbf{x}_0)$.
 
-:::image{src="assets/d60344da-catena-dimensioni-jacobiane.svg" alt="Schema a blocchi della composizione di f e g con le dimensioni delle matrici jacobiane" caption="Fig. 3.1 — Composizione Rⁿ → R^m → R^p: la jacobiana della composta è il prodotto delle jacobiane, con dimensioni (p×m)(m×n) = p×n."}
+:::image{src="assets/d60344da-catena-dimensioni-jacobiane-rc769d1.svg" alt="Schema a blocchi della composizione di f e g con le dimensioni delle matrici jacobiane" caption="Fig. 3.1 — Composizione $\mathbb{R}^n \to \mathbb{R}^m \to \mathbb{R}^p$: la jacobiana della composta è il prodotto delle jacobiane, con dimensioni $(p\times m)(m\times n) = p\times n$."}
 :::
 
 Per componenti, ponendo $\mathbf{y}=\mathbf{f}(\mathbf{x})=(f_k(\mathbf{x}))_{1\le k\le m}$ e $\mathbf{z}=\mathbf{g}(\mathbf{y})=\mathbf{h}(\mathbf{x})$, l'elemento di riga $i$ e colonna $j$ di $J\mathbf{h}(\mathbf{x}_0)$ è

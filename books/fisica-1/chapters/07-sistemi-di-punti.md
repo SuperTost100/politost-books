@@ -506,7 +506,7 @@ $$\vec{L}_O(t) = \vec{0} + \vec{L}' = 0,40\ \text{kg}\cdot\text{m}^2/\text{s}\ \
 :::image{src="assets/9ab5bcdb-schema-esempio-due-punti-rotanti.svg" alt="Due punti materiali su una circonferenza di raggio R centrata nel centro di massa CM, con il polo fisso O sulla stessa retta orizzontale percorsa dal centro di massa" caption="Fig. 7.5 — Schema dell'esempio nell'istante considerato: i due punti di massa m ruotano sulla circonferenza di raggio R attorno al centro di massa CM, che percorre la retta fissa passante per il polo O"}
 :::
 
-:::image{src="assets/9ab5bcdb-momento-angolare-funzione-distanza-polo.svg" alt="Retta che mostra come il momento angolare rispetto al polo O cresca linearmente con la distanza d dalla retta del centro di massa, a partire dal valore 0,40 chilogrammo metro quadrato al secondo per d uguale zero" caption="Fig. 7.6 — Momento angolare L_O dell'esempio in funzione della distanza d del polo dalla retta percorsa dal centro di massa: resta pari a L' = 0,40 kg·m²/s solo se d = 0, altrimenti cresce linearmente"}
+:::image{src="assets/9ab5bcdb-momento-angolare-funzione-distanza-polo-r74fcfd.svg" alt="Retta che mostra come il momento angolare rispetto al polo O cresca linearmente con la distanza d dalla retta del centro di massa, a partire dal valore 0,40 chilogrammo metro quadrato al secondo per d uguale zero" caption="Fig. 7.6 — Momento angolare $L_O$ dell'esempio in funzione della distanza $d$ del polo dalla retta percorsa dal centro di massa: resta pari a $L' = 0{,}40\,\mathrm{kg\cdot m^2/s}$ solo se $d = 0$, altrimenti cresce linearmente"}
 :::
 
 ### Errori tipici

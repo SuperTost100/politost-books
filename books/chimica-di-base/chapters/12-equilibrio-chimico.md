@@ -41,7 +41,7 @@ $$aA + bB \rightleftharpoons cC + dD$$
 
 si definisce la costante di equilibrio $K_c$ come
 
-:::formula{id="12.1" label="Legge di azione di massa (costante di equilibrio K_c)"}
+:::formula{id="12.1" label="Legge di azione di massa (costante di equilibrio $K_c$)"}
 $$K_c = \frac{\lbrack C\rbrack ^c\lbrack D\rbrack ^d}{\lbrack A\rbrack ^a\lbrack B\rbrack ^b}$$
 :::
 
@@ -86,7 +86,7 @@ Per equilibri che coinvolgono solo specie gassose, è spesso più comodo misurar
 :::definition{id="12.3" title="costante di equilibrio in termini di pressione"}
 Per la reazione generica $aA_{(g)} + bB_{(g)} \rightleftharpoons cC_{(g)} + dD_{(g)}$ si definisce
 
-:::formula{id="12.2" label="Costante di equilibrio in termini di pressione K_p"}
+:::formula{id="12.2" label="Costante di equilibrio in termini di pressione $K_p$"}
 $$K_p = \frac{(p_C)^c (p_D)^d}{(p_A)^a (p_B)^b}$$
 :::
 
@@ -95,7 +95,7 @@ dove ogni $p_i$ è la pressione parziale della specie all'equilibrio e l'esponen
 
 In generale $K_p$ e $K_c$ non sono numericamente uguali, ma si può ricavare una relazione tra le due sfruttando $p_i = \lbrack i\rbrack \,RT$:
 
-:::formula{id="12.3" label="Relazione tra K_p e K_c"}
+:::formula{id="12.3" label="Relazione tra $K_p$ e $K_c$"}
 $$K_p = K_c\,(RT)^{\Delta n}, \qquad \Delta n = (c+d) - (a+b)$$
 :::
 

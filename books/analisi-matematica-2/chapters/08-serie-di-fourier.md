@@ -575,7 +575,7 @@ Derivare termine a termine la serie di una funzione che non è continua come fun
 
 La relazione $\gamma_k=(ik)^rc_k$ permette di collegare regolarità e decadimento. Sia $f\in\widetilde{C}_{2\pi}$ di classe $C^r$ con $r\ge1$. Per $k\ne0$ vale $|c_k|=|\gamma_k|/|k|^r$. La successione $|\gamma_k|$ è limitata, perché $\gamma_k$ è il coefficiente di Fourier della funzione $f^{(r)}\in\widetilde{C}_{2\pi}$ e la disuguaglianza di Schwarz dà $|\gamma_k|\le\frac1{\sqrt2}\|f^{(r)}\|_2$. Ne segue la stima:
 
-:::formula{id="8.19" label="Decadimento dei coefficienti di una funzione C^r"}
+:::formula{id="8.19" label="Decadimento dei coefficienti di una funzione $C^r$"}
 $$|c_k|=O\!\left(\frac1{|k|^r}\right),\qquad |a_k|,\,|b_k|=O\!\left(\frac1{k^r}\right)\qquad\text{per }|k|\to\infty$$
 :::
 

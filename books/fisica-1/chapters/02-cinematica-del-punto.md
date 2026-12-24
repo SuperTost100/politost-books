@@ -479,7 +479,7 @@ In questo sistema si introducono due versori mobili, il versore radiale $\hat{u}
 
 $$\hat{u}_r(t) = \cos\theta(t)\,\hat{u}_x + \sin\theta(t)\,\hat{u}_y, \qquad \hat{u}_\theta(t) = -\sin\theta(t)\,\hat{u}_x + \cos\theta(t)\,\hat{u}_y .$$
 
-:::image{src="assets/53b217de-versori-polari-punto.svg" alt="Diagramma dei versori radiale e trasverso in coordinate polari con punto O, punto P e segmenti che indicano le direzioni di u_r e u_θ" caption="Fig. 2.9 — Punto P individuato dalle coordinate polari r e θ: il versore radiale uᵣ è diretto come il segmento OP, il versore trasverso u_θ è perpendicolare a esso, nel verso di θ crescente."}
+:::image{src="assets/53b217de-versori-polari-punto-rf22b35.svg" alt="Diagramma dei versori radiale e trasverso in coordinate polari con punto O, punto P e segmenti che indicano le direzioni di u_r e u_θ" caption="Fig. 2.9 — Punto $P$ individuato dalle coordinate polari $r$ e $\theta$: il versore radiale $u_r$ è diretto come il segmento $OP$, il versore trasverso $u_{\theta}$ è perpendicolare a esso, nel verso di $\theta$ crescente."}
 :::
 
 Poiché $\theta(t)$ varia nel tempo, questi versori ruotano; derivandoli si trova, in accordo con le formule di Poisson già incontrate per un versore rotante,
@@ -552,7 +552,7 @@ Sostituendo questo risultato nella formula generale si ottiene la decomposizione
 $$\vec{a} = \ddot s(t)\,\hat{u}_T(t) + \frac{\dot s^2(t)}{\rho(t)}\,\hat{u}_N(t) = \vec{a}_T + \vec{a}_N$$
 :::
 
-:::image{src="assets/53b217de-versori-tangente-normale-curva.svg" alt="Traiettoria curva con un punto P e due segmenti che indicano le direzioni del versore tangente e del versore normale verso la concavità" caption="Fig. 2.10 — Direzioni dei versori tangente e normale in un punto P di una traiettoria curva: u_T segue la direzione della velocità, u_N punta verso il centro del cerchio osculatore, cioè verso la concavità della curva."}
+:::image{src="assets/53b217de-versori-tangente-normale-curva-rac4ea5.svg" alt="Traiettoria curva con un punto P e due segmenti che indicano le direzioni del versore tangente e del versore normale verso la concavità" caption="Fig. 2.10 — Direzioni dei versori tangente e normale in un punto $P$ di una traiettoria curva: $u_T$ segue la direzione della velocità, $u_N$ punta verso il centro del cerchio osculatore, cioè verso la concavità della curva."}
 :::
 
 La componente tangenziale con segno $a_T = \ddot s$ è parallela a $\hat{u}_T$ ed esprime la variazione dell'ascissa curvilinea. Essa coincide con $dv/dt$, la variazione del modulo della velocità, soltanto quando il punto percorre la curva nel verso di $s$ crescente, cioè quando $\dot s \ge 0$: in questo caso $v=\dot s$ e dunque $a_T = \ddot s = dv/dt$. Se invece il punto percorre la traiettoria nel verso di $s$ decrescente ($\dot s<0$), poiché $v=|\dot s|=-\dot s$ si ha $dv/dt = -\ddot s$, cioè $a_T$ e $dv/dt$ hanno segno opposto (pur avendo lo stesso modulo). Nel seguito, salvo avviso contrario, si considera un moto con $\dot s \ge 0$, cosicché $a_T = \ddot s = dv/dt$ senza ambiguità. La componente normale (o centripeta) $a_N = \dot s^2/\rho = v^2/\rho$ è ortogonale alla velocità, è sempre diretta verso il centro del cerchio osculatore, ed esprime la variazione di direzione della velocità.
@@ -758,7 +758,7 @@ $$a = \sqrt{a_T^2 + a_N^2} \approx \sqrt{0{,}80^2 + 2{,}5^2}\ \text{m/s}^2 \appr
 Controllo: le unità sono coerenti ($\text{s}^{-2}\cdot\text{m} = \text{m/s}^2$); l'ordine di grandezza è ragionevole per un punto che percorre una circonferenza di raggio $40\ \text{cm}$ fermandosi in poco più di due secondi. Il risultato conferma che, a metà decelerazione, il punto ha ancora velocità angolare non nulla e dunque accelerazione centripeta significativa, oltre alla componente tangenziale dovuta alla frenata.
 :::
 
-:::image{src="assets/4c7aba5d-omega-t-frenata-circolare.svg" alt="Grafico della velocità angolare in funzione del tempo per il moto circolare uniformemente decelerato dell'esempio" caption="Fig. 2.11 — Velocità angolare ω(t) durante la frenata dell'esempio: decresce linearmente da ω₀ = 5 s⁻¹ a zero in t_f ≈ 2,51 s; a metà di questo intervallo vale ancora 2,5 s⁻¹"}
+:::image{src="assets/4c7aba5d-omega-t-frenata-circolare-rd3fb00.svg" alt="Grafico della velocità angolare in funzione del tempo per il moto circolare uniformemente decelerato dell'esempio" caption="Fig. 2.11 — Velocità angolare $\omega(t)$ durante la frenata dell'esempio: decresce linearmente da $\omega_0 = 5\,\mathrm{s^{-1}}$ a zero in $t_f \approx 2{,}51\,\mathrm{s}$; a metà di questo intervallo vale ancora $2{,}5\,\mathrm{s^{-1}}$"}
 :::
 
 ### Errore tipico

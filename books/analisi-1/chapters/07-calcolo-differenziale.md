@@ -37,7 +37,7 @@ Per ottenere la retta tangente al grafico in $x_0$ si fa tendere $\overline{x}$ 
 
 $$\lim_{\overline{x}\to x_0} \frac{f(\overline{x}) - f(x_0)}{\overline{x} - x_0}.$$
 
-:::image{src="assets/4b1d9574-secante-a-tangente.svg" alt="Retta secante che tende alla retta tangente per la parabola y=x^2 nel punto x0=1" caption="Fig. 7.1 — Al tendere di x_bar a x0, la secante per i punti (x0,f(x0)) e (x_bar,f(x_bar)) ruota fino a diventare la tangente"}
+:::image{src="assets/4b1d9574-secante-a-tangente-r36d174.svg" alt="Retta secante che tende alla retta tangente per la parabola y=x^2 nel punto x0=1" caption="Fig. 7.1 — Al tendere di $\bar{x}$ a $x_0$, la secante per i punti $(x_0,f(x_0))$ e $(\bar{x},f(\bar{x}))$ ruota fino a diventare la tangente"}
 :::
 
 ### Derivata di una funzione

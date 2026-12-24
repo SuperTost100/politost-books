@@ -734,7 +734,7 @@ $$k_{eff} = k_1 + k_2$$
 
 A differenza del caso in serie, in parallelo è la molla più rigida a dominare il comportamento, poiché $k_{eff} \ge \max(k_1,k_2)$.
 
-:::image{src="assets/b01ae562-molle-serie-parallelo-keff.svg" alt="Due curve di k_eff(k2) con k1=100 N/m fisso: la curva serie k1k2/(k1+k2) cresce da 0 verso l'asintoto orizzontale k_eff=100, la curva parallelo k1+k2 cresce linearmente da 100" caption="Fig. 3.9 — Costante elastica equivalente in funzione di k₂, per k₁ = 100 N/m fissato: in serie k_eff resta sempre minore della più piccola delle due costanti, in parallelo resta sempre maggiore della più grande"}
+:::image{src="assets/b01ae562-molle-serie-parallelo-keff-r3f3fa2.svg" alt="Due curve di k_eff(k2) con k1=100 N/m fisso: la curva serie k1k2/(k1+k2) cresce da 0 verso l'asintoto orizzontale k_eff=100, la curva parallelo k1+k2 cresce linearmente da 100" caption="Fig. 3.9 — Costante elastica equivalente in funzione di $k_2$, per $k_1 = 100\,\mathrm{N/m}$ fissato: in serie $k_{\mathrm{eff}}$ resta sempre minore della più piccola delle due costanti, in parallelo resta sempre maggiore della più grande"}
 :::
 
 :::mistake{id="3.12"}

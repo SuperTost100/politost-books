@@ -353,7 +353,7 @@ $$Q_v = v_b\, S_f = 6,3\,\mathrm{m/s} \cdot 1,0\cdot 10^{-4}\,\mathrm{m^2} \appr
 Controllo: le unità tornano ($\sqrt{(\mathrm{m/s^2})(\mathrm{m})} = \mathrm{m/s}$, e $\mathrm{m/s}\cdot\mathrm{m^2} = \mathrm{m^3/s}$); l'ordine di grandezza è ragionevole per un foro piccolo a due metri di profondità, e la velocità coincide con quella di un grave caduto da 2,0 m, come previsto dal teorema.
 :::
 
-:::image{src="assets/c9687187-torricelli-velocita-altezza.svg" alt="Curva v_b = radice di 2gh crescente con h, con punto evidenziato a h=2m, v=6,3 m/s" caption="Fig. 11.5 — Velocità di efflusso v_b in funzione dell'altezza h del pelo libero sopra il foro, secondo il teorema di Torricelli; il punto segnato corrisponde all'esempio con h = 2,0 m."}
+:::image{src="assets/c9687187-torricelli-velocita-altezza-r3cbaa4.svg" alt="Curva v_b = radice di 2gh crescente con h, con punto evidenziato a h=2m, v=6,3 m/s" caption="Fig. 11.5 — Velocità di efflusso $v_b$ in funzione dell'altezza $h$ del pelo libero sopra il foro, secondo il teorema di Torricelli; il punto segnato corrisponde all'esempio con $h = 2{,}0\,\mathrm{m}$."}
 :::
 
 :::mistake{id="11.4"}
