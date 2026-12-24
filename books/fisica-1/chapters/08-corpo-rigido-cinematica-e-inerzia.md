@@ -331,7 +331,7 @@ Nel caso più generale di rototraslazione (il corpo non ruota attorno a un asse 
 
 **Schema e scelta del riferimento.** Il centro di massa del sistema coincide con il centro dell'asta e si muove solidalmente alla piattaforma con velocità $v_0$; nel riferimento del centro di massa i due punti compiono un moto circolare uniforme di raggio $R$ con velocità angolare $\omega$.
 
-:::image{src="assets/55a26821-konig-piattaforma-schema-rfe0141.svg" alt="Due masse agli estremi di un'asta che ruota attorno al suo centro, il quale trasla con velocità v0" caption="Fig. 8.2 — Configurazione del sistema nel riferimento del centro di massa: le due masse $m$, agli estremi dell'asta di lunghezza $2R = 0{,}40\,\mathrm{m}$, ruotano con velocità angolare $\omega = 10\,\mathrm{s^{-1}}$ attorno al centro; il centro di massa trasla rispetto al laboratorio con velocità $v_0 = 0{,}8\,\mathrm{m/s}$."}
+:::image{src="assets/55a26821-konig-piattaforma-schema-rb17d7e.svg" alt="Due masse agli estremi di un'asta che ruota attorno al suo centro, il quale trasla con velocità v0" caption="Fig. 8.2 — Configurazione del sistema nel riferimento del centro di massa: le due masse $m$, agli estremi dell'asta di lunghezza $2R = 0{,}40\,\mathrm{m}$, ruotano con velocità angolare $\omega = 10\,\mathrm{s^{-1}}$ attorno al centro; il centro di massa trasla rispetto al laboratorio con velocità $v_0 = 0{,}8\,\mathrm{m/s}$."}
 :::
 
 **Equazioni.** Per il secondo teorema di König, [(7.19)](ref:formula/7.19),
@@ -501,7 +501,7 @@ $$
 Per verificare che la configurazione sia effettivamente di equilibrio occorre controllare che l'attrito richiesto non superi quello massimo disponibile, $f_{s,max}=\mu_s N_s = 0{,}4\cdot196{,}2\ \text{N} \approx 78{,}5$ N. Poiché $|f_s|\approx56{,}6\ \text{N} \le f_{s,max}\approx78{,}5$ N, la condizione di aderenza è soddisfatta e la scala resta effettivamente in equilibrio.
 :::
 
-:::image{src="assets/84b6e82a-scala-geometria.svg" alt="Diagramma geometrico della scala inclinata di 60 gradi tra il pavimento scabro e la parete liscia" caption="Fig. 8.3 — Geometria della scala appoggiata: il piede, soggetto ad attrito statico sul pavimento scabro, e la sommità, a contatto con la parete verticale liscia, formano un angolo di 60° con il pavimento"}
+:::image{src="assets/84b6e82a-scala-geometria-re1bfc0.svg" alt="Diagramma geometrico della scala inclinata di 60 gradi tra il pavimento scabro e la parete liscia" caption="Fig. 8.3 — Geometria della scala appoggiata: il piede, soggetto ad attrito statico sul pavimento scabro, e la sommità, a contatto con la parete verticale liscia, formano un angolo di 60° con il pavimento"}
 :::
 
 Un cilindro appoggiato su un piano inclinato scabro e trattenuto da una fune orizzontale illustra bene il punto: il testo garantisce solo che l'attrito statico sia sufficiente a impedire lo slittamento, cioè
@@ -541,7 +541,7 @@ Sostituendo i dati numerici, $N = \dfrac{100\ \text{N}\cdot 0{,}5\ \text{m}}{0{,
 La forza d'attrito complessiva richiesta è $f_A+f_{A'}=F=100$ N. Per controllare l'aderenza ai due contatti, occorre verificare che esista una ripartizione delle forze d'attrito che soddisfi $|f_A|\leq\mu_s N$ e $|f_{A'}|\leq\mu_s N$. Una ripartizione simmetrica, $f_A=f_{A'}=50$ N, è possibile perché ciascun contatto può esercitare al massimo $\mu_sN=0{,}5\cdot500\ \text{N}=250$ N. La mensola resta quindi in equilibrio senza slittare.
 :::
 
-:::image{src="assets/84b6e82a-mensola-pioli.svg" alt="Diagramma della mensola orizzontale incastrata tra due pioli A e A' nella parete, con il carico applicato all'estremo libero B" caption="Fig. 8.4 — Schema della mensola a sbalzo: i pioli A e A' nella parete, distanti d = 0,1 m, trattengono la mensola per attrito, mentre il carico F = 100 N è applicato all'estremo libero B a distanza l = 0,5 m dalla parete"}
+:::image{src="assets/84b6e82a-mensola-pioli-r556d9b.svg" alt="Diagramma della mensola orizzontale incastrata tra due pioli A e A' nella parete, con il carico applicato all'estremo libero B" caption="Fig. 8.4 — Schema della mensola a sbalzo: i pioli A e A' nella parete, distanti d = 0,1 m, trattengono la mensola per attrito, mentre il carico F = 100 N è applicato all'estremo libero B a distanza l = 0,5 m dalla parete"}
 :::
 
 :::mistake{id="8.5"}

@@ -515,7 +515,7 @@ $$
 
 :::
 
-:::image{src="assets/f09fb713-antitrasformata-ritardo-grafico-rbb8d66.svg" alt="Grafico di f(t) = H(t-2)(1-e^{-(t-2)}) e della funzione non ritardata 1-e^{-t}" caption="Fig. 9.2 — La curva continua è la funzione ritardata: nulla fino a $t = 2$, poi uguale a $1 - e^{-(t-2)}$. La curva tratteggiata è $1 - e^{-t}$: la prima è la seconda traslata a destra di $2$."}
+:::image{src="assets/f09fb713-antitrasformata-ritardo-grafico-rf115d4.svg" alt="Grafico di f(t) = H(t-2)(1-e^{-(t-2)}) e della funzione non ritardata 1-e^{-t}" caption="Fig. 9.2 — La curva continua è la funzione ritardata: nulla fino a $t = 2$, poi uguale a $1 - e^{-(t-2)}$. La curva tratteggiata è $1 - e^{-t}$: la prima è la seconda traslata a destra di $2$."}
 :::
 
 :::mistake{id="9.9"}
@@ -686,7 +686,7 @@ Esplicitiamo i due tratti.
 Controlli. Nel primo tratto $y(0)=0$ e $y'(0)=e^{-0}-e^{0}=0$. Nel punto di raccordo il secondo tratto vale $1-e^{-1}+\frac{e^{-2}}{2}-\frac12=\frac12-e^{-1}+\frac12e^{-2}=g(1)$: la soluzione è continua in $t=1$, come deve essere. Anche $y'$ è continua in $t=1$ (infatti $g'(0)=0$, quindi $y'(1^+)=g'(1)$), mentre il salto di $f$ si riflette in un salto di $y''$.
 :::
 
-:::image{src="assets/25a729d0-laplace-impulso-risposta.svg" alt="Grafico della risposta y(t) a un impulso rettangolare e del termine noto f(t)" caption="Fig. 9.3 — La risposta y(t) (continua) cresce durante l'impulso f(t) (tratteggiata, uguale a 1 per 0 ≤ t < 1), poi continua a crescere fino al massimo in t = ln(e+1) ≈ 1,31 e decade a zero: nel punto di raccordo t = 1 la curva non ha punti angolosi, perché y e y' sono continue; il salto di f compare solo in y''."}
+:::image{src="assets/25a729d0-laplace-impulso-risposta-r80676e.svg" alt="Grafico della risposta y(t) a un impulso rettangolare e del termine noto f(t)" caption="Fig. 9.3 — La risposta y(t) (continua) cresce durante l'impulso f(t) (tratteggiata, uguale a 1 per 0 ≤ t < 1), poi continua a crescere fino al massimo in t = ln(e+1) ≈ 1,31 e decade a zero: nel punto di raccordo t = 1 la curva non ha punti angolosi, perché y e y' sono continue; il salto di f compare solo in y''."}
 :::
 
 :::mistake{id="9.11"}

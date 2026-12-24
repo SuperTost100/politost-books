@@ -227,7 +227,7 @@ $$N - mg - ma_0 = 0 \quad\Rightarrow\quad N = m(g+a_0),$$
 
 in perfetto accordo con il calcolo precedente. Il valore $N$ misurato dalla bilancia è il "peso apparente": maggiore di $mg$ quando l'ascensore accelera verso l'alto, minore quando accelera verso il basso, nullo nella caduta libera ($a_0 = -g$). Il controllo dimensionale è immediato: $\lbrack m\rbrack \lbrack g+a_0\rbrack  = \text{kg}\cdot\text{m/s}^2 = \text{N}$.
 
-:::image{src="assets/79009b55-peso-apparente-ascensore-r672f7f.svg" alt="Retta N/(mg) = 1 + a0/g con punti evidenziati in a0 = 0 e a0 = -g" caption="Fig. 6.3 — Peso apparente $N$ misurato dalla bilancia, in rapporto a $mg$, in funzione dell'accelerazione dell'ascensore $a_0$ in rapporto a $g$: $N$ cresce se l'ascensore accelera verso l'alto e si annulla in caduta libera ($a_0 = -g$)."}
+:::image{src="assets/79009b55-peso-apparente-ascensore-rd8cc68.svg" alt="Retta N/(mg) = 1 + a0/g con punti evidenziati in a0 = 0 e a0 = -g" caption="Fig. 6.3 — Peso apparente $N$ misurato dalla bilancia, in rapporto a $mg$, in funzione dell'accelerazione dell'ascensore $a_0$ in rapporto a $g$: $N$ cresce se l'ascensore accelera verso l'alto e si annulla in caduta libera ($a_0 = -g$)."}
 :::
 
 ### Esempio: pendolo in un vagone accelerato
@@ -307,7 +307,7 @@ $$\vec{g}_{\text{eff}} = \vec{g}_0 - \vec{a}_{O'} = \vec{g}_0 - \vec{\omega}\tim
 
 Il contributo centrifugo è massimo all'equatore ($\phi = 0$, dove vale circa $\omega^2 R_T \approx 0,034\ \text{m/s}^2$, meno dello $0,4\%$ di $g$) e nullo ai poli ($\phi = \pm 90°$), dove l'asse di rotazione passa per il punto di osservazione. Per questo motivo il modulo della gravità efficace è leggermente minore all'equatore che ai poli, e la sua direzione non coincide esattamente con quella verso il centro della Terra, ma è leggermente deviata verso l'equatore. La forza esercitata dal sostegno sul corpo, misurata da una bilancia o da un dinamometro, ha verso opposto a $\vec{g}_{\text{eff}}$; la deviazione della gravità efficace è nulla esattamente ai poli e all'equatore, dove per simmetria il termine centrifugo è parallelo (o nullo rispetto) a $\vec{g}_0$.
 
-:::image{src="assets/d33fbe37-riduzione-peso-latitudine.svg" alt="Riduzione relativa della gravità efficace in funzione della latitudine" caption="Fig. 6.5 — Andamento qualitativo del termine centrifugo relativo in funzione della latitudine"}
+:::image{src="assets/d33fbe37-riduzione-peso-latitudine-r3f86ac.svg" alt="Modulo del termine centrifugo, relativo al valore all'equatore, in funzione della latitudine" caption="Fig. 6.5 — Andamento qualitativo del termine centrifugo relativo in funzione della latitudine"}
 :::
 
 ### Deviazione dei gravi verso est
@@ -340,7 +340,7 @@ $$x'(t^\ast) \approx \frac{1}{3}\cdot 7,29\cdot 10^{-5}\ \text{s}^{-1}\cdot \cos
 un effetto piccolissimo ma non nullo, coerente con l'ordine di grandezza di $\omega$: nessun esperimento di laboratorio ordinario lo rivela, ma esso è misurabile con strumenti di precisione ed è la stessa causa fisica della deviazione dei venti e delle correnti oceaniche su scala planetaria (effetto Coriolis). Il controllo dimensionale conferma $\lbrack \omega\rbrack \lbrack g\rbrack \lbrack t^3\rbrack  = \text{s}^{-1}\cdot\text{m/s}^2\cdot\text{s}^3 = \text{m}$, coerente con una lunghezza.
 :::
 
-:::image{src="assets/d33fbe37-deviazione-est-caduta.svg" alt="Grafico della deviazione verso est in funzione del tempo durante una caduta libera di 100 metri a latitudine 45 gradi" caption="Fig. 6.6 — Deviazione verso est x'(t) durante la caduta libera dell'esempio (h = 100 m, φ = 45°): la crescita è cubica nel tempo e raggiunge circa 1,6 cm all'istante di impatto t* ≈ 4,52 s"}
+:::image{src="assets/d33fbe37-deviazione-est-caduta-r88939a.svg" alt="Grafico della deviazione verso est in funzione del tempo durante una caduta libera di 100 metri a latitudine 45 gradi" caption="Fig. 6.6 — Deviazione verso est x'(t) durante la caduta libera dell'esempio (h = 100 m, φ = 45°): la crescita è cubica nel tempo e raggiunge circa 1,6 cm all'istante di impatto t* ≈ 4,52 s"}
 :::
 
 :::mistake{id="6.3"}

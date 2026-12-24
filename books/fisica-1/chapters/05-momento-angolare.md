@@ -120,7 +120,7 @@ $$
 |\vec{M}_O| = bF = lF\cos\theta.
 $$
 
-:::image{src="assets/830b368f-braccio-esempio-asta.svg" alt="Diagramma vettoriale con asta orizzontale da O a P, retta d'azione della forza F tratteggiata e segmento del braccio b tracciato dal polo O fino al piede della perpendicolare su tale retta." caption="Fig. 5.1 — Schema dell'esempio: asta orizzontale da O a P, forza F inclinata di 30° rispetto alla verticale per P. La retta d'azione di F (tratteggiata) è distante b = l cosθ ≈ 1,04 m dal polo O: questo è il braccio usato per calcolare il modulo del momento."}
+:::image{src="assets/830b368f-braccio-esempio-asta-r4cd01b.svg" alt="Diagramma vettoriale con asta orizzontale da O a P, retta d'azione della forza F tratteggiata e segmento del braccio b tracciato dal polo O fino al piede della perpendicolare su tale retta." caption="Fig. 5.1 — Schema dell'esempio: asta orizzontale da O a P, forza F inclinata di 30° rispetto alla verticale per P. La retta d'azione di F (tratteggiata) è distante b = l cosθ ≈ 1,04 m dal polo O: questo è il braccio usato per calcolare il modulo del momento."}
 :::
 
 **Numeri.**
@@ -261,7 +261,7 @@ $$m r_1 v_{\theta,1} = m r_2 v_{\theta,2} \quad \Longrightarrow \quad v_{\theta,
 
 **Controllo.** Se il filo viene accorciato ($r_2 < r_1$) la componente trasversa della velocità aumenta ($v_{\theta,2} > v_{\theta,1}$): è coerente con l'esperienza quotidiana del pattinatore che accelera la rotazione ritirando le braccia verso il centro, pur in assenza, in questo esempio semplificato, di momenti applicati. L'equazione è dimensionalmente corretta, poiché entrambi i membri hanno le dimensioni di $\mathrm{kg\,m^2\,s^{-1}}$.
 
-:::image{src="assets/b1eb456c-velocita-trasversa-raggio-momento-angolare-r8d628d.svg" alt="Grafico dell'iperbole v_θ = L/(m r), con due punti evidenziati: r₁ con v_θ,1 più piccola e r₂ minore di r₁ con v_θ,2 maggiore di v_θ,1" caption="Fig. 5.2 — Velocità trasversa $v_{\theta}$ in funzione del raggio $r$ a parità di momento angolare $L = m r v_{\theta}$: quando il filo viene accorciato da $r_1$ a $r_2 < r_1$, la velocità trasversa aumenta da $v_{\theta,1}$ a $v_{\theta,2} > v_{\theta,1}$, mantenendo costante il prodotto $r v_{\theta}$."}
+:::image{src="assets/b1eb456c-velocita-trasversa-raggio-momento-angolare-rc2a806.svg" alt="Grafico dell'iperbole v_θ = L/(m r), con due punti evidenziati: r₁ con v_θ,1 più piccola e r₂ minore di r₁ con v_θ,2 maggiore di v_θ,1" caption="Fig. 5.2 — Velocità trasversa $v_{\theta}$ in funzione del raggio $r$ a parità di momento angolare $L = m r v_{\theta}$: quando il filo viene accorciato da $r_1$ a $r_2 < r_1$, la velocità trasversa aumenta da $v_{\theta,1}$ a $v_{\theta,2} > v_{\theta,1}$, mantenendo costante il prodotto $r v_{\theta}$."}
 :::
 
 :::image{src="assets/b1eb456c-pattinatore-conservazione-momento-angolare.jpg" alt="Pattinatore su ghiaccio in rotazione con le braccia raccolte vicino al corpo" caption="Fig. 5.3 — Il pattinatore che ritira le braccia verso il corpo aumenta la propria velocità di rotazione: un esempio quotidiano di conservazione del momento angolare quando il momento delle forze esterne rispetto all'asse di rotazione è nullo. Foto: deerstop / Wikimedia Commons, CC0"}
@@ -392,7 +392,7 @@ $$v_p = \sqrt{\frac{2GM\,r_a}{r_p(r_a+r_p)}}, \qquad v_a = \sqrt{\frac{2GM\,r_p}
 *Controllo.* Le dimensioni di $v_p$ e $v_a$ sono quelle di una velocità. Nel limite di orbita circolare, $r_p=r_a=r$, entrambe le espressioni si riducono a $v_p=v_a=\sqrt{GM/r}$, coerente con la velocità orbitale circolare già ricavata in [Gravitazione e leggi di Keplero](ref:chapter/10#p2). Inoltre $v_p>v_a$ poiché $r_a>r_p$, come richiesto dalla costanza della velocità areolare.
 :::
 
-:::image{src="assets/f00793db-orbita-ellittica-perielio-afelio.svg" alt="Ellisse con il Sole posto in uno dei due fuochi, con il punto di perielio più vicino e il punto di afelio più lontano evidenziati sull'asse maggiore." caption="Fig. 5.5 — Orbita ellittica con il Sole in un fuoco: il perielio è il punto di distanza minima rₚ, l'afelio il punto di distanza massima rₐ; in entrambi r e v sono ortogonali."}
+:::image{src="assets/f00793db-orbita-ellittica-perielio-afelio-rc9337f.svg" alt="Ellisse con il Sole posto in uno dei due fuochi, con il punto di perielio più vicino e il punto di afelio più lontano evidenziati sull'asse maggiore." caption="Fig. 5.5 — Orbita ellittica con il Sole in un fuoco: il perielio è il punto di distanza minima rₚ, l'afelio il punto di distanza massima rₐ; in entrambi r e v sono ortogonali."}
 :::
 
 ### Errori tipici

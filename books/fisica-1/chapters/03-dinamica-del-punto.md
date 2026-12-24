@@ -137,7 +137,7 @@ $$v^* = v_0 + \frac{c}{2m}t^{*2} \quad\Longrightarrow\quad t^* = \sqrt{\frac{2m}
 Controllo: le dimensioni di $c/m$ sono $\lbrack \text{N/s}\rbrack /\lbrack \text{kg}\rbrack  = \lbrack \text{m/s}^3\rbrack $, coerenti con il fatto che $\frac{c}{2m}t^2$ deve avere le dimensioni di una velocità; l'ordine di grandezza di $t^*$ (pochi secondi) è ragionevole per una variazione di velocità di $11\ \text{m/s}$ prodotta da una forza che cresce con pendenza $8\ \text{N/s}$ su una massa di $5\ \text{kg}$.
 :::
 
-:::image{src="assets/3d6e6a1a-legge-velocita-forza-lineare.svg" alt="Parabola v(t) = -3 + 0,8 t^2 con punto evidenziato a t* dove v = 8 m/s" caption="Fig. 3.1 — Legge della velocità v(t) ricavata da una forza F(t) = c t: la curva è una parabola, e l'istante t* in cui v raggiunge il valore v* si legge come intersezione con la retta orizzontale v = v*."}
+:::image{src="assets/3d6e6a1a-legge-velocita-forza-lineare-r315030.svg" alt="Parabola v(t) = -3 + 0,8 t^2 con punto evidenziato a t* dove v = 8 m/s" caption="Fig. 3.1 — Legge della velocità v(t) ricavata da una forza F(t) = c t: la curva è una parabola, e l'istante t* in cui v raggiunge il valore v* si legge come intersezione con la retta orizzontale v = v*."}
 :::
 
 Il procedimento a due passi illustrato sopra vale quando la forza dipende solo dal tempo, $f_x(t)$: in tal caso l'equazione $m\,d^2x/dt^2=f_x(t)$ si integra direttamente due volte, come negli esempi precedenti. Quando la forza dipende invece dalla posizione o dalla velocità, $f_x(x,v,t)$, la situazione è diversa: per esempio nel caso della forza elastica, trattata in [Forza elastica](ref:chapter/3#p7), l'equazione $-kx=m\,d^2x/dt^2$ conduce all'equazione differenziale del moto armonico già studiata in [Moto armonico](ref:chapter/2#p4) (vedi [(2.20)](ref:formula/2.20)), mentre nel moto con resistenza viscosa, trattato in [Forze di attrito](ref:chapter/3#p6), l'equazione del moto ha una struttura ancora diversa. In generale queste equazioni differenziali non si riducono a una semplice separazione delle variabili, e vanno risolte con la tecnica appropriata al caso specifico.
@@ -246,7 +246,7 @@ $$\vec{J}(t_0,t_2) = \vec{J}(t_0,t_1) + \vec{J}(t_1,t_2).$$
 
 Queste due proprietà seguono direttamente dalla linearità dell'integrale e permettono, ad esempio, di sommare separatamente gli effetti di forze diverse oppure di suddividere un intervallo di tempo complicato in sottointervalli più semplici.
 
-:::image{src="assets/7b42e0ee-forza-impulsiva-r1a52ae.svg" alt="Grafico di una forza impulsiva in funzione del tempo, a campana, con area sottesa pari all'impulso" caption="Fig. 3.2 — Una forza impulsiva $F(t)$: intensa ma concentrata in un breve intervallo di tempo. L'area sotto la curva, tra $t_0$ e $t$, è l'impulso $J$"}
+:::image{src="assets/7b42e0ee-forza-impulsiva-r04dab4.svg" alt="Grafico di una forza impulsiva in funzione del tempo, a campana, con area sottesa pari all'impulso" caption="Fig. 3.2 — Una forza impulsiva $F(t)$: intensa ma concentrata in un breve intervallo di tempo. L'area sotto la curva, tra $t_0$ e $t$, è l'impulso $J$"}
 :::
 
 :::theorem{id="3.2" title="dell'impulso"}
@@ -305,7 +305,7 @@ Soluzione letterale (primo modo, integrazione diretta). L'elongazione massima si
 
 $$J = \int_0^{t_{max}} F_{el}(t)\,dt = -\int_0^{\pi/(2\omega)} m v_0 \omega \sin(\omega t)\,dt = m v_0 \cos(\omega t)\Big|_0^{\pi/(2\omega)} = m v_0 (0 - 1) = -m v_0.$$
 
-:::image{src="assets/7b42e0ee-impulso-forza-elastica.svg" alt="Grafico della forza elastica in funzione del tempo, da zero a t_max, con area sottesa negativa" caption="Fig. 3.3 — Forza elastica Fₑₗ(t) nell'esempio svolto, da t=0 a tₘₐₓ=π/20 s: l'area sotto la curva, negativa, è l'impulso J = −5 kg·m/s"}
+:::image{src="assets/7b42e0ee-impulso-forza-elastica-ra9c129.svg" alt="Grafico della forza elastica in funzione del tempo, da zero a t_max, con area sottesa negativa" caption="Fig. 3.3 — Forza elastica Fₑₗ(t) nell'esempio svolto, da t=0 a tₘₐₓ=π/20 s: l'area sotto la curva, negativa, è l'impulso J = −5 kg·m/s"}
 :::
 
 Soluzione letterale (secondo modo, teorema dell'impulso). In alternativa, applicando {{formula:3.8}},
@@ -330,7 +330,7 @@ $$v(t) = v_0 \quad \text{per ogni } t.$$
 
 La velocità orizzontale del sacco non cambia nel tempo: ogni granello di sabbia, sia quello ancora contenuto nel sacco sia quello già fuoriuscito, conserva la velocità orizzontale $v_0$ che aveva al lancio, perché su nessuno di essi agisce mai una forza orizzontale. La quantità di moto del sacco residuo, $m(t)v_0 = (m_0-ct)v_0$, diminuisce nel tempo non perché il sacco acceleri, ma perché la sua massa diminuisce: la quantità di moto mancante è esattamente quella portata via dalla sabbia già fuoriuscita, che continua a muoversi con la stessa velocità $v_0$. La relazione $m(t)v(t)=m_0v_0$, talvolta proposta per questo problema, è errata perché identifica $m_0v_0$ con la quantità di moto del solo sacco residuo, mentre $m_0v_0$ è la quantità di moto dell'intero sistema chiuso, sacco più sabbia fuoriuscita, che resta costante proprio perché nessuna delle due parti accelera.
 
-:::image{src="assets/7b42e0ee-sacco-forato-velocita-quantita-moto-r4ba427.svg" alt="Grafico qualitativo con una retta orizzontale per la velocità costante e una retta decrescente per la quantità di moto del sacco residuo" caption="Fig. 3.4 — Andamento qualitativo, nel tempo, della velocità orizzontale $v(t)$ del sacco forato, costante, e della sua quantità di moto $p(t) = m(t)v_0$, che diminuisce perché diminuisce la massa"}
+:::image{src="assets/7b42e0ee-sacco-forato-velocita-quantita-moto-ree6549.svg" alt="Grafico qualitativo con una retta orizzontale per la velocità costante e una retta decrescente per la quantità di moto del sacco residuo" caption="Fig. 3.4 — Andamento qualitativo, nel tempo, della velocità orizzontale $v(t)$ del sacco forato, costante, e della sua quantità di moto $p(t) = m(t)v_0$, che diminuisce perché diminuisce la massa"}
 :::
 
 :::mistake{id="3.7"}
@@ -410,7 +410,7 @@ $$|P_\parallel| = |f_s| \le |f_s^{\max}| = \mu_s\, mg\cos\theta$$
 
 Da qui segue che il corpo resta in quiete per ogni angolo $\theta$ compreso tra $0$ e un angolo limite $\theta_s$, detto angolo di aderenza, tale che $\tan\theta_s = \mu_s$; oltre questo angolo il corpo non può più restare fermo.
 
-:::image{src="assets/f88aee69-angolo-aderenza-piano-inclinato.svg" alt="Grafico di sin(theta) e di 0,40 cos(theta) in funzione dell'angolo theta da 0 a 90 gradi, con intersezione all'angolo di aderenza" caption="Fig. 3.5 — Componente del peso lungo il piano (da bilanciare con l'attrito) e attrito massimo disponibile, in funzione dell'angolo di inclinazione, per μs = 0,40: le due curve si incontrano all'angolo di aderenza θs, dove tan θs = μs"}
+:::image{src="assets/f88aee69-angolo-aderenza-piano-inclinato-r220ec4.svg" alt="Grafico di sin(theta) e di 0,40 cos(theta) in funzione dell'angolo theta da 0 a 90 gradi, con intersezione all'angolo di aderenza" caption="Fig. 3.5 — Componente del peso lungo il piano (da bilanciare con l'attrito) e attrito massimo disponibile, in funzione dell'angolo di inclinazione, per μs = 0,40: le due curve si incontrano all'angolo di aderenza θs, dove tan θs = μs"}
 :::
 
 :::example{id="3.3"}
@@ -540,7 +540,7 @@ Dalla prima equazione, $T = m_1(g-a) = 2{,}0\ \mathrm{kg} \cdot (9{,}81 - 0{,}70
 
 Il passaggio dall'aderenza allo scorrimento può essere riassunto osservando l'andamento dell'attrito in funzione della forza applicata: finché il corpo è in quiete, l'attrito statico cresce di pari passo con la forza applicata, in modo da equilibrarla esattamente, fino a raggiungere il suo valore massimo $\mu_s N$. Superata questa soglia il corpo comincia a scivolare e l'attrito cambia natura, assestandosi al valore costante dell'attrito dinamico $\mu_d N$, inferiore al massimo valore statico poiché $\mu_d < \mu_s$.
 
-:::image{src="assets/ed85a843-attrito-statico-dinamico-vs-forza.svg" alt="Grafico della forza di attrito in funzione della forza applicata: retta a 45 gradi fino al valore massimo mu_s N, poi salto a un livello costante inferiore mu_d N" caption="Fig. 3.6 — Forza di attrito in funzione della forza applicata: nella fase di aderenza l'attrito statico cresce insieme alla forza applicata fino al valore massimo μsN, poi scivola e si assesta al valore costante dell'attrito dinamico μdN, inferiore al massimo statico."}
+:::image{src="assets/ed85a843-attrito-statico-dinamico-vs-forza-r12934c.svg" alt="Grafico della forza di attrito in funzione della forza applicata: retta a 45 gradi fino al valore massimo mu_s N, poi salto a un livello costante inferiore mu_d N" caption="Fig. 3.6 — Forza di attrito in funzione della forza applicata: nella fase di aderenza l'attrito statico cresce insieme alla forza applicata fino al valore massimo μsN, poi scivola e si assesta al valore costante dell'attrito dinamico μdN, inferiore al massimo statico."}
 :::
 
 ### Attrito viscoso
@@ -616,7 +616,7 @@ $$
 Controllo: le unità (m/s)/(s⁻¹) = m sono corrette, e il risultato, inferiore alla distanza $v_0 \tau \approx 0{,}67$ m che la particella percorrerebbe se mantenesse per sempre la velocità iniziale per un tempo $\tau$, è plausibile poiché il moto è frenato.
 :::
 
-:::image{src="assets/ed85a843-velocita-decadimento-viscoso-r3803cf.svg" alt="Grafico della velocità v(t) = v0 exp(-gamma t) che decade esponenzialmente verso zero" caption="Fig. 3.7 — Decadimento esponenziale della velocità per una particella che entra in una regione viscosa, con $v_0 = 2\,\mathrm{m/s}$ e $\gamma = 3\,\mathrm{s^{-1}}$."}
+:::image{src="assets/ed85a843-velocita-decadimento-viscoso-r6bec54.svg" alt="Grafico della velocità v(t) = v0 exp(-lambda t) che decade esponenzialmente verso zero" caption="Fig. 3.7 — Decadimento esponenziale della velocità per una particella che entra in una regione viscosa, con $v_0 = 2\,\mathrm{m/s}$ e $\lambda = 3\,\mathrm{s^{-1}}$."}
 :::
 
 :::mistake{id="3.11"}
@@ -671,7 +671,7 @@ $$\omega = \sqrt{\frac{k}{m}}, \qquad T = \frac{2\pi}{\omega} = 2\pi\sqrt{\frac{
 
 Le costanti $A,\varphi$ (o $C,D$) si fissano come sempre dalle condizioni iniziali $x_0 = x(0)$, $v_0 = \dot{x}(0)$, secondo [(2.22)](ref:formula/2.22).
 
-:::image{src="assets/b01ae562-molla-moto-armonico.svg" alt="Grafico sinusoidale di x(t)/A in funzione di t, un periodo completo" caption="Fig. 3.8 — Andamento nel tempo dell'elongazione di una massa attaccata a una molla, a partire da x(0)=0 con velocità iniziale massima"}
+:::image{src="assets/b01ae562-molla-moto-armonico-r0390ec.svg" alt="Grafico sinusoidale di x(t)/A in funzione di t, un periodo completo" caption="Fig. 3.8 — Andamento nel tempo dell'elongazione di una massa attaccata a una molla, a partire da x(0)=0 con velocità iniziale massima"}
 :::
 
 È utile ricordare la relazione di fase tra posizione, velocità e accelerazione nel moto armonico, già vista in generale: nel punto di massimo allungamento (o massima compressione) la velocità è nulla e l'accelerazione, quindi anche la forza elastica, è massima in modulo, perché $|F_{el}|=k|x|$ è massima quando $|x|$ è massima. Viceversa, nel punto di equilibrio ($x=0$) l'accelerazione e la forza elastica sono nulle, mentre la velocità è massima in modulo.
@@ -734,7 +734,7 @@ $$k_{eff} = k_1 + k_2$$
 
 A differenza del caso in serie, in parallelo è la molla più rigida a dominare il comportamento, poiché $k_{eff} \ge \max(k_1,k_2)$.
 
-:::image{src="assets/b01ae562-molle-serie-parallelo-keff-r3a1bd0.svg" alt="Due curve di k_eff(k2) con k1=100 N/m fisso: la curva serie k1k2/(k1+k2) cresce da 0 verso l'asintoto orizzontale k_eff=100, la curva parallelo k1+k2 cresce linearmente da 100" caption="Fig. 3.9 — Costante elastica equivalente in funzione di $k_2$, per $k_1 = 100\,\mathrm{N/m}$ fissato: in serie $k_{eff}$ resta sempre minore della più piccola delle due costanti, in parallelo resta sempre maggiore della più grande"}
+:::image{src="assets/b01ae562-molle-serie-parallelo-keff-re46273.svg" alt="Due curve di k_eff(k2) con k1=100 N/m fisso: la curva serie k1k2/(k1+k2) cresce da 0 verso l'asintoto orizzontale k_eff=100, la curva parallelo k1+k2 cresce linearmente da 100" caption="Fig. 3.9 — Costante elastica equivalente in funzione di $k_2$, per $k_1 = 100\,\mathrm{N/m}$ fissato: in serie $k_{eff}$ resta sempre minore della più piccola delle due costanti, in parallelo resta sempre maggiore della più grande"}
 :::
 
 :::mistake{id="3.12"}
@@ -865,7 +865,7 @@ $$
 - in $B$: $N_B = m\dfrac{v_B^2}{R} = 200\cdot\dfrac{(17{,}38)^2}{5} \approx 12\,083$ N;
 - in $C$: $N_C = m\left(\dfrac{v_C^2}{R} - g\right) = 200\left(\dfrac{(14{,}28)^2}{5} - 9{,}81\right) \approx 6\,195$ N.
 
-:::image{src="assets/d8b25800-reazione-normale-guida-circolare-angolo.svg" alt="Grafico della reazione normale N in funzione dell'angolo θ per una guida circolare verticale, con tre punti evidenziati corrispondenti ad A, B e C" caption="Fig. 3.10 — Reazione normale N della guida circolare verticale in funzione dell'angolo θ, con i valori calcolati nei punti A (θ = −π/2), B (θ = 0) e C (θ = π/2): la reazione decresce man mano che il punto sale"}
+:::image{src="assets/d8b25800-reazione-normale-guida-circolare-angolo-r3b3fe8.svg" alt="Grafico della reazione normale N in funzione dell'angolo θ per una guida circolare verticale, con tre punti evidenziati corrispondenti ad A, B e C" caption="Fig. 3.10 — Reazione normale N della guida circolare verticale in funzione dell'angolo θ, con i valori calcolati nei punti A (θ = −π/2), B (θ = 0) e C (θ = π/2): la reazione decresce man mano che il punto sale"}
 :::
 
 **Controllo**: le tre reazioni sono tutte positive e decrescenti man mano che il punto sale, come atteso fisicamente (la guida spinge sempre verso l'interno).

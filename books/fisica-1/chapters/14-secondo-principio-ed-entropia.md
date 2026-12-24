@@ -55,7 +55,7 @@ pari all'area compresa fra la curva della trasformazione e l'asse dei volumi; se
 
 Un punto cruciale per riconoscere a vista le trasformazioni di un ciclo è che, a parità di punto di partenza, le adiabatiche reversibili hanno pendenza maggiore delle isoterme nel piano $(V,p)$, poiché $\gamma = c_p/c_V > 1$: le isoterme soddisfano $pV=\text{cost}$, le adiabatiche $pV^\gamma=\text{cost}$.
 
-:::image{src="assets/2ca43188-isoterma-adiabatica-pendenza.svg" alt="Due curve nel piano V-p che si incontrano in un punto comune, con l'adiabatica più inclinata dell'isoterma" caption="Fig. 14.1 — Confronto tra un'isoterma reversibile e un'adiabatica reversibile che passano per lo stesso punto nel piano (V,p)"}
+:::image{src="assets/2ca43188-isoterma-adiabatica-pendenza-ra74151.svg" alt="Due curve nel piano V-p che si incontrano in un punto comune, con l'adiabatica più inclinata dell'isoterma" caption="Fig. 14.1 — Confronto tra un'isoterma reversibile e un'adiabatica reversibile che passano per lo stesso punto nel piano (V,p)"}
 :::
 
 ### Il ciclo di Carnot
@@ -104,7 +104,7 @@ $$\eta_{\text{Otto}} = 1 - \frac{1}{r^{\gamma-1}}.$$
 
 Il rendimento di Otto cresce quindi con il rapporto di compressione $r$, ma non dipende dalle temperature estreme del ciclo (a differenza del ciclo di Carnot).
 
-:::image{src="assets/2ca43188-rendimento-otto-vs-r.svg" alt="Curva crescente e concava del rendimento in funzione del rapporto di compressione" caption="Fig. 14.3 — Rendimento del ciclo Otto in funzione del rapporto di compressione r, per γ = 1,4: cresce con r ma, a differenza di Carnot, non dipende dalle temperature estreme del ciclo."}
+:::image{src="assets/2ca43188-rendimento-otto-vs-r-r2ebf72.svg" alt="Curva crescente e concava del rendimento in funzione del rapporto di compressione" caption="Fig. 14.3 — Rendimento del ciclo Otto in funzione del rapporto di compressione r, per γ = 1,4: cresce con r ma, a differenza di Carnot, non dipende dalle temperature estreme del ciclo."}
 :::
 
 Il **ciclo Diesel** (motore ad accensione spontanea) differisce dall'Otto per il fatto che l'immissione di calore avviene a pressione costante (isobara) invece che a volume costante; introducendo il rapporto di combustione $r_c = V_3/V_2$ (rapporto tra i volumi all'inizio e alla fine della fase di combustione isobara), il rendimento assume la forma
@@ -261,7 +261,7 @@ $$|Q_{ced,I}| = Q_{ass,I}(1-\eta_I) = 3{,}33\ \text{kJ} \cdot (1-0{,}3) \approx 
 *Controllo.* Si verifica immediatamente che $\eta_I = 0{,}3 < \eta_R = 0{,}50 = \eta_{max}$: la macchina irreversibile, come impone il teorema di Carnot, resta sempre sotto il limite fissato dalla macchina reversibile che opera tra le stesse sorgenti. Il controllo dimensionale è immediato: tutte le grandezze sono espresse in kJ o in rapporti adimensionali.
 :::
 
-:::image{src="assets/4c723236-rendimento-carnot-vs-t2-r9c2e6a.svg" alt="Grafico del rendimento massimo di Carnot in funzione di T2, con T1 = 300 K, e confronto con il rendimento di una macchina irreversibile" caption="Fig. 14.4 — Rendimento massimo di Carnot $\eta_{max} = 1 - T_1/T_2$ in funzione della temperatura della sorgente calda $T_2$, con $T_1 = 300\,\mathrm{K}$ fissato come nell'esempio: al punto $T_2 = 600\,\mathrm{K}$ si legge $\eta_R = \eta_{max} = 0{,}50$, ben al di sopra del rendimento $\eta_I = 0{,}30$ della macchina irreversibile dell'esempio, che resta sempre sotto il limite di Carnot."}
+:::image{src="assets/4c723236-rendimento-carnot-vs-t2-rfb0421.svg" alt="Grafico del rendimento massimo di Carnot in funzione di T2, con T1 = 300 K, e confronto con il rendimento di una macchina irreversibile" caption="Fig. 14.4 — Rendimento massimo di Carnot $\eta_{max} = 1 - T_1/T_2$ in funzione della temperatura della sorgente calda $T_2$, con $T_1 = 300\,\mathrm{K}$ fissato come nell'esempio: al punto $T_2 = 600\,\mathrm{K}$ si legge $\eta_R = \eta_{max} = 0{,}50$, ben al di sopra del rendimento $\eta_I = 0{,}30$ della macchina irreversibile dell'esempio, che resta sempre sotto il limite di Carnot."}
 :::
 
 ### Errore tipico
@@ -443,7 +443,7 @@ $$dS \ge \frac{\delta Q}{T}$$
 
 con l'uguaglianza nei tratti in cui la trasformazione è localmente reversibile, e la disuguaglianza stretta in quelli localmente irreversibili.
 
-:::image{src="assets/caf70116-inequality-ds-vs-deltaq-t.svg" alt="Due curve crescenti da A a B: S(x) sopra, integrale del calore ridotto irreversibile sotto" caption="Fig. 14.5 — Confronto qualitativo, lungo una trasformazione reale A→B, tra la variazione di entropia S(x) (curva continua) e il calore ridotto cumulato ∫(δQ/T)ᵢᵣᵣₑᵥ (curva tratteggiata): la seconda resta sempre al di sotto della prima, illustrando dS ≥ δQ/T, con uguaglianza solo nei tratti localmente reversibili."}
+:::image{src="assets/caf70116-inequality-ds-vs-deltaq-t-r7e0826.svg" alt="Due curve crescenti da A a B: S(x) sopra, integrale del calore ridotto irreversibile sotto" caption="Fig. 14.5 — Confronto qualitativo, lungo una trasformazione reale A→B, tra la variazione di entropia S(x) (curva continua) e il calore ridotto cumulato ∫(δQ/T)ᵢᵣᵣₑᵥ (curva tratteggiata): la seconda resta sempre al di sotto della prima, illustrando dS ≥ δQ/T, con uguaglianza solo nei tratti localmente reversibili."}
 :::
 
 Se il sistema è termicamente isolato, non scambia calore con l'esterno lungo la trasformazione reale, quindi $\delta Q=0$ nel termine di destra, e si ottiene

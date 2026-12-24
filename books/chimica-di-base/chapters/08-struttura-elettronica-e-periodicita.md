@@ -45,7 +45,7 @@ Questa descrizione ondulatoria, elaborata da Maxwell e confermata da fenomeni co
 
 Un primo indizio che la descrizione puramente ondulatoria della luce fosse incompleta venne dallo studio della radiazione emessa da un corpo riscaldato a temperature elevate (dell'ordine di $1000\ \text{K}$). Un oggetto di questo tipo è modellizzato come **corpo nero**: un oggetto ideale che assorbe tutta la radiazione elettromagnetica incidente, senza rifletterne alcuna, e che, in equilibrio termico, riemette energia sotto forma di radiazione (fenomeno dell'incandescenza). Un corpo nero assorbe ed emette radiazione in un'ampia gamma di lunghezze d'onda, poiché gli atomi e gli elettroni che lo compongono hanno un comportamento collettivo. Sperimentalmente si osserva che, aumentando la temperatura, il massimo di intensità della radiazione emessa si sposta verso lunghezze d'onda via via minori, e che a lunghezze d'onda molto piccole l'energia irradiata non cresce indefinitamente, ma torna a zero.
 
-:::image{src="assets/307a8edc-spettro-corpo-nero-temperature.svg" alt="Spettri di corpo nero a due temperature, con il massimo spostato verso lunghezze d'onda minori alla temperatura più alta" caption="Fig. 8.1 — Intensità spettrale in funzione della lunghezza d'onda a due temperature: il massimo si sposta verso lunghezze d'onda minori all'aumentare della temperatura"}
+:::image{src="assets/307a8edc-spettro-corpo-nero-temperature-r574c59.svg" alt="Spettri di corpo nero a due temperature, con il massimo spostato verso lunghezze d'onda minori alla temperatura più alta" caption="Fig. 8.1 — Intensità spettrale in funzione della lunghezza d'onda a due temperature: il massimo si sposta verso lunghezze d'onda minori all'aumentare della temperatura"}
 :::
 
 La teoria elettromagnetica classica non è in grado di spiegare questo andamento: i modelli classici, infatti, prevedevano una radiazione di intensità infinita alle alte frequenze, in netto contrasto con l'esperienza. Nel 1900 Max Planck risolse il problema con un'ipotesi radicale: lo scambio di energia tra materia e radiazione non avviene in modo continuo, ma per mezzo di **quanti**, pacchetti discreti di energia. In particolare, una particella carica che oscilla con frequenza $\nu$ può scambiare energia con l'ambiente soltanto in pacchetti di grandezza
@@ -82,7 +82,7 @@ Se $h\nu < \Phi$, nessun elettrone viene emesso, qualunque sia l'intensità dell
 
 $$\nu = \frac{c}{\lambda} \qquad \Longrightarrow \qquad E = h\nu = h\,\frac{c}{\lambda} .$$
 
-:::image{src="assets/307a8edc-effetto-fotoelettrico-energia-cinetica.svg" alt="Grafico dell'energia cinetica dell'elettrone fotoemesso in funzione della frequenza della radiazione incidente, con frequenza di soglia e crescita lineare" caption="Fig. 8.2 — Energia cinetica massima dell'elettrone emesso in funzione della frequenza della radiazione: nessuna emissione sotto la frequenza di soglia, poi crescita lineare con pendenza h"}
+:::image{src="assets/307a8edc-effetto-fotoelettrico-energia-cinetica-r1343eb.svg" alt="Grafico dell'energia cinetica dell'elettrone fotoemesso in funzione della frequenza della radiazione incidente, con frequenza di soglia e crescita lineare" caption="Fig. 8.2 — Energia cinetica massima dell'elettrone emesso in funzione della frequenza della radiazione: nessuna emissione sotto la frequenza di soglia, poi crescita lineare con pendenza h"}
 :::
 
 :::example{id="8.1"}
@@ -115,7 +115,7 @@ La quantizzazione dell'energia, introdotta qui per la radiazione del corpo nero 
 
 Lo studio della luce emessa o assorbita dalle sostanze costituisce una branca della chimica chiamata spettroscopia. Se si fa passare luce bianca attraverso un prisma si ottiene uno spettro continuo, perché la luce bianca contiene tutte le lunghezze d'onda della radiazione visibile; se invece attraverso il prisma passa la luce emessa da atomi di idrogeno eccitati (ad esempio in una scarica elettrica a bassa pressione), si osserva che la radiazione è composta da un numero limitato di righe spettrali, la più intensa delle quali è rossa a 656 nm.
 
-:::image{src="assets/7951e11d-spettri-idrogeno.svg" alt="Tre spettri tra 380 e 700 nm: continuo uniforme, emissione con righe a 410, 434, 486 e 656 nm, assorbimento con righe scure alle stesse lunghezze d’onda." caption="Fig. 8.3 — Confronto schematico tra spettro continuo, emissione e assorbimento dell’idrogeno nel visibile. Le righe della serie di Balmer sono allineate."}
+:::image{src="assets/7951e11d-spettri-idrogeno-rff4528.svg" alt="Tre spettri tra 380 e 700 nm: continuo uniforme, emissione con righe a 410, 434, 486 e 656 nm, assorbimento con righe scure alle stesse lunghezze d’onda." caption="Fig. 8.3 — Confronto schematico tra spettro continuo, emissione e assorbimento dell’idrogeno nel visibile. Le righe della serie di Balmer sono allineate."}
 :::
 
 Un atomo eccitato (cioè che ha ricevuto energia, per esempio dal calore di una fiamma o da una scarica elettrica) emette luce solo a lunghezze d'onda discrete, dando luogo a uno spettro a righe caratteristico dell'elemento, detto spettro di emissione; esso permette di riconoscere l'elemento stesso. Facendo invece attraversare un vapore atomico dalla luce bianca si osserva lo spettro di assorbimento, cioè una serie di righe scure su uno sfondo continuo, le cui lunghezze d'onda coincidono con quelle delle righe di emissione che terminano nei livelli occupati dagli atomi, in genere lo stato fondamentale.
@@ -178,7 +178,7 @@ $$h\nu = E_2 - E_1 = R_h\left(\frac{1}{n_1^2}-\frac{1}{n_2^2}\right)$$
 
 espressione che, per $E_1 < 0$ ed $E_2$ più vicino a zero (ossia $n_2 > n_1$), riproduce esattamente l'equazione empirica di Rydberg. Questo è il grande risultato del modello: calcolando le differenze di energia fra i livelli previsti da Bohr si ottengono proprio le frequenze osservate sperimentalmente nello spettro dell'idrogeno.
 
-:::image{src="assets/7951e11d-livelli-energetici-bohr.svg" alt="Livelli energetici dell'atomo di idrogeno secondo il modello di Bohr" caption="Fig. 8.4 — Livelli energetici Eₙ = -Rₕ/n² per n = 1, 2, 3, 4, 5: l'energia è negativa, cresce (si avvicina a zero) con n e i livelli si addensano verso lo zero, limite per n che tende a infinito."}
+:::image{src="assets/7951e11d-livelli-energetici-bohr-rf1fbff.svg" alt="Livelli energetici dell'atomo di idrogeno secondo il modello di Bohr" caption="Fig. 8.4 — Livelli energetici Eₙ = -Rₕ/n² per n = 1, 2, 3, 4, 5: l'energia è negativa, cresce (si avvicina a zero) con n e i livelli si addensano verso lo zero, limite per n che tende a infinito."}
 :::
 
 :::example{id="8.3" title="transizione $n = 3 \to n = 2$"}
@@ -319,7 +319,7 @@ La forma di un orbitale dipende solo dal numero quantico $l$, mentre $n$ ne dete
 
 Gli **orbitali s** ($l=0$) hanno simmetria sferica, con il nucleo al centro: per l'atomo di idrogeno nello stato fondamentale l'elettrone occupa l'orbitale $1s$, la cui densità elettronica è massima in corrispondenza del nucleo. Al crescere di $n$ compaiono superfici sferiche in cui la probabilità si annulla, dette **superfici nodali**: l'orbitale $2s$ ha una superficie nodale sferica, l'orbitale $3s$ ne ha due, e in generale un orbitale $ns$ ha $n-1$ superfici nodali radiali.
 
-:::image{src="assets/d17bc2bc-densita-radiale-1s-2s.svg" alt="Distribuzione di probabilità radiale per gli orbitali 1s e 2s dell'atomo di idrogeno, con il nodo del 2s indicato" caption="Fig. 8.5 — Probabilità radiale (in unità arbitrarie) per gli orbitali 1s e 2s: il 2s si annulla in corrispondenza del suo nodo sferico, mentre il 1s resta sempre positivo"}
+:::image{src="assets/d17bc2bc-densita-radiale-1s-2s-r66f77f.svg" alt="Distribuzione di probabilità radiale per gli orbitali 1s e 2s dell'atomo di idrogeno, con il nodo del 2s indicato" caption="Fig. 8.5 — Probabilità radiale (in unità arbitrarie) per gli orbitali 1s e 2s: il 2s si annulla in corrispondenza del suo nodo sferico, mentre il 1s resta sempre positivo"}
 :::
 
 Gli **orbitali p** ($l=1$) hanno due lobi di alta probabilità su lati opposti rispetto al nucleo, separati da un piano nodale che passa per il nucleo stesso; il primo orbitale p esistente è il $2p$. Poiché $m_l$ assume tre valori ($-1,0,+1$), per ogni $n \geq 2$ esistono tre orbitali p degeneri (stessa energia, stessa forma e dimensione), orientati lungo i tre assi cartesiani e indicati come $p_x$, $p_y$, $p_z$.
@@ -521,7 +521,7 @@ Si ordinino in ordine di raggio crescente gli ioni $\text{Ca}^{2+}$, $\text{Cl}^
 4. Verifica: il risultato è coerente con la regola generale, perché $\text{S}^{2-}$ è un anione (atteso il raggio più grande della serie) e $\text{Ca}^{2+}$ è il catione con carica più alta (atteso il raggio più piccolo): l'ordine di raggio crescente è quindi $\text{Ca}^{2+} < \text{K}^+ < \text{Cl}^- < \text{S}^{2-}$.
 :::
 
-:::image{src="assets/ac1e8204-raggio-ionico-serie-isoelettronica-rbff465.svg" alt="Grafico a punti del raggio ionico in funzione del numero atomico per S²⁻, Cl⁻, K⁺, Ca²⁺" caption="Fig. 8.10 — Raggio ionico di una serie isoelettronica (18 elettroni, configurazione dell'argon): a parità di elettroni, il raggio diminuisce al crescere del numero atomico Z, cioè della carica nucleare."}
+:::image{src="assets/ac1e8204-raggio-ionico-serie-isoelettronica-rdb3492.svg" alt="Grafico a punti del raggio ionico in funzione del numero atomico per S²⁻, Cl⁻, K⁺, Ca²⁺" caption="Fig. 8.10 — Raggio ionico di una serie isoelettronica (18 elettroni, configurazione dell'argon): a parità di elettroni, il raggio diminuisce al crescere del numero atomico Z, cioè della carica nucleare."}
 :::
 
 :::mistake{id="8.9"}

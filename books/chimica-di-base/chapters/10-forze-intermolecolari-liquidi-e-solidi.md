@@ -37,7 +37,7 @@ Il legame a idrogeno è spesso descritto come una forma estremamente intensa di 
 
 Una conseguenza diretta del legame a idrogeno è che i punti di ebollizione e di fusione degli idruri di uno stesso gruppo, che normalmente aumentano con le dimensioni molecolari, presentano anomalie marcate per $\mathrm{H_2O}$, HF e $\mathrm{NH_3}$: queste sostanze bollono e fondono a temperature molto più alte di quanto previsto in base alla sola massa molare, segnale della presenza di legami a idrogeno particolarmente estesi. È questo il motivo per cui l'acqua, pur avendo una molecola piccola e leggera, è liquida a temperatura ambiente.
 
-:::image{src="assets/c719d34b-anomalia-legame-idrogeno-idruri-rfd803a.svg" alt="Grafico a punti del punto di ebollizione di CH₄, SiH₄, GeH₄, SnH₄ (gruppo 14), NH₃, PH₃, AsH₃, SbH₃ (gruppo 15), H₂O, H₂S, H₂Se, H₂Te (gruppo 16) e HF, HCl, HBr, HI (gruppo 17) in funzione del periodo, con un picco anomalo per NH₃, H₂O e HF" caption="Fig. 10.1 — Punto di ebollizione degli idruri dei gruppi 14-17 in funzione del periodo: per i gruppi 15, 16 e 17 il valore del secondo periodo (NH₃, H₂O, HF) è anomalmente alto rispetto al resto della serie, a causa del legame a idrogeno."}
+:::image{src="assets/c719d34b-anomalia-legame-idrogeno-idruri-r678c76.svg" alt="Grafico a punti del punto di ebollizione di CH₄, SiH₄, GeH₄, SnH₄ (gruppo 14), NH₃, PH₃, AsH₃, SbH₃ (gruppo 15), H₂O, H₂S, H₂Se, H₂Te (gruppo 16) e HF, HCl, HBr, HI (gruppo 17) in funzione del periodo, con un picco anomalo per NH₃, H₂O e HF" caption="Fig. 10.1 — Punto di ebollizione degli idruri dei gruppi 14-17 in funzione del periodo: per i gruppi 15, 16 e 17 il valore del secondo periodo (NH₃, H₂O, HF) è anomalmente alto rispetto al resto della serie, a causa del legame a idrogeno."}
 :::
 
 ### Ordinare le sostanze per punto di ebollizione
@@ -100,7 +100,7 @@ $$\ln\frac{P_2}{P_1} = -\frac{\Delta H_{vap}}{R}\left(\frac{1}{T_2}-\frac{1}{T_1
 
 **Ipotesi.** $\Delta H_{vap}$ è l'entalpia molare di vaporizzazione della sostanza, assunta costante nell'intervallo di temperatura considerato; le temperature $T_1, T_2$ vanno espresse in kelvin e $R$ nello stesso sistema di unità di $\Delta H_{vap}$ (tipicamente $R = 8,314 \text{ J/(mol·K)}$ con $\Delta H_{vap}$ in J/mol). Conoscendo tre delle quattro grandezze $P_1, T_1, P_2, T_2$ si calcola la quarta.
 
-:::image{src="assets/71c3886c-clausius-clapeyron-linea.svg" alt="Grafico di ln P in funzione di 1/T, una retta con pendenza negativa" caption="Fig. 10.3 — Linearizzazione di Clausius-Clapeyron: ln P in funzione di 1/T è una retta di pendenza -ΔHᵥₐₚ/R."}
+:::image{src="assets/71c3886c-clausius-clapeyron-linea-r8ebdc4.svg" alt="Grafico di ln P in funzione di 1/T, una retta con pendenza negativa" caption="Fig. 10.3 — Linearizzazione di Clausius-Clapeyron: ln P in funzione di 1/T è una retta di pendenza -ΔHᵥₐₚ/R."}
 :::
 
 :::example{id="10.2"}
@@ -143,10 +143,10 @@ L'**acqua** costituisce un'eccezione importante: poiché il ghiaccio è meno den
 
 La **$\mathrm{CO_2}$** segue invece il comportamento comune: la curva solido/liquido ha pendenza positiva, perché il volume specifico del liquido è maggiore di quello del solido, e un aumento di pressione favorisce la fase solida (più compatta), richiedendo una temperatura più alta per fondere. Il punto triplo della $\mathrm{CO_2}$ si trova a $P = 5,1 \text{ atm}$ e $T \approx -57 \ °\text{C}$ (più precisamente $-56,6 \ °\text{C}$), mentre il punto critico è a $P_{cr} = 73 \text{ atm}$ e $T_{cr} = 31 \ °\text{C}$. Poiché il punto triplo si trova a una pressione (5,1 atm) superiore a quella atmosferica, a $P = 1 \text{ atm}$ la $\mathrm{CO_2}$ non può esistere allo stato liquido: il solido sublima direttamente in vapore, da cui il nome "ghiaccio secco", impiegato per il trasporto refrigerato e in applicazioni industriali e mediche.
 
-:::image{src="assets/71c3886c-diagramma-fase-acqua.svg" alt="Diagramma pressione-temperatura dell'acqua con regioni solida, liquida e gassosa, curve di equilibrio, punto triplo, punto critico e linea a 1 atm." caption="Fig. 10.4 — Diagramma pressione-temperatura dell'acqua: la curva solido-liquido ha pendenza negativa."}
+:::image{src="assets/71c3886c-diagramma-fase-acqua-rd2e4c0.svg" alt="Diagramma pressione-temperatura dell'acqua con regioni solida, liquida e gassosa, curve di equilibrio, punto triplo, punto critico e linea a 1 atm." caption="Fig. 10.4 — Diagramma pressione-temperatura dell'acqua: la curva solido-liquido ha pendenza negativa."}
 :::
 
-:::image{src="assets/71c3886c-diagramma-fase-co2-rfdc1d6.svg" alt="Diagramma pressione-temperatura della CO₂ con regioni solida, liquida e gassosa, curve di equilibrio, punto triplo, punto critico e linea a 1 atm." caption="Fig. 10.5 — Diagramma pressione-temperatura della CO₂: a 1 atm il solido sublima direttamente in gas."}
+:::image{src="assets/71c3886c-diagramma-fase-co2-rce01f0.svg" alt="Diagramma pressione-temperatura della CO₂ con regioni solida, liquida e gassosa, curve di equilibrio, punto triplo, punto critico e linea a 1 atm." caption="Fig. 10.5 — Diagramma pressione-temperatura della CO₂: a 1 atm il solido sublima direttamente in gas."}
 :::
 
 ### Calore scambiato lungo una curva di riscaldamento

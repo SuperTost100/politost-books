@@ -177,7 +177,7 @@ $$\ln\frac{k_2}{k_1} = -\frac{E_a}{R}\left(\frac{1}{T_2}-\frac{1}{T_1}\right)$$
 
 Questa formula, risolta per $E_a$, permette di calcolare l'energia di attivazione da due sole misure della costante di velocità.
 
-:::image{src="assets/bc0be663-grafico-arrhenius.svg" alt="Grafico del logaritmo naturale della costante di velocità in funzione dell'inverso della temperatura assoluta, con retta decrescente" caption="Fig. 15.3 — Diagramma di Arrhenius: ln k in funzione di 1/T. La pendenza della retta è -Eₐ/R."}
+:::image{src="assets/bc0be663-grafico-arrhenius-r431070.svg" alt="Grafico del logaritmo naturale della costante di velocità in funzione dell'inverso della temperatura assoluta, con retta decrescente" caption="Fig. 15.3 — Diagramma di Arrhenius: ln k in funzione di 1/T. La pendenza della retta è -Eₐ/R."}
 :::
 
 :::example{id="15.3"}

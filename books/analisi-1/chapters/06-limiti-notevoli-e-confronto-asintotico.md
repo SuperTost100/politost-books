@@ -228,7 +228,7 @@ $$
 "Vince" il denominatore $p(x)$: la funzione $q(x) = x^{10}$ tende a $0$ più velocemente, quindi è un infinitesimo di ordine superiore rispetto a $p(x)$, e scriviamo $q(x) = o(p(x))$ per $x \to 0$. Per $x \to +\infty$, invece, le stesse due funzioni sono infinite e la gerarchia si inverte: $\displaystyle \lim_{x\to+\infty}\frac{p(x)}{q(x)} = \lim_{x\to+\infty}\frac{1}{x^8} = 0$, quindi $p(x) = o(q(x))$, cioè $x^2$ è un infinito di ordine inferiore rispetto a $x^{10}$.
 :::
 
-:::image{src="assets/30e1b09e-confronto-infinitesimi.svg" alt="Grafici di x^2 e x^10 vicino a zero, con x^10 che si avvicina a zero più rapidamente" caption="Fig. 6.2 — Confronto tra gli infinitesimi $x^2$ e $x^{10}$ per $x \to 0$: $x^{10}$ si annulla più rapidamente, quindi $x^{10} = o(x^2)$."}
+:::image{src="assets/30e1b09e-confronto-infinitesimi-r173d6d.svg" alt="Grafici di x^2 e x^10 vicino a zero, con x^10 che si avvicina a zero più rapidamente" caption="Fig. 6.2 — Confronto tra gli infinitesimi $x^2$ e $x^{10}$ per $x \to 0$: $x^{10}$ si annulla più rapidamente, quindi $x^{10} = o(x^2)$."}
 :::
 
 Per dare un significato *numerico* preciso all'ordine di infinitesimo o di infinito di una funzione, occorre fissare un riferimento comune: l'**infinito o infinitesimo campione**, indicato con $\varphi(x)$, che si scelgono così:

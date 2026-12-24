@@ -37,7 +37,7 @@ Per ottenere la retta tangente al grafico in $x_0$ si fa tendere $\overline{x}$ 
 
 $$\lim_{\overline{x}\to x_0} \frac{f(\overline{x}) - f(x_0)}{\overline{x} - x_0}.$$
 
-:::image{src="assets/4b1d9574-secante-a-tangente-ra32bf8.svg" alt="Retta secante che tende alla retta tangente per la parabola y=x^2 nel punto x0=1" caption="Fig. 7.1 — Al tendere di $\bar{x}$ a $x_0$, la secante per i punti $(x_0,f(x_0))$ e $(\bar{x},f(\bar{x}))$ ruota fino a diventare la tangente"}
+:::image{src="assets/4b1d9574-secante-a-tangente-r34a1eb.svg" alt="Retta secante che tende alla retta tangente per la parabola y=x^2 nel punto x0=1" caption="Fig. 7.1 — Al tendere di $\bar{x}$ a $x_0$, la secante per i punti $(x_0,f(x_0))$ e $(\bar{x},f(\bar{x}))$ ruota fino a diventare la tangente"}
 :::
 
 ### Derivata di una funzione
@@ -225,10 +225,10 @@ I due limiti laterali del rapporto incrementale sono quindi infiniti e dello ste
 
 Va segnalato che esiste anche un quarto caso, non trattato sistematicamente in questo corso ma che può presentarsi negli esercizi: quello in cui almeno uno dei due limiti laterali del rapporto incrementale non esiste, ad esempio per oscillazione, come per $f(x) = x\sin(1/x)$ con $f(0)=0$, il cui rapporto incrementale in $0$ è $\sin(1/h)$. In tal caso il punto è semplicemente un punto di non derivabilità che non rientra in nessuna delle tre categorie precedenti.
 
-:::image{src="assets/593627ec-punto-angoloso-valore-assoluto-raf44d1.svg" alt="Grafico di valore assoluto di x con punto angoloso nell'origine" caption="Fig. 7.3 — Punto angoloso di $f(x) = |x|$ in $x_0 = 0$: le due semirette hanno pendenze diverse ($+1$ e $-1$)"}
+:::image{src="assets/593627ec-punto-angoloso-valore-assoluto-r35c830.svg" alt="Grafico di valore assoluto di x con punto angoloso nell'origine" caption="Fig. 7.3 — Punto angoloso di $f(x) = |x|$ in $x_0 = 0$: le due semirette hanno pendenze diverse ($+1$ e $-1$)"}
 :::
 
-:::image{src="assets/593627ec-cuspide-radice-valore-assoluto-r157754.svg" alt="Grafico di radice del valore assoluto di x con cuspide nell'origine" caption="Fig. 7.4 — Cuspide di $f(x) = \sqrt{|x|}$ in $x_0 = 0$: le due semitangenti sono verticali e di segno opposto"}
+:::image{src="assets/593627ec-cuspide-radice-valore-assoluto-r9db7fb.svg" alt="Grafico di radice del valore assoluto di x con cuspide nell'origine" caption="Fig. 7.4 — Cuspide di $f(x) = \sqrt{|x|}$ in $x_0 = 0$: le due semitangenti sono verticali e i limiti laterali del rapporto incrementale sono infiniti di segno opposto"}
 :::
 
 ### Il teorema «tappabuchi»
@@ -406,7 +406,7 @@ Distinguiamo due casi.
 
 Geometricamente, il teorema di Rolle afferma che se una funzione continua "parte" da una certa ordinata e deve tornarci, esiste necessariamente un punto con tangente orizzontale. Le tre ipotesi sono tutte indispensabili: se $f$ non fosse continua potrebbe presentare un salto che le permette di risalire da $f(a)$ a $f(b)=f(a)$ senza mai avere derivata nulla; se non fosse derivabile su tutto $\rbrack a,b\lbrack $, potrebbe avere un punto angoloso che consente lo stesso effetto.
 
-:::image{src="assets/1636db53-teorema-di-rolle.svg" alt="Grafico di una funzione con f(a)=f(b) e tangente orizzontale in un punto interno c" caption="Fig. 7.5 — Teorema di Rolle: con f(a) = f(b), esiste un punto c dove la tangente è orizzontale."}
+:::image{src="assets/1636db53-teorema-di-rolle-r002470.svg" alt="Grafico di una funzione con f(a)=f(b) e tangente orizzontale in un punto interno c" caption="Fig. 7.5 — Teorema di Rolle: con f(a) = f(b), esiste un punto c dove la tangente è orizzontale."}
 :::
 
 Quando $f(a) \ne f(b)$, il teorema di Rolle non si applica direttamente, ma la sua generalizzazione è il teorema di Lagrange, detto anche **teorema del valor medio**.
@@ -424,7 +424,7 @@ $$a<b, \quad f \in C(\lbrack a,b\rbrack ), \ f \text{ derivabile in } \rbrack a,
 
 Il rapporto $\frac{f(b)-f(a)}{b-a}$ è la pendenza (il coefficiente angolare) della retta secante al grafico di $f$ passante per $(a,f(a))$ e $(b,f(b))$; il teorema afferma che esiste almeno un punto $x_0$, detto punto di Lagrange, in cui la retta tangente al grafico è parallela a tale secante.
 
-:::image{src="assets/1636db53-teorema-di-lagrange-rdcf49f.svg" alt="Grafico di una parabola con la secante tra gli estremi e la tangente parallela in un punto intermedio" caption="Fig. 7.6 — Teorema di Lagrange: la tangente in $x_0$ è parallela alla secante che congiunge $(a, f(a))$ e $(b, f(b))$."}
+:::image{src="assets/1636db53-teorema-di-lagrange-r4babbd.svg" alt="Grafico di una parabola con la secante tra gli estremi e la tangente parallela in un punto intermedio" caption="Fig. 7.6 — Teorema di Lagrange: la tangente in $x_0$ è parallela alla secante che congiunge $(a, f(a))$ e $(b, f(b))$."}
 :::
 
 :::proof
@@ -552,7 +552,7 @@ $$\lim_{x\to +\infty} \frac{1/x}{1} = 0,$$
 quindi $\lim_{x\to +\infty} \frac{\log x}{x} = 0$, in accordo con la gerarchia degli infiniti già nota (si veda [Infiniti e infinitesimi](ref:chapter/6#p3)).
 :::
 
-:::image{src="assets/914c6d87-esempio-x-seno-x.svg" alt="Grafico di (x - sin x)/x^3 vicino a zero" caption="Fig. 7.7 — L'andamento di (x-sin x)/x³ vicino a x=0: il limite vale 1/6, coerente con l'applicazione ripetuta di de l'Hôpital"}
+:::image{src="assets/914c6d87-esempio-x-seno-x-r0c4a52.svg" alt="Grafico di (x - sin x)/x^3 vicino a zero" caption="Fig. 7.7 — L'andamento di (x-sin x)/x³ vicino a x=0: il limite vale 1/6, coerente con l'applicazione ripetuta di de l'Hôpital"}
 :::
 
 ### Quando de l'Hôpital non si applica (o non conviene)

@@ -276,7 +276,7 @@ Poiché la gradazione osservata sperimentalmente è continua, qualunque soglia n
 
 Un'altra convenzione diffusa suddivide $\Delta\chi$ in quattro fasce: legame covalente apolare per $\Delta\chi = 0$, covalente (debolmente polare) per $\Delta\chi < 0{,}4$, covalente polare per $0{,}4 \le \Delta\chi \le 1{,}7$ (talvolta indicato fino a $1{,}9$) e ionico per $\Delta\chi$ superiore a circa $1{,}7$–$2$. Queste soglie numeriche vanno intese come indicazioni operative e non come confini fisici assoluti: il criterio del tutto-o-nulla non riflette la realtà sperimentale, in cui il passaggio da legame covalente a legame ionico è graduale.
 
-:::image{src="assets/6640f72b-carattere-ionico-vs-delta-chi.svg" alt="Grafico del carattere ionico percentuale in funzione della differenza di elettronegatività" caption="Fig. 9.7 — Carattere ionico percentuale I% in funzione di Δχ; la curva è continua e nessun legame raggiunge il 100%"}
+:::image{src="assets/6640f72b-carattere-ionico-vs-delta-chi-r3cb775.svg" alt="Grafico del carattere ionico percentuale in funzione della differenza di elettronegatività" caption="Fig. 9.7 — Carattere ionico percentuale I% in funzione di Δχ; la curva è continua e nessun legame raggiunge il 100%"}
 :::
 
 :::example{id="9.6"}

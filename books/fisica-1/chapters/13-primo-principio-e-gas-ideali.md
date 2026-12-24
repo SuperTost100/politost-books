@@ -244,7 +244,7 @@ $$
 Il controllo dimensionale è immediato: $\mathrm{N\,m} = \mathrm{J}$, quindi il numeratore ha unità $\mathrm{J}$ e il denominatore unità $\mathrm{J/K}$. Il rapporto ha dunque unità $\mathrm{J}/(\mathrm{J/K}) = \mathrm{K}$. L'ordine di grandezza, poco più di cento kelvin, è compatibile con un gas a bassa pressione racchiuso in un piccolo volume.
 :::
 
-:::image{src="assets/861fbdaf-isoterma-esempio-gas-ideale-r1adb8a.svg" alt="Curva p in funzione di V per T costante, con il punto A alle coordinate dell'esempio" caption="Fig. 13.2 — Isoterma a $T = 120{,}3\,\mathrm{K}$ nel piano di Clapeyron: il punto $A$ corrisponde ai dati dell'esempio, $V_A = 10\,\mathrm{L}$ e $p_A = 1\,\mathrm{bar}$"}
+:::image{src="assets/861fbdaf-isoterma-esempio-gas-ideale-r48e19d.svg" alt="Curva p in funzione di V per T costante, con il punto A alle coordinate dell'esempio" caption="Fig. 13.2 — Isoterma a $T = 120{,}3\,\mathrm{K}$ nel piano di Clapeyron: il punto $A$ corrisponde ai dati dell'esempio, $V_A = 10\,\mathrm{L}$ e $p_A = 1\,\mathrm{bar}$"}
 :::
 
 ### Errore tipico
@@ -357,7 +357,7 @@ $$p\,V^{\gamma} = \text{costante}, \qquad T\,p^{\frac{1-\gamma}{\gamma}} = \text
 
 Nel piano $(V,p)$ una curva adiabatica reversibile è più inclinata di un'isoterma passante per lo stesso punto, perché $\gamma>1$: a parità di espansione, la pressione cala più rapidamente lungo l'adiabatica.
 
-:::image{src="assets/282f2feb-isoterma-vs-adiabatica-r6162aa.svg" alt="Confronto fra una curva isoterma e una curva adiabatica reversibile nel piano V-p, uscenti dallo stesso punto" caption="Fig. 13.4 — Isoterma ($p$ proporzionale a $1/V$) e adiabatica reversibile ($p$ proporzionale a $1/V^{\gamma}$) a partire dallo stesso stato iniziale: l'adiabatica è più inclinata perché $\gamma > 1$"}
+:::image{src="assets/282f2feb-isoterma-vs-adiabatica-r6993d8.svg" alt="Confronto fra una curva isoterma e una curva adiabatica reversibile nel piano V-p, uscenti dallo stesso punto" caption="Fig. 13.4 — Isoterma ($p$ proporzionale a $1/V$) e adiabatica reversibile ($p$ proporzionale a $1/V^{\gamma}$) a partire dallo stesso stato iniziale: l'adiabatica è più inclinata perché $\gamma > 1$"}
 :::
 
 Il lavoro in un'adiabatica reversibile si ottiene direttamente da $W=-\Delta U$:
@@ -532,7 +532,7 @@ Per i due casi di interesse pratico si ottengono i valori teorici seguenti.
 - Gas **monoatomico** ($f=3$): $c_V = \dfrac{3}{2}R$.
 - Gas **biatomico** ($f=5$): $c_V = \dfrac{5}{2}R$.
 
-:::image{src="assets/63b35af5-calore-specifico-gradi-liberta-r5641f3.svg" alt="Grafico della retta c_V/R = f/2 con tre punti evidenziati in corrispondenza di f=3, f=5 e f=6" caption="Fig. 13.7 — Calore specifico molare a volume costante, in unità di $R$, in funzione del numero di gradi di libertà $f$ secondo $c_V = (f/2)R$: i punti segnano i tre casi discussi nel testo, $f=3$ per il gas monoatomico ($c_V = 1{,}5R$), $f=5$ per il gas biatomico rigido ($c_V = 2{,}5R$) e $f=6$ per la molecola triatomica non lineare ($c_V = 3R$)."}
+:::image{src="assets/63b35af5-calore-specifico-gradi-liberta-r58adc5.svg" alt="Grafico della retta c_V/R = f/2 con tre punti evidenziati in corrispondenza di f=3, f=5 e f=6" caption="Fig. 13.7 — Calore specifico molare a volume costante, in unità di $R$, in funzione del numero di gradi di libertà $f$ secondo $c_V = (f/2)R$: i punti segnano i tre casi discussi nel testo, $f=3$ per il gas monoatomico ($c_V = 1{,}5R$), $f=5$ per il gas biatomico rigido ($c_V = 2{,}5R$) e $f=6$ per la molecola triatomica non lineare ($c_V = 3R$)."}
 :::
 
 Dalla relazione di Mayer $c_p - c_V = R$ (ricavata nella sezione sulle [trasformazioni dei gas ideali](ref:chapter/13#p4)) si ottengono allora anche i calori specifici a pressione costante e il rapporto $\gamma = c_p/c_V$: $c_p = \tfrac{5}{2}R$ e $\gamma = \tfrac{5}{3}$ per i gas monoatomici, $c_p = \tfrac{7}{2}R$ e $\gamma = \tfrac{7}{5}$ per i gas biatomici. Questi valori sono verificati sperimentalmente con buona approssimazione a temperatura ambiente; a temperature più alte i gradi di libertà vibratori delle molecole biatomiche (non contati qui perché "congelati" a basse temperature) cominciano a contribuire, e il modello va corretto con la meccanica quantistica — argomento che esula dal corso.
