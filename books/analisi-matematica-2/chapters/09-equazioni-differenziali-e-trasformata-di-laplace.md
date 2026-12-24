@@ -515,7 +515,7 @@ $$
 
 :::
 
-:::image{src="assets/f09fb713-antitrasformata-ritardo-grafico.svg" alt="Grafico di f(t) = H(t-2)(1-e^{-(t-2)}) e della funzione non ritardata 1-e^{-t}" caption="Fig. 9.2 — La curva continua è la funzione ritardata: nulla fino a t = 2, poi uguale a 1 - e^{-(t-2)}. La curva tratteggiata è 1 - e^{-t}: la prima è la seconda traslata a destra di 2."}
+:::image{src="assets/f09fb713-antitrasformata-ritardo-grafico-rbb8d66.svg" alt="Grafico di f(t) = H(t-2)(1-e^{-(t-2)}) e della funzione non ritardata 1-e^{-t}" caption="Fig. 9.2 — La curva continua è la funzione ritardata: nulla fino a $t = 2$, poi uguale a $1 - e^{-(t-2)}$. La curva tratteggiata è $1 - e^{-t}$: la prima è la seconda traslata a destra di $2$."}
 :::
 
 :::mistake{id="9.9"}

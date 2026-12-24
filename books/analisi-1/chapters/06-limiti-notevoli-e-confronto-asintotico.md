@@ -132,7 +132,7 @@ $$\frac{1-\cos x}{x^2} = \frac{(1-\cos x)(1+\cos x)}{x^2(1+\cos x)} = \frac{1-\c
 
 e passando al limite, usando {{formula:6.6}} e la continuità del coseno, si ottiene $1^2 \cdot \frac{1}{2} = \frac{1}{2}$.
 
-:::image{src="assets/7e8ec8e4-limite-seno-su-x.svg" alt="Grafico di sin(x)/x vicino a zero con il buco in corrispondenza di x=0 e il limite che vale 1" caption="Fig. 6.1 — La funzione f(x) = (sin x)/x non è definita in x=0, ma il suo limite per x→0 vale 1: il grafico presenta un buco esattamente in corrispondenza del valore limite."}
+:::image{src="assets/7e8ec8e4-limite-seno-su-x.svg" alt="Grafico di sin(x)/x vicino a zero con il buco in corrispondenza di x=0 e il limite che vale 1" caption="Fig. 6.1 — La funzione $f(x) = \frac{\sin x}{x}$ non è definita in $x=0$, ma il suo limite per $x\to 0$ vale $1$: il grafico presenta un buco esattamente in corrispondenza del valore limite."}
 :::
 
 ### Risolvere forme indeterminate con un cambio di variabile
@@ -228,7 +228,7 @@ $$
 "Vince" il denominatore $p(x)$: la funzione $q(x) = x^{10}$ tende a $0$ più velocemente, quindi è un infinitesimo di ordine superiore rispetto a $p(x)$, e scriviamo $q(x) = o(p(x))$ per $x \to 0$. Per $x \to +\infty$, invece, le stesse due funzioni sono infinite e la gerarchia si inverte: $\displaystyle \lim_{x\to+\infty}\frac{p(x)}{q(x)} = \lim_{x\to+\infty}\frac{1}{x^8} = 0$, quindi $p(x) = o(q(x))$, cioè $x^2$ è un infinito di ordine inferiore rispetto a $x^{10}$.
 :::
 
-:::image{src="assets/30e1b09e-confronto-infinitesimi.svg" alt="Grafici di x^2 e x^10 vicino a zero, con x^10 che si avvicina a zero più rapidamente" caption="Fig. 6.2 — Confronto tra gli infinitesimi x² e x¹⁰ per x→0: x¹⁰ si annulla più rapidamente, quindi x¹⁰ = o(x²)."}
+:::image{src="assets/30e1b09e-confronto-infinitesimi.svg" alt="Grafici di x^2 e x^10 vicino a zero, con x^10 che si avvicina a zero più rapidamente" caption="Fig. 6.2 — Confronto tra gli infinitesimi $x^2$ e $x^{10}$ per $x \to 0$: $x^{10}$ si annulla più rapidamente, quindi $x^{10} = o(x^2)$."}
 :::
 
 Per dare un significato *numerico* preciso all'ordine di infinitesimo o di infinito di una funzione, occorre fissare un riferimento comune: l'**infinito o infinitesimo campione**, indicato con $\varphi(x)$, che si scelgono così:

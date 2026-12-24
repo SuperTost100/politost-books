@@ -246,7 +246,7 @@ $$\vec{J}(t_0,t_2) = \vec{J}(t_0,t_1) + \vec{J}(t_1,t_2).$$
 
 Queste due proprietà seguono direttamente dalla linearità dell'integrale e permettono, ad esempio, di sommare separatamente gli effetti di forze diverse oppure di suddividere un intervallo di tempo complicato in sottointervalli più semplici.
 
-:::image{src="assets/7b42e0ee-forza-impulsiva.svg" alt="Grafico di una forza impulsiva in funzione del tempo, a campana, con area sottesa pari all'impulso" caption="Fig. 3.2 — Una forza impulsiva F(t): intensa ma concentrata in un breve intervallo di tempo. L'area sotto la curva, tra t0 e t, è l'impulso J"}
+:::image{src="assets/7b42e0ee-forza-impulsiva-r1a52ae.svg" alt="Grafico di una forza impulsiva in funzione del tempo, a campana, con area sottesa pari all'impulso" caption="Fig. 3.2 — Una forza impulsiva $F(t)$: intensa ma concentrata in un breve intervallo di tempo. L'area sotto la curva, tra $t_0$ e $t$, è l'impulso $J$"}
 :::
 
 :::theorem{id="3.2" title="dell'impulso"}
@@ -330,7 +330,7 @@ $$v(t) = v_0 \quad \text{per ogni } t.$$
 
 La velocità orizzontale del sacco non cambia nel tempo: ogni granello di sabbia, sia quello ancora contenuto nel sacco sia quello già fuoriuscito, conserva la velocità orizzontale $v_0$ che aveva al lancio, perché su nessuno di essi agisce mai una forza orizzontale. La quantità di moto del sacco residuo, $m(t)v_0 = (m_0-ct)v_0$, diminuisce nel tempo non perché il sacco acceleri, ma perché la sua massa diminuisce: la quantità di moto mancante è esattamente quella portata via dalla sabbia già fuoriuscita, che continua a muoversi con la stessa velocità $v_0$. La relazione $m(t)v(t)=m_0v_0$, talvolta proposta per questo problema, è errata perché identifica $m_0v_0$ con la quantità di moto del solo sacco residuo, mentre $m_0v_0$ è la quantità di moto dell'intero sistema chiuso, sacco più sabbia fuoriuscita, che resta costante proprio perché nessuna delle due parti accelera.
 
-:::image{src="assets/7b42e0ee-sacco-forato-velocita-quantita-moto.svg" alt="Grafico qualitativo con una retta orizzontale per la velocità costante e una retta decrescente per la quantità di moto del sacco residuo" caption="Fig. 3.4 — Andamento qualitativo, nel tempo, della velocità orizzontale v(t) del sacco forato, costante, e della sua quantità di moto p(t)=m(t)v0, che diminuisce perché diminuisce la massa"}
+:::image{src="assets/7b42e0ee-sacco-forato-velocita-quantita-moto-r4ba427.svg" alt="Grafico qualitativo con una retta orizzontale per la velocità costante e una retta decrescente per la quantità di moto del sacco residuo" caption="Fig. 3.4 — Andamento qualitativo, nel tempo, della velocità orizzontale $v(t)$ del sacco forato, costante, e della sua quantità di moto $p(t) = m(t)v_0$, che diminuisce perché diminuisce la massa"}
 :::
 
 :::mistake{id="3.7"}
@@ -616,7 +616,7 @@ $$
 Controllo: le unità (m/s)/(s⁻¹) = m sono corrette, e il risultato, inferiore alla distanza $v_0 \tau \approx 0{,}67$ m che la particella percorrerebbe se mantenesse per sempre la velocità iniziale per un tempo $\tau$, è plausibile poiché il moto è frenato.
 :::
 
-:::image{src="assets/ed85a843-velocita-decadimento-viscoso.svg" alt="Grafico della velocità v(t) = v0 exp(-gamma t) che decade esponenzialmente verso zero" caption="Fig. 3.7 — Decadimento esponenziale della velocità per una particella che entra in una regione viscosa, con v0 = 2 m/s e gamma = 3 s⁻¹."}
+:::image{src="assets/ed85a843-velocita-decadimento-viscoso-r3803cf.svg" alt="Grafico della velocità v(t) = v0 exp(-gamma t) che decade esponenzialmente verso zero" caption="Fig. 3.7 — Decadimento esponenziale della velocità per una particella che entra in una regione viscosa, con $v_0 = 2\,\mathrm{m/s}$ e $\gamma = 3\,\mathrm{s^{-1}}$."}
 :::
 
 :::mistake{id="3.11"}
@@ -734,7 +734,7 @@ $$k_{eff} = k_1 + k_2$$
 
 A differenza del caso in serie, in parallelo è la molla più rigida a dominare il comportamento, poiché $k_{eff} \ge \max(k_1,k_2)$.
 
-:::image{src="assets/b01ae562-molle-serie-parallelo-keff.svg" alt="Due curve di k_eff(k2) con k1=100 N/m fisso: la curva serie k1k2/(k1+k2) cresce da 0 verso l'asintoto orizzontale k_eff=100, la curva parallelo k1+k2 cresce linearmente da 100" caption="Fig. 3.9 — Costante elastica equivalente in funzione di k₂, per k₁ = 100 N/m fissato: in serie k_eff resta sempre minore della più piccola delle due costanti, in parallelo resta sempre maggiore della più grande"}
+:::image{src="assets/b01ae562-molle-serie-parallelo-keff-r3a1bd0.svg" alt="Due curve di k_eff(k2) con k1=100 N/m fisso: la curva serie k1k2/(k1+k2) cresce da 0 verso l'asintoto orizzontale k_eff=100, la curva parallelo k1+k2 cresce linearmente da 100" caption="Fig. 3.9 — Costante elastica equivalente in funzione di $k_2$, per $k_1 = 100\,\mathrm{N/m}$ fissato: in serie $k_{eff}$ resta sempre minore della più piccola delle due costanti, in parallelo resta sempre maggiore della più grande"}
 :::
 
 :::mistake{id="3.12"}

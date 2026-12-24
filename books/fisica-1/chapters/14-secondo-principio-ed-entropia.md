@@ -261,7 +261,7 @@ $$|Q_{ced,I}| = Q_{ass,I}(1-\eta_I) = 3{,}33\ \text{kJ} \cdot (1-0{,}3) \approx 
 *Controllo.* Si verifica immediatamente che $\eta_I = 0{,}3 < \eta_R = 0{,}50 = \eta_{max}$: la macchina irreversibile, come impone il teorema di Carnot, resta sempre sotto il limite fissato dalla macchina reversibile che opera tra le stesse sorgenti. Il controllo dimensionale è immediato: tutte le grandezze sono espresse in kJ o in rapporti adimensionali.
 :::
 
-:::image{src="assets/4c723236-rendimento-carnot-vs-t2.svg" alt="Grafico del rendimento massimo di Carnot in funzione di T2, con T1 = 300 K, e confronto con il rendimento di una macchina irreversibile" caption="Fig. 14.4 — Rendimento massimo di Carnot ηₘₐₓ = 1 − T1/T2 in funzione della temperatura della sorgente calda T2, con T1 = 300 K fissato come nell'esempio: al punto T2 = 600 K si legge η_R = ηₘₐₓ = 0,50, ben al di sopra del rendimento η_I = 0,30 della macchina irreversibile dell'esempio, che resta sempre sotto il limite di Carnot."}
+:::image{src="assets/4c723236-rendimento-carnot-vs-t2-r9c2e6a.svg" alt="Grafico del rendimento massimo di Carnot in funzione di T2, con T1 = 300 K, e confronto con il rendimento di una macchina irreversibile" caption="Fig. 14.4 — Rendimento massimo di Carnot $\eta_{max} = 1 - T_1/T_2$ in funzione della temperatura della sorgente calda $T_2$, con $T_1 = 300\,\mathrm{K}$ fissato come nell'esempio: al punto $T_2 = 600\,\mathrm{K}$ si legge $\eta_R = \eta_{max} = 0{,}50$, ben al di sopra del rendimento $\eta_I = 0{,}30$ della macchina irreversibile dell'esempio, che resta sempre sotto il limite di Carnot."}
 :::
 
 ### Errore tipico
@@ -493,7 +493,7 @@ $$\Delta S_U = \Delta S_1 + \Delta S_2 = Q\left(\frac{1}{T_1} - \frac{1}{T_2}\ri
 Poiché $T_2 > T_1 > 0$, il numeratore $T_2-T_1$ e il denominatore $T_1T_2$ sono entrambi positivi, dunque $\Delta S_U > 0$, in accordo con il principio di aumento dell'entropia applicato a un processo irreversibile. Si osservi che il processo inverso (calore che fluisce spontaneamente dal corpo freddo al corpo caldo) darebbe $\Delta S_U < 0$: per questo motivo è vietato dal secondo principio, coerentemente con l'enunciato di Clausius già visto nella sezione [Secondo principio](ref:chapter/14#p3).
 :::
 
-:::image{src="assets/caf70116-entropia-scambio-due-sorgenti.svg" alt="Diagramma di entropia con due colonne, sorgente fredda e sorgente calda, e freccie che mostrano l'aumento e la diminuzione di entropia" caption="Fig. 14.6 — Variazione di entropia delle due sorgenti nello scambio di calore Q da T₂ (calda) a T₁ (fredda), con T₂ > T₁: la sorgente fredda guadagna ΔS₁ = Q/T₁, maggiore in valore assoluto della perdita ΔS₂ = −Q/T₂ della sorgente calda, cosicché ΔS_U = ΔS₁ + ΔS₂ > 0."}
+:::image{src="assets/caf70116-entropia-scambio-due-sorgenti-rcee563.svg" alt="Diagramma di entropia con due colonne, sorgente fredda e sorgente calda, e freccie che mostrano l'aumento e la diminuzione di entropia" caption="Fig. 14.6 — Variazione di entropia delle due sorgenti nello scambio di calore $Q$ da $T_2$ (calda) a $T_1$ (fredda), con $T_2 > T_1$: la sorgente fredda guadagna $\Delta S_1 = Q/T_1$, maggiore in valore assoluto della perdita $\Delta S_2 = -Q/T_2$ della sorgente calda, cosicché $\Delta S_U = \Delta S_1 + \Delta S_2 > 0$."}
 :::
 
 :::mistake{id="14.7"}

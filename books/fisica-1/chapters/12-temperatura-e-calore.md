@@ -377,7 +377,7 @@ $$T_f = \frac{m_{gh}T_0+m_aT^*}{m_{gh}+m_a} \approx 278{,}3\ \text{K} \;(\approx
 
 :::
 
-:::image{src="assets/e164df6b-bilancio-termico-ghiaccio-acqua.svg" alt="Temperatura del ghiaccio e dell'acqua in funzione del calore scambiato, con le due curve che si incontrano alla temperatura di equilibrio" caption="Fig. 12.4 — Bilancio termico dell'esempio con cambiamento di fase: il ghiaccio (curva crescente) si scalda da −15 °C a 0 °C, fonde a temperatura costante, poi si scalda come acqua, mentre l'acqua iniziale a 60 °C si raffredda cedendo calore (curva decrescente); le due curve si incontrano alla temperatura di equilibrio T_f ≈ 5,2 °C."}
+:::image{src="assets/e164df6b-bilancio-termico-ghiaccio-acqua-rf1ac30.svg" alt="Temperatura del ghiaccio e dell'acqua in funzione del calore scambiato, con le due curve che si incontrano alla temperatura di equilibrio" caption="Fig. 12.4 — Bilancio termico dell'esempio con cambiamento di fase: il ghiaccio (curva crescente) si scalda da $-15\,\mathrm{°C}$ a $0\,\mathrm{°C}$, fonde a temperatura costante, poi si scalda come acqua, mentre l'acqua iniziale a $60\,\mathrm{°C}$ si raffredda cedendo calore (curva decrescente); le due curve si incontrano alla temperatura di equilibrio $T_f \approx 5{,}2\,\mathrm{°C}$."}
 :::
 
 Questo esempio mostra il metodo generale per i bilanci con cambiamento di fase: si verifica prima se la transizione si completa (confrontando il calore richiesto con quello disponibile), e solo poi si scrive il bilancio termico finale usando per ciascuna sostanza il calore specifico della fase in cui effettivamente si trova.

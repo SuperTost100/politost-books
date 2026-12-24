@@ -165,6 +165,25 @@ test('a caption with an open interval keeps its text and does not swallow the ne
   assert.match(md, /\*Fig\. 2\.1 — f su \]0,1\[ senza massimo\*\n\nVedi il \[primo capitolo\]\(https:\/\/politost\.it\/reader\/libro\/esempio\/capitolo\/benvenuto#p2\)\./);
 });
 
+test('formulas in a caption and in the name of a formula are drawn, in the chapter and in the formula sheet', async () => {
+  const { html } = await renderParagraph(':::image{src="assets/cosa-trovi.svg" alt="Schema" caption="Fig. 2.1 — Al tendere di $\\bar{x}$ a $x_0$"}\n:::');
+  const caption = /<figcaption>([\s\S]*?)<\/figcaption>/.exec(html)![1];
+  assert.equal(caption.match(/<math/g)?.length, 2);
+
+  const dist = mkdtempSync(join(tmpdir(), 'pages-'));
+  try {
+    const bundle = parsePtsbEntries(collectFiles('esempio'));
+    const file = Object.keys(bundle.chapterFiles).find((name) => bundle.chapterFiles[name].includes(':::formula{'))!;
+    bundle.chapterFiles[file] = bundle.chapterFiles[file].replace(/label="[^"]*"/, () => 'label="Rotore in $\\mathbb R^3$"');
+    const book = await writePages(dist, bundle, '2026-12-24T00:00:00.000Z', false);
+    const sheet = readFileSync(join(dist, book.folder, 'formulario.html'), 'utf-8');
+    assert.match(sheet, /Rotore in <[^\n]*<math/);
+    assert.ok(!sheet.includes('$'));
+  } finally {
+    rmSync(dist, { recursive: true, force: true });
+  }
+});
+
 test('plainText drops markup and reads inline TeX as words', () => {
   assert.equal(plainText('Marco fa $120\\,\\text{km}$ in **due** ore, vedi {{formula:2.1}}.'), 'Marco fa 120 km in due ore, vedi (2.1).');
   assert.equal(plainText(':::definition{id="1.1"}\nUn corpo.\n:::'), 'Un corpo.');

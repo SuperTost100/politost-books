@@ -88,7 +88,7 @@ Questa seconda formulazione è quasi sempre la più comoda da usare negli eserci
 
 Una funzione si dice **biettiva** (o biunivoca) se e solo se è contemporaneamente iniettiva e suriettiva.
 
-:::image{src="assets/9715ac5f-x-quadro-non-iniettiva.svg" alt="Grafico di x al quadrato con una retta orizzontale che lo interseca in due punti" caption="Fig. 3.1 — La funzione x² su R non è iniettiva: la retta y = 4 interseca il grafico in due punti, x = -2 e x = 2"}
+:::image{src="assets/9715ac5f-x-quadro-non-iniettiva-r95b49d.svg" alt="Grafico di x al quadrato con una retta orizzontale che lo interseca in due punti" caption="Fig. 3.1 — La funzione $x^2$ su $\mathbb{R}$ non è iniettiva: la retta $y = 4$ interseca il grafico in due punti, $x = -2$ e $x = 2$"}
 :::
 
 :::example{id="3.3" title="completo"}

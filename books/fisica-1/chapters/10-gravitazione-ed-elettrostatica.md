@@ -148,7 +148,7 @@ il valore minimo di $v_F$ corrisponde a $v_\infty = 0$, cioè il corpo arriva al
 $$v_F = \sqrt{\frac{2GM}{R}}$$
 :::
 
-:::image{src="assets/0a630f03-velocita-orbitale-vs-fuga.svg" alt="Due curve decrescenti, v(r) e v_F(r), con v_F sempre sopra v" caption="Fig. 10.1 — Velocità orbitale circolare v(r) e velocità di fuga v_F(r) in funzione della distanza r dal centro del corpo attrattore: la seconda è sempre radice di 2 volte la prima, ed entrambe decrescono al crescere di r."}
+:::image{src="assets/0a630f03-velocita-orbitale-vs-fuga-r07e77e.svg" alt="Due curve decrescenti, v(r) e v_F(r), con v_F sempre sopra v" caption="Fig. 10.1 — Velocità orbitale circolare $v(r)$ e velocità di fuga $v_F(r)$ in funzione della distanza $r$ dal centro del corpo attrattore: la seconda è sempre $\sqrt{2}$ volte la prima, ed entrambe decrescono al crescere di $r$."}
 :::
 
 La velocità di fuga non dipende dalla massa del corpo lanciato, ma solo dalla massa e dal raggio del corpo celeste da cui si vuole fuggire.

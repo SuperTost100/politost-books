@@ -94,7 +94,7 @@ $$y(t) = \frac{3}{e}\,e^t = 3e^{t-1}.$$
 
 :::
 
-:::image{src="assets/085f8d30-soluzione-cauchy-esponenziale.svg" alt="grafico di y = 3 e^(t-1) con il punto (1,3) evidenziato" caption="Fig. 11.1 — La curva integrale che passa per il punto (1,3): tra tutte le y = k e^t, la condizione iniziale seleziona k = 3/e"}
+:::image{src="assets/085f8d30-soluzione-cauchy-esponenziale-r7f2d43.svg" alt="grafico di y = 3 e^(t-1) con il punto (1,3) evidenziato" caption="Fig. 11.1 — La curva integrale che passa per il punto $(1,3)$: tra tutte le $y = k e^t$, la condizione iniziale seleziona $k = 3/e$"}
 :::
 
 Questo esempio illustra bene il meccanismo generale: l'equazione da sola fornisce una famiglia a un parametro di curve (tutte le funzioni $ke^t$), mentre la condizione iniziale seleziona, tra queste curve, quella che passa per il punto $(t_0, y_0) = (1,3)$ del piano.

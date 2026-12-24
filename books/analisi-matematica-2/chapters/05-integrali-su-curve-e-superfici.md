@@ -345,7 +345,7 @@ Il punto 3 è utile soprattutto per mostrare che un campo **non** è conservativ
 
 In pratica la condizione si controlla sulle derivate parziali. In $\mathbb{R}^2$, con $\mathbf{F}=(F_1,F_2)$, secondo [(3.8)](ref:formula/3.8) diventa
 
-:::formula{id="5.8" label="Irrotazionalità in R^2"}
+:::formula{id="5.8" label="Irrotazionalità in $\mathbb R^2$"}
 $$\frac{\partial F_2}{\partial x}=\frac{\partial F_1}{\partial y}$$
 :::
 
@@ -542,7 +542,7 @@ Se la superficie è un grafico rispetto a un altro piano coordinato, si proietta
 
 Il fattore $\sqrt{1+g_x^2+g_y^2}\ge 1$ misura quanto il grafico è inclinato rispetto al piano $xy$. Se $g$ è costante l'area coincide con quella di $K$.
 
-:::image{src="assets/2e7e738a-elemento-area-cartesiano.svg" alt="Grafico z = g(x,y) sopra il dominio K con un elemento d'area" caption="Fig. 5.4 — Un rettangolino dx dy del dominio K si solleva sul grafico in un parallelogramma tangente di area maggiore, con fattore radice di 1 + gₓ² + g_y²; la normale (-gₓ, -g_y, 1) punta verso l'alto."}
+:::image{src="assets/2e7e738a-elemento-area-cartesiano-ra31c66.svg" alt="Grafico z = g(x,y) sopra il dominio K con un elemento d'area" caption="Fig. 5.4 — Un rettangolino $dx\,dy$ del dominio $K$ si solleva sul grafico in un parallelogramma tangente di area maggiore, con fattore $\sqrt{1 + g_x^2 + g_y^2}$; la normale $(-g_x, -g_y, 1)$ punta verso l'alto."}
 :::
 
 ### Metodo di calcolo

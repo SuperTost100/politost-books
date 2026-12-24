@@ -167,7 +167,7 @@ $$\mathrm{pH} = -\log[H_3O^+], \qquad \mathrm{pOH} = -\log[OH^-], \qquad \mathrm
 
 In base al pH si classificano le soluzioni come acide se $\mathrm{pH} < 7$, basiche se $\mathrm{pH} > 7$ e neutre se $\mathrm{pH} = 7$, a 25 °C. Applicando il logaritmo alla relazione del prodotto ionico dell'acqua si ottiene una relazione molto utile tra pH e pOH.
 
-:::formula{id="13.3" label="Relazione tra pK_w, pH e pOH"}
+:::formula{id="13.3" label="Relazione tra $\mathrm pK_w$, pH e pOH"}
 $$\mathrm{pK_w} = \mathrm{pH} + \mathrm{pOH} = 14,00 \quad \text{(a 25 °C)}$$
 :::
 
@@ -278,7 +278,7 @@ Un errore frequente è dimenticare di verificare l'approssimazione $C_0 - x \app
 - Sale da acido forte e base debole (per esempio $\mathrm{NH_4Cl}$, da HCl + $\mathrm{NH_3}$): il catione, acido coniugato della base debole, reagisce con l'acqua, $NH_4^+ + H_2O \rightleftharpoons NH_3 + H_3O^+$, secondo idrolisi acida, e il pH risultante è sempre acido. La costante di idrolisi si scrive $K_i = K_w/K_b$.
 - Sale da acido debole e base debole (per esempio $\mathrm{NH_4NO_2}$, da $\mathrm{HNO_2}$ + $\mathrm{NH_3}$): reagiscono entrambi gli ioni, il catione secondo idrolisi acida e l'anione secondo idrolisi basica; il pH risultante è acido se $K_a > K_b$, basico se $K_a < K_b$, neutro se $K_a = K_b$.
 
-:::formula{id="13.6" label="Relazione tra K_a, K_b e K_w di una coppia coniugata"}
+:::formula{id="13.6" label="Relazione tra $K_a$, $K_b$ e $K_w$ di una coppia coniugata"}
 $$K_a \cdot K_b = K_w$$
 :::
 

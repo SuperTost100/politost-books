@@ -22,6 +22,7 @@ import {
   preprocessContent,
   renderFormulaLatex,
   renderNumberedFormulaHtml,
+  renderTextWithMath,
   type BoxBlock,
   type Chapter,
   type ContentBlock,
@@ -187,7 +188,7 @@ function blockHtml(ctx: Context, block: ContentBlock): string {
         : '';
     }
     case 'image': {
-      const caption = block.caption ? `<figcaption>${escapeHtml(block.caption)}</figcaption>` : '';
+      const caption = block.caption ? `<figcaption>${renderTextWithMath(block.caption)}</figcaption>` : '';
       return `<figure class="sb-figure"><img src="${attr(`${ctx.base}${block.src}`)}" alt="${attr(block.alt)}" loading="lazy">${caption}</figure>`;
     }
     case 'box':
@@ -444,7 +445,7 @@ export async function writePages(dist: string, bundle: PtsbBundle, updated: stri
         const items = c.formulas
           .map(
             (f) =>
-              `<li id="formula-${attr(f.id)}"><a href="${attr(`${chapterPath(ctx, c)}#formula-${f.id}`)}">(${escapeHtml(f.id)}) ${escapeHtml(f.label)}</a><div class="formula-body">${renderFormulaLatex(f.latex)}</div></li>`,
+              `<li id="formula-${attr(f.id)}"><a href="${attr(`${chapterPath(ctx, c)}#formula-${f.id}`)}">(${escapeHtml(f.id)}) ${renderTextWithMath(f.label)}</a><div class="formula-body">${renderFormulaLatex(f.latex)}</div></li>`,
           )
           .join('\n');
         return `<section><h2>Capitolo ${c.meta.number}. ${escapeHtml(c.meta.title)}</h2><ul class="ssr-formulas">${items}</ul></section>`;
