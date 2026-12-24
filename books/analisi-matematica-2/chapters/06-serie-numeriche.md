@@ -479,7 +479,7 @@ L'idea della dimostrazione è la seguente. Poiché $b_k$ decresce, le ridotte di
 
 La {{formula:6.10}} dice che l'errore commesso fermandosi a $s_n$ è al più il primo termine trascurato, in valore assoluto. Le ridotte oscillano attorno alla somma, come mostra la figura per la serie armonica a segni alterni.
 
-:::image{src="assets/ff793e08-ridotte-armonica-alterna-r22c547.svg" alt="Ridotte della serie armonica a segni alterni che oscillano attorno alla somma" caption="Fig. 6.2 — Ridotte $s_n$ della serie $(-1)^k/(k+1)$: quelle di indice pari decrescono dall'alto, quelle di indice dispari crescono dal basso, e la somma $s$ sta sempre fra due ridotte consecutive."}
+:::image{src="assets/ff793e08-ridotte-armonica-alterna-r9d5d54.svg" alt="Ridotte della serie armonica a segni alterni che oscillano attorno alla somma" caption="Fig. 6.2 — Ridotte $s_n$ della serie $(-1)^k/(k+1)$: quelle di indice pari decrescono dall'alto, quelle di indice dispari crescono dal basso, e la somma $s$ sta sempre fra due ridotte consecutive."}
 :::
 
 :::example{id="6.19" title="serie convergente, ma non assolutamente"}

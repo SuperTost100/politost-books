@@ -135,7 +135,7 @@ $$
 
 :::
 
-:::image{src="assets/63d4ad6f-onda-quadra-somma-parziale.svg" alt="Onda quadra e somma parziale S5 del suo sviluppo di Fourier" caption="Fig. 8.1 — Onda quadra di periodo 2π (valori ±1) e polinomio trigonometrico S5 = (4/π)(sin x + sin 3x/3 + sin 5x/5): oscilla attorno ai tratti piatti e passa per 0 nei salti."}
+:::image{src="assets/63d4ad6f-onda-quadra-somma-parziale-r191f4c.svg" alt="Onda quadra e somma parziale S5 del suo sviluppo di Fourier" caption="Fig. 8.1 — Onda quadra di periodo $2\pi$ (valori $\pm 1$) e polinomio trigonometrico $S_5 = (4/\pi)(\sin x + \sin 3x/3 + \sin 5x/5)$: oscilla attorno ai tratti piatti e passa per $0$ nei salti."}
 :::
 
 :::example{id="8.3" title="onda raddrizzata"}
@@ -273,7 +273,7 @@ Dunque $x\sim\sum_{k=1}^\infty\frac{2(-1)^{k+1}}{k}\sin kx$ (dente di sega).
 Il prolungamento pari è continuo e i suoi coefficienti decadono come $1/k^2$. Quello dispari ha salti nei punti $\pm\pi$ (in $x=\pi$ il prolungamento regolarizzato vale $0$, media di $\pi$ e $-\pi$) e i coefficienti decadono solo come $1/k$.
 :::
 
-:::image{src="assets/f1321b29-fourier-modulo-x-ridotta.svg" alt="Prolungamento periodico pari di |x| e somma parziale di Fourier" caption="Fig. 8.2 — Il prolungamento pari e 2π-periodico di |x| (linea continua) e la somma parziale S3 = π/2 − (4/π)cos x − (4/(9π))cos 3x (tratteggio): già con due armoniche la curva segue da vicino i vertici e i tratti obliqui."}
+:::image{src="assets/f1321b29-fourier-modulo-x-r751b79.svg" alt="Prolungamento periodico pari di |x| e somma parziale di Fourier" caption="Fig. 8.2 — Il prolungamento pari e $2\pi$-periodico di $|x|$ (linea continua) e la somma parziale $S_3 = \pi/2 - (4/\pi)\cos x - (4/(9\pi))\cos 3x$ (tratteggio): già con due armoniche la curva segue da vicino i vertici e i tratti obliqui."}
 :::
 
 :::mistake{id="8.6"}
@@ -444,7 +444,7 @@ $$s(x_0)=\frac{f(x_0^-)+f(x_0^+)}{2}$$
 
 e non a $f(x_0)$.
 
-:::image{src="assets/eeedeaa5-dente-sega-regolarizzato.svg" alt="Dente di sega e somma parziale S7 con valore regolarizzato nel salto" caption="Fig. 8.3 — Dente di sega f(x) = x su (-π, π), prolungato con periodo 2π, e la ridotta S7: nel punto di salto x = π la serie converge a 0, media dei limiti laterali π e -π, e non al valore della funzione."}
+:::image{src="assets/eeedeaa5-dente-sega-regolarizzato-rfb8666.svg" alt="Dente di sega e somma parziale S7 con valore regolarizzato nel salto" caption="Fig. 8.3 — Dente di sega $f(x) = x$ su $(-\pi, \pi)$, prolungato con periodo $2\pi$, e la ridotta $S_7$: nel punto di salto $x = \pi$ la serie converge a $0$, media dei limiti laterali $\pi$ e $-\pi$, e non al valore della funzione."}
 :::
 
 ### Convergenza uniforme, totale e fenomeno di Gibbs

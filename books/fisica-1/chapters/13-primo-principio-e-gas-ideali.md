@@ -244,7 +244,7 @@ $$
 Il controllo dimensionale è immediato: $\mathrm{N\,m} = \mathrm{J}$, quindi il numeratore ha unità $\mathrm{J}$ e il denominatore unità $\mathrm{J/K}$. Il rapporto ha dunque unità $\mathrm{J}/(\mathrm{J/K}) = \mathrm{K}$. L'ordine di grandezza, poco più di cento kelvin, è compatibile con un gas a bassa pressione racchiuso in un piccolo volume.
 :::
 
-:::image{src="assets/861fbdaf-isoterma-esempio-gas-ideale-re18d55.svg" alt="Curva p in funzione di V per T costante, con il punto A alle coordinate dell'esempio" caption="Fig. 13.2 — Isoterma a $T = 120{,}3\,\mathrm{K}$ nel piano di Clapeyron: il punto $A$ corrisponde ai dati dell'esempio, $V_A = 10\,\mathrm{L}$ e $p_A = 1\,\mathrm{bar}$"}
+:::image{src="assets/861fbdaf-isoterma-esempio-gas-ideale-raef92e.svg" alt="Curva p in funzione di V per T costante, con il punto A alle coordinate dell'esempio" caption="Fig. 13.2 — Isoterma a $T = 120{,}3\,\mathrm{K}$ nel piano di Clapeyron: il punto $A$ corrisponde ai dati dell'esempio, $V_A = 10\,\mathrm{L}$ e $p_A = 1\,\mathrm{bar}$"}
 :::
 
 ### Errore tipico
@@ -357,7 +357,7 @@ $$p\,V^{\gamma} = \text{costante}, \qquad T\,p^{\frac{1-\gamma}{\gamma}} = \text
 
 Nel piano $(V,p)$ una curva adiabatica reversibile è più inclinata di un'isoterma passante per lo stesso punto, perché $\gamma>1$: a parità di espansione, la pressione cala più rapidamente lungo l'adiabatica.
 
-:::image{src="assets/282f2feb-isoterma-vs-adiabatica-r6ba9b1.svg" alt="Confronto fra una curva isoterma e una curva adiabatica reversibile nel piano V-p, uscenti dallo stesso punto" caption="Fig. 13.4 — Isoterma ($p$ proporzionale a $1/V$) e adiabatica reversibile ($p$ proporzionale a $1/V^{\gamma}$) a partire dallo stesso stato iniziale: l'adiabatica è più inclinata perché $\gamma > 1$"}
+:::image{src="assets/282f2feb-isoterma-vs-adiabatica-rd98717.svg" alt="Confronto fra una curva isoterma e una curva adiabatica reversibile nel piano V-p, uscenti dallo stesso punto" caption="Fig. 13.4 — Isoterma ($p$ proporzionale a $1/V$) e adiabatica reversibile ($p$ proporzionale a $1/V^{\gamma}$) a partire dallo stesso stato iniziale: l'adiabatica è più inclinata perché $\gamma > 1$"}
 :::
 
 Il lavoro in un'adiabatica reversibile si ottiene direttamente da $W=-\Delta U$:
@@ -394,7 +394,7 @@ $$W = p_{\text{amb}}(V_B - V_A)$$
 
 Questo è il caso tipico di un pistone libero caricato da un peso o dalla pressione atmosferica, per cui, in assenza di attrito, $p_{\text{amb}} = p_B$, cioè la pressione esterna coincide con la pressione del gas nello stato finale di equilibrio. Si confrontino ora due trasformazioni che collegano gli stessi stati estremi di equilibrio $A$ e $B$: un'isoterma reversibile e un processo irreversibile contro pressione esterna costante pari a $p_B$. A parità di $V_A$ e $V_B$ e di questi stati estremi, il lavoro $nRT\ln(V_B/V_A)$ dell'isoterma reversibile è in generale diverso (e maggiore in un'espansione) da $p_{\text{amb}}(V_B-V_A) = p_B(V_B-V_A)$. Nel processo reversibile la pressione esterna differisce solo infinitesimamente da quella del gas in ogni istante; con pressione esterna costante, invece, la differenza tra le pressioni durante la trasformazione può causare un'accelerazione o dissipazioni.
 
-:::image{src="assets/282f2feb-lavoro-isoterma-vs-irreversibile-r41b185.svg" alt="Confronto nel piano V-p tra una curva isoterma reversibile e un segmento orizzontale a pressione esterna costante, entrambi tra gli stessi punti A e B" caption="Fig. 13.5 — Tra gli stessi stati $A$ e $B$, il lavoro di un'isoterma reversibile (area sotto l'iperbole) è maggiore di quello di un'espansione irreversibile contro una pressione esterna costante pari a $p_B$ (area sotto il segmento orizzontale)"}
+:::image{src="assets/282f2feb-lavoro-isoterma-vs-irreversibile-r6a992b.svg" alt="Confronto nel piano V-p tra una curva isoterma reversibile e un segmento orizzontale a pressione esterna costante, entrambi tra gli stessi punti A e B" caption="Fig. 13.5 — Tra gli stessi stati $A$ e $B$, il lavoro di un'isoterma reversibile (area sotto l'iperbole) è maggiore di quello di un'espansione irreversibile contro una pressione esterna costante pari a $p_B$ (area sotto il segmento orizzontale)"}
 :::
 
 **Espansione libera (di Joule).** È il caso limite di espansione irreversibile: un gas occupa una parte di un recipiente a pareti rigide e adiabatiche, mentre l'altra parte è vuota; aprendo un rubinetto il gas si espande senza che vi sia alcuna forza esterna che si opponga al suo moto. Non essendoci né ambiente né forza resistente, il gas non scambia lavoro né calore:
@@ -508,7 +508,7 @@ Il numero $f$ nella relazione di equipartizione conta i termini quadratici indip
 - Una molecola **biatomica rigida** è costituita da due atomi a distanza fissata. Le posizioni dei due atomi richiederebbero $6$ coordinate cartesiane, ma la condizione di rigidità (distanza costante tra i due atomi) elimina un grado di libertà, lasciandone $f = 6-1 = 5$. Questi cinque gradi di libertà corrispondono a tre traslazioni del centro di massa e due rotazioni attorno agli assi perpendicolari alla congiungente degli atomi (la rotazione attorno all'asse della molecola non contribuisce, per ragioni di simmetria del momento d'inerzia).
 - Lo stesso argomento, applicato a un sistema rigido di $N_{at}$ atomi (o a un corpo rigido continuo), dà in generale $f = 3N_{at} - (\text{numero di vincoli di rigidità})$; per una molecola triatomica rigida non lineare si trovano $9-3=6$ gradi di libertà.
 
-:::image{src="assets/63b35af5-molecola-triatomica-non-lineare.svg" alt="Struttura di Lewis della molecola d'acqua H2O, con i due atomi di idrogeno legati all'ossigeno in geometria angolata e i doppietti solitari sull'ossigeno" caption="Fig. 13.6 — Molecola triatomica rigida non lineare (H2O): la geometria ad angolo, con tre atomi non allineati, fornisce f = 9 − 3 = 6 gradi di libertà, tre traslazionali e tre rotazionali."}
+:::image{src="assets/63b35af5-molecola-triatomica-non-lineare-r1a3df4.svg" alt="Struttura di Lewis della molecola d'acqua H2O, con i due atomi di idrogeno legati all'ossigeno in geometria angolata e i doppietti solitari sull'ossigeno" caption="Fig. 13.6 — Molecola triatomica rigida non lineare (H₂O): la geometria ad angolo, con tre atomi non allineati, fornisce f = 9 − 3 = 6 gradi di libertà, tre traslazionali e tre rotazionali."}
 :::
 
 Moltiplicando l'energia media per molecola per il numero totale di molecole $nN_A$, si ottiene l'energia interna del gas in funzione dei soli gradi di libertà e della temperatura
@@ -532,7 +532,7 @@ Per i due casi di interesse pratico si ottengono i valori teorici seguenti.
 - Gas **monoatomico** ($f=3$): $c_V = \dfrac{3}{2}R$.
 - Gas **biatomico** ($f=5$): $c_V = \dfrac{5}{2}R$.
 
-:::image{src="assets/63b35af5-calore-specifico-gradi-liberta-rde3939.svg" alt="Grafico della retta c_V/R = f/2 con tre punti evidenziati in corrispondenza di f=3, f=5 e f=6" caption="Fig. 13.7 — Calore specifico molare a volume costante, in unità di $R$, in funzione del numero di gradi di libertà $f$ secondo $c_V = (f/2)R$: i punti segnano i tre casi discussi nel testo, $f=3$ per il gas monoatomico ($c_V = 1{,}5R$), $f=5$ per il gas biatomico rigido ($c_V = 2{,}5R$) e $f=6$ per la molecola triatomica non lineare ($c_V = 3R$)."}
+:::image{src="assets/63b35af5-calore-specifico-gradi-liberta-r5586a2.svg" alt="Grafico della retta c_V/R = f/2 con tre punti evidenziati in corrispondenza di f=3, f=5 e f=6" caption="Fig. 13.7 — Calore specifico molare a volume costante, in unità di $R$, in funzione del numero di gradi di libertà $f$ secondo $c_V = (f/2)R$: i punti segnano i tre casi discussi nel testo, $f=3$ per il gas monoatomico ($c_V = 1{,}5R$), $f=5$ per il gas biatomico rigido ($c_V = 2{,}5R$) e $f=6$ per la molecola triatomica non lineare ($c_V = 3R$)."}
 :::
 
 Dalla relazione di Mayer $c_p - c_V = R$ (ricavata nella sezione sulle [trasformazioni dei gas ideali](ref:chapter/13#p4)) si ottengono allora anche i calori specifici a pressione costante e il rapporto $\gamma = c_p/c_V$: $c_p = \tfrac{5}{2}R$ e $\gamma = \tfrac{5}{3}$ per i gas monoatomici, $c_p = \tfrac{7}{2}R$ e $\gamma = \tfrac{7}{5}$ per i gas biatomici. Questi valori sono verificati sperimentalmente con buona approssimazione a temperatura ambiente; a temperature più alte i gradi di libertà vibratori delle molecole biatomiche (non contati qui perché "congelati" a basse temperature) cominciano a contribuire, e il modello va corretto con la meccanica quantistica — argomento che esula dal corso.

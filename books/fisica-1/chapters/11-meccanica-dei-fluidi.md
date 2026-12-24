@@ -81,7 +81,7 @@ $$p(h) = p_0 + \rho g h.$$
 
 :::
 
-:::image{src="assets/c1377d84-legge-stevino-ph.svg" alt="Retta crescente della pressione in funzione della profondità, con intercetta p0 e pendenza rho g." caption="Fig. 11.1 — Andamento della pressione p(h) con la profondità h secondo la legge di Stevino: la crescita è lineare, con pendenza ρg, a partire dal valore p0 sulla superficie libera."}
+:::image{src="assets/c1377d84-legge-stevino-ph-rc221b0.svg" alt="Retta crescente della pressione in funzione della profondità, con intercetta p0 e pendenza rho g." caption="Fig. 11.1 — Andamento della pressione $p(h)$ con la profondità $h$ secondo la legge di Stevino: la crescita è lineare, con pendenza $\rho g$, a partire dal valore $p_0$ sulla superficie libera."}
 :::
 
 Le ipotesi essenziali sono: fluido in quiete, densità $\rho$ costante (fluido incomprimibile od omogeneo), e unica forza di volume la gravità. Le superfici a pressione costante (isobariche) sono dunque superfici orizzontali.
@@ -353,7 +353,7 @@ $$Q_v = v_b\, S_f = 6,3\,\mathrm{m/s} \cdot 1,0\cdot 10^{-4}\,\mathrm{m^2} \appr
 Controllo: le unità tornano ($\sqrt{(\mathrm{m/s^2})(\mathrm{m})} = \mathrm{m/s}$, e $\mathrm{m/s}\cdot\mathrm{m^2} = \mathrm{m^3/s}$); l'ordine di grandezza è ragionevole per un foro piccolo a due metri di profondità, e la velocità coincide con quella di un grave caduto da 2,0 m, come previsto dal teorema.
 :::
 
-:::image{src="assets/c9687187-torricelli-velocita-altezza-r3cbaa4.svg" alt="Curva v_b = radice di 2gh crescente con h, con punto evidenziato a h=2m, v=6,3 m/s" caption="Fig. 11.5 — Velocità di efflusso $v_b$ in funzione dell'altezza $h$ del pelo libero sopra il foro, secondo il teorema di Torricelli; il punto segnato corrisponde all'esempio con $h = 2{,}0\,\mathrm{m}$."}
+:::image{src="assets/c9687187-torricelli-velocita-altezza-r452b6e.svg" alt="Curva v_b = radice di 2gh crescente con h, con punto evidenziato a h=2m, v=6,3 m/s" caption="Fig. 11.5 — Velocità di efflusso $v_b$ in funzione dell'altezza $h$ del pelo libero sopra il foro, secondo il teorema di Torricelli; il punto segnato corrisponde all'esempio con $h = 2{,}0\,\mathrm{m}$."}
 :::
 
 :::mistake{id="11.4"}

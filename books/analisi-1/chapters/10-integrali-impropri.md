@@ -77,7 +77,7 @@ $$\int_1^{+\infty} \frac{1}{x^\alpha}\,dx = \lim_{M\to+\infty} \int_1^M x^{-\alp
 
 Se $\alpha<1$, allora $1-\alpha>0$ e $M^{1-\alpha}\to+\infty$, quindi l'integrale diverge a $+\infty$. Se $\alpha>1$, allora $1-\alpha<0$ e $M^{1-\alpha}\to 0$, quindi il limite vale $-\dfrac{1}{1-\alpha} = \dfrac{1}{\alpha-1}$, un valore finito. Il caso $\alpha=1$ è già stato trattato nell'esempio precedente e diverge.
 
-:::formula{id="10.2" label="Comportamento dell'integrale campione $1/x^\alpha$ all'infinito"}
+:::formula{id="10.2" label="Comportamento dell'integrale campione $1/x^\alpha $ all'infinito"}
 $$\int_1^{+\infty} \frac{1}{x^\alpha}\,dx = \begin{cases} \text{converge (e vale } \dfrac{1}{\alpha-1}\text{)} & \text{se } \alpha>1 \\[4pt] \text{diverge} & \text{se } \alpha \le 1 \end{cases}$$
 :::
 
@@ -166,7 +166,7 @@ Se $\alpha < 1$ l'esponente $1-\alpha$ è positivo, quindi $c^{1-\alpha} \to 0$ 
 
 Riassumendo:
 
-:::formula{id="10.5" label="Comportamento di $1/x^\alpha$ vicino a $0$"}
+:::formula{id="10.5" label="Comportamento di $1/x^\alpha $ vicino a $0$"}
 $$\int_0^1 \frac{1}{x^\alpha}\,dx = \begin{cases} \text{converge} & \text{se } \alpha < 1 \\ \text{diverge} & \text{se } \alpha \ge 1 \end{cases}$$
 :::
 
@@ -176,7 +176,7 @@ $$\int_a^{a+1} \frac{1}{(x-a)^\alpha}\,dx = \begin{cases} \text{converge} & \tex
 
 e analogamente, se la singolarità è nell'estremo destro $b$,
 
-:::formula{id="10.6" label="Comportamento di $1/(b-x)^\alpha$ vicino a $b$"}
+:::formula{id="10.6" label="Comportamento di $1/(b-x)^\alpha $ vicino a $b$"}
 $$\int_a^b \frac{1}{(b-x)^\alpha}\,dx = \begin{cases} \text{converge} & \text{se } \alpha < 1 \\ \text{diverge} & \text{se } \alpha \ge 1 \end{cases}$$
 :::
 

@@ -542,7 +542,7 @@ Se la superficie è un grafico rispetto a un altro piano coordinato, si proietta
 
 Il fattore $\sqrt{1+g_x^2+g_y^2}\ge 1$ misura quanto il grafico è inclinato rispetto al piano $xy$. Se $g$ è costante l'area coincide con quella di $K$.
 
-:::image{src="assets/2e7e738a-elemento-area-cartesiano-rc5f41b.svg" alt="Grafico z = g(x,y) sopra il dominio K con un elemento d'area" caption="Fig. 5.4 — Un rettangolino $dx\,dy$ del dominio $K$ si solleva sul grafico in un parallelogramma tangente di area maggiore, con fattore radice di $1 + g_x^2 + g_y^2$; la normale $(-g_x, -g_y, 1)$ punta verso l'alto."}
+:::image{src="assets/2e7e738a-elemento-area-cartesiano-r9a5367.svg" alt="Grafico z = g(x,y) sopra il dominio K con un elemento d'area" caption="Fig. 5.4 — Un rettangolino $dx\,dy$ del dominio $K$ si solleva sul grafico in un parallelogramma tangente di area maggiore, con fattore $\sqrt{1 + g_x^2 + g_y^2}$; la normale $(-g_x, -g_y, 1)$ punta verso l'alto."}
 :::
 
 ### Metodo di calcolo

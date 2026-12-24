@@ -274,7 +274,7 @@ Per $x \to 1^-$ questa quantità tende a $+\infty$, quindi $\sup_{x\in(-1,1)} |s
 *Convergenza totale in $\lbrack -a,a\rbrack $, con $0<a<1$.* Qui $\sup_{\lbrack -a,a\rbrack } |x^k| = a^k$ e $\sum a^k < \infty$. Per Weierstrass la convergenza è totale, quindi uniforme.
 :::
 
-:::image{src="assets/9fabee4e-serie-geometrica-ridotte.svg" alt="Grafici di 1/(1-x) e delle ridotte s3 e s6 della serie geometrica su (-1,1)" caption="Fig. 7.2 — Somma s(x) = 1/(1-x) e ridotte s3, s6 della serie geometrica: vicino a x = 0 le ridotte aderiscono alla somma, ma al tendere di x a 1 lo scarto cresce senza limite, e per questo la convergenza non è uniforme su (-1,1)."}
+:::image{src="assets/9fabee4e-serie-geometrica-rd83a51.svg" alt="Grafici di 1/(1-x) e delle ridotte s3 e s6 della serie geometrica su (-1,1)" caption="Fig. 7.2 — Somma $s(x) = 1/(1-x)$ e ridotte $s_3$, $s_6$ della serie geometrica: vicino a $x = 0$ le ridotte aderiscono alla somma, ma al tendere di $x$ a $1$ lo scarto cresce senza limite, e per questo la convergenza non è uniforme su $(-1,1)$."}
 :::
 
 :::mistake{id="7.4"}
@@ -504,7 +504,7 @@ Le ridotte della serie sono i polinomi di Taylor $s_n(x)=T_{n,x_0}f(x)$ (si veda
 
 Scrivere la serie di Taylor richiede soltanto che $f$ abbia derivate di ogni ordine in $x_0$. Questo non basta. La funzione $f(x)=e^{-1/x^2}$ per $x\neq0$, con $f(0)=0$, è di classe $C^\infty$ su $\mathbb{R}$ e ha $f^{(k)}(0)=0$ per ogni $k$. La sua serie di Maclaurin è quindi identicamente nulla e non rappresenta $f$ in nessun intorno dell'origine.
 
-:::image{src="assets/14ee7127-controesempio-e-meno-uno-su-x2-rc9df2f.svg" alt="Grafico di e^(-1/x²) e della funzione nulla" caption="Fig. 7.4 — La funzione $e^{-1/x^2}$ è piattissima in $0$ ma non nulla fuori dall'origine: la sua serie di Maclaurin è la funzione nulla (tratteggiata)."}
+:::image{src="assets/14ee7127-controesempio-e-meno-uno-su-x2-r2daf7f.svg" alt="Grafico di e^(-1/x²) e della funzione nulla" caption="Fig. 7.4 — La funzione $e^{-1/x^2}$ è piattissima in $0$ ma non nulla fuori dall'origine: la sua serie di Maclaurin è la funzione nulla (tratteggiata)."}
 :::
 
 ### Un criterio di analiticità
@@ -651,7 +651,7 @@ Sia $f(z)=\dfrac{1}{1+z^2}$. Gli zeri del denominatore sono $z=\pm i$.
 4. Con centro $z_0=i/2$ (che non è uno zero del denominatore): $|i/2-i|=\tfrac12$ e $|i/2+i|=\tfrac32$, quindi $R=\tfrac12$.
 :::
 
-:::image{src="assets/d63cf840-disco-convergenza-razionale.svg" alt="Disco di convergenza di 1/(1+z^2) centrato in z0 = 1" caption="Fig. 7.5 — Il disco di centro z0 = 1 e raggio radice di 2 arriva fino alle singolarità i e -i, che stanno sulla sua circonferenza."}
+:::image{src="assets/d63cf840-disco-convergenza-razionale-r51856a.svg" alt="Disco di convergenza di 1/(1+z^2) centrato in z0 = 1" caption="Fig. 7.5 — Il disco di centro $z_0 = 1$ e raggio $\sqrt{2}$ arriva fino alle singolarità $i$ e $-i$, che stanno sulla sua circonferenza."}
 :::
 
 :::mistake{id="7.15"}

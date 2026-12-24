@@ -110,7 +110,7 @@ $$x(t) = x_0 + \frac{v_0}{k}\left(1 - e^{-kt}\right), \qquad v(x) = v_0 - k(x - 
 
 dove la velocità $v(t) = v_0 e^{-kt}$ decresce esponenzialmente e tende a zero solo asintoticamente, per $t \to \infty$, senza mai annullarsi esattamente in un istante finito. Corrispondentemente la posizione tende, per $t \to \infty$, al valore limite $x_0 + v_0/k$, che dipende dalla posizione iniziale $x_0$: se $x_0 = 0$ si ritrova $x \to v_0/k$, ma in generale il punto di arresto asintotico è $x_0 + v_0/k$. Questo tipo di moto, legato a un'equazione differenziale lineare del primo ordine, ricompare nella descrizione delle oscillazioni smorzate; si veda [Moto armonico](ref:chapter/2#p4).
 
-:::image{src="assets/477930f8-moto-smorzato-posizione-asintotica.svg" alt="Grafico di x in funzione di t che cresce e si appiattisce verso un asintoto orizzontale a x = 4" caption="Fig. 2.2 — Posizione x(t) nel moto rettilineo smorzato esponenzialmente, con x0 = 0, v0 = 2 m/s, k = 0,5 1/s: la curva tende asintoticamente al valore x0 + v0/k = 4 m"}
+:::image{src="assets/477930f8-moto-smorzato-posizione-asintotica-r77bae6.svg" alt="Grafico di x in funzione di t che cresce e si appiattisce verso un asintoto orizzontale a x = 4" caption="Fig. 2.2 — Posizione $x(t)$ nel moto rettilineo smorzato esponenzialmente, con $x_0 = 0$, $v_0 = 2\,\mathrm{m/s}$, $k = 0{,}5\,\mathrm{s^{-1}}$: la curva tende asintoticamente al valore $x_0 + v_0/k = 4\,\mathrm{m}$"}
 :::
 
 ### Esempio svolto
@@ -153,7 +153,7 @@ dove il passaggio intermedio confonde un fattore adimensionale con il risultato 
 Un secondo errore tipico riguarda il moto **vario** (accelerazione non costante nel tempo, ad esempio accelerazione $a_1$ fino a un istante $t_1$ e poi $a_2$): la legge oraria per il secondo tratto va scritta usando come condizioni iniziali la posizione e la velocità raggiunte alla fine del primo tratto, cioè $x(t) = x_1 + v_1(t-t_1) + \tfrac12 a_2(t-t_1)^2$, e **non** $x(t) = x_1 + v_1 t + \tfrac12 a_2 t^2$: quest'ultima scrittura non soddisfa la condizione $x(t_1) = x_1$ e introduce un errore sistematico nella legge oraria.
 :::
 
-:::image{src="assets/477930f8-velocita-moto-vario-due-tratti.svg" alt="Grafico di v in funzione di t formato da due segmenti con pendenze diverse che si raccordano senza salti nel punto t1" caption="Fig. 2.3 — Velocità in funzione del tempo per un moto vario con accelerazione a1 fino a t1 = 2 s e poi a2: il secondo tratto parte correttamente dal valore v1 raggiunto a t1, senza discontinuità"}
+:::image{src="assets/477930f8-velocita-moto-vario-due-tratti-rc8d898.svg" alt="Grafico di v in funzione di t formato da due segmenti con pendenze diverse che si raccordano senza salti nel punto t1" caption="Fig. 2.3 — Velocità in funzione del tempo per un moto vario con accelerazione $a_1$ fino a $t_1 = 2\,\mathrm{s}$ e poi $a_2$: il secondo tratto parte correttamente dal valore $v_1$ raggiunto a $t_1$, senza discontinuità"}
 :::
 
 ## p3 | Moto verticale
@@ -208,12 +208,12 @@ La velocità di impatto al suolo si ottiene sostituendo $t^{*}$ nella legge dell
 $$v^{*} = v(t^{*}) = v_0 - g t^{*} = -\sqrt{v_0^2 + 2 g h_0}$$
 :::
 
-:::image{src="assets/3c11527e-moto-verticale-velocita-tempo.svg" alt="Grafico della velocità in funzione del tempo per il moto verticale del sasso, con lo zero in corrispondenza della quota massima e il valore finale negativo all'impatto" caption="Fig. 2.4 — Velocità v(t) del sasso lanciato verso l'alto da h0 = 2 m con v0 = 10 m/s: si annulla all'istante di quota massima e diventa negativa fino alla velocità di impatto al suolo"}
+:::image{src="assets/3c11527e-moto-verticale-velocita-tempo-r592b0b.svg" alt="Grafico della velocità in funzione del tempo per il moto verticale del sasso, con lo zero in corrispondenza della quota massima e il valore finale negativo all'impatto" caption="Fig. 2.4 — Velocità $v(t)$ del sasso lanciato verso l'alto da $h_0 = 2\,\mathrm{m}$ con $v_0 = 10\,\mathrm{m/s}$: si annulla all'istante di quota massima e diventa negativa fino alla velocità di impatto al suolo"}
 :::
 
 Il segno negativo indica che, al momento dell'impatto, il corpo si muove verso il basso, come deve essere. Si osservi inoltre che $|v^{*}| \ge |v_0|$ ogni volta che $h_0 \ge 0$: il corpo tocca il suolo con una velocità in modulo maggiore o uguale a quella di lancio, perché la discesa aggiunge energia cinetica rispetto al punto di partenza.
 
-:::image{src="assets/3c11527e-quota-sasso-lanciato.svg" alt="Legge oraria della quota del sasso lanciato verso l'alto da un'altezza iniziale, con il massimo evidenziato" caption="Fig. 2.5 — Quota z(t) di un grave lanciato verso l'alto da h0 = 2 m con v0 = 10 m/s: la quota massima si raggiunge quando la velocità si annulla"}
+:::image{src="assets/3c11527e-quota-sasso-lanciato-r5b1542.svg" alt="Legge oraria della quota del sasso lanciato verso l'alto da un'altezza iniziale, con il massimo evidenziato" caption="Fig. 2.5 — Quota $z(t)$ di un grave lanciato verso l'alto da $h_0 = 2\,\mathrm{m}$ con $v_0 = 10\,\mathrm{m/s}$: la quota massima si raggiunge quando la velocità si annulla"}
 :::
 
 :::example{id="2.1" title="sasso lanciato verticalmente"}
@@ -292,10 +292,10 @@ $$v^2(x) = \omega^2 \left(A^2 - x^2\right)$$
 
 utile per trovare rapidamente la velocità in un punto senza passare per la legge oraria completa.
 
-:::image{src="assets/38f89a24-velocita-posizione-moto-armonico.svg" alt="Curva chiusa che lega velocità e posizione nel moto armonico" caption="Fig. 2.6 — Relazione tra velocità e posizione nel moto armonico, con A = 1 e omega = 1: il punto si muove lungo questa curva chiusa nel piano x-v, con velocità massima nel centro e nulla agli estremi"}
+:::image{src="assets/38f89a24-velocita-posizione-moto-armonico-r196c6a.svg" alt="Curva chiusa che lega velocità e posizione nel moto armonico" caption="Fig. 2.6 — Relazione tra velocità e posizione nel moto armonico, con $A = 1$ e $\omega = 1$: il punto si muove lungo questa curva chiusa nel piano $x$-$v$, con velocità massima nel centro e nulla agli estremi"}
 :::
 
-:::image{src="assets/38f89a24-fasi-moto-armonico.svg" alt="Posizione, velocità e accelerazione nel moto armonico in funzione del tempo" caption="Fig. 2.7 — Andamento di x(t), v(t) e a(t) per un moto armonico con A = 1, omega = 1, phi = 0: si notano gli sfasamenti di pi/2 e di pi"}
+:::image{src="assets/38f89a24-fasi-moto-armonico-rd881ea.svg" alt="Posizione, velocità e accelerazione nel moto armonico in funzione del tempo" caption="Fig. 2.7 — Andamento di $x(t)$, $v(t)$ e $a(t)$ per un moto armonico con $A = 1$, $\omega = 1$, $\varphi = 0$: si notano gli sfasamenti di $\pi/2$ e di $\pi$"}
 :::
 
 ### Equazione differenziale e soluzione generale
@@ -479,7 +479,7 @@ In questo sistema si introducono due versori mobili, il versore radiale $\hat{u}
 
 $$\hat{u}_r(t) = \cos\theta(t)\,\hat{u}_x + \sin\theta(t)\,\hat{u}_y, \qquad \hat{u}_\theta(t) = -\sin\theta(t)\,\hat{u}_x + \cos\theta(t)\,\hat{u}_y .$$
 
-:::image{src="assets/53b217de-versori-polari-punto-rf22b35.svg" alt="Diagramma dei versori radiale e trasverso in coordinate polari con punto O, punto P e segmenti che indicano le direzioni di u_r e u_θ" caption="Fig. 2.9 — Punto $P$ individuato dalle coordinate polari $r$ e $\theta$: il versore radiale $u_r$ è diretto come il segmento $OP$, il versore trasverso $u_{\theta}$ è perpendicolare a esso, nel verso di $\theta$ crescente."}
+:::image{src="assets/53b217de-versori-polari-punto-rc1e917.svg" alt="Diagramma dei versori radiale e trasverso in coordinate polari con punto O, punto P e segmenti che indicano le direzioni di u_r e u_θ" caption="Fig. 2.9 — Punto $P$ individuato dalle coordinate polari $r$ e $\theta$: il versore radiale $\hat{u}_r$ è diretto come il segmento $OP$, il versore trasverso $\hat{u}_{\theta}$ è perpendicolare a esso, nel verso di $\theta$ crescente."}
 :::
 
 Poiché $\theta(t)$ varia nel tempo, questi versori ruotano; derivandoli si trova, in accordo con le formule di Poisson già incontrate per un versore rotante,
@@ -552,7 +552,7 @@ Sostituendo questo risultato nella formula generale si ottiene la decomposizione
 $$\vec{a} = \ddot s(t)\,\hat{u}_T(t) + \frac{\dot s^2(t)}{\rho(t)}\,\hat{u}_N(t) = \vec{a}_T + \vec{a}_N$$
 :::
 
-:::image{src="assets/53b217de-versori-tangente-normale-curva-rac4ea5.svg" alt="Traiettoria curva con un punto P e due segmenti che indicano le direzioni del versore tangente e del versore normale verso la concavità" caption="Fig. 2.10 — Direzioni dei versori tangente e normale in un punto $P$ di una traiettoria curva: $u_T$ segue la direzione della velocità, $u_N$ punta verso il centro del cerchio osculatore, cioè verso la concavità della curva."}
+:::image{src="assets/53b217de-versori-tangente-normale-curva-r7144db.svg" alt="Traiettoria curva con un punto P e due segmenti che indicano le direzioni del versore tangente e del versore normale verso la concavità" caption="Fig. 2.10 — Direzioni dei versori tangente e normale in un punto $P$ di una traiettoria curva: $\hat{u}_T$ segue la direzione della velocità, $\hat{u}_N$ punta verso il centro del cerchio osculatore, cioè verso la concavità della curva."}
 :::
 
 La componente tangenziale con segno $a_T = \ddot s$ è parallela a $\hat{u}_T$ ed esprime la variazione dell'ascissa curvilinea. Essa coincide con $dv/dt$, la variazione del modulo della velocità, soltanto quando il punto percorre la curva nel verso di $s$ crescente, cioè quando $\dot s \ge 0$: in questo caso $v=\dot s$ e dunque $a_T = \ddot s = dv/dt$. Se invece il punto percorre la traiettoria nel verso di $s$ decrescente ($\dot s<0$), poiché $v=|\dot s|=-\dot s$ si ha $dv/dt = -\ddot s$, cioè $a_T$ e $dv/dt$ hanno segno opposto (pur avendo lo stesso modulo). Nel seguito, salvo avviso contrario, si considera un moto con $\dot s \ge 0$, cosicché $a_T = \ddot s = dv/dt$ senza ambiguità. La componente normale (o centripeta) $a_N = \dot s^2/\rho = v^2/\rho$ è ortogonale alla velocità, è sempre diretta verso il centro del cerchio osculatore, ed esprime la variazione di direzione della velocità.
@@ -758,7 +758,7 @@ $$a = \sqrt{a_T^2 + a_N^2} \approx \sqrt{0{,}80^2 + 2{,}5^2}\ \text{m/s}^2 \appr
 Controllo: le unità sono coerenti ($\text{s}^{-2}\cdot\text{m} = \text{m/s}^2$); l'ordine di grandezza è ragionevole per un punto che percorre una circonferenza di raggio $40\ \text{cm}$ fermandosi in poco più di due secondi. Il risultato conferma che, a metà decelerazione, il punto ha ancora velocità angolare non nulla e dunque accelerazione centripeta significativa, oltre alla componente tangenziale dovuta alla frenata.
 :::
 
-:::image{src="assets/4c7aba5d-omega-t-frenata-circolare-rd3fb00.svg" alt="Grafico della velocità angolare in funzione del tempo per il moto circolare uniformemente decelerato dell'esempio" caption="Fig. 2.11 — Velocità angolare $\omega(t)$ durante la frenata dell'esempio: decresce linearmente da $\omega_0 = 5\,\mathrm{s^{-1}}$ a zero in $t_f \approx 2{,}51\,\mathrm{s}$; a metà di questo intervallo vale ancora $2{,}5\,\mathrm{s^{-1}}$"}
+:::image{src="assets/4c7aba5d-omega-t-frenata-circolare-r242d56.svg" alt="Grafico della velocità angolare in funzione del tempo per il moto circolare uniformemente decelerato dell'esempio" caption="Fig. 2.11 — Velocità angolare $\omega(t)$ durante la frenata dell'esempio: decresce linearmente da $\omega_0 = 5\,\mathrm{s^{-1}}$ a zero in $t_f \approx 2{,}51\,\mathrm{s}$; a metà di questo intervallo vale ancora $2{,}5\,\mathrm{s^{-1}}$"}
 :::
 
 ### Errore tipico

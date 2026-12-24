@@ -29,7 +29,7 @@ Valgono la disuguaglianza di Cauchy–Schwarz $|\boldsymbol{x}\cdot\boldsymbol{y
 
 In $\mathbb{R}^3$ il prodotto vettoriale di $\boldsymbol{u}$ e $\boldsymbol{v}$ è il vettore dato dallo sviluppo formale del determinante lungo la prima riga.
 
-:::formula{id="1.2" label="Prodotto vettoriale in R³"}
+:::formula{id="1.2" label="Prodotto vettoriale in $\mathbb R^3$"}
 $$\boldsymbol{u}\wedge\boldsymbol{v}=\det\begin{pmatrix}\mathbf{i}&\mathbf{j}&\mathbf{k}\\u_1&u_2&u_3\\v_1&v_2&v_3\end{pmatrix}=(u_2v_3-u_3v_2,\;u_3v_1-u_1v_3,\;u_1v_2-u_2v_1)$$
 :::
 
