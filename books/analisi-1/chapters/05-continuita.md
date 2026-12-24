@@ -102,7 +102,7 @@ $$1 + a = 3 \quad \Longrightarrow \quad a = 2.$$
 In conclusione, $f$ è continua su tutto $\mathbb{R}$ se e solo se $a = 2$; per ogni altro valore di $a$ il punto $x=1$ è un punto di discontinuità (la classificazione di questo tipo di discontinuità sarà affrontata nella sezione successiva).
 :::
 
-:::image{src="assets/28b492c2-continuita-parametro.svg" alt="Grafico della funzione a tratti con a=2, i due rami si saldano in modo continuo nel punto (1,3)" caption="Fig. 5.1 — Il parametro a=2 salda senza salti i due rami nel punto di raccordo x=1"}
+:::image{src="assets/28b492c2-continuita-parametro-rd37836.svg" alt="Grafico della funzione a tratti con a=2, i due rami si saldano in modo continuo nel punto (1,3)" caption="Fig. 5.1 — Il parametro a=2 salda senza salti i due rami nel punto di raccordo x=1"}
 :::
 
 Quando i parametri incogniti sono due (ad esempio $a$ e $b$ in una funzione a tre tratti), spesso occorre imporre la continuità in due punti di raccordo distinti, ottenendo un sistema di due equazioni nelle due incognite; il procedimento per ciascun punto resta identico a quello appena illustrato.
@@ -156,7 +156,7 @@ $$\tilde{f}(x) = \begin{cases} \dfrac{x^2-1}{x-1} & \text{se } x \neq 1 \\ 2 & \
 che risulta continua su tutto $\mathbb{R}$.
 :::
 
-:::image{src="assets/4890567d-discontinuita-eliminabile.svg" alt="retta y = x + 1 con un buco in x = 1 e il punto (1,2) evidenziato" caption="Fig. 5.2 — Discontinuità eliminabile: il buco in x = 1 si colma ponendo f(1) = 2"}
+:::image{src="assets/4890567d-discontinuita-eliminabile-r9d46c0.svg" alt="retta y = x + 1 con un buco in x = 1 e il punto (1,2) evidenziato" caption="Fig. 5.2 — Discontinuità eliminabile: il buco in x = 1 si colma ponendo f(1) = 2"}
 :::
 
 Un errore tipico è credere che, una volta semplificata l'espressione algebrica, la funzione originaria e quella semplificata siano la stessa funzione. Non è così: $f(x) = \frac{x^2-1}{x-1}$ e $g(x) = x+1$ hanno la stessa espressione per $x \neq 1$ ma domini diversi ($\operatorname{dom}(f) = \mathbb{R} \setminus \{1\}$, $\operatorname{dom}(g) = \mathbb{R}$); è il prolungamento $\tilde f$, e non $f$ stessa, a essere continua anche in $x=1$.
@@ -198,7 +198,7 @@ $$f(x) = \begin{cases} \dfrac{1}{x} & \text{se } x \neq 0 \\ 0 & \text{se } x = 
 Si ha $\lim_{x \to 0^-} f(x) = -\infty$ e $\lim_{x \to 0^+} f(x) = +\infty$: entrambi i limiti laterali sono infiniti, quindi $x_0 = 0$ è un punto di discontinuità di seconda specie.
 :::
 
-:::image{src="assets/4890567d-discontinuita-seconda-specie.svg" alt="iperbole y = 1/x con asintoto verticale in x = 0" caption="Fig. 5.3 — Discontinuità di seconda specie: i limiti laterali in x = 0 divergono a più e meno infinito"}
+:::image{src="assets/4890567d-discontinuita-seconda-specie-re5cd6a.svg" alt="iperbole y = 1/x con asintoto verticale in x = 0" caption="Fig. 5.3 — Discontinuità di seconda specie: i limiti laterali in x = 0 divergono a più e meno infinito"}
 :::
 
 Un altro esempio di discontinuità di seconda specie è la funzione $f(x)=\sin\!\left(\frac{1}{x}\right)$ per $x\neq 0$, completata ponendo $f(0)=0$. In $x=0$ nessuno dei due limiti laterali esiste: i valori oscillano indefinitamente.
@@ -268,7 +268,7 @@ Le ipotesi da verificare con cura prima di applicare il teorema sono due, entram
 
 Se la funzione non è continua, la conclusione può cadere: una funzione con un salto può passare da valori negativi a valori positivi senza mai annullarsi, semplicemente "saltando" l'asse $x$. Per questo l'ipotesi di continuità è fondamentale e non va mai omessa nello svolgimento di un esercizio.
 
-:::image{src="assets/3f43c0d3-teorema-zeri-bisezione.svg" alt="Grafico di f su [a,b] con f(a) negativo e f(b) positivo, che interseca l'asse x in un punto c" caption="Fig. 5.4 — Grafico di una funzione continua con segni discordi agli estremi"}
+:::image{src="assets/3f43c0d3-teorema-zeri-bisezione-r80f6ac.svg" alt="Grafico di f su [a,b] con f(a) negativo e f(b) positivo, che interseca l'asse x in un punto c" caption="Fig. 5.4 — Grafico di una funzione continua con segni discordi agli estremi"}
 :::
 
 ### Dimostrazione (metodo di bisezione)

@@ -88,7 +88,7 @@ Questa seconda formulazione è quasi sempre la più comoda da usare negli eserci
 
 Una funzione si dice **biettiva** (o biunivoca) se e solo se è contemporaneamente iniettiva e suriettiva.
 
-:::image{src="assets/9715ac5f-x-quadro-non-iniettiva-r95b49d.svg" alt="Grafico di x al quadrato con una retta orizzontale che lo interseca in due punti" caption="Fig. 3.1 — La funzione $x^2$ su $\mathbb{R}$ non è iniettiva: la retta $y = 4$ interseca il grafico in due punti, $x = -2$ e $x = 2$"}
+:::image{src="assets/9715ac5f-x-quadro-non-iniettiva-r3d8833.svg" alt="Grafico di x al quadrato con una retta orizzontale che lo interseca in due punti" caption="Fig. 3.1 — La funzione $x^2$ su $\mathbb{R}$ non è iniettiva: la retta $y = 4$ interseca il grafico in due punti, $x = -2$ e $x = 2$"}
 :::
 
 :::example{id="3.3" title="completo"}
@@ -254,7 +254,7 @@ $$
 
 Graficamente, se $G(f) = \{(x, f(x)) : x \in \operatorname{dom} f\}$ allora $G(f^{-1}) = \{(f(x), x) : x \in \operatorname{dom} f\}$: il grafico dell'inversa si ottiene scambiando le coordinate di ogni punto, quindi riflettendo $G(f)$ rispetto alla retta $y = x$.
 
-:::image{src="assets/a638d69c-funzione-inversa-simmetria.svg" alt="Grafici di f(x)=exp(x) e della sua inversa log(x), simmetrici rispetto alla retta y=x" caption="Fig. 3.3 — I grafici di y = eˣ e y = log x sono simmetrici rispetto alla bisettrice y = x"}
+:::image{src="assets/a638d69c-funzione-inversa-simmetria-rb2f48d.svg" alt="Grafici di f(x)=exp(x) e della sua inversa log(x), simmetrici rispetto alla retta y=x" caption="Fig. 3.3 — I grafici di y = eˣ e y = log x sono simmetrici rispetto alla bisettrice y = x"}
 :::
 
 :::example{id="3.7" title="calcolo dell'inversa"}
@@ -437,10 +437,10 @@ Ad esempio $M(3.7) = 3.7 - 3 = 0.7$, $M(5) = 5 - 5 = 0$ e $M(-2.1) = -2.1 - (-3)
 
 La funzione mantissa è periodica di periodo fondamentale $1$: infatti $M(x+1) = (x+1) - \lbrack x+1\rbrack  = (x+1) - (\lbrack x\rbrack +1) = x - \lbrack x\rbrack  = M(x)$, e il suo grafico è una successione di segmenti a "dente di sega" compresi tra $0$ (incluso) e $1$ (escluso).
 
-:::image{src="assets/de27d07b-parte-intera-grafico.svg" alt="grafico a scalini della funzione parte intera" caption="Fig. 3.4 — Funzione parte intera [x]: grafico a gradini con salti nei punti interi"}
+:::image{src="assets/de27d07b-parte-intera-grafico-r2dcc99.svg" alt="grafico a scalini della funzione parte intera" caption="Fig. 3.4 — Funzione parte intera [x]: grafico a gradini con salti nei punti interi"}
 :::
 
-:::image{src="assets/de27d07b-mantissa-grafico.svg" alt="grafico a dente di sega della funzione mantissa" caption="Fig. 3.5 — Funzione mantissa M(x) = x - [x]: andamento periodico di periodo 1"}
+:::image{src="assets/de27d07b-mantissa-grafico-r852e90.svg" alt="grafico a dente di sega della funzione mantissa" caption="Fig. 3.5 — Funzione mantissa M(x) = x - [x]: andamento periodico di periodo 1"}
 :::
 
 :::mistake{id="3.6"}
@@ -510,7 +510,7 @@ Le funzioni trigonometriche $\sin x$ e $\cos x$ sono limitate, poiché la loro i
 Al contrario, $f(x) = x^2$ su $\mathbb{R}$ è limitata inferiormente ($\inf(\operatorname{im} f) = 0$) ma non superiormente, mentre $f(x) = \tan x$ non è limitata né superiormente né inferiormente su nessun intervallo che contenga al suo interno un asintoto verticale.
 :::
 
-:::image{src="assets/72d81f23-funzione-illimitata-tangente.svg" alt="Grafico della tangente con asintoti verticali in -pi/2 e pi/2" caption="Fig. 3.6 — La funzione tangente non è limitata: vicino agli asintoti verticali assume valori arbitrariamente grandi in modulo"}
+:::image{src="assets/72d81f23-funzione-illimitata-tangente-rc20342.svg" alt="Grafico della tangente con asintoti verticali in -pi/2 e pi/2" caption="Fig. 3.6 — La funzione tangente non è limitata: vicino agli asintoti verticali assume valori arbitrariamente grandi in modulo"}
 :::
 
 ### Funzioni monotone
@@ -596,7 +596,7 @@ Ogni punto di massimo (o minimo) assoluto è anche un punto di massimo (o minimo
 Consideriamo $f(x) = x^3 - 3x + 2$ su $\lbrack -2, 2\rbrack $. Si verifica (con gli strumenti del calcolo differenziale) che $f$ ha un punto di massimo relativo in $x = -1$, con valore $f(-1) = 4$, e un punto di minimo relativo in $x = 1$, con valore $f(1) = 0$. Poiché agli estremi dell'intervallo si ha $f(-2) = 0$ e $f(2) = 4$, i valori $4$ e $0$ sono anche il massimo e il minimo assoluti di $f$ su $\lbrack -2,2\rbrack $; in questo caso essi sono raggiunti sia in punti interni che agli estremi, il che mostra che un punto di estremo relativo può coincidere con un punto di estremo assoluto ma non è garantito che accada.
 :::
 
-:::image{src="assets/72d81f23-massimi-minimi-cubica.svg" alt="Grafico di x al cubo meno 3x più 2 con massimo relativo in -1 e minimo relativo in 1" caption="Fig. 3.7 — Punto di massimo relativo in x = -1 e punto di minimo relativo in x = 1 per f(x) = x³ - 3x + 2"}
+:::image{src="assets/72d81f23-massimi-minimi-cubica-rc2e32d.svg" alt="Grafico di x al cubo meno 3x più 2 con massimo relativo in -1 e minimo relativo in 1" caption="Fig. 3.7 — Punto di massimo relativo in x = -1 e punto di minimo relativo in x = 1 per f(x) = x³ - 3x + 2"}
 :::
 
 Non tutte le funzioni hanno massimo e minimo assoluti: $f(x) = 1/x$ su $\rbrack 0,1\rbrack $ è illimitata superiormente e non ha massimo. Per una funzione continua su un intervallo chiuso e limitato la loro esistenza è garantita dal [teorema di Weierstrass](ref:chapter/5#p5), che si vedrà dopo aver introdotto la continuità.

@@ -377,7 +377,7 @@ $$T_f = \frac{m_{gh}T_0+m_aT^*}{m_{gh}+m_a} \approx 278{,}3\ \text{K} \;(\approx
 
 :::
 
-:::image{src="assets/e164df6b-bilancio-termico-ghiaccio-acqua-rf1ac30.svg" alt="Temperatura del ghiaccio e dell'acqua in funzione del calore scambiato, con le due curve che si incontrano alla temperatura di equilibrio" caption="Fig. 12.4 — Bilancio termico dell'esempio con cambiamento di fase: il ghiaccio (curva crescente) si scalda da $-15\,\mathrm{°C}$ a $0\,\mathrm{°C}$, fonde a temperatura costante, poi si scalda come acqua, mentre l'acqua iniziale a $60\,\mathrm{°C}$ si raffredda cedendo calore (curva decrescente); le due curve si incontrano alla temperatura di equilibrio $T_f \approx 5{,}2\,\mathrm{°C}$."}
+:::image{src="assets/e164df6b-bilancio-termico-ghiaccio-acqua-r9aa113.svg" alt="Temperatura del ghiaccio e dell'acqua in funzione del calore scambiato, con le due curve che si incontrano alla temperatura di equilibrio" caption="Fig. 12.4 — Bilancio termico dell'esempio con cambiamento di fase: il ghiaccio (curva crescente) si scalda da $-15\,\mathrm{°C}$ a $0\,\mathrm{°C}$, fonde a temperatura costante, poi si scalda come acqua, mentre l'acqua iniziale a $60\,\mathrm{°C}$ si raffredda cedendo calore (curva decrescente); le due curve si incontrano alla temperatura di equilibrio $T_f \approx 5{,}2\,\mathrm{°C}$."}
 :::
 
 Questo esempio mostra il metodo generale per i bilanci con cambiamento di fase: si verifica prima se la transizione si completa (confrontando il calore richiesto con quello disponibile), e solo poi si scrive il bilancio termico finale usando per ciascuna sostanza il calore specifico della fase in cui effettivamente si trova.
@@ -416,7 +416,7 @@ $$T(x) = T_1 - \frac{1}{kA}\frac{\delta Q}{dt}\,x$$
 
 valido per una parete piana omogenea in condizioni stazionarie, con $k$ costante.
 
-:::image{src="assets/0dc82005-profilo-temperatura-parete.svg" alt="Temperatura decrescente linearmente attraverso una parete piana" caption="Fig. 12.5 — Profilo stazionario di temperatura T(x) in una parete piana soggetta a conduzione, con pendenza costante proporzionale al flusso di calore"}
+:::image{src="assets/0dc82005-profilo-temperatura-parete-ra3787c.svg" alt="Temperatura decrescente linearmente attraverso una parete piana" caption="Fig. 12.5 — Profilo stazionario di temperatura T(x) in una parete piana soggetta a conduzione, con pendenza costante proporzionale al flusso di calore"}
 :::
 
 ### Convezione
@@ -443,7 +443,7 @@ $$\epsilon = \sigma e T^4$$
 
 dove $\sigma = 5{,}67\times10^{-8}\ \mathrm{W/(m^2\cdot K^4)}$ è la costante di Stefan-Boltzmann e $0 \le e \le 1$ è l'emissività del corpo, che dipende dalla natura della superficie. La potenza totale irraggiata da un corpo di superficie $S$ si ottiene moltiplicando $\epsilon$ per $S$, cioè $P_{irr} = \sigma e S T^4$. Ad esempio, un corpo con $e = 0{,}90$, $S = 1{,}0\ \mathrm{m^2}$ e $T = 300\ \mathrm{K}$ irraggia $P_{irr} = 5{,}67\times10^{-8}\times0{,}90\times1{,}0\times300^4 \approx 413\ \mathrm{W}$.
 
-:::image{src="assets/0dc82005-potere-emissivo-stefan-boltzmann.svg" alt="Curva del potere emissivo che cresce come la quarta potenza della temperatura assoluta" caption="Fig. 12.6 — Potere emissivo ε = σeT⁴ in funzione della temperatura assoluta T, per e = 0,90: la crescita è fortemente non lineare, alla quarta potenza"}
+:::image{src="assets/0dc82005-potere-emissivo-stefan-boltzmann-r037cfd.svg" alt="Curva del potere emissivo che cresce come la quarta potenza della temperatura assoluta" caption="Fig. 12.6 — Potere emissivo ε = σeT⁴ in funzione della temperatura assoluta T, per e = 0,90: la crescita è fortemente non lineare, alla quarta potenza"}
 :::
 
 Questa espressione dà soltanto la potenza emessa dal corpo, non lo scambio netto con l'ambiente circostante, che a sua volta irraggia verso il corpo. Se il corpo a temperatura $T$ è interamente circondato da un ambiente a temperatura uniforme $T_0$, che si comporta come una superficie molto più estesa del corpo e capace di assorbire e riemettere come un corpo nero, il corpo assorbe dall'ambiente una potenza pari a $\sigma e S T_0^4$. Lo scambio netto di potenza per irraggiamento è allora la differenza fra potenza emessa e potenza assorbita

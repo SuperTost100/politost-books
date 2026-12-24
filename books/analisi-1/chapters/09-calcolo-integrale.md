@@ -225,7 +225,7 @@ $$\forall \varepsilon > 0 \ \exists f_s^+ \in \varphi_f^+, f_s^- \in \varphi_f^-
 
 Quando $f(x) \geq 0$ su $\lbrack a,b\rbrack $ ed è integrabile, il numero $\int_a^b f(x)\,dx$ rappresenta esattamente l'area della regione di piano compresa tra il grafico di $f$, l'asse $x$ e le rette $x=a$, $x=b$. Se $f$ non ha segno costante, l'area della regione compresa tra grafico e asse $x$ è invece $\int_a^b |f(x)|\,dx$, mentre l'integrale $\int_a^b f(x)\,dx$ computa le aree con segno, sottraendo le parti in cui $f$ è negativa.
 
-:::image{src="assets/21b3cae7-integrale-funzioni-a-scala.svg" alt="Funzione compresa tra una funzione a scala inferiore e una superiore" caption="Fig. 9.2 — Il grafico di f è compreso tra una funzione a scala inferiore (stima per difetto) e una superiore (stima per eccesso); l'integrale di Riemann è il valore comune a cui convergono entrambe le stime"}
+:::image{src="assets/21b3cae7-integrale-funzioni-a-scala-rbd1070.svg" alt="Funzione compresa tra una funzione a scala inferiore e una superiore" caption="Fig. 9.2 — Il grafico di f è compreso tra una funzione a scala inferiore (stima per difetto) e una superiore (stima per eccesso); l'integrale di Riemann è il valore comune a cui convergono entrambe le stime"}
 :::
 
 ### Classi di funzioni integrabili
@@ -475,7 +475,7 @@ Se invece $f$ cambia segno su $\lbrack a,b\rbrack $, l'integrale $\int_a^b f(x)\
 
 $$\text{Area} = \int_a^b |f(x)|\,dx.$$
 
-:::image{src="assets/ed02552b-area-con-segno-vs-modulo.svg" alt="Grafico di x^3 - x su [-1,1] con le regioni sopra e sotto l'asse evidenziate" caption="Fig. 9.3 — Quando f cambia segno, l'integrale di f e l'integrale di |f| danno risultati diversi: il primo è la somma algebrica delle aree, il secondo è l'area geometrica totale"}
+:::image{src="assets/ed02552b-area-con-segno-vs-modulo-r2d3322.svg" alt="Grafico di x^3 - x su [-1,1], sopra l'asse x tra -1 e 0 e sotto l'asse tra 0 e 1" caption="Fig. 9.3 — Quando f cambia segno, l'integrale di f e l'integrale di |f| danno risultati diversi: il primo è la somma algebrica delle aree, il secondo è l'area geometrica totale"}
 :::
 
 :::mistake{id="9.5"}

@@ -124,7 +124,7 @@ $$\sum_{k=0}^{\infty} q^k = \begin{cases} \dfrac{1}{1-q} & \text{se } |q|<1,\\[2
 
 Per $q=\frac12$ si ritrova $\sum_{k=0}^{\infty}\frac1{2^k} = \frac{1}{1-1/2}=2$, cioè la (7.2). Le ridotte $s_n = 2-\frac1{2^n}$ crescono verso $2$ senza mai raggiungerlo.
 
-:::image{src="assets/9891b97a-ridotte-geometrica-meta.svg" alt="Punti s_n della serie geometrica di ragione 1/2 che si avvicinano alla retta orizzontale s = 2" caption="Fig. 6.1 — Ridotte sₙ = 2 − 1/2ⁿ per n = 0, …, 8: crescono e si avvicinano all'asintoto s = 2, che è la somma della serie."}
+:::image{src="assets/9891b97a-ridotte-geometrica-meta-red3a69.svg" alt="Punti s_n della serie geometrica di ragione 1/2 che si avvicinano alla retta orizzontale s = 2" caption="Fig. 6.1 — Ridotte sₙ = 2 − 1/2ⁿ per n = 0, …, 8: crescono e si avvicinano all'asintoto s = 2, che è la somma della serie."}
 :::
 
 Se la serie parte da un indice $m$, si raccoglie la potenza iniziale:
@@ -479,7 +479,7 @@ L'idea della dimostrazione è la seguente. Poiché $b_k$ decresce, le ridotte di
 
 La {{formula:6.10}} dice che l'errore commesso fermandosi a $s_n$ è al più il primo termine trascurato, in valore assoluto. Le ridotte oscillano attorno alla somma, come mostra la figura per la serie armonica a segni alterni.
 
-:::image{src="assets/ff793e08-ridotte-armonica-alterna-r5112b7.svg" alt="Ridotte della serie armonica a segni alterni che oscillano attorno alla somma" caption="Fig. 6.2 — Ridotte $s_n$ della serie $(-1)^k/(k+1)$: quelle di indice pari decrescono dall'alto, quelle di indice dispari crescono dal basso, e la somma $s$ sta sempre fra due ridotte consecutive."}
+:::image{src="assets/ff793e08-ridotte-armonica-alterna-r21f4fb.svg" alt="Ridotte della serie armonica a segni alterni che oscillano attorno alla somma" caption="Fig. 6.2 — Ridotte $s_n$ della serie $(-1)^k/(k+1)$: quelle di indice pari decrescono dall'alto, quelle di indice dispari crescono dal basso, e la somma $s$ sta sempre fra due ridotte consecutive."}
 :::
 
 :::example{id="6.19" title="serie convergente, ma non assolutamente"}

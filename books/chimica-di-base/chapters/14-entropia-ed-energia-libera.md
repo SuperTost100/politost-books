@@ -144,7 +144,7 @@ Per $2\mathrm{SO_2}_{(g)}+\mathrm{O_2}_{(g)}\to2\mathrm{SO_3}_{(g)}$ sono dati $
 4. **Verifica:** il segno positivo indica che il verso diretto non è favorito **nelle condizioni standard** a questa temperatura. Per stabilire il verso in una miscela concreta servono anche le sue pressioni parziali.
 :::
 
-:::image{src="assets/5a685a00-gibbs-ossidazione-so2.svg" alt="Retta crescente della variazione di energia libera standard in funzione della temperatura, con attraversamento dello zero vicino a 1056 kelvin e valore positivo a 1173 kelvin" caption="Fig. 14.2 — Stima per l’ossidazione dell’anidride solforosa: con entalpia ed entropia considerate costanti, la variazione di energia libera standard cresce e cambia segno."}
+:::image{src="assets/5a685a00-gibbs-ossidazione-so2-rd7f223.svg" alt="Retta crescente della variazione di energia libera standard in funzione della temperatura, con attraversamento dello zero vicino a 1056 kelvin e valore positivo a 1173 kelvin" caption="Fig. 14.2 — Stima per l’ossidazione dell’anidride solforosa: con entalpia ed entropia considerate costanti, la variazione di energia libera standard cresce e cambia segno."}
 :::
 
 :::mistake{id="14.2"}
@@ -181,7 +181,7 @@ Poiché $R$ e $T$ sono positivi, $\Delta G_r^\circ<0$ implica $K>1$, $\Delta G_r
 
 Combinando le due relazioni si ricava $\Delta G_r=RT\ln(Q/K)$. Se $Q<K$, il logaritmo è negativo e la reazione procede spontaneamente nel verso scritto; se $Q>K$, procede nel verso inverso; se $Q=K$, è all'equilibrio. È lo stesso criterio già usato in [Quoziente di reazione e calcoli di equilibrio](ref:chapter/12#p3), ora espresso come variazione di energia libera. Nel calcolo **fuori dall'equilibrio** il termine logaritmico di {{formula:14.7}} contiene $Q$, non $K$.
 
-:::image{src="assets/d150ec17-energia-libera-contro-q.svg" alt="Curva crescente di energia libera in funzione di Q, con zero all'equilibrio" caption="Fig. 14.3 — A temperatura fissata, la variazione di energia libera cresce con Q e si annulla quando Q raggiunge K."}
+:::image{src="assets/d150ec17-energia-libera-contro-q-rb1d2cb.svg" alt="Curva crescente di energia libera in funzione di Q, con zero all'equilibrio" caption="Fig. 14.3 — A temperatura fissata, la variazione di energia libera cresce con Q e si annulla quando Q raggiunge K."}
 :::
 
 ### Calcolare la costante dai dati termodinamici

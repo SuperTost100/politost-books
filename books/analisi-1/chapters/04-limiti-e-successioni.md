@@ -134,7 +134,7 @@ $$\forall M>0\ \exists N>0 \text{ tale che } \forall x \in \operatorname{dom}(f)
 
 Nell'esempio $f(x)=2^x$ su tutto $\mathbb{R}$, si verifica facilmente che $\lim_{x\to+\infty} 2^x = +\infty$ (caso 4) mentre $\lim_{x\to-\infty} 2^x = 0$ (caso 3, con $\ell=0$).
 
-:::image{src="assets/831bfb75-esponenziale-limiti.svg" alt="Grafico di 2 elevato a x con asintoto orizzontale y=0" caption="Fig. 4.1 — La funzione 2ˣ diverge a +infinito per x che tende a +infinito e tende a 0 per x che tende a -infinito"}
+:::image{src="assets/831bfb75-esponenziale-limiti-re0455a.svg" alt="Grafico di 2 elevato a x con asintoto orizzontale y=0" caption="Fig. 4.1 — La funzione 2ˣ diverge a +infinito per x che tende a +infinito e tende a 0 per x che tende a -infinito"}
 :::
 
 ### Limiti unilateri
@@ -149,7 +149,7 @@ Esplicitamente, per il limite destro finito in punto finito, se $x_0$ è punto d
 
 Un esempio istruttivo è la funzione con un salto in $x_0=0$, per cui $\lim_{x\to 0^-} f(x) = 0$ mentre $\lim_{x\to 0^+} f(x) = 1$: poiché i due limiti laterali esistono finiti ma sono diversi, $x_0=0$ è un punto di discontinuità di prima specie (o "salto"), argomento che verrà approfondito nella sezione sui punti di discontinuità.
 
-:::image{src="assets/831bfb75-salto-unilateri.svg" alt="Funzione con salto in x=0 tra i valori 0 e 1" caption="Fig. 4.2 — Limite sinistro uguale a 0 e limite destro uguale a 1 in x=0: un punto di discontinuita di salto"}
+:::image{src="assets/831bfb75-salto-unilateri-r843b6f.svg" alt="Funzione con salto in x=0 tra i valori 0 e 1" caption="Fig. 4.2 — Limite sinistro uguale a 0 e limite destro uguale a 1 in x=0: un punto di discontinuita di salto"}
 :::
 
 Un secondo esempio è $f(x) = 1/x$ per $x\neq 0$: si ha $\lim_{x\to 0^-} f(x) = -\infty$ e $\lim_{x\to 0^+} f(x) = +\infty$, entrambi infiniti. Il punto $0$ non appartiene al dominio, ma se si assegna un valore $f(0)$ questo tipo di comportamento caratterizza una discontinuità di seconda specie.
@@ -329,7 +329,7 @@ $$
 
 :::
 
-:::image{src="assets/f3b5ae8c-teorema-carabinieri-esempio.svg" alt="Grafico di x^2 sin(1/x) compreso tra le parabole -x^2 e x^2 vicino a x=0" caption="Fig. 4.3 — La funzione g(x) = x² sin(1/x) è schiacciata tra f(x) = -x² e h(x) = x² in un intorno di x = 0"}
+:::image{src="assets/f3b5ae8c-teorema-carabinieri-esempio-r3f0e04.svg" alt="Grafico di x^2 sin(1/x) compreso tra le parabole -x^2 e x^2 vicino a x=0" caption="Fig. 4.3 — La funzione g(x) = x² sin(1/x) è schiacciata tra f(x) = -x² e h(x) = x² in un intorno di x = 0"}
 :::
 
 Questa tecnica è esattamente quella alla base della dimostrazione del limite notevole del seno [(6.6)](ref:formula/6.6), ripresa nella sezione sui [Limiti notevoli](ref:chapter/6#p2).

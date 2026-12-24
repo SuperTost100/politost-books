@@ -148,7 +148,7 @@ il valore minimo di $v_F$ corrisponde a $v_\infty = 0$, cioè il corpo arriva al
 $$v_F = \sqrt{\frac{2GM}{R}}$$
 :::
 
-:::image{src="assets/0a630f03-velocita-orbitale-vs-fuga-r07e77e.svg" alt="Due curve decrescenti, v(r) e v_F(r), con v_F sempre sopra v" caption="Fig. 10.1 — Velocità orbitale circolare $v(r)$ e velocità di fuga $v_F(r)$ in funzione della distanza $r$ dal centro del corpo attrattore: la seconda è sempre $\sqrt{2}$ volte la prima, ed entrambe decrescono al crescere di $r$."}
+:::image{src="assets/0a630f03-velocita-orbitale-vs-fuga-rc56bbb.svg" alt="Due curve decrescenti, v(r) e v_F(r), con v_F sempre sopra v" caption="Fig. 10.1 — Velocità orbitale circolare $v(r)$ e velocità di fuga $v_F(r)$ in funzione della distanza $r$ dal centro del corpo attrattore: la seconda è sempre $\sqrt{2}$ volte la prima, ed entrambe decrescono al crescere di $r$."}
 :::
 
 La velocità di fuga non dipende dalla massa del corpo lanciato, ma solo dalla massa e dal raggio del corpo celeste da cui si vuole fuggire.
@@ -354,7 +354,7 @@ $$\Omega = 2\pi (1-\cos\alpha).$$
 
 *Controllo.* Per $\alpha \to \pi$ (cono che si apre su tutto lo spazio) si ha $\cos\alpha \to -1$ e $\Omega \to 4\pi$ sr, in accordo con l'angolo solido totale attorno a un punto. Per $\alpha \to 0$ (cono molto stretto) $\Omega \to 0$, come atteso.
 
-:::image{src="assets/9e3c7d96-angolo-solido-cono.svg" alt="Grafico dell'angolo solido Ω in funzione della semiapertura angolare α del cono, con asintoto orizzontale a 4π sr." caption="Fig. 10.5 — Angolo solido Ω sotteso da un cono di semiapertura α, secondo Ω = 2π(1−cos α): parte da 0 per α→0 e tende a 4π sr per α→π, come l'angolo solido totale attorno a un punto."}
+:::image{src="assets/9e3c7d96-angolo-solido-cono-rc4480f.svg" alt="Grafico dell'angolo solido Ω in funzione della semiapertura angolare α del cono, con asintoto orizzontale a 4π sr." caption="Fig. 10.5 — Angolo solido Ω sotteso da un cono di semiapertura α, secondo Ω = 2π(1−cos α): parte da 0 per α→0 e tende a 4π sr per α→π, come l'angolo solido totale attorno a un punto."}
 :::
 
 :::mistake{id="10.4"}
@@ -471,7 +471,7 @@ $$G(r) = \frac{4}{3}\pi G\rho_0\, r, \qquad r < R.$$
 
 All'interno di una sfera omogenea il campo cresce quindi linearmente con la distanza dal centro, annullandosi nel centro stesso, mentre all'esterno decresce come $1/r^2$; il massimo si trova in $r=R$, dove le due espressioni coincidono.
 
-:::image{src="assets/3c70884c-campo-sfera-omogenea.svg" alt="Grafico di G(r): crescita lineare per r minore di R, decrescenza come 1 su r al quadrato per r maggiore di R, con massimo in r = R" caption="Fig. 10.7 — Andamento del campo gravitazionale G(r) di una sfera omogenea di raggio R e massa M, in funzione della distanza r dal centro"}
+:::image{src="assets/3c70884c-campo-sfera-omogenea-r19d81e.svg" alt="Grafico di G(r): crescita lineare per r minore di R, decrescenza come 1 su r al quadrato per r maggiore di R, con massimo in r = R" caption="Fig. 10.7 — Andamento del campo gravitazionale G(r) di una sfera omogenea di raggio R e massa M, in funzione della distanza r dal centro"}
 :::
 
 :::example{id="10.3"}

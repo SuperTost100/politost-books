@@ -84,7 +84,7 @@ Le condizioni normali di temperatura e pressione (NTP, spesso chiamate anche STP
 
 I problemi sui gas si presentano in due forme tipiche. Nel primo caso una variabile cambia e si chiede l'effetto su un'altra, mentre due restano costanti: occorre riconoscere quale delle quattro leggi empiriche si applica e impostare il rapporto tra stato iniziale e stato finale. Nel secondo caso si conoscono tre delle quattro variabili $P, V, n, T$ in un'unica condizione, e si usa direttamente l'equazione di stato per ricavare la quarta.
 
-:::image{src="assets/72b86fdb-isoterme-boyle.svg" alt="Grafico di pressione contro volume per isoterme a diverse temperature" caption="Fig. 6.1 — Isoterme di Boyle: a temperatura costante P e V sono inversamente proporzionali; isoterme a T più alta si trovano più in alto nel piano P-V"}
+:::image{src="assets/72b86fdb-isoterme-boyle-r60c56a.svg" alt="Grafico di pressione contro volume per isoterme a diverse temperature" caption="Fig. 6.1 — Isoterme di Boyle: a temperatura costante P e V sono inversamente proporzionali; isoterme a T più alta si trovano più in alto nel piano P-V"}
 :::
 
 :::example{id="6.1"}
@@ -286,7 +286,7 @@ e questa forma rende evidente che, per $T \to 0\ \text{K}$, l'agitazione termica
 
 La distribuzione delle velocità delle particelle in un gas non è un singolo numero ma una curva, la **distribuzione di Maxwell-Boltzmann**: al crescere di $T$ la curva si allarga e il suo massimo (velocità più probabile) si sposta verso valori più alti; a parità di temperatura, un gas più leggero ha una distribuzione spostata verso velocità maggiori rispetto a un gas più pesante.
 
-:::image{src="assets/c4c35b59-distribuzione-maxwell-boltzmann.svg" alt="Due curve a campana asimmetrica che rappresentano la frazione di molecole in funzione della velocità, per una temperatura bassa e una temperatura alta" caption="Fig. 6.3 — Distribuzione di Maxwell-Boltzmann: al crescere di T la curva si allarga e il massimo si sposta verso velocità più alte"}
+:::image{src="assets/c4c35b59-distribuzione-maxwell-boltzmann-rb1626d.svg" alt="Due curve a campana asimmetrica che rappresentano la frazione di molecole in funzione della velocità, per una temperatura bassa e una temperatura alta" caption="Fig. 6.3 — Distribuzione di Maxwell-Boltzmann: al crescere di T la curva si allarga e il massimo si sposta verso velocità più alte"}
 :::
 
 :::example{id="6.5"}
@@ -317,7 +317,7 @@ La **distribuzione di Maxwell-Boltzmann**, elaborata nell'Ottocento da Maxwell e
 
 La curva parte da zero, sale fino a un massimo (la velocità più probabile) e poi scende lentamente, con una coda verso le alte velocità. L'area sotto la curva è sempre la stessa, perché rappresenta il numero totale di molecole $N$.
 
-:::image{src="assets/a33cef6d-maxwell-boltzmann-n2-rd72d42.svg" alt="Distribuzione delle velocità molecolari di N₂ a 300 K e a 1000 K" caption="Fig. 6.4 — Distribuzione delle velocità di N₂ a 300 K e a 1000 K. Alla temperatura maggiore il massimo è più basso e spostato verso destra, la curva è più larga e la coda ad alta velocità è più popolata. L'area sotto le due curve è la stessa."}
+:::image{src="assets/a33cef6d-maxwell-boltzmann-n2-r2d4c6f.svg" alt="Distribuzione delle velocità molecolari di N₂ a 300 K e a 1000 K" caption="Fig. 6.4 — Distribuzione delle velocità di N₂ a 300 K e a 1000 K. Alla temperatura maggiore il massimo è più basso e spostato verso destra, la curva è più larga e la coda ad alta velocità è più popolata. L'area sotto le due curve è la stessa."}
 :::
 
 Gli effetti da ricordare sono due.
@@ -390,7 +390,7 @@ Questo andamento è il risultato di due effetti che si sovrappongono parzialment
 
 Gas con molecole molto piccole e forze intermolecolari deboli, come $\text{H}_2$ e $\text{He}$, non mostrano la fase iniziale con $Z < 1$: per essi l'effetto del volume molecolare domina già a pressioni basse, e $Z$ cresce con la pressione fin dall'inizio.
 
-:::image{src="assets/08742662-comprimibilita-gas-reali-re43770.svg" alt="Fattore di comprimibilità Z in funzione della pressione per un gas ideale, per un gas tipico come CH₄ e per H₂" caption="Fig. 6.5 — Andamento del fattore di comprimibilità Z=PV/RT con la pressione: il gas ideale resta a Z=1, un gas tipico come CH₄ scende sotto 1 per le attrazioni intermolecolari e poi risale per il volume molecolare, mentre H₂ cresce da subito."}
+:::image{src="assets/08742662-comprimibilita-gas-reali-re54c0f.svg" alt="Fattore di comprimibilità Z in funzione della pressione per un gas ideale, per un gas tipico come CH₄ e per H₂" caption="Fig. 6.5 — Andamento del fattore di comprimibilità Z=PV/RT con la pressione: il gas ideale resta a Z=1, un gas tipico come CH₄ scende sotto 1 per le attrazioni intermolecolari e poi risale per il volume molecolare, mentre H₂ cresce da subito."}
 :::
 
 ### L'equazione di van der Waals

@@ -251,7 +251,7 @@ Calcolare le concentrazioni di tutte le specie all'equilibrio.
 
 :::
 
-:::image{src="assets/346cdc25-ice-co-h2o-concentrazioni-rfb0d36.svg" alt="Grafico a punti che confronta le concentrazioni iniziali e di equilibrio di CO, H₂O, CO₂ e H₂ nell'esempio dello schema ICE" caption="Fig. 12.2 — Concentrazioni iniziali e di equilibrio per la reazione CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g), ricavate dallo schema ICE: CO e H₂O passano da 2,00 M a 0,889 M, mentre CO₂ e H₂ passano da 0 M a 1,1107 M."}
+:::image{src="assets/346cdc25-ice-co-h2o-concentrazioni-r7b182c.svg" alt="Grafico a punti che confronta le concentrazioni iniziali e di equilibrio di CO, H₂O, CO₂ e H₂ nell'esempio dello schema ICE" caption="Fig. 12.2 — Concentrazioni iniziali e di equilibrio per la reazione CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g), ricavate dallo schema ICE: CO e H₂O passano da 2,00 M a 0,889 M, mentre CO₂ e H₂ passano da 0 M a 1,1107 M."}
 :::
 
 :::mistake{id="12.4"}

@@ -117,7 +117,7 @@ Una **pila a concentrazione** impiega la stessa coppia redox in entrambe le semi
 
 Se $c_{\mathrm{alta}}$ e $c_{\mathrm{bassa}}$ sono le concentrazioni degli ioni rame(II), nell’approssimazione ideale a $25\ ^\circ\mathrm{C}$ la reazione trasferisce $n=2$ elettroni e dà $E_{\mathrm{cella}}=(0,0592\ \mathrm{V}/2)\log(c_{\mathrm{alta}}/c_{\mathrm{bassa}})$. Per $c_{\mathrm{alta}}=0,10\ \mathrm{mol/L}$ e $c_{\mathrm{bassa}}=0,010\ \mathrm{mol/L}$, il rapporto è $10$ ed $E_{\mathrm{cella}}=0,0296\ \mathrm{V}$. A concentrazioni uguali, il rapporto diventa $1$ e la forza elettromotrice si annulla.
 
-:::image{src="assets/f445523a-potenziale-pila-concentrazione.svg" alt="Potenziale di una pila a concentrazione di rame in funzione del rapporto tra concentrazione alta e bassa, da 1 a 100" caption="Fig. 16.2 — A 25 gradi Celsius, il potenziale cresce in modo logaritmico con il rapporto tra le concentrazioni degli ioni rame(II)."}
+:::image{src="assets/f445523a-potenziale-pila-concentrazione-r13efc6.svg" alt="Potenziale di una pila a concentrazione di rame in funzione del rapporto tra concentrazione alta e bassa, da 1 a 100" caption="Fig. 16.2 — A 25 gradi Celsius, il potenziale cresce in modo logaritmico con il rapporto tra le concentrazioni degli ioni rame(II)."}
 :::
 
 Il **pHmetro** applica una misura di potenziale alla concentrazione idrogenionica. La membrana dell’elettrodo a vetro separa una soluzione interna a composizione nota dal campione; il suo potenziale dipende dalla differenza di attività degli ioni idronio sui due lati. Un elettrodo di riferimento, spesso $\mathrm{Ag/AgCl}$, fornisce un potenziale stabile. La sonda combinata contiene entrambi gli elettrodi.

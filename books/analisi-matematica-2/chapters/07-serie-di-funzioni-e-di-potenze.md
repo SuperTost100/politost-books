@@ -92,7 +92,7 @@ Sia $f_n(x)=x^n$. Il limite puntuale è $f(x)=0$ per $x\in\lbrack 0,1)$ e $f(1)=
 Su $\lbrack 0,a\rbrack $ con $a<1$ si ha invece $\sup_{\lbrack 0,a\rbrack }|x^n|=a^n\to0$: la convergenza è uniforme. Il difetto di uniformità si concentra vicino a $x=1$.
 :::
 
-:::image{src="assets/b9fdfceb-potenze-x-alla-n.svg" alt="Grafici di x^n per n = 1, 2, 5, 20 su [0,1]" caption="Fig. 7.1 — Le funzioni xⁿ su [0,1] si schiacciano verso 0 ma restano vicine a 1 in un intorno sinistro di x = 1: il limite puntuale è discontinuo e il sup di |xⁿ| su [0,1) vale sempre 1."}
+:::image{src="assets/b9fdfceb-potenze-x-alla-n-reda39c.svg" alt="Grafici di x^n per n = 1, 2, 5, 20 su [0,1]" caption="Fig. 7.1 — Le funzioni xⁿ su [0,1] si schiacciano verso 0 ma restano vicine a 1 in un intorno sinistro di x = 1: il limite puntuale è discontinuo e il sup di |xⁿ| su [0,1) vale sempre 1."}
 :::
 
 :::mistake{id="7.1"}
@@ -274,7 +274,7 @@ Per $x \to 1^-$ questa quantità tende a $+\infty$, quindi $\sup_{x\in(-1,1)} |s
 *Convergenza totale in $\lbrack -a,a\rbrack $, con $0<a<1$.* Qui $\sup_{\lbrack -a,a\rbrack } |x^k| = a^k$ e $\sum a^k < \infty$. Per Weierstrass la convergenza è totale, quindi uniforme.
 :::
 
-:::image{src="assets/9fabee4e-serie-geometrica-rda3643.svg" alt="Grafici di 1/(1-x) e delle ridotte s3 e s6 della serie geometrica su (-1,1)" caption="Fig. 7.2 — Somma $s(x) = 1/(1-x)$ e ridotte $s_3$, $s_6$ della serie geometrica: vicino a $x = 0$ le ridotte aderiscono alla somma, ma al tendere di $x$ a $1$ lo scarto cresce senza limite, e per questo la convergenza non è uniforme su $(-1,1)$."}
+:::image{src="assets/9fabee4e-serie-geometrica-r075d65.svg" alt="Grafici di 1/(1-x) e delle ridotte s3 e s6 della serie geometrica su (-1,1)" caption="Fig. 7.2 — Somma $s(x) = 1/(1-x)$ e ridotte $s_3$, $s_6$ della serie geometrica: vicino a $x = 0$ le ridotte aderiscono alla somma, ma al tendere di $x$ a $1$ lo scarto cresce senza limite, e per questo la convergenza non è uniforme su $(-1,1)$."}
 :::
 
 :::mistake{id="7.4"}
@@ -504,7 +504,7 @@ Le ridotte della serie sono i polinomi di Taylor $s_n(x)=T_{n,x_0}f(x)$ (si veda
 
 Scrivere la serie di Taylor richiede soltanto che $f$ abbia derivate di ogni ordine in $x_0$. Questo non basta. La funzione $f(x)=e^{-1/x^2}$ per $x\neq0$, con $f(0)=0$, è di classe $C^\infty$ su $\mathbb{R}$ e ha $f^{(k)}(0)=0$ per ogni $k$. La sua serie di Maclaurin è quindi identicamente nulla e non rappresenta $f$ in nessun intorno dell'origine.
 
-:::image{src="assets/14ee7127-controesempio-e-meno-uno-su-x2-r16fe78.svg" alt="Grafico di e^(-1/x²) e della funzione nulla" caption="Fig. 7.4 — La funzione $e^{-1/x^2}$ è piattissima in $0$ ma non nulla fuori dall'origine: la sua serie di Maclaurin è la funzione nulla (tratteggiata)."}
+:::image{src="assets/14ee7127-controesempio-e-meno-uno-su-x2-r5e07f5.svg" alt="Grafico di e^(-1/x²) e della funzione nulla" caption="Fig. 7.4 — La funzione $e^{-1/x^2}$ è piattissima in $0$ ma non nulla fuori dall'origine: la sua serie di Maclaurin è la funzione nulla (tratteggiata)."}
 :::
 
 ### Un criterio di analiticità
