@@ -444,7 +444,7 @@ $$
 
 La tensione è massima al passaggio per la verticale ($\theta = 0$), dove vale $mg(3 - 2\cos\theta_0)$, ed è minima nei punti di inversione ($\theta = \pm\theta_0$), dove vale $mg\cos\theta_0$. Il filo resta teso solo dove $T_f(\theta) \geq 0$.
 
-:::image{src="assets/d8b25800-tensione-filo-pendolo-angolo-rf66344.svg" alt="Grafico della tensione del filo del pendolo T_f/(mg) in funzione dell'angolo θ, parabola rovesciata con massimo a θ=0" caption="Fig. 4.3 — Tensione del filo $T_f$ in funzione dell'angolo $\theta$ per un pendolo rilasciato da fermo a $\theta_0 = 60°$: massima al passaggio per la verticale ($\theta = 0$), minima e positiva nei punti di inversione ($\theta = \pm\theta_0$)"}
+:::image{src="assets/d8b25800-tensione-filo-pendolo-angolo-r84830f.svg" alt="Grafico della tensione del filo del pendolo T_f/(mg) in funzione dell'angolo θ, parabola rovesciata con massimo a θ=0" caption="Fig. 4.3 — Tensione del filo $T_f$ in funzione dell'angolo $\theta$ per un pendolo rilasciato da fermo a $\theta_0 = 60°$: massima al passaggio per la verticale ($\theta = 0$), minima e positiva nei punti di inversione ($\theta = \pm\theta_0$)"}
 :::
 
 **Giro della morte.** Nella guida circolare verticale liscia dell’esempio in [Dinamica del moto curvilineo](ref:chapter/3#p8) il punto entra nel punto più basso $A$ con $v_A = 20$ m/s, e la guida ha raggio $R = 5$ m. Tra $A$ e un punto alla quota $h$ sopra $A$ la conservazione dell’energia dà $v^2 = v_A^2 - 2gh$. Con $h = R$ e $h = 2R$ si trovano $v_B \approx 17{,}38$ m/s e $v_C \approx 14{,}28$ m/s, le velocità usate in quell’esempio.

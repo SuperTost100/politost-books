@@ -506,7 +506,7 @@ $$\vec{L}_O(t) = \vec{0} + \vec{L}' = 0,40\ \text{kg}\cdot\text{m}^2/\text{s}\ \
 :::image{src="assets/9ab5bcdb-schema-esempio-due-punti-rotanti.svg" alt="Due punti materiali su una circonferenza di raggio R centrata nel centro di massa CM, con il polo fisso O sulla stessa retta orizzontale percorsa dal centro di massa" caption="Fig. 7.5 — Schema dell'esempio nell'istante considerato: i due punti di massa m ruotano sulla circonferenza di raggio R attorno al centro di massa CM, che percorre la retta fissa passante per il polo O"}
 :::
 
-:::image{src="assets/9ab5bcdb-momento-angolare-funzione-distanza-polo-r7f4e53.svg" alt="Retta che mostra come il momento angolare rispetto al polo O cresca linearmente con la distanza d dalla retta del centro di massa, a partire dal valore 0,40 chilogrammo metro quadrato al secondo per d uguale zero" caption="Fig. 7.6 — Momento angolare $L_O$ dell'esempio in funzione della distanza $d$ del polo dalla retta percorsa dal centro di massa: resta pari a $L' = 0{,}40\,\mathrm{kg\cdot m^2/s}$ solo se $d = 0$, altrimenti cresce linearmente"}
+:::image{src="assets/9ab5bcdb-momento-angolare-funzione-distanza-polo-rbea740.svg" alt="Retta che mostra come il momento angolare rispetto al polo O cresca linearmente con la distanza d dalla retta del centro di massa, a partire dal valore 0,40 chilogrammo metro quadrato al secondo per d uguale zero" caption="Fig. 7.6 — Momento angolare $L_O$ dell'esempio in funzione della distanza $d$ del polo dalla retta percorsa dal centro di massa: resta pari a $L' = 0{,}40\,\mathrm{kg\cdot m^2/s}$ solo se $d = 0$, altrimenti cresce linearmente"}
 :::
 
 ### Errori tipici
@@ -738,7 +738,7 @@ Verifica della quantità di moto: $P_{in} = 2{,}0\cdot 4{,}0 + 1{,}0\cdot(-2{,}0
 
 In generale, nel caso particolare $m_1 = m_2$, le velocità iniziali e finali risultano scambiate ($v_{1,fin}=v_{2,in}$, $v_{2,fin}=v_{1,in}$); se invece $m_2 \gg m_1$ e $v_{2,in}=0$, si ritrova $v_{1,fin}\approx -v_{1,in}$ (rimbalzo contro una parete fissa) e $v_{2,fin}\approx 0$.
 
-:::image{src="assets/e55426ce-velocita-finali-urto-elastico-vs-rapporto-masse-rb10e93.svg" alt="Grafico di v1 finale su v1 iniziale e v2 finale su v1 iniziale in funzione di m2 su m1" caption="Fig. 7.7 — Velocità finali dell'urto elastico unidimensionale, con $v_{2,in} = 0$, in funzione del rapporto delle masse $m_2/m_1$: per $m_1 = m_2$ le velocità si scambiano, per $m_2$ molto maggiore di $m_1$ il corpo $1$ rimbalza con velocità opposta a quella iniziale."}
+:::image{src="assets/e55426ce-velocita-finali-urto-elastico-vs-rapporto-masse-r8afff3.svg" alt="Grafico di v1 finale su v1 iniziale e v2 finale su v1 iniziale in funzione di m2 su m1" caption="Fig. 7.7 — Velocità finali dell'urto elastico unidimensionale, con $v_{2,in} = 0$, in funzione del rapporto delle masse $m_2/m_1$: per $m_1 = m_2$ le velocità si scambiano, per $m_2$ molto maggiore di $m_1$ il corpo $1$ rimbalza con velocità opposta a quella iniziale."}
 :::
 
 Quando i due corpi, invece di separarsi completamente dopo l'urto o restare attaccati, si separano parzialmente dissipando solo una frazione dell'energia cinetica, si introduce il **coefficiente di restituzione** $e$, definito nel sistema di riferimento del centro di massa come il rapporto (cambiato di segno) tra quantità di moto (o velocità) finale e iniziale di ciascun punto rispetto al CM:
@@ -796,7 +796,7 @@ $$v_{1,fin} = 6,0\text{ m/s}\cdot\cos 30° \approx 5,2\text{ m/s} \qquad v_{2,fi
 Verifica della quantità di moto lungo $x$: $v_{1,fin}\cos 30° + v_{2,fin}\cos 60° \approx 4,5+1,5 = 6,0$ m/s, pari a $v_0$. Verifica dell'energia: $v_{1,fin}^2+v_{2,fin}^2 \approx 27+9 = 36\text{ m}^2/\text{s}^2 = v_0^2$. In questo caso particolare di masse uguali, le due velocità finali risultano sempre perpendicolari tra loro ($\theta_1+\theta_2=90°$), una proprietà caratteristica dell'urto elastico tra masse identiche con una inizialmente ferma.
 :::
 
-:::image{src="assets/e55426ce-traiettorie-urto-obliquo-elastico-rac5ed6.svg" alt="Due semirette dall'origine, una a 30 gradi sopra l'asse x e una a 60 gradi sotto, perpendicolari tra loro" caption="Fig. 7.9 — Direzioni delle due sfere identiche dopo l'urto elastico obliquo dell'esempio: la prima si muove a $\theta_1 = 30°$ dall'asse $x$, la seconda a $\theta_2 = 60°$ dalla parte opposta; le due traiettorie risultano perpendicolari tra loro."}
+:::image{src="assets/e55426ce-traiettorie-urto-obliquo-elastico-ra93945.svg" alt="Due semirette dall'origine, una a 30 gradi sopra l'asse x e una a 60 gradi sotto, perpendicolari tra loro" caption="Fig. 7.9 — Direzioni delle due sfere identiche dopo l'urto elastico obliquo dell'esempio: la prima si muove a $\theta_1 = 30°$ dall'asse $x$, la seconda a $\theta_2 = 60°$ dalla parte opposta; le due traiettorie risultano perpendicolari tra loro."}
 :::
 
 :::example{id="7.5"}

@@ -9,7 +9,7 @@
     "test": "tsx --test scripts/*.test.ts"
   },
   "devDependencies": {
-    "@politost/content-core": "https://github.com/SuperTost100/politost-content/releases/download/content-core-v0.9.0/politost-content-core-0.9.0.tgz",
+    "@politost/content-core": "https://github.com/SuperTost100/politost-content/releases/download/content-core-v0.10.0/politost-content-core-0.10.0.tgz",
     "jsdom": "^31.3.0",
     "tsx": "^4.23.16"
   },

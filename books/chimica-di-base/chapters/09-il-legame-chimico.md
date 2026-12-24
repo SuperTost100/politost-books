@@ -336,7 +336,7 @@ Per $\mathrm{NS}=3$ i gruppi si dispongono ai vertici di un triangolo equilatero
 
 Per $\mathrm{NS}=4$ i gruppi si dispongono ai vertici di un tetraedro: con quattro legami, geometria **tetraedrica** $\mathrm{AX_4}$, angolo $109{,}5°$ (esempio $\mathrm{CH_4}$); con tre legami e una coppia solitaria, geometria **trigonale piramidale** $\mathrm{AX_3E}$, angolo inferiore a $109{,}5°$ (in $\mathrm{NH_3}$ l'angolo misurato è $107{,}3°$); con due legami e due coppie solitarie, geometria **angolare** $\mathrm{AX_2E_2}$, angolo ancora minore (in $\mathrm{H_2O}$ l'angolo è $104{,}5°$).
 
-:::image{src="assets/76556b7d-struttura-nh3-vsepr-r53b7f1.svg" alt="Struttura di Lewis di NH₃ con tre legami N-H e una coppia solitaria sull'azoto" caption="Fig. 9.8 — Ammoniaca (NH₃): struttura di Lewis $\mathrm{AX_3E}$ con una coppia solitaria sull'azoto, responsabile della geometria trigonale piramidale e dell'angolo di legame di 107,3°, inferiore al valore tetraedrico ideale."}
+:::image{src="assets/76556b7d-struttura-nh3-vsepr-r91c95a.svg" alt="Struttura di Lewis di NH₃ con tre legami N-H e una coppia solitaria sull'azoto" caption="Fig. 9.8 — Ammoniaca (NH₃): struttura di Lewis $\mathrm{AX_3E}$ con una coppia solitaria sull'azoto, responsabile della geometria trigonale piramidale e dell'angolo di legame di 107,3°, inferiore al valore tetraedrico ideale."}
 :::
 
 Per $\mathrm{NS}=5$ i gruppi di elettroni occupano i vertici di una bipiramide trigonale. Le geometrie molecolari corrispondenti sono **bipiramidale trigonale** $\mathrm{AX_5}$, **ad altalena** $\mathrm{AX_4E}$, **a T** $\mathrm{AX_3E_2}$ e **lineare** $\mathrm{AX_2E_3}$, rispettivamente con zero, una, due e tre coppie solitarie (esempi: $\mathrm{PCl_5}$, $\mathrm{SF_4}$, $\mathrm{BrF_3}$ e $\mathrm{I_3^-}$).
@@ -365,7 +365,7 @@ Determinare geometria e angolo di legame del difluoruro di zolfo $\mathrm{SF_2}$
 4. *Verifica*: $m=2$ (due atomi $\mathrm{F}$ legati a $\mathrm{S}$) e $n=2$ (due coppie solitarie su $\mathrm{S}$), quindi $\mathrm{NS}=4$ e la designazione è $\mathrm{AX_2E_2}$. La geometria è **angolare**, con angolo di legame inferiore a $109{,}5°$, analogamente a $\mathrm{H_2O}$.
 :::
 
-:::image{src="assets/76556b7d-struttura-sf2-vsepr-r55e90b.svg" alt="Struttura di Lewis di SF₂ con due legami S-F e due coppie solitarie su S" caption="Fig. 9.10 — Difluoruro di zolfo (SF₂): struttura di Lewis con le due coppie solitarie sull'atomo di zolfo che determinano la geometria angolare $\mathrm{AX_2E_2}$."}
+:::image{src="assets/76556b7d-struttura-sf2-vsepr-r0c1417.svg" alt="Struttura di Lewis di SF₂ con due legami S-F e due coppie solitarie su S" caption="Fig. 9.10 — Difluoruro di zolfo (SF₂): struttura di Lewis con le due coppie solitarie sull'atomo di zolfo che determinano la geometria angolare $\mathrm{AX_2E_2}$."}
 :::
 
 ### Polarità molecolare

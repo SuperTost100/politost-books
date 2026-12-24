@@ -50,7 +50,7 @@ mentre $y_B = L = 20\ \text{m}$. Il controllo dimensionale è immediato: $\lbrac
 :::image{src="assets/77388cff-profilo-velocita-corrente-fiume.svg" alt="Grafico a campana della velocità della corrente in funzione della distanza dalla sponda di partenza" caption="Fig. 6.1 — Velocità di trascinamento della corrente v(y) = λy(L−y) lungo la larghezza del fiume: nulla alle due sponde, massima a metà"}
 :::
 
-:::image{src="assets/77388cff-traiettoria-nuotatore-fiume-r84ab5d.svg" alt="Curva della posizione x in funzione di y per il nuotatore che attraversa il fiume" caption="Fig. 6.2 — Traiettoria del nuotatore nel piano $xy$: la deriva $x(y)$ dovuta alla corrente, da $A$ ($y=0$) a $B$ ($y=L=20\,\mathrm{m}$, $x_B \approx 6{,}7\,\mathrm{m}$)"}
+:::image{src="assets/77388cff-traiettoria-nuotatore-fiume-r581bf9.svg" alt="Curva della posizione x in funzione di y per il nuotatore che attraversa il fiume" caption="Fig. 6.2 — Traiettoria del nuotatore nel piano $xy$: la deriva $x(y)$ dovuta alla corrente, da $A$ ($y=0$) a $B$ ($y=L=20\,\mathrm{m}$, $x_B \approx 6{,}7\,\mathrm{m}$)"}
 :::
 
 :::mistake{id="6.1"}
@@ -227,7 +227,7 @@ $$N - mg - ma_0 = 0 \quad\Rightarrow\quad N = m(g+a_0),$$
 
 in perfetto accordo con il calcolo precedente. Il valore $N$ misurato dalla bilancia è il "peso apparente": maggiore di $mg$ quando l'ascensore accelera verso l'alto, minore quando accelera verso il basso, nullo nella caduta libera ($a_0 = -g$). Il controllo dimensionale è immediato: $\lbrack m\rbrack \lbrack g+a_0\rbrack  = \text{kg}\cdot\text{m/s}^2 = \text{N}$.
 
-:::image{src="assets/79009b55-peso-apparente-ascensore-ra059fb.svg" alt="Retta N/(mg) = 1 + a0/g con punti evidenziati in a0 = 0 e a0 = -g" caption="Fig. 6.3 — Peso apparente $N$ misurato dalla bilancia, in rapporto a $mg$, in funzione dell'accelerazione dell'ascensore $a_0$ in rapporto a $g$: $N$ cresce se l'ascensore accelera verso l'alto e si annulla in caduta libera ($a_0 = -g$)."}
+:::image{src="assets/79009b55-peso-apparente-ascensore-r672f7f.svg" alt="Retta N/(mg) = 1 + a0/g con punti evidenziati in a0 = 0 e a0 = -g" caption="Fig. 6.3 — Peso apparente $N$ misurato dalla bilancia, in rapporto a $mg$, in funzione dell'accelerazione dell'ascensore $a_0$ in rapporto a $g$: $N$ cresce se l'ascensore accelera verso l'alto e si annulla in caduta libera ($a_0 = -g$)."}
 :::
 
 ### Esempio: pendolo in un vagone accelerato

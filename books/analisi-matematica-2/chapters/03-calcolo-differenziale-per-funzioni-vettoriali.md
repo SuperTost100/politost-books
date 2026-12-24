@@ -299,7 +299,7 @@ $$J(\mathbf{g}\circ\mathbf{f})(\mathbf{x}_0)=J\mathbf{g}(\mathbf{y}_0)\,J\mathbf
 
 Le dimensioni sono compatibili: $J\mathbf{f}(\mathbf{x}_0)$ è $m\times n$, $J\mathbf{g}(\mathbf{y}_0)$ è $p\times m$, quindi il prodotto è $p\times n$, come deve essere per $J\mathbf{h}(\mathbf{x}_0)$.
 
-:::image{src="assets/d60344da-catena-dimensioni-jacobiane-r8337af.svg" alt="Schema a blocchi della composizione di f e g con le dimensioni delle matrici jacobiane" caption="Fig. 3.1 — Composizione $\mathbb{R}^n \to \mathbb{R}^m \to \mathbb{R}^p$: la jacobiana della composta è il prodotto delle jacobiane, con dimensioni $(p\times m)(m\times n) = p\times n$."}
+:::image{src="assets/d60344da-catena-dimensioni-jacobiane-r958128.svg" alt="Schema a blocchi della composizione di f e g con le dimensioni delle matrici jacobiane" caption="Fig. 3.1 — Composizione $\mathbb{R}^n \to \mathbb{R}^m \to \mathbb{R}^p$: la jacobiana della composta è il prodotto delle jacobiane, con dimensioni $(p\times m)(m\times n) = p\times n$."}
 :::
 
 Per componenti, ponendo $\mathbf{y}=\mathbf{f}(\mathbf{x})=(f_k(\mathbf{x}))_{1\le k\le m}$ e $\mathbf{z}=\mathbf{g}(\mathbf{y})=\mathbf{h}(\mathbf{x})$, l'elemento di riga $i$ e colonna $j$ di $J\mathbf{h}(\mathbf{x}_0)$ è
@@ -452,7 +452,7 @@ Si vuole la retta tangente in $P_0=(0,1)$.
 La stessa circonferenza è percorsa in verso orario da $\widetilde{\boldsymbol{\gamma}}(t)=(1+\sqrt2\cos2t,\,-\sqrt2\sin2t)$, $t\in[0,\pi]$. Il punto $P_0$ corrisponde a $\widetilde t_0=\frac{5\pi}{8}$, dove il vettore tangente è $\widetilde{\boldsymbol{\gamma}}'(\widetilde t_0)=(2,2)$. Il vettore è diverso, ma la retta tangente è la stessa $y=1+x$.
 :::
 
-:::image{src="assets/b04b505f-circonferenza-retta-tangente-rb2ed80.svg" alt="Circonferenza di centro (1,0) e raggio radice di 2 con la retta tangente y = 1 + x nel punto (0,1)" caption="Fig. 3.2 — La circonferenza di centro $(1,0)$ e raggio $\sqrt{2}$ e la sua tangente $y = 1 + x$ nel punto $P_0 = (0,1)$: la retta tocca la curva in un solo punto, con direzione $(1,1)$."}
+:::image{src="assets/b04b505f-circonferenza-retta-tangente-ra68b5a.svg" alt="Circonferenza di centro (1,0) e raggio radice di 2 con la retta tangente y = 1 + x nel punto (0,1)" caption="Fig. 3.2 — La circonferenza di centro $(1,0)$ e raggio $\sqrt{2}$ e la sua tangente $y = 1 + x$ nel punto $P_0 = (0,1)$: la retta tocca la curva in un solo punto, con direzione $(1,1)$."}
 :::
 
 :::mistake{id="3.6"}
@@ -605,7 +605,7 @@ $$
 \mathbf{t}_\theta=(-\sin\theta,\cos\theta,0).
 $$
 
-:::image{src="assets/95e50041-coordinate-sferiche-schema-r54ecf7.svg" alt="Coordinate sferiche r, phi, theta di un punto P nello spazio" caption="Fig. 3.3 — Coordinate sferiche: $r$ è la distanza dall'origine, $\varphi$ l'angolo con l'asse $z$ (colatitudine), $\theta$ l'angolo della proiezione di $P$ sul piano $xy$ con l'asse $x$ (longitudine)."}
+:::image{src="assets/95e50041-coordinate-sferiche-schema-r804598.svg" alt="Coordinate sferiche r, phi, theta di un punto P nello spazio" caption="Fig. 3.3 — Coordinate sferiche: $r$ è la distanza dall'origine, $\varphi$ l'angolo con l'asse $z$ (colatitudine), $\theta$ l'angolo della proiezione di $P$ sul piano $xy$ con l'asse $x$ (longitudine)."}
 :::
 
 :::example{id="3.12" title="jacobiano sferico"}
@@ -673,7 +673,7 @@ $$\boldsymbol{\sigma}(u,v)=\gamma_1(u)\cos v\,\mathbf{i}+\gamma_1(u)\sin v\,\mat
 
 L'arco generatore si chiama **arco meridiano**. In coordinate cilindriche ([Cambiamenti di variabile e coordinate curvilinee](ref:chapter/3#p6)) la stessa superficie è $\boldsymbol{\sigma}_c(u,v)=(\gamma_1(u),v,\gamma_3(u))$.
 
-:::image{src="assets/5f1ffe06-superficie-rotazione-meridiano-r360e28.svg" alt="Superficie di rotazione attorno all'asse z generata da un arco meridiano" caption="Fig. 3.4 — Un arco meridiano nel semipiano $xz$ ruota attorno all'asse $z$: il punto $(\gamma_1(u), 0, \gamma_3(u))$ descrive una circonferenza di raggio $\gamma_1(u)$ a quota $\gamma_3(u)$."}
+:::image{src="assets/5f1ffe06-superficie-rotazione-meridiano-r71a4e2.svg" alt="Superficie di rotazione attorno all'asse z generata da un arco meridiano" caption="Fig. 3.4 — Un arco meridiano nel semipiano $xz$ ruota attorno all'asse $z$: il punto $(\gamma_1(u), 0, \gamma_3(u))$ descrive una circonferenza di raggio $\gamma_1(u)$ a quota $\gamma_3(u)$."}
 :::
 
 **Sfera.** La funzione
@@ -738,7 +738,7 @@ Le curve coordinate $u\mapsto\boldsymbol{\sigma}(u,v_0)$ e $v\mapsto\boldsymbol{
 $$\boldsymbol{\nu}(u_0,v_0)\cdot(\mathbf{x}-P_0)=0$$
 :::
 
-:::image{src="assets/5f1ffe06-superficie-piano-tangente-rfcc5d2.svg" alt="Piano tangente a una superficie in un punto con i vettori sigma_u, sigma_v e la normale" caption="Fig. 3.5 — In $P_0$ i vettori $\boldsymbol{\sigma}_u$ e $\boldsymbol{\sigma}_v$ generano il piano tangente; la normale $\boldsymbol{\nu} = \boldsymbol{\sigma}_u \wedge \boldsymbol{\sigma}_v$ è ortogonale al piano."}
+:::image{src="assets/5f1ffe06-superficie-piano-tangente-red5ebb.svg" alt="Piano tangente a una superficie in un punto con i vettori sigma_u, sigma_v e la normale" caption="Fig. 3.5 — In $P_0$ i vettori $\boldsymbol{\sigma}_u$ e $\boldsymbol{\sigma}_v$ generano il piano tangente; la normale $\boldsymbol{\nu} = \boldsymbol{\sigma}_u \wedge \boldsymbol{\sigma}_v$ è ortogonale al piano."}
 :::
 
 **Caso cartesiano.** Per $\boldsymbol{\sigma}=(u,v,\varphi(u,v))$ si ha $\boldsymbol{\sigma}_u=(1,0,\varphi_u)$, $\boldsymbol{\sigma}_v=(0,1,\varphi_v)$ e

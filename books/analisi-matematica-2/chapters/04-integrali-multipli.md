@@ -80,7 +80,7 @@ Si calcola prima l'integrale interno, tenendo fissa l'altra variabile come se fo
 
 Il significato geometrico è il principio di Cavalieri. Per $f\ge0$ e $x_0\in[a,b]$ fissato, $h(x_0)=\int_c^d f(x_0,y)\,dy$ è l'area della sezione del cilindroide con il piano $x=x_0$. Il volume si ottiene integrando queste aree tra $a$ e $b$.
 
-:::image{src="assets/4c9ccba5-cavalieri-sezione-cilindroide-r06dfe2.svg" alt="Cilindroide su un rettangolo con la sezione a x costante" caption="Fig. 4.1 — Cilindroide di $f$ sul rettangolo $B$: la sezione con il piano $x = x_0$ ha area $h(x_0)$, e il volume è l'integrale di $h$ tra $a$ e $b$."}
+:::image{src="assets/4c9ccba5-cavalieri-sezione-cilindroide-r6c4834.svg" alt="Cilindroide su un rettangolo con la sezione a x costante" caption="Fig. 4.1 — Cilindroide di $f$ sul rettangolo $B$: la sezione con il piano $x = x_0$ ha area $h(x_0)$, e il volume è l'integrale di $h$ tra $a$ e $b$."}
 :::
 
 Un caso importante è quello delle **variabili separabili**. Se $f(x,y)=f_1(x)f_2(y)$ con $f_1,f_2$ continue, il fattore $f_1(x)$ esce dall'integrale interno e si ottiene
@@ -699,7 +699,7 @@ $$
 Il risultato coincide con quello ottenuto con il teorema, che richiede un solo calcolo elementare.
 :::
 
-:::image{src="assets/b31d3416-pappo-triangolo-meridiano-r6684f4.svg" alt="Sezione meridiana triangolare nel piano yz con baricentro e asse z" caption="Fig. 4.6 — La sezione meridiana $T$ (triangolo di vertici $(1,1)$, $(2,1)$, $(1,3)$) e il suo baricentro $G$: la distanza di $G$ dall'asse $z$, $y_G = 4/3$, è il raggio della circonferenza che compare nel teorema di Pappo–Guldino."}
+:::image{src="assets/b31d3416-pappo-triangolo-meridiano-rdedd93.svg" alt="Sezione meridiana triangolare nel piano yz con baricentro e asse z" caption="Fig. 4.6 — La sezione meridiana $T$ (triangolo di vertici $(1,1)$, $(2,1)$, $(1,3)$) e il suo baricentro $G$: la distanza di $G$ dall'asse $z$, $y_G = 4/3$, è il raggio della circonferenza che compare nel teorema di Pappo–Guldino."}
 :::
 
 Un altro esempio è il toro, ottenuto ruotando il cerchio di raggio $R$ e centro a distanza $y_0>R$ dall'asse. Il baricentro del cerchio è il centro, quindi $\operatorname{vol}=2\pi y_0\cdot\pi R^2=2\pi^2y_0R^2$.
