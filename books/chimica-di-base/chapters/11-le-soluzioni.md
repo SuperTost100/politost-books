@@ -243,7 +243,7 @@ $$
 Verifica: il volume finale è 20 volte quello iniziale, quindi la concentrazione finale è un ventesimo di quella iniziale: $2,00\ \mathrm{mol/L}/20 = 0,100\ \mathrm{mol/L}$, in accordo con il calcolo.
 :::
 
-:::image{src="assets/c5a30c3b-diluizione-concentrazione-volume.svg" alt="Grafico della molarità in funzione del volume durante una diluizione, con due punti evidenziati: lo stato iniziale a 0,250 L e 2,00 mol/L, lo stato finale a 5,00 L e 0,100 mol/L" caption="Fig. 11.2 — Concentrazione finale in funzione del volume finale per la diluizione di 250 mL di HCl 2,00 M: la curva è un'iperbole, perché a parità di moli di soluto raddoppiare il volume dimezza la concentrazione; il punto a 5,00 L corrisponde alla diluizione a 0,100 M calcolata nell'esempio."}
+:::image{src="assets/c5a30c3b-diluizione-concentrazione-volume-ra0b367.svg" alt="Grafico della molarità in funzione del volume durante una diluizione, con due punti evidenziati: lo stato iniziale a 0,250 L e 2,00 mol/L, lo stato finale a 5,00 L e 0,100 mol/L" caption="Fig. 11.2 — Concentrazione finale in funzione del volume finale per la diluizione di 250 mL di HCl 2,00 M: la curva è un'iperbole, perché a parità di moli di soluto raddoppiare il volume dimezza la concentrazione; il punto a 5,00 L corrisponde alla diluizione a 0,100 M calcolata nell'esempio."}
 :::
 
 Le equazioni di diluizione si combinano direttamente con le tecniche di calcolo stechiometrico già introdotte per le reazioni in soluzione (si veda [Calcoli stechiometrici e reagente limitante](ref:chapter/4#p4)): la molarità permette di passare dal volume di una soluzione alle moli di reagente tramite $n = M V$, e da lì ai rapporti molari stechiometrici [(4.2)](ref:formula/4.2) già definiti per le reazioni in fase gassosa e solida. Lo stesso schema è già stato applicato alle titolazioni acido-base in [Reazioni acido-base e neutralizzazione](ref:chapter/5#p4), dove la condizione di equivalenza [(5.6)](ref:formula/5.6) è un caso particolare di questo procedimento generale: moli di reagente $A$ note dal volume e dalla molarità della sua soluzione, convertite tramite il rapporto stechiometrico in moli dell'altro reagente o prodotto.
@@ -365,7 +365,7 @@ dove $M$ è la molarità del soluto, $R$ è la costante universale dei gas ($0,0
 
 Applicando una pressione esterna maggiore di $\pi$ sul lato più concentrato si inverte il flusso naturale dell'osmosi: il solvente passa dalla soluzione concentrata a quella diluita, processo detto **osmosi inversa**, usato per esempio nella dissalazione dell'acqua di mare.
 
-:::image{src="assets/b0075d93-diagramma-osmosi-membrana.svg" alt="Schema qualitativo del dislivello di liquido tra due bracci di un tubo a U separati da una membrana semipermeabile, con il livello della soluzione più alto di quello del solvente puro" caption="Fig. 11.3 — Pressione osmotica tra soluzione e solvente puro separati da una membrana semipermeabile"}
+:::image{src="assets/b0075d93-diagramma-osmosi-membrana-r6aedf7.svg" alt="Schema qualitativo del dislivello di liquido tra due bracci di un tubo a U separati da una membrana semipermeabile, con il livello della soluzione più alto di quello del solvente puro" caption="Fig. 11.3 — Pressione osmotica tra soluzione e solvente puro separati da una membrana semipermeabile"}
 :::
 
 :::example{id="11.6" title="ricavare la massa molare di un soluto"}

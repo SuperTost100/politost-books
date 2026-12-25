@@ -46,7 +46,7 @@ Si può pensare equivalentemente a $z$ come alla coppia ordinata $(a, b) \in \ma
 Due numeri complessi $z_1 = a_1 + ib_1$ e $z_2 = a_2 + ib_2$ sono uguali se e solo se hanno uguale parte reale e uguale parte immaginaria, cioè se e solo se $a_1 = a_2$ e $b_1 = b_2$. Questo principio è lo strumento fondamentale per risolvere le equazioni in $z$, come si vedrà più avanti.
 :::
 
-:::image{src="assets/9a86eeb5-piano-di-gauss-coniugato.svg" alt="Punto z=a+ib e il suo coniugato nel piano di Gauss" caption="Fig. 2.1 — Rappresentazione di z e del suo coniugato nel piano di Gauss"}
+:::image{src="assets/9a86eeb5-piano-di-gauss-coniugato-r779b21.svg" alt="Punto z=a+ib e il suo coniugato nel piano di Gauss" caption="Fig. 2.1 — Rappresentazione di z e del suo coniugato nel piano di Gauss"}
 :::
 
 ### Modulo e coniugato

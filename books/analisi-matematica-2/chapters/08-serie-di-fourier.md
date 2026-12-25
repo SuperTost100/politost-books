@@ -135,7 +135,7 @@ $$
 
 :::
 
-:::image{src="assets/63d4ad6f-onda-quadra-somma-parziale-r2f7653.svg" alt="Onda quadra e somma parziale S5 del suo sviluppo di Fourier" caption="Fig. 8.1 — Onda quadra di periodo $2\pi$ (valori $\pm 1$) e polinomio trigonometrico $S_5 = (4/\pi)(\sin x + \sin 3x/3 + \sin 5x/5)$: oscilla attorno ai tratti piatti e passa per $0$ nei salti."}
+:::image{src="assets/63d4ad6f-onda-quadra-somma-parziale-r409968.svg" alt="Onda quadra e somma parziale S5 del suo sviluppo di Fourier" caption="Fig. 8.1 — Onda quadra di periodo $2\pi$ (valori $\pm 1$, e $0$ nei punti di salto) e polinomio trigonometrico $S_5 = (4/\pi)(\sin x + \sin 3x/3 + \sin 5x/5)$: oscilla attorno ai tratti piatti e passa per $0$ nei salti."}
 :::
 
 :::example{id="8.3" title="onda raddrizzata"}

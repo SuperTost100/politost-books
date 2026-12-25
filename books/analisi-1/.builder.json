@@ -1,7 +1,7 @@
 {
   "projectId": "00005efd-1d6a-448d-9385-82e8792d72e8",
-  "exportId": "4143bdf7-89ce-4146-9f27-437e219b9595",
-  "exportedAt": "2026-12-24T16:00:44.281Z",
+  "exportId": "dccba317-2b9e-4065-817c-94b7dc7c9a03",
+  "exportedAt": "2026-12-24T23:54:17.255Z",
   "builderVersion": "0.8.0-alpha",
   "files": {
     "assets/085f8d30-soluzione-cauchy-esponenziale-r91efba.svg": "0716b99f9f5006a43af7782290732cbfea2fb764695a495c3dd7dbe13eaea60a",
@@ -31,7 +31,7 @@
     "assets/831bfb75-salto-unilateri-r843b6f.svg": "42726b283b24c80832e796fd0e7130a8e7aaf7befd48fdce595b889d8236e930",
     "assets/914c6d87-esempio-x-seno-x-r0c4a52.svg": "1e84bbc82c29f062ac28a1ab6d76d90d05b6dd0588d5fa99b299bc5e5256e7b9",
     "assets/9715ac5f-x-quadro-non-iniettiva-r3d8833.svg": "b4946321c520dbb0bf3f51f1937f0dba1bf7ce5de3dfd70f08d53070aa4dcd7d",
-    "assets/9a86eeb5-piano-di-gauss-coniugato.svg": "da28c7869becc31ead25b436025d3bfea8931a1405ac4151153c9baf17594b72",
+    "assets/9a86eeb5-piano-di-gauss-coniugato-r779b21.svg": "edc161ca5069c85df1d1ae150a335dc05b7620e9a8e1f2d6e9ccfabc5c62bedf",
     "assets/a01b4cb1-arcsin-arccos.svg": "254c6cfcca72b3dbaa2cb759bd5025b4dbe737c582aa804d5d19b9756b12692b",
     "assets/a01b4cb1-arctan.svg": "ecee5078118e7443470bd42184e5caa8bc3330429a00ce4f1f8d945e024c92db",
     "assets/a2a8b5f6-famiglia-primitive.svg": "896575d06975bec331f21b46abbf1b64ee224160ef1d0e4a01cc32bcad31d40f",
@@ -50,7 +50,7 @@
     "assets/f3b5ae8c-teorema-carabinieri-esempio-r3f0e04.svg": "f39cb8ddad955043ac47590791f8a646f747610a59303e6b8b7b57d2edccb5d4",
     "assets/f41d430c-confronto-1-x-1-x2-infinito-r9caa5b.svg": "b7d8c29f0778a40baa8a2937d9467b9a88d2042a6b6d44c4ba9944e2a0f90b1c",
     "chapters/01-numeri-reali.md": "f36c86093f152a99fafbb41aef390d3f80cbfe7f12ff8c7f3a0cfc6df01523b2",
-    "chapters/02-numeri-complessi.md": "bb1f2a5b7dd6d2c275b338189428e20a1a76d7f300eb6d65c758d3c0bf93381d",
+    "chapters/02-numeri-complessi.md": "6054bc2e35ff21627b2029e5836928cb1fb9bee89f373e2b5949446779b007fd",
     "chapters/03-funzioni-reali.md": "4ee6954516e55e3500c3b630897cf5f3010c24b8f311a0f8850c41cad2d8fca4",
     "chapters/04-limiti-e-successioni.md": "dc3418f69464cb53a0f5e17ce8d2bd3f3909c8bc6ef3405bea55834f63425207",
     "chapters/05-continuita.md": "7afb6132986e957bf9a059ee560be36383ea01dbf20ceb34b61c2f13621b0314",
@@ -63,8 +63,8 @@
     "esami.md": "c7b03b062c37c7d96a8a407c5da94c2d759ca37f3c97b725d21d0f168a883b2e",
     "esercizi.md": "294b610cd902a334a90259b5b7e30acfb2803452f8f8d1c5bd99533d0ce3ba5a",
     "grafici.json": "d63682167fa4be55b258131370b0bd148d149b8e9776f91419ea45efbce55cf2",
-    "ptsb.json": "10dbd5a9033c4df35ae861e1150c435abcc46ec6ec94f803e25cc01f792d6b9c",
-    "smartbook.json": "52f04380a364ccaf964a0c866d944ab7c7d054c77679c009f0004227cccb197b"
+    "ptsb.json": "52bc06900ed1a47f334618d7f3b8525f56932387b168d115d7925a364baeb69a",
+    "smartbook.json": "7262a8b5a0b68588c86efe20e6dfebcc4b47827b01981d457193be83c35ca685"
   },
   "findings": [
     "major unicode-math chapters/02-numeri-complessi.md: ## p5 | Polinomi ed equazioni in ℂ"

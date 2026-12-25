@@ -82,7 +82,7 @@ Se $h\nu < \Phi$, nessun elettrone viene emesso, qualunque sia l'intensità dell
 
 $$\nu = \frac{c}{\lambda} \qquad \Longrightarrow \qquad E = h\nu = h\,\frac{c}{\lambda} .$$
 
-:::image{src="assets/307a8edc-effetto-fotoelettrico-energia-cinetica-r1343eb.svg" alt="Grafico dell'energia cinetica dell'elettrone fotoemesso in funzione della frequenza della radiazione incidente, con frequenza di soglia e crescita lineare" caption="Fig. 8.2 — Energia cinetica massima dell'elettrone emesso in funzione della frequenza della radiazione: nessuna emissione sotto la frequenza di soglia, poi crescita lineare con pendenza h"}
+:::image{src="assets/307a8edc-effetto-fotoelettrico-energia-cinetica-reb7214.svg" alt="Grafico dell'energia cinetica dell'elettrone fotoemesso in funzione della frequenza della radiazione incidente, con frequenza di soglia e crescita lineare" caption="Fig. 8.2 — Energia cinetica massima dell'elettrone emesso in funzione della frequenza della radiazione: nessuna emissione sotto la frequenza di soglia, poi crescita lineare con pendenza h"}
 :::
 
 :::example{id="8.1"}

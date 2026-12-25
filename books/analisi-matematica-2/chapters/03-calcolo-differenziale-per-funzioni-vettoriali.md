@@ -452,7 +452,7 @@ Si vuole la retta tangente in $P_0=(0,1)$.
 La stessa circonferenza è percorsa in verso orario da $\widetilde{\boldsymbol{\gamma}}(t)=(1+\sqrt2\cos2t,\,-\sqrt2\sin2t)$, $t\in[0,\pi]$. Il punto $P_0$ corrisponde a $\widetilde t_0=\frac{5\pi}{8}$, dove il vettore tangente è $\widetilde{\boldsymbol{\gamma}}'(\widetilde t_0)=(2,2)$. Il vettore è diverso, ma la retta tangente è la stessa $y=1+x$.
 :::
 
-:::image{src="assets/b04b505f-circonferenza-retta-tangente-r8ec940.svg" alt="Circonferenza di centro (1,0) e raggio radice di 2 con la retta tangente y = 1 + x nel punto (0,1)" caption="Fig. 3.2 — La circonferenza di centro $(1,0)$ e raggio $\sqrt{2}$ e la sua tangente $y = 1 + x$ nel punto $P_0 = (0,1)$: la retta tocca la curva in un solo punto, con direzione $(1,1)$."}
+:::image{src="assets/b04b505f-circonferenza-retta-tangente-r029f10.svg" alt="Circonferenza di centro (1,0) e raggio radice di 2 con la retta tangente y = 1 + x nel punto (0,1)" caption="Fig. 3.2 — La circonferenza di centro $(1,0)$ e raggio $\sqrt{2}$ e la sua tangente $y = 1 + x$ nel punto $P_0 = (0,1)$: la retta tocca la curva in un solo punto, con direzione $(1,1)$."}
 :::
 
 :::mistake{id="3.6"}

@@ -276,7 +276,7 @@ Quindi $\vec{G}(P) \approx -4{,}8\cdot10^{-8}\,\hat{u}_y$ m/s².
 *Controllo.* Le unità del risultato sono N/kg $=$ m/s², coerenti con la definizione di campo come forza per unità di massa; il verso negativo (verso il basso, cioè verso le masse) è quello aspettato per un campo attrattivo, e la cancellazione delle componenti orizzontali è imposta dalla simmetria del problema, come previsto allo schema iniziale.
 :::
 
-:::image{src="assets/c1ffc0ec-esempio-campo-due-masse-geometria.svg" alt="Punti A, B e P nel piano xy con le distanze dell'esempio" caption="Fig. 10.3 — Geometria dell'esempio: le masse identiche in A e B sono simmetriche rispetto all'asse y, mentre P si trova sull'asse y a quota 2,0 m."}
+:::image{src="assets/c1ffc0ec-esempio-campo-due-masse-geometria-re4a9a1.svg" alt="Punti A, B e P nel piano xy con le distanze dell'esempio" caption="Fig. 10.3 — Geometria dell'esempio: le masse identiche in A e B sono simmetriche rispetto all'asse y, mentre P si trova sull'asse y a quota 2,0 m."}
 :::
 
 ### Errori tipici
@@ -354,7 +354,7 @@ $$\Omega = 2\pi (1-\cos\alpha).$$
 
 *Controllo.* Per $\alpha \to \pi$ (cono che si apre su tutto lo spazio) si ha $\cos\alpha \to -1$ e $\Omega \to 4\pi$ sr, in accordo con l'angolo solido totale attorno a un punto. Per $\alpha \to 0$ (cono molto stretto) $\Omega \to 0$, come atteso.
 
-:::image{src="assets/9e3c7d96-angolo-solido-cono-rc4480f.svg" alt="Grafico dell'angolo solido Ω in funzione della semiapertura angolare α del cono, con asintoto orizzontale a 4π sr." caption="Fig. 10.5 — Angolo solido Ω sotteso da un cono di semiapertura α, secondo Ω = 2π(1−cos α): parte da 0 per α→0 e tende a 4π sr per α→π, come l'angolo solido totale attorno a un punto."}
+:::image{src="assets/9e3c7d96-angolo-solido-cono-readdf8.svg" alt="Grafico dell'angolo solido Ω in funzione della semiapertura angolare α del cono, per α da 0 a π: la curva cresce da 0 fino al valore massimo 4π sr, raggiunto in α = π, dove tocca la retta orizzontale tratteggiata Ω_tot = 4π sr." caption="Fig. 10.5 — Angolo solido Ω sotteso da un cono di semiapertura α, secondo Ω = 2π(1−cos α): parte da 0 per α→0 e tende a 4π sr per α→π, come l'angolo solido totale attorno a un punto."}
 :::
 
 :::mistake{id="10.4"}

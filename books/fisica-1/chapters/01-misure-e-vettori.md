@@ -238,7 +238,7 @@ $$|\vec{A} \times \vec{B}| = |\vec{A}|\,|\vec{B}| \sin\theta$$
 
 Geometricamente, $|\vec{A} \times \vec{B}|$ è l'area del parallelogramma costruito su $\vec{A}$ e $\vec{B}$. Il prodotto vettoriale non è commutativo: $\vec{A} \times \vec{B} = -\vec{B} \times \vec{A}$; se $\vec{A} \times \vec{B} = \vec{0}$ allora $\vec{A}$ e $\vec{B}$ sono paralleli (o uno è il vettore nullo).
 
-:::image{src="assets/48612b66-area-parallelogramma-prodotto-vettoriale.svg" alt="Parallelogramma costruito sui vettori A e B, con A e B applicati nell'origine e due lati paralleli a completare la figura" caption="Fig. 1.2 — Il modulo del prodotto vettoriale A×B è l'area del parallelogramma costruito sui vettori A e B."}
+:::image{src="assets/48612b66-area-parallelogramma-prodotto-vettoriale-r4b3d91.svg" alt="Parallelogramma costruito sui vettori A e B, con A e B applicati nell'origine e due lati paralleli a completare la figura" caption="Fig. 1.2 — Il modulo del prodotto vettoriale A×B è l'area del parallelogramma costruito sui vettori A e B."}
 :::
 
 Il calcolo in componenti si effettua con il determinante simbolico
@@ -271,7 +271,7 @@ $$\hat{\lambda}(t) = \cos\theta(t)\,\hat{u}_x + \sin\theta(t)\,\hat{u}_y, \qquad
 
 dove $\hat{\mu}$ è il versore ottenuto ruotando $\hat{\lambda}$ di $90°$ in senso antiorario.
 
-:::image{src="assets/48612b66-versore-ra4353f.svg" alt="Versore che ruota su una circonferenza unitaria, con le componenti lungo gli assi x e y" caption="Fig. 1.3 — Il versore $\hat{\lambda}(t)$ percorre la circonferenza unitaria; le sue componenti cartesiane sono coseno e seno dell'angolo $\theta(t)$."}
+:::image{src="assets/48612b66-versore-r0debb4.svg" alt="Versore λ che ruota su una circonferenza unitaria: segmento dall'origine O al punto (0,6; 0,8) sulla circonferenza, nel piano xy." caption="Fig. 1.3 — Il versore $\hat{\lambda}(t)$ percorre la circonferenza unitaria; le sue componenti cartesiane sono coseno e seno dell'angolo $\theta(t)$."}
 :::
 
 Derivando rispetto al tempo con la regola di derivazione delle funzioni composte, e indicando con il punto la derivata temporale ($\dot\theta = d\theta/dt$), si trova
